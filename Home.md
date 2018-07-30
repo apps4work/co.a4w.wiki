@@ -6,7 +6,7 @@ We cobbled together a solution, while wondering why everyone else in Automated M
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity](The-On-Demand-Business) - provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing the right problem the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
 
-Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, or [Why we Might Succeed](Why we Might Succeed).
+Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, or [Why we Might Succeed](Why-we-Might-Succeed).
 ***
 > This is the outline of the book, and a dumping places for thoughts that might be included:
 
@@ -44,7 +44,7 @@ What people want: “what I want, how I want it, when I want it”
 * ecomonics of on demand
 
 
-## how to make the solution happen – how does it get done. Why it might succeed, what you should do
+## how to make the solution happen – how does it get done. [Why we Might Succeed](Why-we-Might-Succeed), what you should do
        *   paat, network effect, open programming, technology schematic, ref to techy definiton appendix, the Part Interface explained in crayons.
 *            why we might succeed (vs estblaished players ...)
 * 	what we did before (LSI, ...)
