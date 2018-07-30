@@ -7,5 +7,5 @@ When we looked at the bigger picture, our place in it, and the problem we had, w
 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done ...
 ###
-Or you can start with the [Contents](Contents) (but it is way out of date; fixme)
+Or you can start with the [Contents](Contents) (but it is way out of date; fixme) or the [Glossary](Glossary)
 ***
