@@ -16,7 +16,7 @@ It involved something like
 
 For example "Build" was performed by the Built Group, who worked for the Build Manager, and the process took perhaps a week in the schedule.
 
-Today a programmer can open his Integrate Development Environment (IDE), create a new project, give it a name, choose a type, perhaps make a few choices, click the "Run" button, and he has a fully working product. It may not do much; it may only say "Hello World", but all the paraphernalia for getting the product built happened automatically. And the word in Nerdville is that if it takes more than 15 seconds, you should get a new employer. (And the employer should know that if it takes more than 15 seconds, your programmer is now on Reddit.). 
+Today a programmer can open his Integrate Development Environment (IDE), create a new project, give it a name, choose a type, perhaps make a few choices, click the "Run" button, and he has a fully working product. It may not do much; it may only say "Hello World", but all the paraphernalia for getting the product built happened automatically. And the word in Nerdville is that if it takes more than 15 seconds, you should get a new employer. (And the employer should know that if it takes more than 15 seconds, your programmer is now on Reddit or LinkedIn.). 
 
 The task of programming isn't concerned with that paraphernalia; it is concerned the adding value to the "Hello World" to make the project do something useful.
 
