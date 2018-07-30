@@ -17,4 +17,6 @@ And it's not only fit. "I pay $40 to have the pockets removed from each pair of 
 
 Therefore we have a customer set that craves uniqueness that is served by an industry optimized to one-size-fits (well, almost one size). 
 
-While accountants like to take the cost of a product and add prorated SG&A and profit margins to get to the selling price, let's pretend that the cost of manufacturing a garment is actually zero (rather than just just very close to zero). The first that changes is the accounting practice; it is not a good idea to scale up a from a zero cost to get to your selling price.
+While accountants like to take the cost of a product and add prorated SG&A and profit margins to get to the selling price, let's pretend that the cost of manufacturing a garment is actually zero (rather than just just very close to zero). The first things that changes is that accounting practice; it is not a good idea to scale up a from a zero cost to get to your selling price. You have to price the product to its _value_, not its manufacturing cost. You have to design the product, and the development and manufacturing process,  to maximize the value, not minimize the cost.
+
+Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
