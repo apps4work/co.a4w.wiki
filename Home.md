@@ -1,4 +1,5 @@
 # Start Here; Read This First
+> The point of this section is to address Kirby's issue that there are many different audiences interest in differeent aspects of what we are doing and turned off by other aspects. SO this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested.
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a big problem for us.
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
