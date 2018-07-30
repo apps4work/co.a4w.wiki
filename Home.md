@@ -23,8 +23,7 @@ How we got here what are the critical issues? ( what are we solving for?)
 What people want: “what I want, how I want it, when I want it”
 
 * Specific to garments, and general: books, coffee, “etc”
-*  garment industry focus on cost not value
-*  150% of price spent on alternations, money left on table
+*  [garment industry focus on cost not value, 150% of price spent on alternations, money left on table](Leaving-Money-on-the-Table)
 * inefficient unsociable awful  utilization of programming talent.
 * [Awful software value appropriation](How-To-Get-Paid)
 * [economics of software – Amazon is scale](Economics-of-Software)
@@ -38,12 +37,7 @@ What people want: “what I want, how I want it, when I want it”
 *           eco-systems – and what it isn’t, open source, open systems, open community
 * Introduction To the On-Demand Business! (on demand is a solution not a problem)
 * 	“Business” vs “manufacturing”
-* Understanding the  three models “On the Shelf” or “On-Demand” and 1-off
-* Understanding
-* On-Demand
-* One off
-* Long run
-* ecomonics of on demand
+* [Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
 
 
 ## how to make the solution happen – how does it get done. [Why we Might Succeed](Why-we-Might-Succeed), what you should do
