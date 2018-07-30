@@ -10,7 +10,7 @@ Having formulated the problem, and envisaged [what it would look like if we solv
 
 Our initial focus is the [Garment Industry](The-Garment-Industry), and we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 ***
-> This is the outline of the book, and a dumping places for thoughts that might be included:
+> This is the outline of the book, and a dumping places for thoughts that might be included, or links to content, or the beginning of content:
 
 ## What the problem is – why do you care [because you have this pain]
 
@@ -27,7 +27,7 @@ What people want: “what I want, how I want it, when I want it”
 * inefficient unsociable awful  [utilization of programming talent](Utilization-of-Programming-Talent).
 * [Awful software value appropriation](How-To-Get-Paid)
 * [economics of software – Amazon is scale](Economics-of-Software)
-* The issues in each sector (what issues?)
+* The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 
 ## [what the solution is](The-Production-Process-diagram) – what can be done about it
 * software, CS, Parts, Apps For Work
