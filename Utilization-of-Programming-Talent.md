@@ -7,5 +7,5 @@ A programmer can figure out that a certain pattern of small movements in stock p
 
 Malware is often an incredible feat of programming, but how is that a useful deployment of programming talent?
 
-Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard.
+Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard, and have good reason to believe that other physical product industries are equally impenetrable. How better off would consumers be, how much better would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it.
 
