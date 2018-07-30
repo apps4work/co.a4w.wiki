@@ -15,8 +15,8 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 ## What the problem is – why do you care [because you have this pain]
 
 How we got here what are the critical issues? ( what are we solving for?)
-* old/bad/absent stuff in the industry
-* opportunity for better (margins, TAT, etc)
+* [old/bad/absent stuff in the industry, Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
+* [opportunity for better (margins, TAT, etc)](We-Can-Do-Better)
 * technology driving, customers driving, suppliers lagging?
 * how we got to here [us specifically in OPM – it’s a real problem]
 [we need a reason for there to be a on demand business, it’s not a problem, it’s a solution]
@@ -27,8 +27,7 @@ What people want: “what I want, how I want it, when I want it”
 * inefficient unsociable awful  [utilization of programming talent](Utilization-of-Programming-Talent).
 * [Awful software value appropriation](How-To-Get-Paid)
 * [economics of software – Amazon is scale](Economics-of-Software)
-* [Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
-* The issues in each sector
+* The issues in each sector (what issues?)
 
 ## [what the solution is](The-Production-Process-diagram) – what can be done about it
 * software, CS, Parts, Apps For Work
