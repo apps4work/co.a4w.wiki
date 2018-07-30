@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about &quot;pants&quot; and deals with &quot;pants&quot;. They may also deal with &quot;button&quot; (typically a part of a a garment like &quot;pants&quot;) and they may also deal with &quot;suit&quot; of which &quot;pants&quot; is the pants part. </p>
+<p>A <code>Part</code> is an <code>Object</code> (in the programming sense) that is normally known about by programmers and manipulated by programs using the <a href="The-Part-Interface">Part Interface</a>.</p>
+<p>An A4W is simply an entity that is manifested as a thing humans deal with - like a file or a web resource - that holds a Part Object (and its supporting material) and sufficient bootstrap code and data to re-instantiate the Part in a programming execution environment. Conceptually, it&#39;s purpose is like that of a MicroSD card: that&#39;s a micro-chip stuck on a giant piece of plastic with giant copper wires (&quot;Giant&quot; relative to the size of the chip). The plastic and the copper is there so that the chip and its connections are big enough for a human to deal with - in particular to plug the chips into a phone or computer. An <code>A4W</code> is a <code>Part</code> plus &quot;plastic and connections&quot; that enables a human to deal with the <code>Part</code> and, in particular, plug it into a computer programming system.</p>
+<p>The important things that humans do with an A4W are</p>
+<ol class="list">
+<li><p>Treat is as &quot;just a file&quot;: copy, delete, rename, make a backup, share it, attach it to an email, upload to a sever or download it from one. Apart from these actions being inherently useful, the existence of them conceptually connect from the current world of &quot;files&quot; - such as dxf files - in the sense that normal humans see it as a &quot;thing&quot;. <em>&quot;See attached product specification for the Shirt I&#39;d like you to manufacture&quot;</em>.</p>
+</li>
+<li><p>&quot;Open&quot; it. Which means, just as it does for a Spreadsheet or Word document or a DXF file, put it into a programming environment where a program works on the &quot;file&quot; and, typically, presents a representation of it (&quot;shows it&quot;) and perhaps let&#39;s you change it. The natural programming environment of an A4W is a server, and &quot;putting an App For Work&quot; into that environment is analogous to, as simple as, and almost identical to, putting a App on a phone: </p>
+<ol class="list">
+<li>You go to a place - <a href="The_Work_Store">The Work Store</a> (analogous to Play Store).</li>
+<li>You review available Apps and choose one to &quot;Install&quot;</li>
+<li>You give it permissions and it runs.</li>
+</ol>
+</li>
+<li><p>You can reference them. A4W&#39;s placed on a server have a URL just like a web page or any internet resource. So you might refer to it as something like <a href="http://a4whub.com/davepullin/shirt42">http://a4whub.com/davepullin/shirt42</a>.  But just like web pages mostly the reference would be by clicking a link or an icon or a picture rather than typing a URL.</p>
+</li>
+<li><p>You combine them. Just a Part (the smarts inside an A4W) can be a <a href="Function-Parts-and-Apps-For-Work">Part Function</a>, an A4W can be used as a function. (See <a href="Data-vs-Function">Data vs Function</a>). A A4W may be a Shirt, or it may be a collection of Shirts. A Collection of Shirts is made by giving a Collector (which is a function) a Shirt, and then another Shirt. A Pants-suit A4W might be a Collector that has been given a pants A4W and a jacket A4W. The act of a human &quot;combining A4Ws&quot; is performed with the help of agent software <a href="A4W-Managers">an A4W Manager</a> which an User Interface, such as drop-an-drop or cut-and-paste, that &quot;apply this A4W to that A4W&quot;. Such as &quot;put this Shirt in my Shirt Collection&quot;.</p>
+</li>
+</ol>
+<p>See <a href="A4W-Technical-Structure">A4W file Technical Structure</a></p>
+    </article>
+  </body>
+</html>

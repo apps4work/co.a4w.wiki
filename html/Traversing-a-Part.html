@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Dealing with All the content of a Part</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>It is essential to the purpose of the <code>Part</code> interface that there is a well defined, singular, way for a program to process all of the content of as <code>Part</code> without any necessary dependence on knowledge of what the <code>Part</code> might contain.</p>
+<h4 id="dealing-with-all-the-content-of-a-part"><a class="header-link" href="#dealing-with-all-the-content-of-a-part"></a>Dealing with All the content of a Part</h4>
+<p>Here is code to &quot;deal with&quot; any and all Parts.</p>
+<pre class="hljs"><code>    <span class="hljs-keyword">void</span> dealWith(Part <span class="hljs-keyword">part</span>) {
+        <span class="hljs-keyword">if</span>(<span class="hljs-keyword">part</span>.isIterable()) {
+            <span class="hljs-keyword">if</span>(<span class="hljs-keyword">part</span>.isPrimitive() &amp;&amp; is_smart_primitive_I_recognize(<span class="hljs-keyword">part</span>.valueType()))
+                dealWithSmartPrimitiveMyWay(<span class="hljs-keyword">part</span>.valueType(),<span class="hljs-keyword">part</span>.getValue());
+            <span class="hljs-keyword">else</span>
+                <span class="hljs-keyword">for</span>(Part p:<span class="hljs-keyword">part</span>.parts()) {
+                    dealWith(p);  <span class="hljs-comment">// recurse </span>
+                }
+        } <span class="hljs-keyword">else</span>
+            dealWithPrimitive(<span class="hljs-keyword">part</span>.valueType(), <span class="hljs-keyword">part</span>.getValue());
+    }</code></pre><p>where <code>is_smart_primitive_I_recognize(part.valueType())</code> is <em>your</em> method to decide if you want to handle a Part in its native form, and <code>dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());</code> is <em>your</em> method to handle it. </p>
+<p><code>dealWithPrimitive(part.valueType(), part.getValue());</code> is <em>your</em> method for handling primitives, and is the only method you <em>must</em> provide. If you do not wish to handle any <em>Smart</em> primitives, the code can be:</p>
+<pre class="hljs"><code>    <span class="hljs-keyword">void</span> dealWith(Part <span class="hljs-keyword">part</span>) {
+        <span class="hljs-keyword">if</span>(<span class="hljs-keyword">part</span>.isIterable()) {           
+            <span class="hljs-keyword">for</span>(Part p:<span class="hljs-keyword">part</span>.parts()) {
+                    dealWith(p); <span class="hljs-comment">// recurse </span>
+            }
+        } <span class="hljs-keyword">else</span>
+            dealWithPrimitive(<span class="hljs-keyword">part</span>.valueType(), <span class="hljs-keyword">part</span>.getValue());
+    }</code></pre><p>[The signatures for your methods are your choices. These suggested arguments are the ones you most like need to pay attention to.]</p>
+    </article>
+  </body>
+</html>

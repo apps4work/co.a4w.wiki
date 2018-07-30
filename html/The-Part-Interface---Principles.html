@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>The Part Interface - Principles</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h3 id="the-part-interface---principles"><a class="header-link" href="#the-part-interface---principles"></a>The Part Interface - Principles</h3>
+<p>This page describes <em>why</em> the Part Interface is what it is.</p>
+<p>The <code>Part interface</code> is how programs deal with the Object content that&#39;s in an STP. Programs do not deal with an STP directly, other than being the object of <code>SaveAsSTP</code> and <code>OpenSTP</code>.</p>
+<h3 id="the-first-principle-of-the-`part-interface`-is-that:"><a class="header-link" href="#the-first-principle-of-the-`part-interface`-is-that:"></a>The first principle of the <code>Part Interface</code> is that:</h3>
+<blockquote>
+<p>Everything that is knowable about the Part can be obtained by recursive iteration, recursing to a non-iterable &quot;primitive&quot; and dealing with the non-iterable. Parts are required to &quot;deal with&quot; the same set of non-iterable primitives as exist in JSON: String, Number, boolean, and null</p>
+</blockquote>
+<p>This ensures that the information content of a part can be handled without advanced knowledge of the content. It can, in particular , be &quot;wrapped&quot;.</p>
+<blockquote>
+<p>The forms of iteration are the same as in JSON - a sequence of name/value pairs (aka &quot;Object&quot;), and an ordered sequence of values (aka &quot;Array&quot;)</p>
+</blockquote>
+<blockquote>
+<p>Unlike JSON, the top of the Part hierarchy is required to be an Object (not a primitive or an Array) and that it is created with a name.
+That has the consequence that an Array value in a object has a name. And we deem that name to be &quot;inherited&quot; by the elements of the array, including an element that is an Array. Therefore all Parts have names.</p>
+</blockquote>
+<h3 id="the-second-principle-is-that:"><a class="header-link" href="#the-second-principle-is-that:"></a>The second principle is that:</h3>
+<blockquote>
+<p>Program(mer)s may <em>choose</em> to &quot;deal with&quot; Objects that are present in the part hierarchy <em>as if</em> they were primitives, rather than accessing the Part&#39;s substructure than using the (required) iteration capability. A Part that is available this way is called a <code>SmartPrimitive</code>. This means that both a programmer chooses to make available a Part as an Java <code>Object</code>: (as well as a iterable Part), and that another programmer chooses to recognize and make use of it. It does not relieve the first programmer from providing a &quot;iterable&quot; way of accessing the Part, nor the second programmer from handling Parts that his code doesn&#39;t recognise using &quot;iteration&quot;.</p>
+</blockquote>
+<p>This is enable the Parts interface to be used a practical real, live, programming interface, benefiting from exist and new smart functionality, and not simply as a data transfer pipe. It is analogous to the design of the Java programming language having primitive that are not Objects (int, boolean, double, etc) and sort-of-primitives that are also sort-of-objects (java.lang.String, Java.lang.Double), and blurring the distinction with auto-boxing (automatically converting between double and Double). It was a pragmatic programming/performance decision, compared to SmallTalk&#39;s more idealistic &quot;everything is a pure Object&quot;.</p>
+<blockquote>
+<p>Client programs (Objects that use the <code>Part interface</code>) have the means to find out what a <code>Part</code> is capable of doing so that they can treat it intelligently. This is defined by the ValueType.</p>
+</blockquote>
+<p>There is a well defined way of dealing with all the content of a part. see <a href="Tranversing-a-Part">Tranversing a Part</a></p>
+<h3 id="the-third-design-principle-is-that"><a class="header-link" href="#the-third-design-principle-is-that"></a>The Third design Principle is that</h3>
+<blockquote>
+<p>The interface should not impose burdens on the Part Implementer that would be unnecessarily inefficient in complex situations.
+For example, it may be expensive in elapsed time, computation resources or real money to perform certain operations. Such operations should only be performed when they are needed, and not as an accident to satisfy the interface requirements. To put it the other way around, it must possible for a Part Implementer that controls expensive operations to guard against unintended expense.</p>
+</blockquote>
+<ol class="list">
+<li><p>Part interface enables, and implementations are encouraged to use, &quot;lazy&quot; evaluation. A &quot;Lazy Part&quot; holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can make the absence of a value without computing its value.
+<code>`</code>
+if(part.part(&quot;x&quot;).value()==null) // this evaluates the value of x and then discards it</p>
+<p>if(!part.has(&quot;x&quot;)) // this enables the part to implement &#39;has&#39; without necessarily instantiating the value</p>
+</li>
+</ol>
+<p><code>`</code>       </p>
+<ol class="list">
+<li><p>The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. </p>
+</li>
+<li><p>see <a href="The-Part-Interface---Details">The Part Interface - Details</a></p>
+</li>
+</ol>
+    </article>
+  </body>
+</html>

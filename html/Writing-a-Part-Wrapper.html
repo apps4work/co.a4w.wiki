@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Lazy Wrappers</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A <code>Part Wrapper</code> adds value to (ie. changes!) an existing <code>Part</code> and  presents the result as a <code>Part</code>. It does not actually change the Part - it just makes it appear to have changed. See <a href="The-Part-Interface---Changing-a-Part">Changing a Part</a> to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.</p>
+<p>Part Wrappers have constructors like</p>
+<pre class="hljs"><code>Part MtPartWrapper <span class="hljs-keyword">implements</span> Part {
+    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-title">MyPartWrapper</span><span class="hljs-params">(PartMap existing-part)</span></span>{ ... }
+}</code></pre><p>The essence of a Part Wrapper is that when its client takes an action at the warpper&#39;s Part interface, the wrapper takes related actions at the wrapped-part&#39;s part interface.</p>
+<p>A degenerate case is where every action at the Wrappers part interface is mapped to the same action at the wrapped Parts interface. This is the &quot;Transparent Wrapper&quot;. It has no effect.</p>
+<p>The wrapper can add additional values. For example A wrapper might add &quot;Area&quot; to a Part that has &quot;width&quot; and &quot;height&quot;. In this case, when asked for &quot;Area&quot; the wrapper asks the wrapped part for its&#39; &quot;width&quot; and its height and multiples them together to return the &quot;Area&quot;.</p>
+<h3 id="lazy-wrappers"><a class="header-link" href="#lazy-wrappers"></a>Lazy Wrappers</h3>
+<p>PartWrappers SHOULD use a lazy approach, meaning they that do not force the underlying part to perform actions that may never be required, and they do not perform actions using values from the underlying that may have changed by the time the value is used. </p>
+<p>For purpose of the example suppose that computing the &quot;Height&quot; is an expensive operation. If the Area Warper&#39;s constructor asked the wrapped Part it&#39;s &quot;Height&quot; and &quot;Width&quot; during the execution of the constructor, and stores the result, or it computes Area and stores the answer, then it breaks both of the SHOULD be lazy rules:</p>
+<ol class="list">
+<li>It forces the wrapped Part to compute the height, even though it will only be needed if and when the Wrapper is asked for &quot;Area&quot;.</li>
+<li>The answer returned for Area will be wrong if the Wrapped part&#39;s Height or Width</li>
+</ol>
+<p>Instead, the Wrapper should implement Area as a Lazy Part, which fetches the Height and Width, and computes the result only when it is actually called to provide the &quot;Area&quot;.</p>
+<pre class="hljs"><code>[<span class="hljs-name">pseudo</span> code, by why does it need to be much more complicated than this? ]
+
+Part AreaWrapper() {
+  Part get(<span class="hljs-name">String</span> name) {
+      if(<span class="hljs-name">name.equalsIgnoreCase</span>(<span class="hljs-string">"area"</span>)) 
+          return new Part(<span class="hljs-string">"area"</span>,wrapped_part.getAsDouble(<span class="hljs-string">"height"</span>)*wrapped_part.get&lt;Double&gt;(<span class="hljs-string">"width"</span>))<span class="hljs-comment">;</span>
+      else
+          return wrapped_part.get(<span class="hljs-name">name</span>)<span class="hljs-comment">;</span>
+  }
+  Iterable&lt;Part&gt; asIterable() {
+       return Parts.wrappingIterable(<span class="hljs-name">wrapped_part</span>, Part p -&gt; new AreaWrapper(<span class="hljs-name">p</span>))<span class="hljs-comment">;</span>
+ }
+}</code></pre><blockquote>
+<p>I am supposing Parts.wrappingIterable(Part p,Function f) returns a iterable<Part> that wraps the part P and and subclasses hasNext() to return f(hasNext())</p>
+</blockquote>
+<h3 id="deep-wrappers"><a class="header-link" href="#deep-wrappers"></a>Deep Wrappers</h3>
+<p>Wrappers often need to change Part&#39;s that are deeper than the direct descendants of the Part that it is wrapping.</p>
+<p>For example, suppose the function of the Area wrapper it to add the Area value to any Part of a Part that has Height and Width properties.</p>
+<blockquote>
+<p>May be that&#39;s what <code>Parts.wrappingIterable(wrapped_part, Part p -&gt; new AreaWrapper(p));</code> does anyway?</p>
+</blockquote>
+    </article>
+  </body>
+</html>

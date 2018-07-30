@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>An Application For Work (A4W, formerly The STP) is a &quot;Portable Object&quot;.</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h1 id="an-application-for-work-(a4w,-formerly-the-stp)-is-a-"portable-object"."><a class="header-link" href="#an-application-for-work-(a4w,-formerly-the-stp)-is-a-"portable-object"."></a>An Application For Work (A4W, formerly The STP) is a &quot;Portable Object&quot;.</h1>
+<h2 id="it-is-an-"object"-in-the-computer-science-meaning-of-the-word."><a class="header-link" href="#it-is-an-"object"-in-the-computer-science-meaning-of-the-word."></a>It is an &quot;Object&quot; in the Computer Science meaning of the word.</h2>
+<p>Computers only deal with 1&#39;s and 0&#39;s, but Computer Scientists combine 1&#39;s and 0&#39;s to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1&#39;s and 0&#39;s, as what they call &quot;an object&quot;.  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as &quot;an object&quot;.</p>
+<p>Computer Scientists represents objects, as 1&#39;s and 0&#39;s,  in various different ways, but they all convey essentially the same kind of information. One commonly used way is JSON; another is XML. These are &quot;static&quot; objects. That means that if you discovered from one of them the value of the answer to some question has being &quot;42&quot;, the answer will always and forever be &quot;42&quot;.</p>
+<p>Object Oriented Computer Programming systems represent objects as a program. That means that if you discovered from one of them the value of the answer to some question has being &quot;42&quot;, the answer is necessarily true only when you asked it. Whether asking the same question again will get the same answer depends on the program. Whether it makes sense for the answer to change depends on the &quot;Object&quot; that the program represents. You cannot represent the real object &quot;Clock&quot; as a JSON, because the answer to &quot;what time is it?&quot; is permitted to, required to, and expected to change when ask the question same again. A Clock is an &quot;active&quot; object. It ticks; it changes on its own.</p>
+<p>An object presented by a program can potentially be changed.  A JSON or an XML object is just a string of 1&#39;s and 0&#39;s, so it can be changed into a different string of 1&#39;s and 0&#39;s, but that&#39;s not changing the concept object, that&#39;s creating a new conceptual object.  A Clock object, representing a real world clock on the wall, may allow the time to be set, just like the clock on the wall my allow you to set the hands. A Object representing a Rectangle may let you set the &quot;height&quot;, say to 6, and &quot;Width&quot; , say to 7,  which means that if you ask it for it&#39;s Area, the answer is going to be 42, but wont be the same is after you set the height or width to something else. Such an object is &quot;mutable&quot; - it can be changed.  There is a way to ask the object to change, but the object is permitted to refuse to change. If there is nothing about an object that the object will permit to be changed, the object is said to be &quot;immutable&quot;.</p>
+<p>The A4W is an Object that is by design, an active mutable object, and therefore must be represented by a program. Note that does not mean than any particular A4W must be active and/or mutable. Just because the design enables it change on own, does not mean that any specific A4W does change on its own. And any particular A4W can choose to be &quot;immutable&quot;.</p>
+<p>The A4W is &quot;Portable&quot; in the sense that a file it portable. [explanations elsewhere: tl;dr: you can move, copy, delete, attach to an email, name, rename, download it].</p>
+<p>Note that you can use  (as opposed to just move, copy, delete, email) a file as the thing that is represents (as opposed to just 1&#39;s and 0&#39;s)  if and only if you have have a program that understands how the thing the file represents is encoded in 1&#39;s and 0&#39;s.  If the thing that the file represents is a  program, then you must  have a program that treats a file as a program, and specifically one that treats that file as the kind of program that it is.  </p>
+<ul class="list">
+<li><p>MS Windows is a program that treats files with names typically ending in &quot;.exe&quot;, as bytes that can be copied into memory and given control to, so it will run the computer for a while.    </p>
+</li>
+<li><p>A web browser is a program that treats files with names typically ending in &quot;.js&quot; (although it has better ways of identifying appropriate files), as a program written in JavaScript. The browser interprets the content of the file as instructions that it should obey. </p>
+</li>
+<li><p>A Java Virtual Machine (&quot;JVM&quot;) is a program that treats files with names typically ending in &quot;.class&quot; or &quot;.jar&quot; as a file containing &quot;byte codes&quot; which are interpreted as instructions that it should obey.</p>
+</li>
+<li><p>A Web Application Server is a program that treats files with names typically ending in &quot;.war&quot; as a program, with other data, that runs in a server, including programs that containing &quot;byte codes&quot; which are to be interpreted as instructions for a JVM,  so the Web Application Server will start a JVM and give it control and have it obey the &quot;byte codes&quot;.</p>
+</li>
+</ul>
+<p>An A4W design choice that we have taken is that the program that is represents the object that the A4W represents be a file that is understandable by a JVM. The core reason for this decision is that JVM implementations exist for every interesting computer system, already exist on most computers, and can easily be downloaded and instantiated on all interesting computer systems.</p>
+<p>This is similar to  a design decision that The program must be written in Java, but it is not quite the same. Although I guess 99%+ of the work done in  JVMs is from byte codes compiled from Java, there are other languages that have compilers that compile to the byte codes of a JVM.  <a href="https://en.wikipedia.org/wiki/List_of_JVM_languages">https://en.wikipedia.org/wiki/List_of_JVM_languages</a> lists 48 program languages (20* &quot;existing&quot; and 28 &quot;new&quot; languages) that compile to bytes codes for a JVM. As long as these produce valid .class and .jar files, they are just as good for the A4W as .class and .jar files produced by compiling Java.</p>
+<hr>
+<p>(*)
+Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , CLforJava, Cypher , JavaScript , Nashorn, Mercury , Oberon , Pascal , MIDletPascal, Oxygene, Perl 6 , PHP , Prolog , TuProlog, Python , R , Rexx , Ruby , Mirah, Scheme , Kawa, SISC, JScheme, Tcl , Visual Basic</p>
+    </article>
+  </body>
+</html>

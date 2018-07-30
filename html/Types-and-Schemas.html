@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Types and Schemas</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h1 id="types-and-schemas"><a class="header-link" href="#types-and-schemas"></a>Types and Schemas</h1>
+<h3 id="tl;dr;"><a class="header-link" href="#tl;dr;"></a>tl;dr;</h3>
+<p>NVH&#39;s on their own aren&#39;t enough to modularize the semantics of the data. We need to describe semantics from the  &quot;leaves&quot; (tends to be tend to be called &quot;types&quot;) , to  the whole tree (which tends to be called &quot;Schemas&quot;) <strong>and</strong> all the way from leaves to the whole tree.</p>
+<hr>
+<h3 id="json-types,-java-types-and-classes,-xml-descriptors"><a class="header-link" href="#json-types,-java-types-and-classes,-xml-descriptors"></a>JSON Types, Java Types and Classes, XML descriptors</h3>
+<p>In JSON a &quot;type&quot; refers to the set of permitted leaf values: <code>null</code>, boolean (ie <code>true</code> and <code>false</code>), number, string, and the two JSON non-leaf types Objects and Arrays.</p>
+<p>Java could be said to have roughly the same thing, and uses the same term &quot;Type&quot; for it, but morphs (in ways that aren&#39;t technically described by &quot;morph&quot;) into &quot;Classes&quot;, including &quot;generic Types&quot;, and Java blurs distinction between &#39;type&#39; and &#39;class&#39; and &#39;primitive&#39;, as well as the distinction between Intelligent Design and Evolution by trading off clean design with upward compatibility of language and/or JVM implementions.</p>
+<p>In JSON and XML and many others, there is a concept of describing what a data item is or should be or must be, separate from what a data item actually is. The description is often called a &quot;Schema&quot;.</p>
+<p>And in all modern cases data descriptions are computer readable, and typically expressed in the language they describe (JSON Schemas are expressed in JSON), but not always (I&#39;m looking at you &quot;DTD&quot;).</p>
+<p>The general notion underlying all of this is that somewhat general purpose, useful, programs can be written when facts about the data can be understood from descriptions and do not have to be built in the programs. So that a single program has much greater applicability.</p>
+<p>But Schema&#39;s and Types tend to gravity to the extremes. &quot;Type&quot; tends to be &quot;leaves&quot;, while &quot;Schemas&quot; tend to be a whole Tree.</p>
+<h3 id="modularity:-types-at-all-levels"><a class="header-link" href="#modularity:-types-at-all-levels"></a>Modularity: Types at all levels</h3>
+<p>The interests of modularity, and therefore the economics and practicality of written useful general purpose programs, are better served if the concept of data descriptions is stretched all the way from leaves to the whole tree so that every branch from truck to twig potentially has a modular &quot;schema&quot; of that section of the tree. This makes possible for a program that knows how to do intelligent things to that particular type of branch, without needing global knowledge of the tree.</p>
+<p>For example, suppose there exists a Schema for a &quot;Sewn Product&quot;. An instance of a Part in that schema might be a Skirt. The schema includes pattern pieces (but, unlike a dxf file, not <em>just</em> the pattern pieces) and the pattern pieces are expressed in 2D graphics elements. A program that does not understand a Sewn Product, can navigate the Sewn Product schema and locate parts designated as &quot;graphics&quot;. There are obvious useful intelligent actions that the program can make, such as draw the graphics or allow a user to adjust the graphics by gestures that work on visual representation. This is much more useful than showing the numbers that make up the graphics, or allowing changes to the graphics by editing the numbers. That program can work on the graphics of a pattern piece inside a Skirt that this an instance of a sewn product, but it could equally well work on the graphics that represent the position of your desk and cadenza in you office.</p>
+<p>But there&#39;s more to a Sewn Product than pattern pieces. Consider a closure - such as a zipper - for example. A schema for a closure might occur within a Sewn Product schema, and a schema for graphics might occur with the schema for a closure. The graphics might represent the open and closed states of the closure, or maybe an animated gif of the opening and closing action. A program may understand &quot;closure&quot; or &quot;Zipper&quot; without having to understand &quot;Sewn Product&quot;, or may be understands &quot;multi-state&quot; part with different graphics for each state and a &quot;current state&quot;.</p>
+<p>This is a relatively simple example, but the same technological approach works for more complex problems. Imagine, for example, selling your new fancy zipper (aka Aqua Closure) installed in a wet suit to the US navy by showing a 3D photo-realistic movie of a performance of the aqua-closure when a driver drops in the sea from a life boat. Or imagine the day when your competitor can do it, but you can&#39;t.</p>
+<p>The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.</p>
+<p>In the <code>Part Interface</code> types and schemas are manifested as <a href="ValueTypes">ValueTypes</a>.</p>
+    </article>
+  </body>
+</html>

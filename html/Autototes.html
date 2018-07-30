@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.</p>
+<ol class="list">
+<li><p>They aren&#39;t scaled for the problem.</p>
+</li>
+<li><p>They are noisy, heavy engineering, high energy consuming industrial dinosaurs. In particular they consume energy and produce noise and wear out themselves, even when they are not achieving anything useful. While it is physically possible to stop the conveyors, or sections of conveyors, when they have nothing to do, the act of starting requires klaxon warnings that will drive the humans in the factory nuts. They are huge in comparison to their payload, and the concern large amounts of floor space because they cant turn abruptly.</p>
+</li>
+<li><p>Almost every point on them and every physical item (eg rollers, diverts) is single point failure for all or a substantial part of the factory.</p>
+</li>
+<li><p>They are inflexible. A Conveyor goes from A to B; that nevers changes. A branch in the flow of work has to be pre-engineered by expensive diverts. </p>
+</li>
+</ol>
+<p>The obvious implementation is &quot;autototes&quot;. WIP carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We expect such devices to primarily fix the &quot;flexibility&quot; problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defeined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it&#39;s needed, limited, as it happens, only by <a href="AutoTote-Traffic-Management">&#39;Traffic Management&#39;</a>.
+That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. I feat that cannot be achieved with a tote of a conveyor.</p>
+<p>The problems with all existing implementations of AGVs are:</p>
+<ol class="list">
+<li><p>They aren&#39;t scaled for the problem. They carry 100 times the payload that we need, and their intended product development is that the next version will carry 1000 times more payload than we need.</p>
+</li>
+<li><p>They are either very high tech devices that deliver the payload to a position with high accuracy, or they are low precision that expect a human intervention at the beginning and end of their journey. Typically they are &quot; intended operate in a highly dynamic environments and have sensors and smart software to let them do it.</p>
+</li>
+</ol>
+<ol class="list">
+<li><p>While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts &amp; sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.</p>
+</li>
+<li><p>They are expect to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost a lot. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.</p>
+</li>
+<li><p>Because they are expensive there would be only a few in the factory. </p>
+</li>
+<li><p>Having only a few, mean they would be points of failure, if not single points of failure. Because they are expensive, having a few spare AGVs in case one breaks would be uneconomic.  THis means they have to be very reliable; which makes them more expensive.</p>
+</li>
+<li><p>Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).</p>
+</li>
+<li><p>Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.</p>
+</li>
+</ol>
+<p>So we envisage a new breed of AGV, an &quot;Autotote&quot;, something that owes more to a Rumba than a Kiva:</p>
+<ol class="list">
+<li><p>It is a high volume product. Priced so that people will buy a lot, so that its devcelopment costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).</p>
+</li>
+<li><p>It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.</p>
+</li>
+<li><p>A questionable design point is whether it can pick up and put down its payload without human intervention. This is largely a matter of price.  It is somewhat a matter of size. If the goals is to have a 100 totes sit in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention, then may be they dont need pick up /put down capabilities. </p>
+</li>
+</ol>
+    </article>
+  </body>
+</html>

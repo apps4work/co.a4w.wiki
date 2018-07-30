@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Implementation Support</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>The Parts Interface is intended to have a close relationship to JSON.</p>
+<ol class="list">
+<li><p>JSON is a character syntax for expressing a data structure as a string, that uses special characters to separate the entities, to imply typing of the entities, and to convey the nested structure, and, necessarily, to escape the &#39;String end&#39; character when not meaning a &#39;String end&#39;. The Part&#39;s interface is a programming interface that has no data syntax; no reserved characters; explicit typing, and explicit nested structure, and no escaping in data characters.</p>
+</li>
+<li><p>The non-iterable primitives in the Part interface are the same as exist in JSON: String, Number, boolean, and null</p>
+</li>
+<li><p>The forms of iteration are the same as in JSON - a sequence of name/value pairs (aka &quot;Object&quot;), and an ordered sequence of values (aka &quot;Array&quot;)</p>
+</li>
+<li><p>Unlike JSON all Parts are Typed, and can be typed more explicitly than JSON types. </p>
+</li>
+<li><p>Unlike JSON, the top of the Part hierarchy is required to be an Object (not a primitive or an Array) and that it is created with a name.</p>
+</li>
+<li>That has the consequence that a value that is an Array in an object has a name. (The &quot;outer name&quot;) And we deem that name to be &quot;inherited&quot; by the elements of the array, including an element in an Array that is an Array. Therefore all Parts have names.</li>
+</ol>
+<h2 id="implementation-support"><a class="header-link" href="#implementation-support"></a>Implementation Support</h2>
+<ol class="list">
+<li><p>We provide a Part constructor that will take a JSON string (as a String, or from a File) and present it at the Parts Interface, with essentially a one-to-one relationship between the names and values in the JSON and those at the Parts interface.</p>
+</li>
+<li><p>We provide a utility that will create the JSON equivalent of a Part. Again with essentially a one-to-one relationship between the names and values in the JSON and those at the Parts interface.</p>
+</li>
+<li>We also provide utility that will fully JSONize the Part Object structure. This is mainly for documenting, understanding and debugging the Part implementation structure and should not be confused with creating JSON equivalent of a Part. </li>
+<li>In creating the JSON equivalent of a Part, we intend that no &quot;overhead&quot; be inserted in the JSON. That means that creating the JSON from a Part, that was constructed from JSON, should yield essentially the same JSON that it started with.</li>
+<li>But in the general case of creating the JSON equivalent of a Part, there can be information in the Part that describes that data that is present, that is not inherent or expressable in the JSON syntax. Most particularly the valueType. The JSON syntax identifies Objects, Arrays, String, numbers, booleans and null. It cannot identify an object as representing a point or a line or any &quot;special primitive&quot;. It is possible that a schema-recognizer (a de-JSONizer?) will recognize an object with an X and a Y value as a &quot;point&quot;, or an array of points as a &quot;line&quot; but that a conclusion drawn by the recognizer; it is not an absolute rule. In the case of such a recognition having been made, we want to preserve the recognition in the generated JSON.</li>
+<li>We do this by adding named values, with specific &quot;special&quot; names, and defined semantics for their value.</li>
+</ol>
+<h3 id="escaped-names"><a class="header-link" href="#escaped-names"></a>Escaped names</h3>
+<p>The names we insert are intended not to conflict with names used by the Part. Special names start with one or more underscores. (eg _valueType or <strong>_valueType). The number of underscores has no meaning except to distinguish special names from names used by the Part. The name with the most underscores is special and all others belong to the Part. For example we use _</strong>valueType (3 underscores) if the Part uses __valueType (2 underscores).</p>
+<p>Note that the uses of such names preserves the JSON as being valid. Syntactic changes to convey the special information would make non-confirming JSON and be counter-productive.</p>
+<p>&quot;_name&quot;: the name of outer part, as distinct from from the inner part. For example</p>
+<pre class="hljs"><code>            <span class="hljs-selector-tag">shirt</span>{
+               <span class="hljs-attribute">collar</span>:{<span class="hljs-string">"_name"</span>:<span class="hljs-string">"collar"</span>,<span class="hljs-string">"name"</span>:<span class="hljs-string">"button-down collar"</span>}
+                 }</code></pre><p>However, in creating the JSON equivalent of a Part, <code>&quot;_name&quot;:&quot;collar&quot;,</code> <strong>is not</strong> generated, because it is redundant, because the inner name and the outer name are the same. The PartFromJson will recreate the inner name equal to the outer name, in the absence of of a &quot;_name&quot; inside the object.</p>
+<p>&quot;_valueType&quot;: information, such as a class name, that enables the object to be reconstructed.</p>
+<pre class="hljs"><code>            <span class="hljs-selector-tag">sleeve</span>{
+               <span class="hljs-attribute">points</span>:[{<span class="hljs-string">"_valueType"</span>:<span class="hljs-string">"java.geom.Point2D"</span>,<span class="hljs-string">"x"</span>:<span class="hljs-number">1234</span>,<span class="hljs-string">"y"</span>:<span class="hljs-number">5678</span> }, ...]
+                 }</code></pre><p>In the example above, the Part leaves sufficient information for the point to be reconstructed as a Point2D, but also the x/y value pairs so it could be processed as a natural(raw?ordinary?) Part. This implies the Point2DPart constructor uses the x,y values.</p>
+<p>In the following case a more complex object is leaving information that will pass thru JSON/deJSON but can only be intelligently dealt with if the com.clever_collars.Collar <code>class</code> is available.</p>
+<pre class="hljs"><code>            <span class="hljs-selector-tag">shirt</span>{
+               <span class="hljs-attribute">collar</span>:{<span class="hljs-string">"_valueType"</span>:<span class="hljs-string">"com.clever_collars.Collar"</span>,<span class="hljs-string">"_value"</span>:{_some object_} }
+                 }</code></pre><p>The following example <em>could</em> be generated, but isn&#39;t because the information is conveyed by JSON&#39;s syntax. The condensed version is generated instead.</p>
+<pre class="hljs"><code>            <span class="hljs-selector-tag">shirt</span>{
+               <span class="hljs-attribute">display_name</span>:{<span class="hljs-string">"_valueType"</span>:<span class="hljs-string">"java.lang.String"</span>,<span class="hljs-string">"_value"</span>:<span class="hljs-string">"A button down shirt"</span> } <span class="hljs-comment">/* not necessary*/</span>
+                 }</code></pre><pre class="hljs"><code>            <span class="hljs-selector-tag">shirt</span>{
+               <span class="hljs-attribute">display_name</span>:{<span class="hljs-string">"A button down shirt"</span> } <span class="hljs-comment">/* "condensed" */</span>
+                 }</code></pre><p>Another example</p>
+<pre class="hljs"><code>            <span class="hljs-selector-tag">shirt</span>{
+               <span class="hljs-attribute">icon</span>:{<span class="hljs-string">"_valueType"</span>:<span class="hljs-string">"java.awt.Img"</span>
+                     ,<span class="hljs-string">"width"</span>:<span class="hljs-number">400</span>
+                     ,<span class="hljs-string">"height"</span>:<span class="hljs-number">600</span>
+                     ,<span class="hljs-string">"units"</span>:<span class="hljs-string">"px"</span>
+                     ,<span class="hljs-string">"type"</span>:<span class="hljs-string">"png"</span>
+                     ,binary:<span class="hljs-string">"123bcef23bdg4..."</span>
+                   } 
+              }
+</code></pre>    </article>
+  </body>
+</html>

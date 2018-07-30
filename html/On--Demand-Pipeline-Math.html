@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A manufacturing production line is a pipe: a series of operations done in a particular order.</p>
+<p> a&gt;b&gt;c&gt;d&gt;e  <em>(fixme: draw nicely)</em></p>
+<p>In long run manufacturing the production line is set up at the beginning of a long run</p>
+<p>for long run #1</p>
+<p> a&gt;b&gt;c&gt;d&gt;e <em>(fixme: draw nicely)</em></p>
+<p>for long run#2, the operations are re-arranged: customizing and/or omitting or/and changing the order of operations.</p>
+<p>  a&gt;D&gt;b&gt;e <em>(fixme: draw nicely)</em></p>
+<p>In On-Demand manufacturing the &quot;design run length&quot; is one. The rearrangement happens between each unit manufactured, so it is not practical to physically re-arrange the operations. Instead we have a physical topology equivalent to </p>
+<p class="img-container"><img src="images/OnDemandOperations.png" alt="pipeline"></p>
+<p>where is the Recirculator R  is able to route work to an Operator/Operation. This means that the production line as seen by any work item may be different for each succession item, without any actual physical changes to the production line.</p>
+<p>btw, It is tempting the believe that you know in advance the beginning and ending on the production line. eg. garments start at Cutting, may be going to &quot;Parts&quot; first, and then go into the variable production system and finish with Quality Assurance and then at Shipping. You would be more  90% right, which in an automated system is the same as being 100%. Routing back to sewing and to cutting happens in exceptional situations. Exceptional situations happen every day.</p>
+<p>A production pipeline is a fragile engine. It requires each part of the pipeline to work at the nice speed. No work at an operation can be performed until the previous work has done.</p>
+<p>It&#39;s nice to believe that if one operator works faster the production line would produce more. It is not true. But the reverse is true: if one operator slows down the entire production slows down. The production line works at the speed of teh slowest operation: the bottleneck. Relieving the bottleneck by adding capacity for that operation increases teh production. Adding capacity any where else has no effect on production and is a waste of resources. Of course relieving a bottleneck just moves the bottleneck to another part of the pipeline. The ideal pipeline has both no bottleneck and bottlenecks everywhere - it is &quot;balanced&quot;. (Which gets back to if one operation slows down everything slows down).</p>
+<p>Operations have buffers. A stock of work ready to do - the output from the previous operation. 
+<a href="On-Demand-Pipeline-Buffers">The Recirculator also has a buffer, which is effectively shared between all operations.</a></p>
+<p>It is tempting to believe that these buffers and the branches and alternatives created by the Recirculator exempt the production line from the laws of pipelines. They do not. But they make them more complicated.</p>
+<p>A linear pipeline without buffers obeys &quot;what comes out is what goes in&quot;. What gets completed is what got started a fixed time ago.   Buffers permit a short-term limited deviation from the rule, but the rule applies absolutely over a period. You can start work faster than you complete it until all the buffers are full. You can finish work faster than you start it until you deplete all the buffers. The buffers cannot be more than full or less than empty. The average output over time T is exactly equal to the average input over that period a fixed interval earlier. T is B/N where B is the size of the buffers and N is the rate of completion through the pipeline. This is the &quot;average Pipeline rule&quot;</p>
+<p>The branches and alternatives created by the Recirculator do not change the fact that each work item is in a pipeline of operations. The recirculator creates more opportunity to relieve bottlenecks (automatically) when there are alternatives (eg two operators who do the same job), but that does not break the pipeline rule - it just makes it more complicated to manage.</p>
+<p>The pipeline rule does not just apply to individual work items; it also applies to groups of items. And it is true regardless of any meaning to the grouping. If you randomly label input items &quot;A&quot; and &quot;B&quot;, the the &quot;A&quot; group of items will obey the average pipeline rule on their own. The average rate of A items going in will match the rate of A items coming out.</p>
+<p>The relevant example is order consolidation. If the items belong to an order that will be shipped together, so that the items are not considered complete until all the items in the order are complete, the &quot;orders&quot; obey the average pipeline rule: the rate of orders being completed is the rate of orders being started. To be more precise, the rate of orders being completed (i.e. ready ship) is, on average, the rate at which <strong>the last item of orders</strong> is started. (Consider the &quot;last item&quot; being like group &quot;A&quot;).</p>
+<p>Note that in the RBT calculating the averages gets a bit hairy. For example, unlike a simple linear pipelines, items in RBT can overtake.  We may start item A and then B, but it possible that B will be complete before A. This means the TAT for the order of A and B is better if the slower item is started first. This is important if TAT is important. It is also important because items consume buffer space - at least at the end while waiting for the rest of the order.</p>
+<p>An RBT system can have <strong>multiple bottlenecks</strong>.  A simple linear pipeline can be balanced (every operation has equal loading), or bottlenecked (one operation is running slower than the rest, and slowing the pipeline down to its speed), and there&#39;s coincidental case of more than one operation the exact same speed that&#39;s slower than the rest. But an RBT system can have multiple non-coincidental bottlenecks because the products flowing through the RBT system have differnt paths. If some products are</p>
+<p> a&gt;b&gt;c&gt;d&gt;e <em>(fixme: draw nicely)</em></p>
+<p>and some are</p>
+<p>  a&gt;D&gt;b&gt;e <em>(fixme: draw nicely)</em></p>
+<p>then &#39;c&#39; might b the bottleneck for the first set, but obviously cant be the bottleneck for the second set.</p>
+<p>It is possible, for example, that &#39;c&#39; is the bottleneck for producing the first set, &quot;D&quot; is the bottleneck for producing the second set, and &#39;b&#39; is the bottleneck for the total factory production.</p>
+<p>Manufacturing &quot;1-off&quot; has costs - the set up of machines for the specific product. In &quot;long Run&quot; this same setup cost is amortized across a large number of pieces to the point it is negligle. In On-demand manufacturing, the amortorizatin can be in between. An On Demand product may be unique but its button holes may the same as a large number of other unique products. This means the scheduler (and the recirculator) can conspire to send products to the button-hole machine that do not require the machine to be re-configured for each product.  The biggest gain in amortization is going from 1 to 2 - it halves the unit cost - it&#39;s all diminishing returns thereafter.</p>
+<p>Therefore the RBT can optimise production by choosing when to start items and how to sequence operations.</p>
+<p>However the <a href="Utilization-vs-On-Demand">full use of capacity and on-demand manufacturing are antithetical.</a></p>
+    </article>
+  </body>
+</html>

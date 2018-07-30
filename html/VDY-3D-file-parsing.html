@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>&#x60;com.smarttechpack.io.PartFromXml.java&#x60;</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>Commits made in <strong>mohit-xml-vdy</strong> branch contain the following files:</p>
+<h3 id="`com.smarttechpack.io.partfromxml.java`"><a class="header-link" href="#`com.smarttechpack.io.partfromxml.java`"></a><code>com.smarttechpack.io.PartFromXml.java</code></h3>
+<ul class="list">
+<li>Can create a <code>Part</code> object by calling constructor with the path of a XML file (and optionally a name) as parameters.</li>
+<li>Builds Part object by traversing XML node recursively</li>
+<li>For each Node, a <code>SimpleObjectPart</code> is created. All attributes are appended to it as an appropriate <code>ValuePart</code> (int, double or String). For each of its child nodes, if node represents just a single value, then it is appended as a <code>ValuePart</code> otherwise, a recursive call is made to create a new <code>Part</code> and added.</li>
+</ul>
+<hr>
+<h3 id="`com.smarttechpack.io.partfromvdy.java`"><a class="header-link" href="#`com.smarttechpack.io.partfromvdy.java`"></a><code>com.smarttechpack.io.PartFromVdy.java</code></h3>
+<ul class="list">
+<li>Can create a <code>Part</code> object by calling constructor with the path of a VDY/3D file (and optionally a name) as parameters.</li>
+<li>Builds a <code>Part</code> object by traversing directory structure recursively</li>
+<li>all files/folders are extracted into a new folder, iteratively all these files/folders are parsed to create <code>Part</code> and then deleted.</li>
+<li>if directory then a recursive call to create Part for all its children otherwise <code>PartFactory.from()</code> is called to get an appropriate Part for the file. If Part cannot be created then its appended as a <code>StringValuePart</code> holding the filename.</li>
+</ul>
+<hr>
+<h3 id="`com.smarttechpack.wrappers.transparentwrapper.java`"><a class="header-link" href="#`com.smarttechpack.wrappers.transparentwrapper.java`"></a><code>com.smarttechpack.wrappers.TransparentWrapper.java</code></h3>
+<ul class="list">
+<li>simply pass all method calls to instance variable of type <code>Part</code></li>
+<li>can be used for other fixes as well.</li>
+</ul>
+<h3 id="`com.smarttechpack.wrappers.point2dfixer.java`"><a class="header-link" href="#`com.smarttechpack.wrappers.point2dfixer.java`"></a><code>com.smarttechpack.wrappers.Point2DFixer.java</code></h3>
+<ul class="list">
+<li>recognizes any anomalous parts named <em>&quot;point2d&quot;</em> and of type <code>StringValuePart</code> within its <code>Part</code> instance variable and represents as a corresponding <code>Position2DPart</code>.</li>
+<li><code>recognizeAnomaly()</code> returns true if current value is anomalous and <code>point2DPart()</code> returns the corresponding <code>Position2DPart</code></li>
+<li><code>asIterable()</code> wraps each subpart individually before returning.</li>
+</ul>
+<hr>
+    </article>
+  </body>
+</html>

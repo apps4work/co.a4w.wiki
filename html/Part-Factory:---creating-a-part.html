@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Non String defined construction parameters</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A Part can be created from an existing data source. How that is done is the business of whoever owns or knows about the data source, and may be done any way he wants. By convention he creates a Class PartFromSomething with a constructor </p>
+<pre class="hljs"><code>PartFromSomething(<span class="hljs-keyword">String</span> <span class="hljs-keyword">name</span>, InputStream <span class="hljs-keyword">is</span>, <span class="hljs-keyword">String</span> <span class="hljs-keyword">type</span>)</code></pre><p>where <code>name</code> is a hint for the name of the desired Part, <code>is</code> is the inputStream source of the content of the Part, and <code>type</code> is a hint about the content (which might be necessary if <code>PartFromSomething</code> has multiple ways of interpreting <code>is</code>.)</p>
+<p>Accepting an inputstream as the source of the information about the Part is restrictive. In the general case the parameters required to construct the Part are unlimited, and the constructor for PartFromSomething are correspondingly unlimited. For example <code>PartFromYourDatabaseTable()</code> might require the information necessary to connect the database and where within the database to locate the information.</p>
+<p>As that person, if you want third parties to be able to create a Part from an instance of that data-source you can use a protocol scheme similar to that used for a URL.</p>
+<p>A third party can create the part using:</p>
+<ol class="list">
+<li><code>Part part = (Part)new URL(arg).getContent();</code> provided that</li>
+<li>&quot;arg&quot; starts with &quot;part:&quot;</li>
+<li>the A4W protocol handler declared to the JVM with the option &quot;-Djava.protocol.handler.pkgs=&#39;co.a4w.protocolhandlers&#39;</li>
+<li><p>the Part constructor participates in PartFactory structured described below.</p>
+</li>
+<li><pre class="hljs"><code>         <span class="hljs-keyword">try</span> (<span class="hljs-type">InputStream</span> <span class="hljs-keyword">is</span> = <span class="hljs-function"><span class="hljs-keyword">new</span> <span class="hljs-title">URL</span>(arg).<span class="hljs-title">openStream</span>()) {
+             <span class="hljs-title">Part</span> <span class="hljs-title">part</span>  = (<span class="hljs-type">Part</span>) <span class="hljs-title">new</span> <span class="hljs-title">ObjectInputStream</span>(is).<span class="hljs-title">readObject</span>();
+         }</span></code></pre><p>which is not only a more long-winded but also causes an unproductive serialization and de-serialization. It has no redeeming features and should be avoided.</p>
+</li>
+<li><p><code>MasterPartFactory.getPart(urlstring)</code>. 
+This obviates the need for the urlstring to start with &quot;part:&quot; (it is assumed) and the need to register the A4W protocol handler with the JVM. The Part constructor&#39;s participation in PartFactory structured described below is still required.</p>
+</li>
+</ol>
+<p>The urlstring consists of a protocol name terminated by a colon. For example &quot;x:somethingelse&quot; The interpretation of the content of the string after the colon is up to the handler for the named protocol. The handler for protocol <code>x</code> must be a class  <code>us.a4w.partfactory.x.PartFactory implements co.a4w.api.PartFactory</code> with a zero argument constructor.</p>
+<p><code>us.a4w.partfactory.PartFactory</code> is an implementation of <code>Part getPart(PartURL url);</code> that strips of the first schema from the url(say &quot;y&quot; from &quot;y:somethingelse&quot;)  and looks for a PartFactory in it&#39;s subordinate package. (ie. <code>us.a4w.partfactory.y.PartFactory</code> )</p>
+<p>Therefore you make you PartFactory available as a part scheme &quot;Y&quot; by creating <code>us.a4w.partfactory.y.PartFactory</code>.</p>
+<p>If you have subordinate part schemes (say &quot;y:y1&quot; and &quot;y:y2&quot;), you create PartFactory&#39;s in the subordinate packages <code>us.a4w.partfactory.y.y1.PartFactory</code>and <code>us.a4w.partfactory.y.y2.PartFactory</code>.</p>
+<p>In this case the implementation of <code>us.a4w.partfactory.y.PartFactory</code> can be:</p>
+<pre class="hljs"><code><span class="hljs-keyword">package</span> us.a4w.partfactory.y;
+public <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">PartFactory</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">us</span>.<span class="hljs-title">a4w</span>.<span class="hljs-title">partfactory</span>.<span class="hljs-title">PartFactory</span> </span>{}</code></pre><p>(The superclass takes care of delegating  the subordinate schemes to the corresponding packages.)</p>
+<p>The leaf PartFactory (the one that actually creates the Part) can be implemented as</p>
+<pre class="hljs"><code><span class="hljs-keyword">package</span> us.a4w.partfactory.y.y1.cut;
+public <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">PartFactory</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">us</span>.<span class="hljs-title">a4w</span>.<span class="hljs-title">partfactory</span>.<span class="hljs-title">PartFactory</span> </span>{
+    <span class="hljs-meta">@Override</span>
+    public co.a4w.api.<span class="hljs-type">Part</span> getPart(co.a4w.parts.<span class="hljs-type">PartURL</span> partUrl) {
+        <span class="hljs-keyword">return</span> <span class="hljs-keyword">new</span> <span class="hljs-type">PartFromY1</span>(partUrl.getName(), partUrl.getInputStream(), partUrl.getType());
+    }
+}</code></pre><p>This presumes that PartFromY1 has the &#39;typical&#39; constructor and that the name, inputstream, and type is interpreted and discovered from the PartUrl in the typical way - which is <code>new java.net.URL(finalpart).openStream();</code></p>
+<p>If it does not - for example the final represents a database connection (eg &quot;mysql:jdbc://domain.com/database&quot;) - then the PartFactory must interpret it itself, and provide the corresping parameters to its part Constructor. Fr example</p>
+<pre class="hljs"><code><span class="hljs-keyword">package</span> us.a4w.partfactory.mydb;
+public <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">PartFactory</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">us</span>.<span class="hljs-title">a4w</span>.<span class="hljs-title">partfactory</span>.<span class="hljs-title">PartFactory</span> </span>{
+
+    <span class="hljs-meta">@Override</span>
+    public co.a4w.api.<span class="hljs-type">Part</span> getPart(co.a4w.parts.<span class="hljs-type">PartURL</span> partUrl) {
+        <span class="hljs-comment">// interpret data from partUrl</span>
+        <span class="hljs-type">Database</span> db = ...
+        <span class="hljs-type">String</span> table = ...
+        <span class="hljs-type">String</span> rowkey = ....
+        <span class="hljs-keyword">return</span> <span class="hljs-keyword">new</span> <span class="hljs-type">PartFromMyDb</span>(db,table,row);
+    }
+}</code></pre><h2 id="non-string-defined-construction-parameters"><a class="header-link" href="#non-string-defined-construction-parameters"></a>Non String defined construction parameters</h2>
+<p>The protocol scheme requires that the source of the Part be describable as a String. There are use cases where this is 
+not true. For example PartFromZip reads and inputStream to locate, within the inputstream, zipped files, that it wishes to create as corresponding parts.It cannot describe the sub-inputstream that contains the file as a URL string yet it wishes to create the Part using whatever Part constructor for the content of the file. Ignoring for the moment the [unsolved] problem of way it figures out what the file type is, it needs to use the scheme protocol structure to construct to the appropriate parts. It does this by subclassing PartURL, overriding getInputStream() to return the sub-inputStream from the source zip file. It initiates the scheme resolution process by <code>MasterPartFactory.getPart(new PartUrlSubclass(...))</code>. </p>
+    </article>
+  </body>
+</html>

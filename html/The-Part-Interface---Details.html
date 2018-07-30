@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A <code>Part</code> is an <code>Object</code> (in the programming sense) that is normally known about by programmers and manipulated by programs. The <code>Part interface</code> is how programs deal with theat <code>Part</code> Object content that&#39;s in an A4W. Programs do not deal with an A4W directly, other than being the object of <code>SaveAsA4W</code> and <code>OpenA4W</code>.</p>
+<p>If you are a provider of data then your job is to present data at the <code>Part Interface</code>. If you are a consumer of data then your job is to read the data from the <code>Part Interface</code> (of a <code>Part</code> that you will be given as a parameter).</p>
+<p>If you are a provider of data <em>that can be changed</em> then you should support the <code>MutablePart interface</code> (fixme, it is not a separate interface, should it be?), see <a href="The-Part-Interface---Changing-a-Part">The Part Interface - changing a Part</a>. If you are a function that changes a Part then you should use the <code>MutablePart interface</code>.</p>
+<ul class="list">
+<li>see <a href="ValueTypes">ValueTypes</a></li>
+</ul>
+<p class="img-container"><img src="images/PartInterface.png" alt="Part Interface"></p>
+    </article>
+  </body>
+</html>

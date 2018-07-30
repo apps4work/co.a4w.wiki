@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Can a Part be changed?</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h2 id="can-a-part-be-changed?"><a class="header-link" href="#can-a-part-be-changed?"></a>Can a Part be changed?</h2>
+<p>The <code>Part interface</code> includes methods that change the information stored in a Part.</p>
+<p>If you use a standard implementation of a Part then it typically starts empty and you fill it up with information, so, obviously you need <code>public</code> methods to fill a Part up.</p>
+<p>If you write your own implementation of a Part, where and how it gets it&#39;s information from is entirely up to you.</p>
+<p>When you have filled up a part with information, you may choose whether a client program is allowed to change the content of the Part. If you permit changes, you return <code>true</code> to <code>isMutable</code>. If you do not permit changes, you throw <code>ImmutablePartException</code> if and when the client program issues a call that would require changes to the <code>Part</code>.</p>
+<h3 id="immutable-`part`-vs-immutable-`value`"><a class="header-link" href="#immutable-`part`-vs-immutable-`value`"></a>Immutable <code>Part</code> vs Immutable <code>value</code></h3>
+<p>A <code>Part</code> is connection between a <code>name</code> and a <code>value</code> (of a particular <code>valueType</code>). Primitive valueTypes are intrinsically immutable. Consider parts &quot;first_name-&gt;(String)Dave&quot; and &quot;weight-&gt;(Number)200&quot;. The String &quot;Dave&quot; and the number &quot;200&quot; are intrinsically immutable. You cannot change &quot;Dave&quot; into &quot;John&quot; or 200 into 100.  HOwever you may be able to point the name &quot;first_name&quot; to a different String and/or the name &quot;weight&quot; to a different number. <strong>A <code>Part</code> is mutable if it allows you to point its name to a different value.</strong></p>
+<p>A <code>value</code> may also be mutable. (non-smart)-Primitives are not. Smart-primitives, Arrays, and Objects are composed of primitives, and therefore are technically mutable, and choose to expose their mutability if they want to. Exposing mutable <code>values</code> and/or sharing mutable <code>values</code> has benefits, but also dangers.</p>
+<p>The immutability of a <code>value</code> can be determined by asking the valueType(). <code>part.valueType().isMutable()</code> is <em>not</em> the same as <code>part.isMutable()</code>.</p>
+    </article>
+  </body>
+</html>

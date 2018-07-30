@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>This is the necessary and sufficient interface to make an Object be a
+Part.You should not write dependencies on any Part supporting any interface
+except this interface.</p>
+<p>Following this rule enables you to accept any Part.</p>
+<p>If you want to access Parts using a different API (eg, a checked API) use a
+PartAccessor from com.smarttechpack.accessors or write your own. For example
+{code new com.smarttechpack.accessor.PartArrayAccessor(anyPart) } to provide
+a java.util.List interface to any part.</p>
+<p>If you want to construct a Part, and you want it made easier for you
+particular needs, use a PartKit from com.smarttechpack.kit or write your own.</p>
+<p>For example {code extends com.smarttechpack.kit.Upart } (a &quot;universal part&quot;) as
+&quot;everything you need&quot; to store your data as a part.</p>
+<p>Use the Part interface directly for needs not satisfied by these helpers.</p>
+<hr>
+<p>A Part is fundamentally a connection between a name and a typed value.</p>
+<p>in pseudo BNF (because this isn&#39;t a syntax)</p>
+<pre class="hljs"><code>part<span class="hljs-keyword"> :</span>= name valueType value
+
+value<span class="hljs-keyword"> :</span>= primitive | smartPrimitive | part |<span class="hljs-built_in"> array </span>| map
+<span class="hljs-built_in">
+array </span>:= value ...
+
+map<span class="hljs-keyword"> :</span>= part ...</code></pre><p>The &#39;valueType&#39; is an Object that tells the client about the value and to
+which many operations on the value can be delegated.</p>
+<pre class="hljs"><code><span class="hljs-string">'primitive'</span> := <span class="hljs-built_in">String</span> | <span class="hljs-built_in">Number</span> | <span class="hljs-built_in">boolean</span> | <span class="hljs-literal">null</span> (The <span class="hljs-built_in">JSON</span> primitives)</code></pre><p>A Number can be represented as more specific Java primitives. (Integer Double
+...)</p>
+<p>&#39;smartPrimitive&#39; is any Object that someone has provided a valueType
+implementation to support. The enables a complex object to be treated as the
+java Object -- without decomposing into name/value pairs -- when the client
+and the part recognize the same valueType. But also for it to be decomposed
+into name/value pairs, without loss of information, when circumstances
+require it, and possibly be re-instantiated as the smartPrimitive java object
+later.</p>
+<p>&#39;part&#39; as a value, makes the &#39;part&#39; a potentially infinite hierarchy.</p>
+<p>array permits multiple values for the same name (An array with 0 and 1 value
+are also permitted)</p>
+    </article>
+  </body>
+</html>

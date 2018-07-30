@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>tl;dr</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h4 id="tl;dr"><a class="header-link" href="#tl;dr"></a>tl;dr</h4>
+<p>An A4W is a Part stored in a file, in a standard file format (WAR), than can be &quot;dropped into&quot; a Standard Web Application Server,  with automatically added files that make it browsable by a human and accessible data and/or function to other A4Ws running on the same server or other servers.</p>
+<h4 id="an-a4w-is-made-a-service-by"><a class="header-link" href="#an-a4w-is-made-a-service-by"></a>An A4W is made a service by</h4>
+<ol class="list">
+<li><p>Being a WAR file. This means that an A4W can be deployed into a Web Application Server, where is becomes a named Web App that can be browsed, using <a href="http://domain-name-of-server/name-of-a4w">http://domain-name-of-server/name-of-a4w</a></p>
+</li>
+<li><p>Responding to a set of URL variants:</p>
+<ol class="list">
+<li><a href="http://domain-name-of-server/name-of-a4w">http://domain-name-of-server/name-of-a4w</a> or <a href="http://domain-name-of-server/name-of-a4w/part.html">http://domain-name-of-server/name-of-a4w/part.html</a>
+  The expected response is HTML to display the Part on a browser</li>
+<li><a href="http://domain-name-of-server/name-of-a4w/part.json">http://domain-name-of-server/name-of-a4w/part.json</a>
+  The expected response is JSON that describes the Part</li>
+<li><a href="http://domain-name-of-server/name-of-a4w/part.url">http://domain-name-of-server/name-of-a4w/part.url</a>
+  The expected response is a URL for the part</li>
+<li>others (fixme)</li>
+</ol>
+</li>
+<li><p>Registering the A4W in the Server&#39;s A4W Registry  (which is available if the server is <a href="Making-a-Server-A4W-aware">A4W Aware</a>) so that the Part is available to other Part&#39;s in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See <a href="Technical-details-for-A4W-registration">Technical details</a></p>
+</li>
+</ol>
+<p>These behaviors are automatically added to a Part when an A4W is created by <code>CreateA4W</code>. These are default behavoirs but an A4W can provide its own implementation of them.</p>
+    </article>
+  </body>
+</html>

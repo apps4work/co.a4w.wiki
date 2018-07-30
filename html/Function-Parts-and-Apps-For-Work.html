@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>The paradigm for operating on Parts is</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h3 id="the-paradigm-for-operating-on-parts-is"><a class="header-link" href="#the-paradigm-for-operating-on-parts-is"></a>The paradigm for operating on Parts is</h3>
+<pre class="hljs"><code> // add or <span class="hljs-keyword">change</span> zero <span class="hljs-keyword">or</span> more <span class="hljs-string">'parts'</span> <span class="hljs-keyword">to</span> <span class="hljs-keyword">return</span> 
+ // a part according what <span class="hljs-string">'AFunctionPart'</span> does
+ Part newPart = AFunctionPart().apply(parts);</code></pre><p><code>AFunctionPart</code> is Factory class that returns an object that <code>implements PartFunction</code>, which is an interface requiring that the class has the method </p>
+<pre class="hljs"><code><span class="hljs-keyword">abstract</span> <span class="hljs-keyword">public</span> <span class="hljs-function">Part <span class="hljs-title">apply</span><span class="hljs-params">(Part... parts)</span></span>;</code></pre><h4 id="for-example"><a class="header-link" href="#for-example"></a>for example</h4>
+<pre class="hljs"><code><span class="hljs-attribute">    Part nestedPart</span> = PartNestingFunction().apply(partToBeNested);</code></pre><h3 id="apps-for-work"><a class="header-link" href="#apps-for-work"></a>Apps For Work</h3>
+<p>An App For Work is a specialized WAR containing a PartFunction as it&#39;s mainpart, so that the PartFunction can be handled by a human and &quot;applied&quot; macroscropically. <a href="A4W-Managers">An A4W manager</a> permits human interaction that determines the PartFunction <code>fp</code> to be executed and the parameters part(s) <code>Part[] parts</code>, and invokes the apply method of <code>fp</code> with parameters <code>parts</code>. A PartFunction does not need to be aware that it  has been wrapped up in an A4W and applied by and A4W manager. </p>
+<p>The function would work equally well if its invocation is directly programmed, <code>fp.apply(parts)</code> by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that&#39;s what an A4W manager actually does.)</p>
+<p>PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called <a href="Function-Part-Piping">Function Part Piping</a>.</p>
+    </article>
+  </body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>PartFromStructure</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>(fixme: outdent the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)</p>
+<h2 id="partfromstructure"><a class="header-link" href="#partfromstructure"></a>PartFromStructure</h2>
+<p>This is designed to be useful when you know (&quot;in your head&quot;) the content of a Part, you just need to write it done so that it appears as a <code>Part</code></p>
+<p>This example creates a Part with name &quot;my_address&quot; that whose value is an object with name values 
+&quot;street_address&quot;=&quot;123 My St.&quot;, &quot;city&quot;=&quot;MyTown&quot;,   &quot;state&quot;=&quot;AL&quot;,  &quot;priority&quot;=1.</p>
+<pre class="hljs"><code><span class="hljs-keyword">import</span> PartFromStructure.<span class="hljs-keyword">object</span>;
+...
+
+        Part addressPart = <span class="hljs-keyword">new</span> PartFromStructure(<span class="hljs-string">"my_address"</span>).from(
+
+                                <span class="hljs-keyword">object</span>(<span class="hljs-string">"street_address"</span>, <span class="hljs-string">"123 My St."</span>,
+                                        <span class="hljs-string">"city"</span>, <span class="hljs-string">"MyTown"</span>,
+                                        <span class="hljs-string">"state"</span>, <span class="hljs-string">"AL"</span>,
+                                        <span class="hljs-string">"priority"</span>, <span class="hljs-number">1</span>
+                                )
+
+        );</code></pre><p>The values can be any Java expression.</p>
+<pre class="hljs"><code>        Part birthday = <span class="hljs-keyword">new</span> PartFromStructure(<span class="hljs-string">"birthday"</span>).<span class="hljs-keyword">from</span>(
+
+                                <span class="hljs-keyword">object</span>(<span class="hljs-string">"day"</span>, <span class="hljs-number">11</span>,
+                                        <span class="hljs-string">"month"</span>, <span class="hljs-string">"September"</span>,
+                                        <span class="hljs-string">"year"</span>, <span class="hljs-string">"2001"</span>
+                                )
+
+        );</code></pre><p>You can create arrays using <code>array()</code>. 
+You can include a <code>Part</code> in a object by using a name of <code>null</code> (see &#39;birthday&#39;, below). 
+You can include a <code>Part</code> n an array (see &#39;addressPart&#39;, below) </p>
+<pre class="hljs"><code><span class="hljs-keyword">import</span> PartFromStructure.<span class="hljs-built_in">array</span>;
+<span class="hljs-params">...</span>
+        Part personPart = <span class="hljs-literal">new</span> PartFromStructure(<span class="hljs-string">"person"</span>).from(
+                object(
+                        <span class="hljs-string">"full_name"</span>,<span class="hljs-string">"John Smith"</span>,
+                        <span class="hljs-string">"male"</span>, <span class="hljs-literal">true</span>,
+                        <span class="hljs-string">"favorite_numbers"</span>, <span class="hljs-built_in">array</span>(<span class="hljs-number">42</span>,<span class="hljs-number">911</span>),
+                        <span class="hljs-string">"favorite_things"</span>, <span class="hljs-built_in">array</span>(<span class="hljs-number">42</span>, <span class="hljs-string">"Hitchhiker's guide to the Galaxy"</span>),
+                        <span class="hljs-built_in">null</span> , birthday,
+                        <span class="hljs-string">"addresses"</span>, <span class="hljs-built_in">array</span>(addressPart, object(<span class="hljs-string">"street"</span>,<span class="hljs-string">"321 Work Place"</span>,<span class="hljs-string">"city"</span>,<span class="hljs-string">"Workton"</span>))
+
+                )
+        );</code></pre><p>Here&#39;s a complex example</p>
+<pre class="hljs"><code>        Part part1 = <span class="hljs-keyword">new</span> PartFromStructure(<span class="hljs-string">"it"</span>).<span class="hljs-keyword">from</span>(
+                <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"object"</span>,
+                        <span class="hljs-string">"properties"</span>,
+                        <span class="hljs-keyword">object</span>(<span class="hljs-string">"first_name"</span>, <span class="hljs-string">"dave\npullin"</span>,
+                                <span class="hljs-string">"numbers"</span>, array(<span class="hljs-string">"1"</span>, <span class="hljs-number">2</span>, <span class="hljs-number">42</span>, <span class="hljs-number">3.14159</span>, <span class="hljs-keyword">object</span>(<span class="hljs-string">"this"</span>, <span class="hljs-string">"is that"</span>))),
+                        <span class="hljs-string">"last_name"</span>, <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"string"</span>),
+                        <span class="hljs-string">"birthday"</span>, <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"string"</span>, <span class="hljs-string">"format"</span>, <span class="hljs-string">"date-time"</span>,<span class="hljs-string">"comment"</span>,<span class="hljs-string">"he said \"great\""</span>),
+                        <span class="hljs-string">"empty"</span>, <span class="hljs-keyword">object</span>(),
+                        <span class="hljs-string">"zero"</span>, array(),
+                        <span class="hljs-string">"nullvalued"</span>,<span class="hljs-literal">null</span>,
+                        <span class="hljs-string">"trueValued"</span>,<span class="hljs-literal">true</span>,
+                        <span class="hljs-string">"falseValued"</span>,<span class="hljs-literal">false</span>,
+                        <span class="hljs-string">"bignumber"</span>,<span class="hljs-number">12345678876543210</span>l,
+                        <span class="hljs-string">"bigfloat"</span>,<span class="hljs-number">12345678876543210.1234</span>,
+
+                        <span class="hljs-string">"address"</span>,
+                        <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"object"</span>,
+                                <span class="hljs-string">"properties"</span>,
+                                <span class="hljs-keyword">object</span>(<span class="hljs-string">"street_address"</span>, <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"string"</span>),
+                                        <span class="hljs-string">"city"</span>, <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"string"</span>),
+                                        <span class="hljs-string">"state"</span>, <span class="hljs-keyword">object</span>(<span class="hljs-string">"type"</span>, <span class="hljs-string">"string"</span>),
+                                        <span class="hljs-literal">null</span>, <span class="hljs-keyword">new</span> ValuePart(<span class="hljs-string">"country"</span>, <span class="hljs-string">"USA"</span>) <span class="hljs-comment">// long winded way of saying "country", "USA"</span>
+                                )
+                        )
+                )
+        );</code></pre><p>...</p>
+<p>You may notice that this structure is essentially JSON, with &quot;{&quot; replaced by &quot;object(&quot;, &quot;[&quot; replaced by &quot;array(&quot;, &quot;}&quot; and &quot;]&quot; replaced by &quot;)&quot;, and &quot;:&quot; replaced by &quot;,&quot;. if you write `System.out.println(JSON.stringify(personPart)); you get</p>
+<pre class="hljs"><code>{
+  <span class="hljs-attr">"_name"</span>: <span class="hljs-string">"person"</span>,
+  <span class="hljs-attr">"full_name"</span>: <span class="hljs-string">"John Smith"</span>,
+  <span class="hljs-attr">"male"</span>: <span class="hljs-literal">true</span>,
+  <span class="hljs-attr">"favorite_numbers"</span>: [
+    <span class="hljs-number">42</span>,
+    <span class="hljs-number">911</span>
+  ],
+  <span class="hljs-attr">"favorite_things"</span>: [
+    <span class="hljs-number">42</span>,
+    <span class="hljs-string">"Hitchhiker's guide to the Galaxy"</span>
+  ],
+  <span class="hljs-attr">"birthday"</span>: {
+    <span class="hljs-attr">"day"</span>: <span class="hljs-number">11</span>,
+    <span class="hljs-attr">"month"</span>: <span class="hljs-string">"September"</span>,
+    <span class="hljs-attr">"year"</span>: <span class="hljs-string">"2001"</span>
+  },
+  <span class="hljs-attr">"addresses"</span>: [
+    {
+      <span class="hljs-attr">"street_address"</span>: <span class="hljs-string">"123 My St."</span>,
+      <span class="hljs-attr">"city"</span>: <span class="hljs-string">"MyTown"</span>,
+      <span class="hljs-attr">"state"</span>: <span class="hljs-string">"AL"</span>,
+      <span class="hljs-attr">"priority"</span>: <span class="hljs-number">1</span>
+    },
+    {
+      <span class="hljs-attr">"street"</span>: <span class="hljs-string">"321 Work Place"</span>,
+      <span class="hljs-attr">"city"</span>: <span class="hljs-string">"Workton"</span>
+    }
+  ]
+}</code></pre><p>And if you wrote <code>Part PersonPart = JSON.parse(json_string);</code> where <code>String json_string</code> equals the above String, then you will get the same <code>Part</code> as created above.
+(<code>PartFromStructure</code> avoids the runtime overhead of parsing the string.)</p>
+    </article>
+  </body>
+</html>

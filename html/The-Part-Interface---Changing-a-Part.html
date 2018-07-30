@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>The <code>MutablePart interface</code> should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The <code>MutablePart interface</code> should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. </p>
+<p>Changing a Part is different from deriving a Part form an existing Part. The former actually changes teh Part; the latter makes it appear like a changed part. See <a href="Writing-a-Part-Wrapper">Writing a Part Wrapper</a>.</p>
+<p>Recall that a Part is a connection from a name to a ValueType and Value, and it is the Part&#39;s job to know where to get the value from. A Part is mutable if it allows the ValueType and Value to be set to a different ValueType and Value. This means that the new value is propagated back to the place where the value is kept.</p>
+<p>Where a Part&#39;s value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.</p>
+<p>Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.</p>
+    </article>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>You might need to read <a href="The-Digital-Product">this</a> first.</p>
+<p>Our technical objective is for third-party programming (which means any programmer) to be able to fill &quot;gaps&quot; (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be &quot;dropped into &quot; a system as easily as adding a App to a phone. &quot;Apps for Work&quot; to get work done just like Apps for phones get play done.</p>
+<p>A technical approach is first to get &quot;data&quot; in to &quot;programming space&quot;. This means that a programmer can spend his efforts on doing something useful with the data, and not on locating/accessing/acquiring the data. It means that the <a href="Economics-of-Software">ROI</a> on that effort can be very much greater because the data available to work on is much greater. It means that &quot;third party programming&quot; could be widely available in a market, rather than necessarily custom provided for a narrow circumstance; it could mean custom programming for a narrow circumstance without cost of education or programming for details of the data used. &quot;Third Party&quot; does not necessarily mean &quot;another company&quot;; it could mean &quot;another dept&quot; or &quot;someone who doesn&#39;t have a decade of learning a legacy or specialized data system&quot;.</p>
+<p><em>get &quot;data&quot; in to &quot;programming space&quot;</em> means getting &quot;data&quot; to be available a single API, which means a single program execution environment, for which we choose the JVM, because &quot;run anywhere&quot;. That limits the programming language to languages compilable to JVM byte code, of which Java is the principle language, but there are dozens of others.</p>
+<p>We call this API the <em><strong><a href="The-Part-Interface">Part Interface</a>,</strong></em> and it means the technically precise thing called a &quot;<code>Java interface</code>&quot;. A program that uses the Part Interface is the functional part of a App For Work. 
+<a href="An-A4W-file">An A4W file</a> is a file containing such a program.</p>
+<p>The intention of the <a href="The-Part-Interface">Part Interface</a> is <em>not</em> to constrain the &quot;data&quot; that can be represented at the API. We do this using the accepted &quot;Object&quot; idea. (That everything can be represented as an &quot;Object&quot; which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be </p>
+<p>The next problem is to get &quot;data&quot; (created/changed/added by &quot;program&quot;) to flow in the next part of the process. Since we have decided that all data is available &quot;through the one API&quot;, the &quot;output data&quot; must be available through the same API. We do this by an &quot;Object Wrapper&quot;.   The data is provided to a program as a Part Object. That programmer uses that data and changes and adds to it and presents that result as a Part object.  We say the program &quot;wraps&quot; the input Part object (or objects) to present the output as a Part Object. Clearly this can be repeated over and over again with different programs providing successive layers of &quot;wrapping&quot;.</p>
+<p>Part Wrapping also solves the third problem. A program must &quot;get control&quot; in order to do anything. An automated work flow process means a series of programs getting control successively to work on the data.  A particular work flow process comes about because humans make decisions: someone decides that to use program A, and then program B and then program C.  Programs may also make decisions; perhaps B decides that it is really B1 then B2.  A human may make a decision for a single instance or for instances in general. For example, a human (perhaps a consumer) may choose her Dress Part (&quot;myDress&quot;), and then ask the Thinnerizer program to apply itself to myDress, and now myDress is thinnerised. Or The design dept may decide that Make3Dpicture (program) is always applied after FinalizeDesign (program) and before SignoffDesign (program).</p>
+<p>Human decisions are implemented using a program (a user agent program). That program manipulates functions (classes) that work on Parts (classes). The consumer who wants her dressed thinnerized asks the agent program to perform   &quot;new ThinnerizerWrapper(mydress) &quot;. The design depts asks its user agent program  to perform new Signoff(new Make3Dpicture(finalized_design_part)).</p>
+<p>btw
+These programs might be rigid in what order things must be done, for two reasons.</p>
+<ol class="list">
+<li>It is logically impossible. For example it might be impossible to do &quot;C&quot; after &quot;A&quot; without first doing &quot;B&quot; because B generates information that C requires,</li>
+<li>It is accidentally impossible because of implementation decisions. For example, the output of A contains all the information that C needs, but C only accepts that information in the form that B outputs it.
+The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.</li>
+</ol>
+<p>Note that getting data into and out of programming, and getting control to the program, is only part of the story. There&#39;s a largely separate story on &quot;<a href="How-To-Get-Paid">how the programmer gets paid</a>&quot;. And there&#39;s how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is <a href="Types-and-Schemas">Types and Schemas</a>.</p>
+    </article>
+  </body>
+</html>

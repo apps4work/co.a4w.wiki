@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Optional Data changing Methods</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h3 id="optional-data-changing-methods"><a class="header-link" href="#optional-data-changing-methods"></a>Optional Data changing Methods</h3>
+<p>A <code>Part</code> can chose whether to allow clients of the <code>Part1 interface</code> to change the <code>Part</code>. If it does, then it should override the informational method <code>.isMutablePart()</code> to return <code>true</code>; and must override one or more of these methods to accept changes:</p>
+<ol class="list">
+<li><code>.set(valueType,value)</code> change the value type and value that <code>Part</code> represents. </li>
+</ol>
+<p>The remainder of the method apply only if the <code>Part</code> permits subordinate parts, ie a PartObject and PartArray or a SmartPart. [fixme: would appendProperty(part), setProperty(part), etc be better naming?]</p>
+<ol start="2">
+<li><p><code>.append(part)</code>  adds the argument part as a subordinate property of the <code>Part</code>.</p>
+</li>
+<li><p><code>.set(part)</code>  replaces any existing property with the arguments parts name with the argument part as a subordinate property of the <code>Part</code>.</p>
+</li>
+<li><p><code>.remove(partname)</code>  remove any existing property with the argument partname.</p>
+</li>
+<li><p><code>.remove(partname)</code>  remove any existing property with the argument partname.</p>
+</li>
+<li><p><code>.remove(part)</code> removes any existing property with the argument that <code>equals(part)</code>.</p>
+</li>
+</ol>
+    </article>
+  </body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>How to Write a Part</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h2 id="how-to-write-a-part"><a class="header-link" href="#how-to-write-a-part"></a>How to Write a Part</h2>
+<p>As long as your <code>Part</code> <code>implements co.a4w.api.Part</code> then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use <code>implements co.a4w.api.Part</code>.</p>
+<h2 id="groups-of-methods"><a class="header-link" href="#groups-of-methods"></a>Groups of methods</h2>
+<h3 id="required-data-source-methods"><a class="header-link" href="#required-data-source-methods"></a>Required Data source Methods</h3>
+<p>The purpose of the Part is to connect a name to a value of a particular type. Therefore the Part must implement </p>
+<ol class="list">
+<li><code>.name()</code> What is your name?</li>
+<li><code>.valueType()</code> What is the type of the value that the Part represents?</li>
+<li><code>.value()</code> what is the value that the <code>Part</code> represents?</li>
+</ol>
+<p>There are no defaults for these methods. The <code>Part</code> must implement them. <code>.name()</code> is typically inherited from AbstractPart, in which case the requirement is a constructor that passes the name <code>super(name);</code>.</p>
+<p><strong>All</strong> of the remaining methods have defaults which delegate answering or performing to the <code>ValueType</code> object and typically do not need to be implemented (overridden) by a <code>Part</code>, unless the <code>Part</code> chooses to allow itself to be updated by a client program using the Part Interface. 
+See <a href="Writing-a-Mutable-Part">Writing a Mutable Part</a>.</p>
+<h3 id="information-methods"><a class="header-link" href="#information-methods"></a>Information Methods</h3>
+<p>These provide the client of the <code>Part</code> interface, with information to enable it to transverse the Part hierarchy.</p>
+<ol class="list">
+<li><code>.isEmpty()</code> - true if the Part has no value </li>
+<li><code>.isIterable()</code> - false if .parts() will yield zero parts. It is not an error for .parts() to return zero part even though isIterable() returned true; nor is it an error for the client program to issue .parts() even though isIterable() returns false;</li>
+<li><code>.isPrimitive()</code> - true if the value returned by .value() and by value(part.valueType()) is a Object that carries all the information that the <code>Part</code> has. Therefore if .isPrimitive() and .isIterable(), the part is a SmartPart (SmartPrimitive? :fixme) so the client part has the choice of understanding the Part&#39;s information by understanding the object returned by .value() and by value(part.valueType()), <strong>or</strong> by iterating of .parts().  if .isPrimitive() is true but .isIterable() is false, then then client must understand the object returned by .value() and by value(part.valueType()). See <a href="Traversing-a-Part">Traversing a Part</a>.</li>
+<li><code>.isMany()</code> - true if .parts() yields many parts with the same part name. This is the case for a PartArray.</li>
+<li><code>.isMutablePart()</code> - false if the Part does not allows itself to be changed. The <code>Part</code> might return <code>true</code> but still throw ImmutablePartException for any update operation that it chooses not to permit.</li>
+</ol>
+<h3 id="detailed-data-source-methods"><a class="header-link" href="#detailed-data-source-methods"></a>Detailed data source methods</h3>
+<p>These can typically be handled by the <code>default</code> for the method in the <code>Part interface</code> which delegates the function to the <code>ValueType</code>:</p>
+<ol class="list">
+<li><p><code>.parts()</code> - return and iterator over the properties of the <code>Part</code></p>
+</li>
+<li><p><code>.part(name)</code> - return a part that represents the named property, or an empty <code>Part</code> if it has no such property.</p>
+</li>
+</ol>
+<h2 id="types-of-part"><a class="header-link" href="#types-of-part"></a>Types of Part</h2>
+<ol class="list">
+<li><p><a href="Writing-a-Part-From-Scratch">A Part that is created from scratch</a></p>
+</li>
+<li><p>A Part constructed from existing file or other static data source</p>
+</li>
+<li><p>A Part constructed from dynamic data source</p>
+</li>
+<li><p>A Part that is created by a Human</p>
+</li>
+<li><p>A Part that adds value to an existing part</p>
+</li>
+<li><p>A part created from other parts.</p>
+</li>
+</ol>
+<p>These are not mutually exclusive. Many Parts might do many of these.</p>
+<p>The most generic form is a Part that is created from zero or more existing parts, possibly adding value to them, possibly at the direction of a human.</p>
+<p>see <a href="Writing-a-Part-Wrapper">Writing a Part Wrapper</a></p>
+    </article>
+  </body>
+</html>

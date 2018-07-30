@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Simple Use Case: Converting Measurements</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h1 id="simple-use-case:-converting-measurements"><a class="header-link" href="#simple-use-case:-converting-measurements"></a>Simple Use Case: Converting Measurements</h1>
+<h2 id="what-we-have"><a class="header-link" href="#what-we-have"></a>What We Have</h2>
+<p>We have an STP which uses inches as unit of measurements.</p>
+<h2 id="what-we-want"><a class="header-link" href="#what-we-want"></a>What We Want</h2>
+<p>We want to use millimeters as unit of measurement by wrapping the original STP.</p>
+<h2 id="questions-and-answers"><a class="header-link" href="#questions-and-answers"></a>Questions and Answers</h2>
+<h3 id="how-do-we-know-that-the-original-stp-uses-inches?"><a class="header-link" href="#how-do-we-know-that-the-original-stp-uses-inches?"></a>How do we know that the original STP uses inches?</h3>
+<p>We should know because we don&#39;t want to wrap the same STP twice accidentally.</p>
+<h4 id="answer"><a class="header-link" href="#answer"></a>Answer</h4>
+<p>Requires any of</p>
+<ol class="list">
+<li>A PartSchema that can be read and says what units the subject Part is in</li>
+<li>A &#39;units&#39; property with defined possibilities (which is what the current wrapper looks for)</li>
+<li>PHYSICAL_LENGTH represented as a smart-primitive with well-defined units (which is what the ValueTypes.PHYSICAL_LENGTH is)</li>
+<li>A convention that if a part doesn&#39;t say the units then it is in X.</li>
+<li>Outside knowledge - the actor choosing to wrap the part does so because it knows what the units are.</li>
+</ol>
+<p>Similarly the result needs to be exposed in those same ways, so a client (including a re-wrapping by the same wrapper) knows what the &#39;output&#39; units are.</p>
+<h3 id="how-do-we-identify-the-relevant-items-which-need-wrapping?"><a class="header-link" href="#how-do-we-identify-the-relevant-items-which-need-wrapping?"></a>How do we identify the relevant items which need wrapping?</h3>
+<p>The relevant items is all geometrical data, i.e. points, shapes, texts including their position, and <strong>possibly more</strong>. The latter may be easily identifiable as values, but this is currently not enforced. The creator of the STP or of a wrapper in between may even have decided that <code>Position3D</code> is a good place to store a color. Transforming this would change the color, and even might create an invalid one.</p>
+<p>But there is also other data like lengths (eg length of thread, but possibly stored as just a <code>double</code>), areas and bounding boxes, which would need special conversion.</p>
+<h4 id="answer-1"><a class="header-link" href="#answer-1"></a>Answer</h4>
+<ol class="list">
+<li>Schema</li>
+<li>ValveType (currently &quot;isGeometry()&quot;)</li>
+<li>ValueTypes.PHYSICAL_LENGTH</li>
+</ol>
+<h3 id="how-do-we-do-the-wrapping?"><a class="header-link" href="#how-do-we-do-the-wrapping?"></a>How do we do the wrapping?</h3>
+<p>For most items it&#39;s simple multiplying with a factor or doing a scale transform, but for user classes (an example currently used is <code>DXFText</code>) the transformation is not obvious. There even may be values of classes unknown to us at implementation time.</p>
+<h4 id="answer-2"><a class="header-link" href="#answer-2"></a>Answer</h4>
+<ol class="list">
+<li>User classes are &quot;smart-primitives&quot; with a ValueType Object that knows about the valueType and how to do certain things.</li>
+<li>We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].</li>
+</ol>
+<p>If neither party knows, it can&#39;t be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)</p>
+    </article>
+  </body>
+</html>

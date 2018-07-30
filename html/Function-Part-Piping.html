@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>Linix nerds have at their disposal an incredibily power tool: 
+<a href="https://www.guru99.com/linux-pipe-grep.html">Linux Pipes</a></p>
+<p>This enables Linux command line users to compose, in one line,  complex  programs out of existing programs. Those existing program require much time skill and time to create, than composing them into the complex program. the composition happens at key stroking. A simple example</p>
+<pre class="hljs"><code><span class="hljs-built_in">find</span> -<span class="hljs-built_in">name</span> <span class="hljs-string">'*.txt | wc</span></code></pre><p>is a composition of </p>
+<ul class="list">
+<li>the <code>find</code> command which finds the names of files in a folder hierarchy matching a certain pattern, </li>
+<li>the &quot;word count&#39; command <code>wc</code> which counts the number of words. 
+The <code>|</code> composes the two commands by making the output of the first command be the input into the second. The output of the composed command is a number - the total number of words of all the files with names ending in &quot;.txt&quot; in the current folder.</li>
+</ul>
+<p>Writing the commands <code>find</code> and <code>wc</code> is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.</p>
+<p>But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.</p>
+    </article>
+  </body>
+</html>

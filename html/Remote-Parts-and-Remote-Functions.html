@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Making a Part remote</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A <code>Part</code> can be remote from the program that uses it, and that includes a <a href="Function-Parts-and-Function-STPs"><code>Function Part</code></a>. ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.</p>
+<p>The following mechanism (Using <code>com.smarttechpack.remote.</code> classes <code>RemotePartServer</code>, <code>RemotePart</code>, <code>RemoteFunctionServer</code>, and <code>RemoteFunction</code>) uses java&#39;s RMI mechanism, while hiding all the RMI details from the Part supplier and the Part client. <em>Other remoting mechanisms can be written</em>.</p>
+<h3 id="making-a-part-remote"><a class="header-link" href="#making-a-part-remote"></a>Making a Part remote</h3>
+<ol class="list">
+<li><p>Make the Part in a server (say &quot;stp.mycompany.com&quot;), and make it available over the network:</p>
+<pre class="hljs"><code>     Part <span class="hljs-keyword">part</span> = ...<span class="hljs-comment">// create the Part</span>
+
+    <span class="hljs-comment">// fyi this is the name used to access the part remotely</span>
+    <span class="hljs-built_in">String</span> name_of_part = <span class="hljs-keyword">part</span>.name(); 
+
+    RemotePartServer remotePartServer = <span class="hljs-keyword">new</span> RemotePartServer(<span class="hljs-keyword">part</span>);
+    remotePartServer.start(); <span class="hljs-comment">// make it available</span>
+    ...
+    remotePartServer.stop(); <span class="hljs-comment">// stop it being available</span></code></pre></li>
+<li><p>Use the Part</p>
+<pre class="hljs"><code>Part <span class="hljs-keyword">part</span> = <span class="hljs-keyword">new</span> RemotePart(<span class="hljs-string">"stp.mycompany.com"</span>, <span class="hljs-number">0</span>,<span class="hljs-string">"name_of_part"</span>);</code></pre><p>The part can then be used as just like any other part.</p>
+</li>
+</ol>
+<h3 id="making-a-function-part-remote"><a class="header-link" href="#making-a-function-part-remote"></a>Making a Function Part remote</h3>
+<ol class="list">
+<li><p>Write the Function</p>
+<pre class="hljs"><code><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MyFunction</span> <span class="hljs-keyword">implements</span> <span class="hljs-title">FunctionPart</span> </span>{
+<span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> Part <span class="hljs-title">apply</span><span class="hljs-params">(Part... parts)</span></span>{ 
+   <span class="hljs-comment">// do something</span>
+   <span class="hljs-keyword">return</span> result_part;
+};
+}   </code></pre></li>
+<li><p>Make it available (say in &quot;stp.mycompany.com&quot;) remotely</p>
+<pre class="hljs"><code>  <span class="hljs-type">RemoteFunctionServer</span>  = <span class="hljs-function"><span class="hljs-keyword">new</span> <span class="hljs-title">RemoteFunctionServer</span>(<span class="hljs-type">MyFunction</span>.class);
+  <span class="hljs-title">remoteFunctionServer</span>.<span class="hljs-title">start</span>();<span class="hljs-comment">// make it available</span>
+    ...
+  <span class="hljs-title">remoteFunctionServer</span>.<span class="hljs-title">stop</span>(); <span class="hljs-comment">// stop it being available</span></span></code></pre></li>
+<li>Make the remote function available in the Client by writing the class that the client uses:<pre class="hljs"><code><span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MyFunctionRemote</span> <span class="hljs-keyword">implements</span> <span class="hljs-title">FunctionPart</span> </span>{      
+<span class="hljs-keyword">public</span> <span class="hljs-keyword">static</span> <span class="hljs-function">Part <span class="hljs-title">apply</span><span class="hljs-params">(Part... parts)</span> </span>{
+   <span class="hljs-function"><span class="hljs-keyword">return</span> RemoteFunction.<span class="hljs-title">apply</span><span class="hljs-params">(<span class="hljs-string">"stp.mycompany.com"</span>, <span class="hljs-number">0</span>, <span class="hljs-string">"MyFunction"</span>, parts)</span></span>;
+}
+}</code></pre></li>
+</ol>
+    </article>
+  </body>
+</html>

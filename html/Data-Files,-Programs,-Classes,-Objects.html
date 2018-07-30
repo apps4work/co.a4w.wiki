@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Data Files, Programs, Classes, Objects</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h1 id="data-files,-programs,-classes,-objects"><a class="header-link" href="#data-files,-programs,-classes,-objects"></a>Data Files, Programs, Classes, Objects</h1>
+<h2 id="data-files"><a class="header-link" href="#data-files"></a>Data files</h2>
+<p>&quot;Inter-operation&quot; is traditionally defined as the interchange of information in a standardized data format - for example as a &quot;file&quot; or as a &quot;wire format&quot;. In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to &#39;export&#39; that file, must transport to to near the target program and ask the target program to &#39;import&#39;.  Sometimes its possible to &quot;automate&quot; this human activity, and some systems are built with that automation intrinsically (You don&#39;t ask a Web Server to export an HTML and then ask a browser to import it - but that&#39;s what happens when you browse a webpage).</p>
+<p>Standard Data files rapidly become throttles on the communication between the two programs. Even if the two programs have a mutual understanding on the semantics of some data, they can&#39;t express it in the Standard Data File - and so something breaks. Usually the notion the Standard Data File is &quot;Standard&quot;.</p>
+<p>This suggests that &quot;data files&quot; are not the definition of the problem, they are not a necessary or essential element of a solution, and in fact they are part of the problem.</p>
+<h2 id="programs"><a class="header-link" href="#programs"></a>Programs</h2>
+<p>The problem this &quot;two programs communicating&quot;. Because that&#39;s how work gets done. I have a program A that does part of what I need done, and Program B that does some more that I need done. In the general case I want them to work an a single &quot;thing&quot; so I get both A and B to do their things to it. If A and B get get on and do that completely automatically that&#39;s great, because automatic programs can always be turned in to manually controlled programs, but the reverse in not true.</p>
+<p>Note that the example of HTML files between web server and browser has evolved into program-to-program communications. Modern web application serve minimal HTML whose primary function is to hand control to a javascript program. Then the JavaScript program takes care of everything else, including dealing with vagueries and incompatibilities of browsers, servers and content.</p>
+<h2 id="classes"><a class="header-link" href="#classes"></a>Classes</h2>
+<p>In Java a program is a Class, plus more classes. It might, for example, be a Class &quot;Shirt&quot; - that represents a shirt; most likely that Class would be a subclass of the Class SewnProduct, which might be a subclass of Class Product.</p>
+<h2 id="objects"><a class="header-link" href="#objects"></a>Objects</h2>
+<p>Actually Class Shirt does not represent <strong>a</strong> shirt, it&#39;s represents <strong>all possible</strong> Shirts. To represent a particular Shirt on Object has to be instantiated. An object has it behavior defined by the Class Shirt but the facts that make it a particular shirt contained in the Object. </p>
+<p>So when a user works with my program A to say he wants a Green Shirt, that program A creates an Object that has class Shirt and has data that says color=Green. So when I want my program B to take over and do its thing, I want it to work on my <strong>Green Shirt</strong> not just any shirt or the set of all possible Shirts. It is the <strong>Object</strong> that needs to be communicated not (just) the Class.</p>
+<p>In reality there&#39;s a lot more to being a Shirt than its color. More realistically there would not be a Class Shirt; there would be a Class SewnProduct and everything that makes an instance of SewnProduct be your shirt - it&#39;s color, it&#39;s patterns, it&#39;s buttons, and so forth would be values set in the Object instance.</p>
+<p>Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.</p>
+<p>Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.</p>
+    </article>
+  </body>
+</html>

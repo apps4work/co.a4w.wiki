@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><pre class="hljs"><code>The Multiverse
+  /Our_universe
+    /The_milky_way   **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"Galaxy"</span>**
+       /our_sun
+         /earth
+           /usa
+              /com
+                 /mydomain
+                    /myserver
+                      /myapplication  **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"web application"</span>**
+                        /my_garment_collection
+                          /my_shirt   **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"sewn Product"</span>**
+                            /left_sleeve
+                               /patterns
+                                  /polygon
+                                      /line
+                                         /point
+                                            /x   **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"coordinate"</span>**
+                                               /<span class="hljs-keyword">digits</span> **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"number"</span>**
+                                                  /<span class="hljs-number">3</span>
+                                                     /<span class="hljs-number">1</span> **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"bit"</span>**</code></pre><p>Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy</p>
+<pre class="hljs"><code>The Multiverse
+  /Our_universe
+    /The_milky_way   **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"Galaxy"</span>**
+       /our_sun
+         /earth
+           /usa
+              /com
+                 /mydomain</code></pre><pre class="hljs"><code>                    /myFILEserver **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"file server"</span>**
+                      /myapplication  **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"file folder"</span>**
+                        /my_garment_collection **=<span class="hljs-string">"zip file"</span>**
+                          /my_shirt   **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"folder in zip file"</span>**
+                            /left_sleeve  **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"folder in zip file"</span>**
+                               /patterns    **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"dxf file in zip file"</span>**
+                                  /polygon    **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"AutoCAD format Section"</span>**</code></pre><pre class="hljs"><code>                                      /line
+                                         /point
+                                            /x   **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"coordinate"</span>**
+                                               /<span class="hljs-keyword">digits</span> **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"number"</span>**
+                                                  /<span class="hljs-number">3</span>
+                                                     /<span class="hljs-number">1</span> **<span class="hljs-keyword">Type</span>=<span class="hljs-string">"bit"</span>**</code></pre><p>None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn&#39;t need to do. The approach for the <code>Part interface</code> is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the &quot;types&quot; that the program(mer) needs to consider are semantic &quot;types&quot;, not physical manifestations. So that , actually, <a href="Types-and-Schemas">everything is an NVTH</a>.</p>
+    </article>
+  </body>
+</html>

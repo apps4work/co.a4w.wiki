@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A4wCreator creates an A4W that can be deployed in a WAS.</p>
+<p>It registers to an instance of PartRegistry that it locates by Class.forName(hardcodedname-fixme);</p>
+<p>The PartRegistry Interface permits the registration of Parts via their relative URL (why not whole URL?) and discovery of a ClassLoader.</p>
+<hr>
+<p>fixme: why not</p>
+<p>classloader = classforname(name from servlet context)
+registry = cl.loadclass(&quot;registry&quot;) load registry from whereever it wants</p>
+<p>why not loads implements PartRegistry, implements classloader.</p>
+<p>does it matter?</p>
+<hr>
+<p>The default registry implementation provides a classloader that gets its class from (fixme-where to config) currently hardcode /s/repo/Smart-Tech-Pack/<em>/build/classes/</em></p>
+<p>but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. They MUST be in the WAS shared lib.</p>
+    </article>
+  </body>
+</html>

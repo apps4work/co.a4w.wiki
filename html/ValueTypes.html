@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>See [Technical Characteristics of &#x60;ValueType&#x60; objects](Technical-Characteristics-of-ValueType-objects)</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>A <code>Part</code> is an object that connects a <code>name</code> to a typed <code>value</code>. <em><code>ValueType</code></em> describes that type of the value.</p>
+<p>In the Part Interface, the &#39;type&#39; isn&#39;t identified by just a name such as &quot;number&quot; or &quot;string&quot;. It is identified by an object that <code>implements ValueType</code>.  A <code>ValueType</code> is a java <code>Object</code> that knows how to deal with a particular type of value. Typically a <code>Part</code> object delegates most of the work on a <code>value</code> to the <code>ValueType</code>.</p>
+<p>A <code>valueType</code> is a concrete implementation in Java aligned to the concept of a <a href="Types-and-Schemas">Type or Schema</a>.
+A <code>valuetype</code> object is typically more complicated than a <code>Part</code> object.</p>
+<p>We supply all the normal <code>ValueType</code>s that you expect.
+There is a <code>valueType</code> for each of the <code>JSON</code> primitives: null, boolean, number, String.
+And for the equivalent of JSON Object (ValueTypes.PARTOBJECT) and Array (ValueTypes.PARTLIST)
+and, of course, <code>ValueTypes.PART</code>.</p>
+<p>There is also <code>ValueType</code>s for the Java Primitives. (int, short, long, etc.)</p>
+<p>If you are using or constructing a <code>Part</code> as a JSON analog that&#39;s all you need (and you may not even care about the distinctions that Java makes about <code>numbers</code> - short,long,double, etc. are just JSON numbers.)</p>
+<p><code>Part</code> objects and <code>ValueType</code> objects have distinction roles. The <code>Part</code> connects a &#39;name&#39; (the &#39;name&#39; of the <code>Part</code>) to a value and a type. The Part&#39;s job is to know where the value is kept, to get it when it&#39;s needed and to put it back (if it is changed).  The <code>ValueType</code> object&#39;s job is to deal with the value once the Part has got it. The typcial implementation of a <code>Part</code> delegates all or most of the <code>Part</code> methods to the <code>ValueType</code> of the part. The exceptions that cannot be delegated are &#39;.valueType()&#39; (ie. what is the valueType object to which everything should be delegated), &#39;.value()&#39; (ie what is the value the <code>valueType</code> object should work with, a method that is typically only called by the <code>ValueType</code> object, &#39;set(valuetype,value)&#39; (ie. the instruction, typically only used by the Valuetype, to change the value or valuetype referenced by the <code>Part</code>.), and, of course &quot;.name()&quot; which is only know by the <code>Part</code>.</p>
+<p>However you can also &quot;annotate&quot; your Part by defining your own <code>valueType</code>s. For example, you may have a PartObject that represents a color, that consists of two Parts, a RBG value (a <code>Part</code> with name &quot;rgb&quot;, valueType STRING, and value like &quot;#24FF3A&quot;,  and a descriptive name (a <code>Part</code> with name &quot;display_name&quot;, valueType STRING, and value like &quot;dark pink&quot;). Your Part, that consists of these two Parts, might give itself the <code>ValueType COLOR</code>.</p>
+<p>You can create your ValueType COLOR by .... &quot;FIXME&quot;.  [ vt = new PartObjectType(...)? ]</p>
+<p>You may also wish to make your Part available to client programs as a java Object such as java.awt.Color. You do this , by making your Value a &quot;smart primitive&quot; by returning <code>true</code> to part.isPrimitive() and returning an object of type java.awt.Color to part.value() and to part.value(ValueTypes.COLOR). And your ValueType Object assumes the responsibility of maintaining consistency between the &#39;Object&#39; and the subparts of your Color Part.</p>
+<p>You can create your ValueType COLOR by .... &quot;FIXME&quot;.  [ vt = new PropertyType(...java.awt.Color.class ...)? ]</p>
+<p>You can also create ValueTypes that represent Collections of a ValueType by</p>
+<pre class="hljs"><code>ValueType&lt;Collection&lt;<span class="hljs-built_in">Color</span>&gt;&gt; vt = ValueType.collection(ValueType.<span class="hljs-built_in">Color</span>);</code></pre><p>You can add your own <code>ValueType</code>s and you can get them from other people
+ValueTypes can be added by you or can be added by third parties without limitation, except that it must <code>implements ValueType</code>.</p>
+<p>To rehearse:</p>
+<ul class="list">
+<li><p>Part should exist in trillions and are conceptually simple: they associate a name with a valueType and value.
+The only job of a part is to maintain that association, which includes remembering where it keeps the value. (for example: as simple value, as an object, in a database, over the wire, under the stairs, whatever).</p>
+</li>
+<li><p>ValueTypes should exist in thousands.  null, boolean, number, string, list, map get us started, but point, line, polyline, ...,  garment, machine, helicopter, ...</p>
+</li>
+</ul>
+<p>###Geometry related <code>ValueType</code>s</p>
+<p>Valuetypes.</p>
+<h3 id="see-[technical-characteristics-of-`valuetype`-objects](technical-characteristics-of-valuetype-objects)"><a class="header-link" href="#see-[technical-characteristics-of-`valuetype`-objects](technical-characteristics-of-valuetype-objects)"></a>See <a href="Technical-Characteristics-of-ValueType-objects">Technical Characteristics of <code>ValueType</code> objects</a></h3>
+    </article>
+  </body>
+</html>

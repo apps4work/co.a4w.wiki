@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Extensions by &quot;us&quot;</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>The objectives of the design of Part interface are, <em>in priority order</em></p>
+<ol class="list">
+<li>to allow future extension of the <em>information</em> without limitation. ie. there should be no object that cannot represented at the Part interface.</li>
+<li>to prevent parts or part clients being created that will be broken by new Parts or part clients.</li>
+<li>to make Parts and Part clients easy to program</li>
+</ol>
+<p>A <code>Part</code> is constructed out of triplets consisting of </p>
+<ol class="list">
+<li>name</li>
+<li>a <code>valueType</code></li>
+<li><p>a value</p>
+<blockquote>
+<p>[Why do we need 3 - not 4? an index?]</p>
+</blockquote>
+</li>
+<li><p>The &quot;value&quot; is the payload</p>
+</li>
+<li>The <code>Part</code> is the adminstrator/supervisor/chaperone of the payload. The <code>Part</code> carries information about the <code>value</code> and allows a part client to ask about the value. For example the Part knows the value&#39;s name and it&#39;s data type.</li>
+<li>The <code>valueType</code> is the data type of the payload.<blockquote>
+<p>[should valueType just be a (String) name? such as &quot;java.lang.Double&quot; or an object java.lang.Double.class or an object that implements our own interface, or just conveyed by the T in Part<T> ]
+The <code>valueType</code> is an Object that factors out the common properties and behaviour of many Part instances. For example, the <code>valueType</code> object that says the value is a String, is common to all <code>Part</code> objects whose value is a String. The <code>valueType</code> object that says the value is a &quot;line representable as a java.geom.Path2D&quot; is common to all such Parts. The <code>valueType</code> that that says the value is &quot;a sleeve&quot; can be common to lots of Parts that represent a sleeve. More likely a <code>valueType</code> will represent a <em>particular type</em> of Sleeve and is common to all <code>Part</code> objects of that particular type of sleeve.</p>
+</blockquote>
+</li>
+</ol>
+<p>The <code>valueType</code> object is analogous to a class Object. <code>ValueType</code> is to <code>Part</code> as <code>class</code>is to <code>Object</code> instance.</p>
+<p>ValueType holds methods that</p>
+<ol class="list">
+<li>Instantiate the Part from a name/value pair list</li>
+<li>Serializes the Part into a name/value pair list</li>
+<li>copies the Part.</li>
+<li>Describe the part&#39;s schema. </li>
+</ol>
+<p>Therefore those three object/interfaces are potential subjects for extensions:</p>
+<ol class="list">
+<li>The <code>Part</code> object/interface - subclassing or extending the interface - to support additional Part functionality</li>
+<li>The <code>ValueType</code> object/interface - subclassing or extending the interface - to support additional data types or support data types differently.</li>
+<li>The value - extending the set of primitives, or supporting additional &#39;smart&#39; primitives.</li>
+</ol>
+<h2 id="extensions-by-"us""><a class="header-link" href="#extensions-by-"us""></a>Extensions by &quot;us&quot;</h2>
+<p>Future versions of our interfaces (The <code>Part</code> interface and the <code>ValueType</code> interface) MUST NOT add methods UNLESS they have appropriate defaults. &quot;Appropriate&quot; means that future Part client can rely on the default for old Parts.</p>
+<h2 id="extensions-by-`part`-implementors"><a class="header-link" href="#extensions-by-`part`-implementors"></a>Extensions by <code>Part</code> implementors</h2>
+<p>Part implementers  (obviously!) MUST implement the abstract methods of the <code>Part</code> interface and MAY override the default methods, and MAY subclass <code>Part</code> classes.</p>
+<p>Part Implementers SHOULD NOT (MUST NOT?) add <code>public</code> methods to their implementations or subclassses of the <code>Part</code> interface.
+Part Implementers MUST NOT add non-transient properties in their implementations or subclasses.
+(because added methods are lost by wrapping and added properties not observable aafter wrapping and are are lost by serialization/de-serialization).</p>
+<p>That is to say extension to the Part interface/implementations is not the appropriate vehicle to add support for richer Part Information.</p>
+<p>Extensions to the <code>Part</code> is SHOULD (MUST?) be for the purpose of ways of finding and changing the Part Information. The <code>Part</code> object is <em>not</em> the information, it is the chaperone (concierge?) for the information. Simple implementations put information in the HashMaps. Simple &quot;PartFromXXXfile&quot; constructors read files to source their data. Complex implementations might read databases, or RESTful interfaces, might cache values locally, etc..
+The Part is responsible for knowing where information comes from and goes to, and when it is fetched and updated, and what kind of data the information is, in the abstract sense that the information is publisized at THe Part interface, and the kind of data in the concrete private way it keeps it.</p>
+<p>Part implementers MAY add new &quot;smart primitive&quot; Value objects, together with the appropriate <code>valueType</code> object</p>
+<blockquote>
+<p>Why is the function added to the valueType and not the Part? (because factoring)
+Can a Part use a ValueType to factor access/fetching/updating logic? If so it blurs the roles of Part and valueType and so do they need to be distinct??</p>
+</blockquote>
+<p>New &quot;smart primitive&quot; Value objects serve the purpose of supporting complex information objects more efficiently than name/value pairs. The efficiencies may be execution efficiency (eg. the information is stored more compactly than <code>HashMap&lt;String,Object&gt;</code>) or they may be coding efficiencies: the Object already knows how to perform some useful function, but does not perform them if the object is serialized to name/value pairs.  Supporting such objects is a trade-off. The efficiency benefits will be lost when part client does not recognize the smart primitive. And the Part implementer MUST provide the name/value pair &quot;serialization&quot; and &quot;de-serialization&quot;. This means that the efficiencies may be lost, but the information is not lost.</p>
+    </article>
+  </body>
+</html>

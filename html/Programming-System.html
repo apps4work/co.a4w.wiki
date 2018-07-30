@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title></title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p class="img-container"><img src="images/big_picture_schematic.jpg" alt="Big Picture Schematic"></p>
+<ol class="list">
+<li><p>Product data exists in all sorts of files such as DXF, OBJ, JPG. The normal way to send a bunch of files is to collect them into a ZIP file.</p>
+</li>
+<li><p>A program that tries to understand the semantics of those files, needs help to know what&#39;s what, for example a directory. But instead of a directory we have a Program P included in the ZIP that knows what&#39;s-what. That program makes the content of the zip part available to other programs using a standard interface, the <code>Part interface</code>. </p>
+</li>
+<li><p>&quot;What&#39;s What&quot; is two questions. &quot;what is the &#39;final_product&#39; picture?&quot; means which file is it (answer &quot;/images/p12543_final.jpg&quot;) and &quot;What kind of thing is it?&quot; (answer a &quot;jpeg picture&quot;). The <code>Part Interface</code> exposes the &quot;what kind of things is it?&quot; by streching the notion is Schema, or Types. Everying is &quot;Typed&quot;.</p>
+</li>
+<li><p>There&#39;s a standard format for a ZIP file that&#39;s and arbitrary collection of files, plus some well defined files including a Program. The format is a WAR (Web ARchive). </p>
+</li>
+<li><p>A WAR file is a file so you can do things with it that you can do with files, like copy, and delete, or attach it to an email, or download or upload to a webpage (ie a server). It is our &quot;interchange file&quot;.</p>
+</li>
+<li><p>There&#39;s a particular, very common, type of server, a Web Application Server (WAS), to which you can upload a WAR. When you upload and delpoy the WAR, the WAS runs it&#39;s programs in a Java Virtual Machine (JVM).</p>
+</li>
+<li><p>We have defined a simple, built-in way, of a program that is a <code>Part</code> to register it&#39;s existence within a WAS (if the owner of the WAS permits it, which means the owner made the WAS &quot;Part Aware&quot;. Once one Part has found another Part they can talk to each other (ie one Part can find out what data the other Part has) using the <code>Part Interface</code>.</p>
+</li>
+<li><p>One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it&#39;s data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.</p>
+</li>
+<li><p>We provide default mechanisms for handling the JSON. We add &quot;schema/type&quot; (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.</p>
+</li>
+</ol>
+    </article>
+  </body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>API Library</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><p>As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of <a href="co-a4w-create-A4wCreator">co.a4w.create.A4wCreator and its supporting classes</a>.</p>
+<p>Fixme: is this still true?</p>
+<p>A4Ws that are created by A4WCreator contain</p>
+<ol class="list">
+<li>A <code>META-INF/context.xml</code> file that look like this:<pre class="hljs"><code><span class="hljs-tag">&lt;<span class="hljs-name">Context</span>&gt;</span>
+ <span class="hljs-tag">&lt;<span class="hljs-name">Loader</span> <span class="hljs-attr">delegate</span>=<span class="hljs-string">"true"</span> /&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">Context</span>&gt;</span></code></pre><code>delegate=&quot;true&quot;</code> means &quot;use class in the shared WAS library in preference to class in the WebApp itself.&quot;</li>
+</ol>
+<p>Note: it is possible to put the context information in other places. (for example to reference the WAR file so that it is deployed at WS startup. If this is done the <code>delegate=&quot;true&quot;</code> must be specified there.</p>
+<ol start="2">
+<li>A servlet startup listener that discovers (by reflection) the WAS&#39;s shared registry and (if it finds it, because it is an A4W WAS) it registers the the A4W&#39;s context.</li>
+</ol>
+<hr>
+<p>[fixme: editor needed here]</p>
+<p>This directory contains code demonstrates how to access a shared library file in both a strongly-typed and optional manner. This means that A4Ws can use the <code>RegistryInterface</code> interface to communicate with the component registry rather than using reflection themselves. This could be generalized to use any interface we need (including <code>Part</code>).</p>
+<p>The mechanism includes several components: [Fixme: <em>the following is specific to the Tomcat WAS</em>].</p>
+<h1 id="api-library"><a class="header-link" href="#api-library"></a>API Library</h1>
+<p>This library is a required dependency for all A4Ws and includes the <code>RegistryLookup</code> class for retrieving the shared registry (along with logic to handle when the registry is not present), the <code>RegistryInterface</code> interface for interacting with the A4W registry, and would also include any other common interfaces/components (like <code>Part</code>). In this particular example, the <code>Registry</code> class implements <code>RegistryInterface</code>. The <code>RegistryInterface</code> can be used to attempt to resolve the <code>Registry</code> class, if present. If it exists, the <code>Object</code> returned from the reflective method invocation is cast to a <code>RegistryInterface</code> and the A4W can interact with it in a strongly-typed manner. If it doesn&#39;t exist, <code>null</code> is returned and the calling A4W should handle that accordingly. </p>
+<h1 id="registry"><a class="header-link" href="#registry"></a>Registry</h1>
+<h1 id="example-a4w"><a class="header-link" href="#example-a4w"></a>Example A4W</h1>
+<p>The example A4W depends on the API library and uses the <code>META-INF/context.xml</code> file to specify that the default app loader (<code>org.apache.catalina.loader.WebappLoader</code>) should delegate to parent class loaders before attempting to load a class. This is standard for normal Java apps, but the opposite of how Tomcat class loaders typically work. This means that if a class is present in <em>both</em> the <code>lib/</code> directory of the Tomcat server and in the <code>lib/</code> directory of the webapp, the version in the Tomcat <code>lib/</code> directory will be used.</p>
+<h1 id="reasons-for-the-cast-errors"><a class="header-link" href="#reasons-for-the-cast-errors"></a>Reasons for the cast errors</h1>
+<p>The cast errors (<em>e.g.</em> <code>java.lang.String cannot be cast to java.lang.String</code>) occur because the a class is considered equal to another class if and only if the following two conditions are satisified:</p>
+<ul class="list">
+<li>The have the same fully qualified name (FQN)</li>
+<li>The have the same class loader</li>
+</ul>
+<p>This means that if a class is loaded by a ancestor class loader and then loaded again by a child class loader, these classes will not be considered equal and casts will fail. Tomcat class loader hierarchies are described in the following <a href="https://tomcat.apache.org/tomcat-8.0-doc/class-loader-howto.html">diagram</a>:</p>
+<pre class="hljs"><code>      Bootstrap
+          <span class="hljs-string">|</span>
+       System
+          <span class="hljs-string">|</span>
+       Common
+       /     \
+  Webapp1   Webapp2 ...</code></pre><h2 id="class-loaders"><a class="header-link" href="#class-loaders"></a>Class Loaders</h2>
+<p>  Tomcat uses the following classloaders:</p>
+<h3 id="bootstrap"><a class="header-link" href="#bootstrap"></a>Bootstrap</h3>
+<p>  This class loader loads the JRE system classes and any JRE extensions</p>
+<h3 id="system"><a class="header-link" href="#system"></a>System</h3>
+<p>  This class loader loads the catalina system classes and any JAR files on the server classpath.</p>
+<h3 id="common"><a class="header-link" href="#common"></a>Common</h3>
+<p>  This class loader loads JAR files present in the <code>$CATALINE_HOME/lib</code> directory. Classes loaded by this classloader are made available to the classes in the system class loader as well as all web application class loaders</p>
+<h3 id="webapp"><a class="header-link" href="#webapp"></a>Webapp</h3>
+<p>  Each web application has its own instance of a class loader that is a child of the common class loader. The webapp class loader loads classes from within the <code>/WEB-INF/classes</code> directory as well as the JAR files contained within the <code>/WEB-INF/lib</code> directory. Because the webapp class loaders are siblings, they cannot share loaded classes. Further, if the common class loader has already loaded a class and the webapp class loader reloads that class, the two implementations will be considered incompatible.</p>
+<h2 id="normal-resolution-strategy"><a class="header-link" href="#normal-resolution-strategy"></a>Normal Resolution Strategy</h2>
+<p>  Normally, in Tomcat, when a class needs to be loaded by a web application the web app class loader checks the following locations in this order:</p>
+<ol class="list">
+<li>JVM bootstrap/system classes</li>
+<li><code>/WEB-INF/classes</code></li>
+<li><code>/WEB-INF/lib</code></li>
+<li>System class loader</li>
+<li><p>Common class loader</p>
+<p>This means that a class present in one of the <code>/WEB-INF</code> locations will <em>always</em> be loaded in favor of the same class in the <code>$CATALINA_HOME/lib</code> directory.</p>
+<p>However, in order to make this shared library approach work, the <code>delegate</code> flag on in the <code>context.xml</code> file causes the <code>/WEB-INF</code> locations to be search last meaning that the shared library classes will always be loaded by and referenced from the common class loader.</p>
+</li>
+</ol>
+    </article>
+  </body>
+</html>

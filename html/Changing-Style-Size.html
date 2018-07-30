@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimal-ui">
+    <title>Simple Use Case: Changing Style Size</title>
+    <link type="text/css" rel="stylesheet" href="assets/css/github-markdown.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/pilcrow.css">
+    <link type="text/css" rel="stylesheet" href="assets/css/hljs-github.min.css"/>
+  </head>
+  <body>
+    <article class="markdown-body"><h1 id="simple-use-case:-changing-style-size"><a class="header-link" href="#simple-use-case:-changing-style-size"></a>Simple Use Case: Changing Style Size</h1>
+<h2 id="what-we-have"><a class="header-link" href="#what-we-have"></a>What We Have</h2>
+<p>We have a style of size L. 
+We have the background to do conversion of sizes, i.e. we know that how to transform cut lines, sew lines and so on.</p>
+<h2 id="what-we-want"><a class="header-link" href="#what-we-want"></a>What We Want</h2>
+<p>We want to convert that into size XXL.</p>
+<h2 id="questions-and-answers"><a class="header-link" href="#questions-and-answers"></a>Questions and Answers</h2>
+<h3 id="how-do-we-identify-the-basic-items-of-interest?"><a class="header-link" href="#how-do-we-identify-the-basic-items-of-interest?"></a>How do we identify the basic items of interest?</h3>
+<p>The basic items are cut lines, sew lines <em>and so on</em> (which may depend on the STPs creator or wrappers).  </p>
+<h4 id="answer"><a class="header-link" href="#answer"></a>Answer</h4>
+<p>The answer to this class of question is going to be the</p>
+<ol class="list">
+<li>Schemas</li>
+<li>ValueTypes</li>
+<li>Because I just know</li>
+<li>Because something outside told me.</li>
+</ol>
+<p>Obviously we want it to be 1 &amp; 2 - but if it&#39;s 3 or 4 that may be how some programmer feeds his family, at least until some other programmer figures out 1 and/or 2.</p>
+<h3 id="how-do-we-know-how-to-transform-them?"><a class="header-link" href="#how-do-we-know-how-to-transform-them?"></a>How do we know how to transform them?</h3>
+<p>Even if we know the format transformation is not always simple. And we might not know it at all.</p>
+<h4 id="answer-1"><a class="header-link" href="#answer-1"></a>Answer</h4>
+<p>Established expert opinion in the industry is that such a transform is <em>impossible</em> - it can only be done by a human. Therefore I assume that it is <em>hard</em>, but not impossible, and that it is a high-value operation (because it displaces expensive professional skills), and we should not expect to deal with <em>how</em> to do it herein, but only deal with making sure that that the mechanism is available for that clever/valuable code to work.</p>
+<h3 id="how-do-we-identify-depending-items?"><a class="header-link" href="#how-do-we-identify-depending-items?"></a>How do we identify depending items?</h3>
+<p>Depending items are eg thread lengths, areas, bounding boxes, i.e. items which depend on the shape of the style parts. They often may have been introduced by a former wrapper, but our wrapper would need to convert them too, otherwise the STP would be inconsistent.</p>
+<h4 id="answer-2"><a class="header-link" href="#answer-2"></a>Answer</h4>
+<p>Schemas, ValueTypes</p>
+<h3 id="how-do-we-recalculate-depending-items?"><a class="header-link" href="#how-do-we-recalculate-depending-items?"></a>How do we recalculate depending items?</h3>
+<p>They may possibly have been introduced by a former wrapper, but as we are wrapping again this former wrapper will not know of the size change. So we have to recalculate them somehow.</p>
+<h4 id="ideas"><a class="header-link" href="#ideas"></a>Ideas</h4>
+<ul class="list">
+<li>If we had a way to know what wrappers are important here we could rewrap our enlarged STP again with the same wrapper. But that introduces another questions: How do we identify the wrappers of importance? And what happens if we no longer have access to former wrappers because this access so far is optional.</li>
+<li>If we had depending wrappers which don&#39;t cache a value but always recalculate it we could mark them as <em>bubble-up**, which means that they would always stay top-most </em>somehow*, so any new wrappers would be wrapped by them, too. But that creates a whole bunch of other problems.<h4 id="answer-3"><a class="header-link" href="#answer-3"></a>Answer</h4>
+Wrappers should, in general, if not always, be lazy.</li>
+</ul>
+<p>A wrapper that converts physical lengths should, in effect intervened in the &quot;value()&quot; call from its client and multiply the result it gets from the wrapped part.</p>
+<pre class="hljs"><code>   <span class="hljs-keyword">value</span>(<span class="hljs-keyword">name</span>) {
+      <span class="hljs-keyword">if</span>(<span class="hljs-keyword">name</span> means a physical length <span class="hljs-keyword">in</span> millimeters) 
+           <span class="hljs-keyword">return</span> (<span class="hljs-number">1.</span>/<span class="hljs-number">25.4</span>) * wrapped_part.<span class="hljs-keyword">value</span>(<span class="hljs-keyword">name</span>)
+      <span class="hljs-keyword">else</span>
+           <span class="hljs-keyword">return</span>  wrapped_part.<span class="hljs-keyword">value</span>(<span class="hljs-keyword">name</span>)
+   }</code></pre><p>It should not, for example, cache the value of <code>wrapped_part.value(&quot;width&quot;)</code> in its constructor,  and then return <code>(1./25.4) * cached_value</code> on the value() call.</p>
+<p>We have issues when many values can be returned each of which requires the same (expensive) operation. Currently the Box Wrapper that is asked for the x, y, width, /height of its wrapped_part&#39;s box, it computes the box 4 times. The  obvious solution is to cache the box, and to invalidate the cache on any &quot;write&quot; operation that passes through it to the wrapped part. This only works for &quot;inactive&quot; wrapped parts. If we allow &quot;active&quot; parts, all caching has to be prevented, or we &quot;embrace change&quot; (so the wrappers gets a callback when the Part changes so that it can invalidate its cache).</p>
+<blockquote>
+<p>They may possibly have been introduced by a former wrapper, but as we are wrapping again this former wrapper will not know of the size change. So we have to recalculate them somehow.</p>
+</blockquote>
+<blockquote>
+<p>If we had a way to know what wrappers are important here we could rewrap our enlarged STP again with the same wrapper.</p>
+</blockquote>
+<p>That&#39;s not how I see Wrappers working. A Wrapper does not (usually) change a part; it only changes the answer that is returned to its client. A client/wrapper that expects lengths in inches from a Part does not know or care whether it is getting inches from a part that is written in inches, or from a part written in millis that is wrapped in the millis_to_inches wrapper.  A client that receives a &quot;large&quot; sized part does not know that it is a wrapper is making it large out of a medium sized part.  If the medium-sized part is in inches but it is actually a millis-to-inches wrapper wrapping a medium-sized-millis part, then it doesn&#39;t know or care. The millis-to-inches wrapping isn&#39;t operation performed on the wrapped part, it is a &#39;live&#39; operation that is performed whenever a physical length property part is accessed. It does not need to &quot;rewrapped&quot;. Ignoring performance (and therefore ignoring caching) the same is true of medium-to_large wrapping.</p>
+<p>That does not prevent the existence of wrappers that actually change the wrapped part. A wrapper might actually &quot;Set&quot; the geometry of the wrapped (medium-sized) it into a Large sized Part. The &quot;set&quot; API exists, therefore it could be used. The part could also refuse to allow itself to be changed and throw an ImmutablePartException instead.</p>
+<p>The difference between &quot;changing the part&quot; and &quot;making it appear like you have changed the part&quot; is a subtle difference - which gets important if you share parts. It is similar to an Editor changing a document - is it changing the document you opened, or is it changing a memory copy of the document you opened. It depends what editor you are using.</p>
+<p>So my picture of a wrapper is of a permanent addition to the part.</p>
+<pre class="hljs"><code> Part B = <span class="hljs-keyword">new</span> Somewrapper(<span class="hljs-keyword">part</span> A);</code></pre><p>makes B a permanently existing part, that is different from part A (by whatever it is that somewrapper makes different).</p>
+<p>Subtle issues are what happens if A is mutable and someone changes part A, but not through the captured interface that B has. It starts to cry out for a listener interface for B to know when A changes.</p>
+    </article>
+  </body>
+</html>
