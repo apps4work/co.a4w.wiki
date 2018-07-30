@@ -1,5 +1,5 @@
 # Start Here; Read This First
-> The point of this section is to address Kirby's issue that there are many different audiences interest in differeent aspects of what we are doing and turned off by other aspects. SO this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested.
+> The point of this section is to address Kirby's issue that there are many different audiences interest in differeent aspects of what we are doing and turned off by other aspects. SO this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (Tabs?)
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a big problem for us.
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -56,57 +56,7 @@ What people want: “what I want, how I want it, when I want it”
 
 ## [Apps For Work in the Garment Industry – what is does for everyone](The-Garment-Industry)
  (ie what it does for you) “a case study for a specific industry”
-[especially point out “opportunities for new money making”]
 
-* Why understanding the interactions between each sector is important 
-* Understanding each sector
-* Designer/Brand  Basics
-* Product Development
-* On-Demand Manufacturing Basics
-* Retail Basics
-* Apps for work Basics
-* Historical issues brought forward…just faster!
-* Understanding the players [highlight players who are onboard with us]
-* Large Brands
-* Medium Brands
-* Small Brands
-* Independent  Designers
-* Design Schools
-* Software
-* Sewing Equipment
-* Singer Pfaff Viking Husqvarna
-* Sewbots
-* Cutters
-* The issues young designers face
-* PaaT
-* PaaT’s role and why it is critical
-* What Paat Does
-* Why open source is critical
-* [open source vs open systems vs open data, vs proprietary vs profit vs open programming community]
-* OnPoint Manufacturing 
-*          RBT technology
-* Mana Corporation
-* The Apparel Retail market
-* Retail (B&M)
-* Online
-*  moving the ‘selling of value’ to the Retail customer
-*   a more vibrant market in designs, fabric, buttons, software, avatars, advice
-
-* Manufacturing in the On Demand Business
-*     Bot bidding, JIT fabric, JIT buttons, capacity utilization optimization
-
-* What is coming down the pipe – what is?
-* Avatar production
-* Body Scanning
-* High End  Scanners
-* Fitness Scanners
-* Home Scanners
-* Handheld Scanners
-* Virtual Scanners
-*              Algorithms
-* Sizing Problem
-* 	size fiasco
-* 	Understanding Fit and ease
 * Other studies
 * Market Research – be nice if we did some!
 * Internet
