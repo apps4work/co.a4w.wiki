@@ -14,3 +14,5 @@ But Size Matters
 Anecdotal evidence from discussions with ladies is clear that that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did it, it would only be if the discount was sufficient was pay for the cost and/or effort to alter the clothes to make them fit.  But actually reality is worse. they pay full price for clothes that don't fit and then pay more to make it fit. "I paid $80 for prom dress for my daughter, and $120 for the alterations to make it fit."
 
 And it's not only fit. "I pay $40 to have the pockets removed from every pair of pants I buy", "I'd buy that dress if I could add a slit".
+
+Therefore we have a customer set that craves uniqueness that is served by an industry optimized to one-size-fits (well, almost one size). 
