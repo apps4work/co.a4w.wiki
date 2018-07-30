@@ -24,8 +24,8 @@ What people want: “what I want, how I want it, when I want it”
 *  garment industry focus on cost not value
 *  150% of price spent on alternations, money left on table
 * inefficient unsociable awful  utilization of programming talent.
-* Awful software value appropriation
-* economics of software – Amazon is scale
+* [Awful software value appropriation](How-To-Get-Paid)
+* [economics of software – Amazon is scale](Economics-of-Software)
 * hardware mindset
 * CAD/CAM vs HAD/HAM or CD/CM
 * The issues in each sector
