@@ -22,4 +22,9 @@ Product development life cycles for garments are measured in Quarters, several o
 
 A high-end fashion website grabs the latest fashion from Paris and advertises to it customers, so that they can purchase a skirt, seen yesterday in Paris, for $1300, if the put 50% down and wait 6 to 12 months. "Yesterday's fashion, Next Year".
 
-Everybody knows that in the future everything will be made by robots and computers and machines. Although about 80% of people are sure _their job_ will be much the same in fifty years.
+Everybody knows that in the future everything will be made by robots and computers and machines. Although about 80% of people are sure _their job_ [will be much the same in fifty years](https://youtu.be/y3uuX8Jtqxw?t=254).
+
+Skilled professionals in the Garment industry are firmly in that 80%. And they are as wrong as most of the rest of the 80%.
+
+There is no question whether new innovative software will break into the garment industry. The questions are when will it happen, and which existing players, if any, will survive it, and, may be, whether any existing player will lead it.
+
