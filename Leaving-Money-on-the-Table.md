@@ -21,4 +21,4 @@ While accountants like to take the cost of a product and add prorated SG&A and p
 
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
-The market and the technology exists to do this for apparel. The On Demand Business.
+The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business).
