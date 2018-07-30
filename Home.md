@@ -27,11 +27,10 @@ What people want: “what I want, how I want it, when I want it”
 * inefficient unsociable awful  [utilization of programming talent](Utilization-of-Programming-Talent).
 * [Awful software value appropriation](How-To-Get-Paid)
 * [economics of software – Amazon is scale](Economics-of-Software)
-* hardware mindset
-* CAD/CAM vs HAD/HAM or CD/CM
+* [Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
 * The issues in each sector
 
-## what the solution is – what can be done about it
+## [what the solution is](The-Production-Process-diagram) – what can be done about it
 *           software, CS, Parts, Apps For Work
 *          Market for algorithms, how they get paid
 *           eco-systems – and what it isn’t, open source, open systems, open community
