@@ -1,3 +1,8 @@
+Note this glossary is sort of automatically generated (and sorted) from Kirby's glossary.xlsx
+
+fixme: getting a complete glossary ( at least finiding the words, if not the description) and linking the pages to the glossary (and vice versa) should be a delegatable task (and partially programmed).
+
+***
 
 ### 2D
 generally referring to designing on a flat surface or a flat pattern
