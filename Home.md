@@ -112,17 +112,17 @@ What people want: “what I want, how I want it, when I want it”
 * Internet
 * Internet Marketing
 * Website Design
-*        the ServerTop, 
-*        retail websites
+   * the ServerTop, 
+    * retail websites
 
 ## Concluding Arguments – which are …?  Call to action?
 
 
 ## Terminology /[Glossary](Glossary)
-         end notes?
+         * end notes?
 ## appendix
-*     Schematic of the technology in detail
-*        Techy definition of the Parts Interface, A4W file , OPL
+* Schematic of the technology in detail
+* Technical definition of the Parts Interface, A4W file , OPL
 
 ***
 Or you can start with the [Contents](Contents) (but it is way out of date; fixme) 
