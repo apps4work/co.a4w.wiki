@@ -8,7 +8,7 @@ When we looked at the bigger picture, our place in it, and the problem we had, w
 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, or [Why we Might Succeed](Why we Might Succeed).
 ***
-(fixme) The big sections we are aiming for are:
+> This is the outline of the book, and a dumping places for thoughts that might be included:
 
 ## What the problem is – why do you care [because you have this pain]
 
