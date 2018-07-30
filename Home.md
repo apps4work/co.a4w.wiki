@@ -54,7 +54,7 @@ What people want: “what I want, how I want it, when I want it”
 * 	hard but doable, established/reliable but not boring and old.
 
 
-## Apps For Work in the Garment Industry – what is does for everyone
+## [Apps For Work in the Garment Industry – what is does for everyone](The-Garment-Industry)
  (ie what it does for you) “a case study for a specific industry”
 [especially point out “opportunities for new money making”]
 
