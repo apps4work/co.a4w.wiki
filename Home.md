@@ -34,6 +34,7 @@ What people want: “what I want, how I want it, when I want it”
 * [The Solution](Apps-For-Work)
 * [the project](The-Project) 
 * [Market for algorithms, how they get paid](How-To-Get-Paid)
+* OPL
 * [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
 * [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
 Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
