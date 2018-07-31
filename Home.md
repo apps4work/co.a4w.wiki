@@ -64,7 +64,7 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 ## Terminology /[Glossary](Glossary)
          * end notes?
 ## appendix
-* Schematic of the technology in detail
+* [Schematic of the technology in detail](Programming-System)
 * Technical definition of the Parts Interface, A4W file , OPL
 
 ***
