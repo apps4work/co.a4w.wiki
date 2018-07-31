@@ -20,3 +20,15 @@ Technical Revolutions have happened -- the explosion of the PC market, Apps and 
 
 
 fixme!
+(almost) all the players have vested interest
+* customers want better products (unique, fitting, their way)
+* product retailers want to be the ones selling the better products - high value products
+* product developers want their products to be the better products, and produced better, and faster
+* the software and hardware providers to the industry want the tools they provide to the best algorithms, or if not to enable their customer to use the best algorithms
+* Programmers and software engineers want to create algorithms that create value and to get compensated for it.
+
+There area few conflicts ...
+* Much of the industry's data is locked up in proprietary data stores, and companies exercise power based on lock in.
+* Everyone would prefer that the extra margin comes to them. Their programmers deliver the smart new algorithms, so their company appropriates the value.
+
+Undoubtedly some companies in established advantageous positions will drag their feet. It is mathematically arguable that this is the best strategy for short term gain, but it is a "going out of business" strategy. It is possible that this is the only industry that will resist the wave of software algorithms - will not find uses for Machine Learning, AI, Big Data, may be even Blockchain and IoT.  That the task for turning a Medium Size dress into a Large dress is truly insoluble for software - while beating Chess Grand Masters, winning Jeopardy and landing on Mars is quite doable. But I doubt it.
