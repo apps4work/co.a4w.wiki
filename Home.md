@@ -31,6 +31,8 @@ What people want: “what I want, how I want it, when I want it”
 
 ## [what the solution is](The-Production-Process-diagram) – what can be done about it
 * software, CS, Parts, Apps For Work
+* [The Solution](Apps-For-Work)
+* [the project](The-Project) 
 * [Market for algorithms, how they get paid](How-To-Get-Paid)
 * [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
 * [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
