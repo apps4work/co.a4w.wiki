@@ -41,10 +41,9 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 * paat, network effect, open programming, technology schematic, ref to techy definiton appendix, the Part Interface explained in crayons.
 * why we might succeed (vs estblaished players ...)
 * what we did before (LSI, ...)
-* what has happened before – revolutions, self interest, – like this
-* PC, Apps for phones, if they can make money they will come.
-* how it is not magic , and not trivial, and not just “what’s being done”
-* hard but doable, established/reliable but not boring and old.
+* [what has happened before – revolutions, self interest, – like this - PC, Apps for phones, if they can make money they will come.
+ how it is not magic , and not trivial, and not just “what’s being done”
+ hard but doable, established/reliable but not boring and old. ](Why-we-Might-Succeed)
 
 
 ## [Apps For Work in the Garment Industry – what is does for everyone](The-Garment-Industry)
