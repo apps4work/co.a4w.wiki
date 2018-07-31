@@ -1,4 +1,7 @@
-# Start Here; Read This First
+# The On-Demand Business
+How Apps For Work revolutionize Product Development
+
+## Start Here; Read This First
 > The point of this section is to address Kirby's issue that there are many different audiences interest in differeent aspects of what we are doing and dont care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (Tabs?)
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a big problem for us.
