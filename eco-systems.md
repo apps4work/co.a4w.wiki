@@ -10,4 +10,6 @@ Much  good software is open source. Much good software is written by programmers
 But question should not be how do we "take advantage of" the Open Source community -- because they are not going to be taken advantage of. They have as much right to a reasonable reward for the value that they add as anyone else.
 Actors, and artists, and inventors and designers get paid for the value of their creation, but programmers should be expected to give their value for free? 
 
-The eco-system we envisage will have a lot of open source software. The software 
+The eco-system we envisage will have a lot of open source software. The software we have invested in to start the ball rolling will be be open source. We hope that the "utility" Apps for Work that are obviously necessary will be open source, even if we dont write them. We hope that the open commity will make better version of the ones we do make. 
+
+But the operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of "copy left", exploited by Open Source licences to keep people playing by the rules, to keep people playing by the Apps for Work rules, so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share.
