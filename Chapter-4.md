@@ -1,7 +1,13 @@
 Apps For Work in the Garment Industry – what is does for everyone
+(ie what it does for you) “a case study for a specific industry”
 
-
-
+* Other studies
+* Market Research – be nice if we did some!
+* Internet
+* Internet Marketing
+* Website Design
+   * the ServerTop, 
+    * retail websites
 
 
 ***
