@@ -1,0 +1,7 @@
+#!/bin/sh
+source /data/conf/init_script.sh $*
+shift $OPTION_SHIFTS 
+HELP "make a sequence from the .md files"
+set +x
+
+ls *.md | sed 's/.md//g' | awk '{print "1. ["$1"]("$1")"}' > sequence.md
