@@ -22,18 +22,15 @@ next () {
 
 pointers () {
   SOURCE=$1
-  echo " `next Apps-For-Work ` $SOURCE `prev Apps-For-Work `  "
+  echo "`next Apps-For-Work ` $SOURCE `prev Apps-For-Work `  "
 }
 
-
-ls *.md | sed 's/.md//g' | awk '{print $1}' > sequence.md
-cat sequence.md | awk '{print "1. ["$1"]("$1")"}' > index.md
-
-pointers Apps-For-Work
-referers Apps-For-Work
+echo "***
+`pointers Apps-For-Work`
+`referers Apps-For-Work`
+"
 
 
-exit 
-set +x
+
 
 
