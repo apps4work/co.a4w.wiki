@@ -6,7 +6,7 @@ HELP "make a sequence from the .md files"
 referers () {
    SOURCE=$1
    echo "## $1 linked to from " >> referers.md
-   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md ` | sed 's/.md//g' | awk '{print "["$1"]("$1")"}' | paste -s -d\ | awk '{print "Referenced by "$0}'
+   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md ` | sed 's/.md//g' | awk '{print "["$1"]("$1")"}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         #>> referers.md
 }
 
@@ -22,7 +22,7 @@ next () {
 
 pointers () {
   SOURCE=$1
-  echo "`next Apps-For-Work ` $SOURCE `prev Apps-For-Work `  "
+  echo "`next Apps-For-Work ` ************** $SOURCE ************** `prev Apps-For-Work `  "
 }
 
 echo "
