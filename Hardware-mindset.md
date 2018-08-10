@@ -17,7 +17,8 @@ The information flow is human oriented. Humans are typically involved in every d
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Hardware-mindset ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Hardware-mindset ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
+

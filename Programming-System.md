@@ -18,7 +18,8 @@
 
 7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Programming-System ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Economics-of-Software](Economics-of-Software)|[Home](Home)|[The-Project](The-Project)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Programming-System ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Economics-of-Software](Economics-of-Software)|[Home](Home)|[The-Project](The-Project)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+

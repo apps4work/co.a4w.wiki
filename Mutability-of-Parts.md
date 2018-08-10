@@ -15,7 +15,8 @@ A `value` may also be mutable. (non-smart)-Primitives are not. Smart-primitives,
 
 The immutability of a `value` can be determined by asking the valueType(). `part.valueType().isMutable()` is *not* the same as `part.isMutable()`.
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Mutability-of-Parts ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Mutability-of-Parts ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents) 
+

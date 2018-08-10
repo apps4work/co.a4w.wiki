@@ -25,7 +25,8 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** co-a4w-create-A4wCreator ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** co-a4w-create-A4wCreator ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+

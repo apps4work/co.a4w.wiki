@@ -54,7 +54,8 @@ Your software sits right next to anybody else is software who can offer a better
 
 In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** How-To-Get-Paid ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Home](Home)|[The-Project](The-Project) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** How-To-Get-Paid ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Home](Home)|[The-Project](The-Project) 
+

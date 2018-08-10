@@ -30,7 +30,8 @@ FIXME:
 
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Technical-Characteristics-of-ValueType-objects ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[ValueTypes](ValueTypes) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Technical-Characteristics-of-ValueType-objects ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[ValueTypes](ValueTypes) 
+

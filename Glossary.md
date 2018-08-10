@@ -135,7 +135,8 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Glossary ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Glossary ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
+

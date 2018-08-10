@@ -50,7 +50,8 @@ public static class MyFunctionRemote implements FunctionPart {
 ```
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Remote-Parts-and-Remote-Functions ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Remote-Parts-and-Remote-Functions ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents) 
+

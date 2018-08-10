@@ -20,7 +20,8 @@ My solution involves multiple steps:
 
 ![Prime The Pump](images/prime-the-pump.png)
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Priming-The-Pump ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Project](The-Project) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Priming-The-Pump ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Project](The-Project) 
+

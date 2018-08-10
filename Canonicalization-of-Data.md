@@ -56,7 +56,8 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Canonicalization-of-Data ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Everything-is-a-NVH](Everything-is-a-NVH)|[The-Project](The-Project)|[Types-and-Schemas](Types-and-Schemas) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Canonicalization-of-Data ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Everything-is-a-NVH](Everything-is-a-NVH)|[The-Project](The-Project)|[Types-and-Schemas](Types-and-Schemas) 
+

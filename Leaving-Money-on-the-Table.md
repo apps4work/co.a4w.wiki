@@ -24,7 +24,8 @@ Is possible to start a business based on the principle that your product will be
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Leaving-Money-on-the-Table ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[The-On-Demand-Business](The-On-Demand-Business) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Leaving-Money-on-the-Table ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[The-On-Demand-Business](The-On-Demand-Business) 
+

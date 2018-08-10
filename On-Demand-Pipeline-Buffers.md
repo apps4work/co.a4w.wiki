@@ -35,7 +35,8 @@ In the absence of visibility that's a problem, but the system knows that fact an
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** On-Demand-Pipeline-Buffers ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** On-Demand-Pipeline-Buffers ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
+

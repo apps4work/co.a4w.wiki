@@ -54,7 +54,8 @@
 * 	size fiasco
 * 	Understanding Fit and ease
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** The-Garment-Industry ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** The-Garment-Industry ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
+

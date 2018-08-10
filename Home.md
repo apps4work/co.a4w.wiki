@@ -77,7 +77,8 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 Or you can start with the [Contents](Contents) (but it is way out of date; fixme) 
 ***
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Home ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[eco-systems](eco-systems)|[Glossary](Glossary)|[Hardware-mindset](Hardware-mindset)|[How-To-Get-Paid](How-To-Get-Paid)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[Open-Product-Licence](Open-Product-Licence)|[Programming-System](Programming-System)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Digital-Product](The-Digital-Product)|[The-Garment-Industry](The-Garment-Industry)|[The-On-Demand-Business](The-On-Demand-Business)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project)|[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)|[We-Can-Do-Better](We-Can-Do-Better)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Home ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[eco-systems](eco-systems)|[Glossary](Glossary)|[Hardware-mindset](Hardware-mindset)|[How-To-Get-Paid](How-To-Get-Paid)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[Open-Product-Licence](Open-Product-Licence)|[Programming-System](Programming-System)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Digital-Product](The-Digital-Product)|[The-Garment-Industry](The-Garment-Industry)|[The-On-Demand-Business](The-On-Demand-Business)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project)|[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)|[We-Can-Do-Better](We-Can-Do-Better)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+

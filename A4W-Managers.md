@@ -19,7 +19,8 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** A4W-Managers ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Production-Process-diagram](The-Production-Process-diagram) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** A4W-Managers ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+

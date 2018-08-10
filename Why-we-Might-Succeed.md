@@ -33,7 +33,8 @@ There are a few conflicts ...
 
 Undoubtedly some companies in established advantageous positions will drag their feet. It is mathematically arguable that this is the best strategy for short term gain, but it is a "going out of business" strategy. It is possible that this is the only industry that will resist the wave of software algorithms - will not find uses for Machine Learning, AI, Big Data, may be even Blockchain and IoT.  That the task for turning a Medium Size dress into a Large dress is truly insoluble for software - while beating Chess Grand Masters, winning Jeopardy and landing on Mars is quite doable. But I doubt it.
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Why-we-Might-Succeed ************** [Next: Autototes](Autototes)  
-	Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[Programming-System](Programming-System) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Why-we-Might-Succeed ************** [Next: Autototes](Autototes)  
+Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[Programming-System](Programming-System) 
+

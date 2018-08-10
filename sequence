@@ -53,10 +53,10 @@ update_index () {
 	remove $1
 
 	echo "
-	***
-	`pointers $1`
-	`referers $1` 
-	" >> $1.md
+***
+`pointers $1`
+`referers $1` 
+" >> $1.md
 
 }
 

@@ -54,7 +54,8 @@ array permits multiple values for the same name (An array with 0 and 1 value
 are also permitted)
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Overview ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Overview ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes) 
+

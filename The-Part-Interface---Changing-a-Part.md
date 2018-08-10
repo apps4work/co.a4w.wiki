@@ -8,7 +8,8 @@ Where a Part's value is a collection of zero or more Parts as in the case of a P
 
 Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Changing-a-Part ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Changing-a-Part ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+

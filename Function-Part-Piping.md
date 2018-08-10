@@ -15,7 +15,8 @@ Writing the commands `find` and `wc` is real programming. Composing them is not.
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Function-Part-Piping ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Function-Part-Piping ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
+

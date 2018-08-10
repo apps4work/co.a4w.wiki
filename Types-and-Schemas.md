@@ -30,7 +30,8 @@ The result of this that big problems get broken into smaller problems that are b
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Types-and-Schemas ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Everything-is-a-NVH](Everything-is-a-NVH)|[The-Digital-Product](The-Digital-Product)|[ValueTypes](ValueTypes) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Types-and-Schemas ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Everything-is-a-NVH](Everything-is-a-NVH)|[The-Digital-Product](The-Digital-Product)|[ValueTypes](ValueTypes) 
+

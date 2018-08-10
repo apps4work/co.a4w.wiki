@@ -118,7 +118,8 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part-From-Scratch ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Writing-a-Part](Writing-a-Part) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part-From-Scratch ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Writing-a-Part](Writing-a-Part) 
+

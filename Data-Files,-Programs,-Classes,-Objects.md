@@ -27,7 +27,8 @@ Therefore the goal of the Part Interface is to enable direct program-to-program 
 Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** Data-Files,-Programs,-Classes,-Objects ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** Data-Files,-Programs,-Classes,-Objects ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes) 
+

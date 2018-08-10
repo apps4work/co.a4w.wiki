@@ -12,7 +12,8 @@ If you are a provider of data _that can be changed_ then you should support the 
 ![Part Interface](images/PartInterface.png)
 
 
-	***
-	[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Details ************** [Next: Autototes](Autototes)  
-	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[The-Part-Interface](The-Part-Interface)|[The-Part-Interface---Principles](The-Part-Interface---Principles)|[ValueTypes](ValueTypes) 
-	
+
+***
+[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Details ************** [Next: Autototes](Autototes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[The-Part-Interface](The-Part-Interface)|[The-Part-Interface---Principles](The-Part-Interface---Principles)|[ValueTypes](ValueTypes) 
+
