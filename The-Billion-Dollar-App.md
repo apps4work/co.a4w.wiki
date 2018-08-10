@@ -26,6 +26,11 @@ Or you may be comfortable with the position that it can be done, but it _wont_ b
 
 You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. YOu can be the bleeding edge, or the early adopter, or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
 
+If you are not going to be Johnny-come-lately and you aren't going to bet your business on being the creator of all the Billion dollar apps that will come along, your best bet is to make sure that you can take advantage of all that come along that you might need.
+
+If you are going to be the Software Engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
+
+These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
