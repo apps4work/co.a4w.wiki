@@ -24,7 +24,7 @@ I have been assured, by professionals in the garment industry, that while a comp
 
 Or you may be comfortable with the position that it can be done, but it _wont_ be done.
 
-You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. YOu can be the bleeding edge, or the early adopter, or just part of the herd that follows, as log as you don't become the johnny-come-lately who is likely to find john doesn't have a business or a job.
+You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. YOu can be the bleeding edge, or the early adopter, or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
 
 
 
