@@ -87,7 +87,9 @@ Or you can start with the [Contents](Contents) (but it is way out of date; fixme
 
 
 
+
+
 ***
-[Prev: History-of-the-name](History-of-the-name) \| Home \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[eco-systems](eco-systems)|[Glossary](Glossary)|[Hardware-mindset](Hardware-mindset)|[History-of-the-name](History-of-the-name) 
+[Prev: none] \| Home \| [Next: Chapter-1](Chapter-1)  
+Referenced by  
 

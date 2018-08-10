@@ -120,7 +120,9 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
+
 ***
-[Prev: The-Garment-Industry](The-Garment-Industry) \| The-On-Demand-Business \| [Next: The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)  
-Referenced by [Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[The-Garment-Industry](The-Garment-Industry)|[The-Project](The-Project) 
+[Prev: eco-systems](eco-systems) \| The-On-Demand-Business \| [Next: ]()  
+Referenced by [eco-systems](eco-systems)|[Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[The-Project](The-Project) 
 

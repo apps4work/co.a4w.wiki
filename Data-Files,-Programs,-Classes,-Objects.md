@@ -35,7 +35,9 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
+
 ***
-[Prev: Converting-Measurements](Converting-Measurements) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Economics-of-Software](Economics-of-Software)  
-Referenced by [Converting-Measurements](Converting-Measurements) 
+[Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| Data-Files,-Programs,-Classes,-Objects \| [Next: ]()  
+Referenced by [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 

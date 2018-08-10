@@ -19,7 +19,9 @@ For adding new use cases there is [a template in the repository](https://github.
 
 
 
+
+
 ***
-[Prev: Types-and-Schemas](Types-and-Schemas) \| Use-Cases \| [Next: Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  
-Referenced by [Changing-Style-Size](Changing-Style-Size)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Types-and-Schemas](Types-and-Schemas) 
+[Prev: ]() \| Use-Cases \| [Next: Changing-Style-Size](Changing-Style-Size)  
+Referenced by [Contents](Contents) 
 

@@ -62,7 +62,9 @@
 
 
 
+
+
 ***
-[Prev: The-Digital-Product](The-Digital-Product) \| The-Garment-Industry \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
-Referenced by [Home](Home)|[The-Digital-Product](The-Digital-Product) 
+[Prev: Chapter-4](Chapter-4) \| The-Garment-Industry \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
+Referenced by [Chapter-4](Chapter-4)|[Home](Home) 
 

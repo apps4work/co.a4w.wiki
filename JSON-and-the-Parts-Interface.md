@@ -80,7 +80,9 @@ Another example
 
 
 
+
+
 ***
-[Prev: implementation-notes](implementation-notes) \| JSON-and-the-Parts-Interface \| [Next: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
-Referenced by [Contents](Contents)|[implementation-notes](implementation-notes) 
+[Prev: The-Digital-Product](The-Digital-Product) \| JSON-and-the-Parts-Interface \| [Next: ]()  
+Referenced by [Contents](Contents)|[The-Digital-Product](The-Digital-Product) 
 

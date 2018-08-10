@@ -49,7 +49,9 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
+
 ***
-[Prev: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) \| The-Billion-Dollar-App \| [Next: The-Digital-Product](The-Digital-Product)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Attractive-Math](Attractive-Math)|[Home](Home)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+[Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) \| The-Billion-Dollar-App \| [Next: Attractive-Math](Attractive-Math)  
+Referenced by [Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 

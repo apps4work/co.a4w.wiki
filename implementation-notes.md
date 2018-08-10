@@ -11,7 +11,9 @@
 
 
 
+
+
 ***
-[Prev: How-To-Get-Paid](How-To-Get-Paid) \| implementation-notes \| [Next: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
-Referenced by [Contents](Contents)|[How-To-Get-Paid](How-To-Get-Paid) 
+[Prev: ]() \| implementation-notes \| [Next: Part-Diff](Part-Diff)  
+Referenced by [Contents](Contents)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 

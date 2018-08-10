@@ -64,7 +64,9 @@ It is not the solution to all problems,  it is an organization of data and progr
 
 
 
+
+
 ***
-[Prev: The-Billion-Dollar-App](The-Billion-Dollar-App) \| The-Digital-Product \| [Next: The-Garment-Industry](The-Garment-Industry)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Project](The-Project) 
+[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| The-Digital-Product \| [Next: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
+Referenced by [Apps-For-Work](Apps-For-Work)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Home](Home)|[The-Project](The-Project) 
 

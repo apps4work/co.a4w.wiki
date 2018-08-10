@@ -8,7 +8,9 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
+
 ***
-[Prev: Open-Product-Licence](Open-Product-Licence) \| Part-Diff \| [Next: Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)  
-Referenced by [implementation-notes](implementation-notes)|[Open-Product-Licence](Open-Product-Licence) 
+[Prev: implementation-notes](implementation-notes) \| Part-Diff \| [Next: ]()  
+Referenced by [implementation-notes](implementation-notes) 
 

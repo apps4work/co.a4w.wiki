@@ -40,7 +40,9 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
+
 ***
-[Prev: An-A4W-file](An-A4W-file) \| Apps-For-Work \| [Next: Attractive-Math](Attractive-Math)  
-Referenced by [An-A4W-file](An-A4W-file)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+[Prev: Chapter-2](Chapter-2) \| Apps-For-Work \| [Next: ]()  
+Referenced by [Chapter-2](Chapter-2)|[Economics-of-Software](Economics-of-Software)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 

@@ -58,7 +58,9 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
+
 ***
-[Prev: referers](referers) \| Remote-Parts-and-Remote-Functions \| [Next: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
-Referenced by [Contents](Contents)|[referers](referers) 
+[Prev: ]() \| Remote-Parts-and-Remote-Functions \| [Next: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
+Referenced by [Contents](Contents) 
 

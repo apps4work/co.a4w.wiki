@@ -49,7 +49,9 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
+
+
 ***
-[Prev: Attractive-Math](Attractive-Math) \| Autototes \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
-Referenced by [Attractive-Math](Attractive-Math)|[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
+[Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Autototes \| [Next: ]()  
+Referenced by [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
 

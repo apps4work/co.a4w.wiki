@@ -31,7 +31,9 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
+
 ***
-[Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| An-A4W-file \| [Next: Apps-For-Work](Apps-For-Work)  
-Referenced by [A4W-Managers](A4W-Managers)|[A4W-Technical-Structure](A4W-Technical-Structure)|[Apps-For-Work](Apps-For-Work) 
+[Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| An-A4W-file \| [Next: Types-and-Schemas](Types-and-Schemas)  
+Referenced by [A4W-Managers](A4W-Managers)|[A4W-Technical-Structure](A4W-Technical-Structure)|[Apps-For-Work](Apps-For-Work)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Part-Interface](The-Part-Interface) 
 

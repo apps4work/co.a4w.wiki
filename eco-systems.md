@@ -22,7 +22,9 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
+
+
 ***
-[Prev: Economics-of-Software](Economics-of-Software) \| eco-systems \| [Next: Everything-is-a-NVH](Everything-is-a-NVH)  
-Referenced by [Economics-of-Software](Economics-of-Software)|[Home](Home) 
+[Prev: Open-Product-Licence](Open-Product-Licence) \| eco-systems \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
+Referenced by [Home](Home)|[Open-Product-Licence](Open-Product-Licence) 
 

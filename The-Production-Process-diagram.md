@@ -63,7 +63,9 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
+
 ***
-[Prev: The-Part-Interface---Principles](The-Part-Interface---Principles) \| The-Production-Process-diagram \| [Next: The-Project](The-Project)  
-Referenced by [A4W-Managers](A4W-Managers)|[Apps-For-Work](Apps-For-Work)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[Home](Home)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)|[The-Part-Interface](The-Part-Interface)|[The-Part-Interface---Principles](The-Part-Interface---Principles) 
+[Prev: The-Garment-Industry](The-Garment-Industry) \| The-Production-Process-diagram \| [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
+Referenced by [A4W-Managers](A4W-Managers)|[Apps-For-Work](Apps-For-Work)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[Home](Home)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)|[The-Garment-Industry](The-Garment-Industry)|[The-Part-Interface](The-Part-Interface) 
 

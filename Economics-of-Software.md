@@ -42,7 +42,9 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
+
 ***
-[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| Economics-of-Software \| [Next: eco-systems](eco-systems)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Home](Home) 
+[Prev: Getting-Paid-for-Software](Getting-Paid-for-Software) \| Economics-of-Software \| [Next: ]()  
+Referenced by [Apps-For-Work](Apps-For-Work)|[Getting-Paid-for-Software](Getting-Paid-for-Software)|[Home](Home) 
 

@@ -32,7 +32,9 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 
 
 
+
+
 ***
-[Prev: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) \| Leaving-Money-on-the-Table \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by [Home](Home)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
+[Prev: We-Can-Do-Better](We-Can-Do-Better) \| Leaving-Money-on-the-Table \| [Next: The-Billion-Dollar-App](The-Billion-Dollar-App)  
+Referenced by [Home](Home)|[We-Can-Do-Better](We-Can-Do-Better) 
 
