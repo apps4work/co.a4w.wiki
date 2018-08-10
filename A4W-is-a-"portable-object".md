@@ -46,7 +46,8 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
 ***
-[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| A4W-is-a-"portable-object" \| [Next: A4W-Managers](A4W-Managers)  
-Referenced by [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)|[Contents](Contents)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+[Prev: An-A4W-file](An-A4W-file) \| A4W-is-a-"portable-object" \| [Next: A4W-Technical-Structure](A4W-Technical-Structure)  
+Referenced by [An-A4W-file](An-A4W-file)|[Contents](Contents)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
 

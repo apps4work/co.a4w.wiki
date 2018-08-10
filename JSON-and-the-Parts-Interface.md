@@ -85,7 +85,8 @@ Another example
 
 
 
+
 ***
-[Prev: Chapter-5](Chapter-5) \| JSON-and-the-Parts-Interface \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by [Chapter-5](Chapter-5)|[Contents](Contents) 
+[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| JSON-and-the-Parts-Interface \| [Next: Exception-Handling](Exception-Handling)  
+Referenced by [Contents](Contents)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
 

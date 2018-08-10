@@ -30,6 +30,7 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
+
 ***
 [Prev: Chapter-1](Chapter-1) \| Hardware-mindset \| [Next: We-Can-Do-Better](We-Can-Do-Better)  
 Referenced by [Chapter-1](Chapter-1)|[Home](Home) 

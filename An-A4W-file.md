@@ -36,7 +36,8 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 ***
-[Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| An-A4W-file \| [Next: Chapter-7](Chapter-7)  
-Referenced by [A4W-Managers](A4W-Managers)|[A4W-Technical-Structure](A4W-Technical-Structure)|[Apps-For-Work](Apps-For-Work)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Part-Interface](The-Part-Interface) 
+[Prev: Chapter-6](Chapter-6) \| An-A4W-file \| [Next: A4W-is-a-"portable-object"](A4W-is-a-"portable-object")  
+Referenced by [Apps-For-Work](Apps-For-Work)|[Chapter-6](Chapter-6)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Part-Interface](The-Part-Interface) 
 

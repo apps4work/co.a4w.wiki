@@ -62,7 +62,8 @@ Valuetypes.
 
 
 
+
 ***
-[Prev: Types-and-Schemas](Types-and-Schemas) \| ValueTypes \| [Next: Chapter-6](Chapter-6)  
-Referenced by [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas) 
+[Prev: Types-and-Schemas](Types-and-Schemas) \| ValueTypes \| [Next: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
+Referenced by [The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas) 
 

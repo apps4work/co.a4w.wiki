@@ -21,7 +21,8 @@ The `Part interface` is how programs deal with the Object content that's in an A
 
 
 
+
 ***
-[Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) \| The-Part-Interface \| [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
-Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project) 
+[Prev: Chapter-5](Chapter-5) \| The-Part-Interface \| [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project) 
 

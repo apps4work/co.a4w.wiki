@@ -63,7 +63,8 @@ A client might:
 
 
 
+
 ***
-[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| Exception-Handling \| [Next: Extending-Parts](Extending-Parts)  
-Referenced by [Contents](Contents)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
+[Prev: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) \| Exception-Handling \| [Next: Extending-Parts](Extending-Parts)  
+Referenced by [Contents](Contents)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
 

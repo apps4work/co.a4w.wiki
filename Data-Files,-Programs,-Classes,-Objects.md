@@ -40,7 +40,8 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
 ***
-[Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Exception-Handling](Exception-Handling)  
+[Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| Data-Files,-Programs,-Classes,-Objects \| [Next: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
 Referenced by [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 

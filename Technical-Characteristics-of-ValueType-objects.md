@@ -43,7 +43,8 @@ FIXME:
 
 
 
+
 ***
-[Prev: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) \| Technical-Characteristics-of-ValueType-objects \| [Next: Types-and-Schemas](Types-and-Schemas)  
-Referenced by [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[ValueTypes](ValueTypes) 
+[Prev: ValueTypes](ValueTypes) \| Technical-Characteristics-of-ValueType-objects \| [Next: Chapter-6](Chapter-6)  
+Referenced by [ValueTypes](ValueTypes) 
 
