@@ -24,6 +24,7 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
+
 ***
 [Prev: Open-Product-Licence](Open-Product-Licence) \| eco-systems \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
 Referenced by [Home](Home)|[Open-Product-Licence](Open-Product-Licence) 

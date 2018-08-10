@@ -1,6 +1,7 @@
 Appendix
 
+
 ***
-[Prev: ]() \| Appendix \| [Next: ]()  
-Referenced by [Home](Home) 
+[Prev: Chapter-5](Chapter-5) \| Appendix \| [Next: Glossary](Glossary)  
+Referenced by [Chapter-5](Chapter-5)|[Home](Home) 
 

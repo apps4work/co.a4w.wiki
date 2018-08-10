@@ -66,6 +66,7 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
+
 ***
 [Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Canonicalization-of-Data \| [Next: The-Digital-Product](The-Digital-Product)  
 Referenced by [The-Project](The-Project)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 

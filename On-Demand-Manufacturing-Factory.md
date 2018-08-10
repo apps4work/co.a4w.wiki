@@ -25,6 +25,7 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 ***
 [Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| On-Demand-Manufacturing-Factory \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
 Referenced by [The-On-Demand-Business](The-On-Demand-Business)|[The-Production-Process-diagram](The-Production-Process-diagram) 

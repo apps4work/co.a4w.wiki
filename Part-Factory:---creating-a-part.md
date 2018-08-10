@@ -82,7 +82,8 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
 ***
-[Prev: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) \| Part-Factory:---creating-a-part \| [Next: ]()  
+[Prev: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) \| Part-Factory:---creating-a-part \| [Next: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)  
 Referenced by [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
 

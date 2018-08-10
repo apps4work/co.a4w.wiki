@@ -27,7 +27,7 @@ referers () {
 
 prev () {
   SOURCE=$1
-  PREV=`cat ${SEQUENCE_FILE} | grep -e ^"$SOURCE"$ -B1 | head -n1  | grep -v ^"$SOURCE"$ | awk '{print "[Prev: "$0"]("$0")"}'`
+  PREV=`cat ${SEQUENCE_FILE} | grep -v ^$ | grep -e ^"$SOURCE"$ -B1 | head -n1  | grep -v ^"$SOURCE"$ | awk '{print "[Prev: "$0"]("$0")"}'`
   if [ "$PREV" ] ; then
       echo "$PREV"
   else 
@@ -37,7 +37,7 @@ prev () {
 
 next () {
   SOURCE=$1
-  NEXT=`cat ${SEQUENCE_FILE} | grep -e ^"$SOURCE"$ -A1 | tail -n1 | grep -v ^"$SOURCE"$ | awk '{print "[Next: "$0"]("$0")"}'`
+  NEXT=`cat ${SEQUENCE_FILE} | grep -v ^$ | grep -e ^"$SOURCE"$ -A1 | tail -n1 | grep -v ^"$SOURCE"$ | awk '{print "[Next: "$0"]("$0")"}'`
     if [ "$NEXT" ] ; then
       echo "$NEXT"
   else 

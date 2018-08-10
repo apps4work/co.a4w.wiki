@@ -31,7 +31,8 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
+
 ***
-[Prev: ]() \| History-of-the-name \| [Next: ]()  
-Referenced by [Contents](Contents) 
+[Prev: Glossary](Glossary) \| History-of-the-name \| [Next: implementation-notes](implementation-notes)  
+Referenced by [Contents](Contents)|[Glossary](Glossary) 
 

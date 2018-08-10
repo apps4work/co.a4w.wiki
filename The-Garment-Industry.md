@@ -64,6 +64,7 @@
 
 
 
+
 ***
 [Prev: Chapter-4](Chapter-4) \| The-Garment-Industry \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
 Referenced by [Chapter-4](Chapter-4)|[Home](Home) 
