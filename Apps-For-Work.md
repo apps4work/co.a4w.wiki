@@ -27,4 +27,4 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 ***
-[previous page](name)========Page N [sequence x](sequence_x)=============[Next Page](name)
+[previous page](name)=======================Page N [sequence x](sequence_x)=======================[Next Page](name)
