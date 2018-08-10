@@ -51,6 +51,7 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
 ***
 [Prev: The-Part-Interface---Overview](The-Part-Interface---Overview) \| The-Part-Interface---Principles \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
 Referenced by [The-Part-Interface---Details](The-Part-Interface---Details)|[The-Part-Interface](The-Part-Interface)|[The-Part-Interface---Overview](The-Part-Interface---Overview) 

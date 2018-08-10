@@ -142,6 +142,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 ***
 [Prev: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) \| Glossary \| [Next: Hardware-mindset](Hardware-mindset)  
 Referenced by [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[Home](Home) 

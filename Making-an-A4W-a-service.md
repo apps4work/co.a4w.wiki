@@ -25,6 +25,7 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
+
 ***
 [Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) \| Making-an-A4W-a-service \| [Next: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)  
 Referenced by [A4W-Technical-Structure](A4W-Technical-Structure)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 

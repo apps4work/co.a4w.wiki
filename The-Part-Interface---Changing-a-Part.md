@@ -15,6 +15,7 @@ Our default implementations of PartObject and PartList permits a Part to be buil
 
 
 
+
 ***
 [Prev: The-On-Demand-Business](The-On-Demand-Business) \| The-Part-Interface---Changing-a-Part \| [Next: The-Part-Interface---Details](The-Part-Interface---Details)  
 Referenced by [The-On-Demand-Business](The-On-Demand-Business)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 

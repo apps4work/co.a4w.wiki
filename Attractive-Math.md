@@ -10,3 +10,8 @@ aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
 This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
 
 
+
+***
+[Prev: Apps-For-Work](Apps-For-Work) \| Attractive-Math \| [Next: Autototes](Autototes)  
+Referenced by [Apps-For-Work](Apps-For-Work)|[The-Billion-Dollar-App](The-Billion-Dollar-App) 
+
