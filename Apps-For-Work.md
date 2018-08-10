@@ -26,20 +26,6 @@ The intention of the Part interface is to eliminate the second case. It cannot, 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
 
-***
-[previous page](name)=======================Page N [sequence x](sequence_x)=======================[Next Page](name)***
-[Next: Autototes](Autototes) Apps-For-Work [Prev: An-A4W-file](An-A4W-file)  
-Referenced by [Home](Home) [The-Billion-Dollar-App](The-Billion-Dollar-App) [The-Production-Process-diagram](The-Production-Process-diagram) 
-
-
-***
-[Next: Autototes](Autototes) Apps-For-Work [Prev: An-A4W-file](An-A4W-file)  
-Referenced by [Home](Home) [The-Billion-Dollar-App](The-Billion-Dollar-App) [The-Production-Process-diagram](The-Production-Process-diagram) 
-
-
-***
-[Next: Autototes](Autototes) Apps-For-Work [Prev: An-A4W-file](An-A4W-file)  
-Referenced by [Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 
 
 ***

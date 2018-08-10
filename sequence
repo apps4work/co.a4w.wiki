@@ -24,6 +24,19 @@ pointers () {
   SOURCE=$1
   echo "`next Apps-For-Work ` ************** $SOURCE ************** `prev Apps-For-Work `  "
 }
+remove () {
+  SOURCE=$1
+  if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Next"`" ] ; then
+     echo "has existsing"
+     head -n-4 $SOURCE.md > new.md
+     cp -pb new.md $SOURCE.md
+     echo "removed"
+  else
+     echo "no existing"
+  fi
+}
+
+remove Apps-For-Work
 
 echo "
 ***
