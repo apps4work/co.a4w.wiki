@@ -24,3 +24,7 @@ These programs might be rigid in what order things must be done, for two reasons
 The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.
 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
+
+
+***
+[previous page](name)========Page N [sequence x](sequence_x)=============[Next Page](name)
