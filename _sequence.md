@@ -26,7 +26,17 @@ Programming-System
 Priming-The-Pump
 Why-we-Might-Succeed
 Canonicalization-of-Data
+Everything-is-a-NVH
 
+Chapter-4
+The-Garment-Industry
+
+On-Demand-Manufacturing-Factory
+On-Demand-Pipeline-Buffers
+On--Demand-Pipeline-Math
+Autototes
+
+Chapter-5
 JSON-and-the-Parts-Interface
 
 Making-an-A4W-a-service
@@ -44,8 +54,6 @@ Writing-a-Part
 Writing-a-Part-Wrapper
 Data-Files,-Programs,-Classes,-Objects
 
-
-Everything-is-a-NVH
 Exception-Handling
 Extending-Parts
 Function-Part-Piping
@@ -54,29 +62,20 @@ Part-Factory:---creating-a-part
 
 Remote-Parts-and-Remote-Functions
 Technical-Characteristics-of-ValueType-objects
+
+Types-and-Schemas
+ValueTypes
+
+Chapter-6
+
 Technical-details-for-A4W-registration
 co-a4w-create-A4wCreator
 A4W-is-a-"portable-object"
 A4W-Managers
 A4W-Technical-Structure
 An-A4W-file
-Types-and-Schemas
-ValueTypes
-
-
-Chapter-4
-The-Garment-Industry
-
-On-Demand-Manufacturing-Factory
-On-Demand-Pipeline-Buffers
-On--Demand-Pipeline-Math
-Autototes
-
-Chapter-6
 
 Chapter-7
-
-Chapter-5
 
 Appendix
 
