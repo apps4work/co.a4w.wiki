@@ -1,3 +1,4 @@
+FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
 
 A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.
 
