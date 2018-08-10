@@ -1,3 +1,4 @@
+FIXME: Tricks used to get paid for software
 
 
 ***
