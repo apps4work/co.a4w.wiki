@@ -72,6 +72,10 @@ On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Autototes
 
+Chapter-6
+
+Chapter-7
+
 Chapter-5
 
 Appendix
