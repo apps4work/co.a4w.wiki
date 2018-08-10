@@ -15,7 +15,6 @@ eco-systems
 Everything-is-a-NVH
 Exception-Handling
 Extending-Parts
-_Footer
 Function-Part-Piping
 Function-Parts-and-Apps-For-Work
 Glossary
@@ -24,7 +23,6 @@ History-of-the-name
 Home
 How-To-Get-Paid
 implementation-notes
-index
 JSON-and-the-Parts-Interface
 Leaving-Money-on-the-Table
 Making-an-A4W-a-service
@@ -38,10 +36,7 @@ Part-Diff
 Part-Factory:---creating-a-part
 Priming-The-Pump
 Programming-System
-referers
 Remote-Parts-and-Remote-Functions
-sequence
-_Sidebar
 Technical-Characteristics-of-ValueType-objects
 Technical-details-for-A4W-registration
 The-Billion-Dollar-App

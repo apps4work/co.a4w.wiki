@@ -12,37 +12,58 @@ referers () {
 
 prev () {
   SOURCE=$1
-  cat sequence.md | grep -e ^"$SOURCE"$ -B1 | head -n1 | awk '{print "[Prev: "$0"]("$0")"}'
+  PREV=`cat sequence.md | grep -e ^"$SOURCE"$ -B1 | head -n1  | grep -v ^"$SOURCE"$ | awk '{print "[Prev: "$0"]("$0")"}'`
+  if [ "$PREV" ] ; then
+      echo "$PREV"
+  else 
+      echo "[Prev: none]"
+  fi
 }
 
 next () {
   SOURCE=$1
-  cat sequence.md | grep -e ^"$SOURCE"$ -A1 | tail -n1 | awk '{print "[Next: "$0"]("$0")"}'
+  NEXT=`cat sequence.md | grep -e ^"$SOURCE"$ -A1 | tail -n1 | grep -v ^"$SOURCE"$ | awk '{print "[Next: "$0"]("$0")"}'`
+    if [ "$NEXT" ] ; then
+      echo "$NEXT"
+  else 
+      echo "[Next: none]"
+  fi
 }
 
 pointers () {
   SOURCE=$1
-  echo "`next Apps-For-Work ` ************** $SOURCE ************** `prev Apps-For-Work `  "
+  echo "`prev Apps-For-Work ` ************** $SOURCE ************** `next Apps-For-Work `  "
 }
 remove () {
   SOURCE=$1
-  if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Next"`" ] ; then
-     echo "has existsing"
+  if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Prev"`" ] ; then
+     
      head -n-4 $SOURCE.md > new.md
      cp -pb new.md $SOURCE.md
-     echo "removed"
+     echo "old index removed from $SOURCE"
   else
-     echo "no existing"
+     echo "no existing index in $SOURCE"
   fi
 }
 
-remove Apps-For-Work
+update_index () {
+	SOURCE=$1
+	remove $1
 
-echo "
-***
-`pointers Apps-For-Work`
-`referers Apps-For-Work` 
-" >> Apps-For-Work.md
+	echo "
+	***
+	`pointers $1`
+	`referers $1` 
+	" >> $1.md
+
+}
+
+
+while IFS='' read -r line || [[ -n "$line" ]]; do
+       echo "doing $line"
+       update_index $line
+done <  sequence.md 
+
 
 
 
