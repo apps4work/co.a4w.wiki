@@ -64,7 +64,11 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
    * the ServerTop, 
     * retail websites
 
-## [Chapter 5](Chapter-5) Concluding Arguments – which are …?  Call to action?
+## [Chapter 5](Chapter-5) Part Interface
+
+## [Chapter 6](Chapter-6) Apps For Work 
+
+## [Chapter 7](Chapter-7) Concluding Arguments – which are …?  Call to action?
 
 ## [Appendix](Appendix) 
 
