@@ -67,7 +67,8 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
 ***
-[Prev: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) ************** On--Demand-Pipeline-Math ************** [Next: Open-Product-Licence](Open-Product-Licence)  
+[Prev: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) \| On--Demand-Pipeline-Math \| [Next: Open-Product-Licence](Open-Product-Licence)  
 Referenced by [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 

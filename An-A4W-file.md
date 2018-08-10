@@ -28,7 +28,8 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 ***
-[Prev: A4W-Technical-Structure](A4W-Technical-Structure) ************** An-A4W-file ************** [Next: Apps-For-Work](Apps-For-Work)  
+[Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| An-A4W-file \| [Next: Apps-For-Work](Apps-For-Work)  
 Referenced by [A4W-Managers](A4W-Managers)|[A4W-Technical-Structure](A4W-Technical-Structure)|[Apps-For-Work](Apps-For-Work) 
 

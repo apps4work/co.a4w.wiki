@@ -46,7 +46,8 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
+
 ***
-[Prev: Apps-For-Work](Apps-For-Work) ************** Autototes ************** [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
+[Prev: Apps-For-Work](Apps-For-Work) \| Autototes \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
 Referenced by [Apps-For-Work](Apps-For-Work)|[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 

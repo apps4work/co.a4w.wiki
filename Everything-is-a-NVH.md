@@ -56,7 +56,8 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 ***
-[Prev: eco-systems](eco-systems) ************** Everything-is-a-NVH ************** [Next: Exception-Handling](Exception-Handling)  
+[Prev: eco-systems](eco-systems) \| Everything-is-a-NVH \| [Next: Exception-Handling](Exception-Handling)  
 Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Economics-of-Software](Economics-of-Software)|[eco-systems](eco-systems) 
 

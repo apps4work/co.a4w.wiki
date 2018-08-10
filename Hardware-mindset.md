@@ -22,7 +22,8 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
+
 ***
-[Prev: Glossary](Glossary) ************** Hardware-mindset ************** [Next: History-of-the-name](History-of-the-name)  
+[Prev: Glossary](Glossary) \| Hardware-mindset \| [Next: History-of-the-name](History-of-the-name)  
 Referenced by [Glossary](Glossary)|[Home](Home) 
 

@@ -35,7 +35,8 @@ FIXME:
 
 
 
+
 ***
-[Prev: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) ************** Technical-Characteristics-of-ValueType-objects ************** [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
+[Prev: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) \| Technical-Characteristics-of-ValueType-objects \| [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
 Referenced by [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[ValueTypes](ValueTypes) 
 

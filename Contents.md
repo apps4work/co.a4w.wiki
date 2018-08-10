@@ -30,7 +30,8 @@ fixme: this is way out of date and should be automatic.
 
 
 
+
 ***
-[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) ************** Contents ************** [Next: Converting-Measurements](Converting-Measurements)  
+[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Contents \| [Next: Converting-Measurements](Converting-Measurements)  
 Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[A4W-Technical-Structure](A4W-Technical-Structure)|[co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)|[Home](Home) 
 

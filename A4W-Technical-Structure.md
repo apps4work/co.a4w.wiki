@@ -9,7 +9,8 @@
 
 
 
+
 ***
-[Prev: A4W-Managers](A4W-Managers) ************** A4W-Technical-Structure ************** [Next: An-A4W-file](An-A4W-file)  
+[Prev: A4W-Managers](A4W-Managers) \| A4W-Technical-Structure \| [Next: An-A4W-file](An-A4W-file)  
 Referenced by [A4W-Managers](A4W-Managers)|[An-A4W-file](An-A4W-file)|[Contents](Contents) 
 

@@ -34,7 +34,7 @@ next () {
 
 pointers () {
   SOURCE=$1
-  echo "`prev $SOURCE ` ************** $SOURCE ************** `next $SOURCE `  "
+  echo "`prev $SOURCE ` \| $SOURCE \| `next $SOURCE `  "
 }
 remove () {
   SOURCE=$1
