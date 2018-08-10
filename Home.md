@@ -16,7 +16,7 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 ***
 > This is the outline of the book, and a dumping places for thoughts that might be included, or links to content, or the beginning of content:
 
-## What the problem is – why do you care [because you have this pain]
+## [Chapter 1](Chapter-1) What the problem is – why do you care [because you have this pain]
 
 How we got here what are the critical issues? ( what are we solving for?)
 * [old/bad/absent stuff in the industry, Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
@@ -33,7 +33,7 @@ What people want: “what I want, how I want it, when I want it”
 * [economics of software – Amazon is scale](Economics-of-Software)
 * The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 
-## [what the solution is](The-Production-Process-diagram) – what can be done about it
+## [Chapter 2](Chapter-2)  [what the solution is](The-Production-Process-diagram) – what can be done about it
 * software, CS, Parts, Apps For Work
 * [The Solution](Apps-For-Work)
 * [the project](The-Project) 
@@ -44,7 +44,7 @@ What people want: “what I want, how I want it, when I want it”
 Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
 
 
-## how to make the solution happen – how does it get done. [Why we Might Succeed](Why-we-Might-Succeed), what you should do
+## [Chapter 3](Chapter-3) how to make the solution happen – how does it get done. [Why we Might Succeed](Why-we-Might-Succeed), what you should do
 * paat, network effect, open programming, technology schematic, ref to techy definiton appendix, the Part Interface explained in crayons.
 * why we might succeed (vs estblaished players ...)
 * what we did before (LSI, ...)
@@ -53,7 +53,7 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
  hard but doable, established/reliable but not boring and old. ](Why-we-Might-Succeed)
 
 
-## [Apps For Work in the Garment Industry – what is does for everyone](The-Garment-Industry)
+## [Chapter 4](Chapter-4) [Apps For Work in the Garment Industry – what is does for everyone](The-Garment-Industry)
  (ie what it does for you) “a case study for a specific industry”
 
 * Other studies
@@ -64,12 +64,14 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
    * the ServerTop, 
     * retail websites
 
-## Concluding Arguments – which are …?  Call to action?
+## [Chapter 5](Chapter-5) Concluding Arguments – which are …?  Call to action?
+
+## [Appendix](Appendix) 
 
 
-## Terminology /[Glossary](Glossary)
+### Terminology /[Glossary](Glossary)
          * end notes?
-## appendix
+### Technology 
 * [Schematic of the technology in detail](Programming-System)
 * Technical definition of the Parts Interface, A4W file , OPL
 
