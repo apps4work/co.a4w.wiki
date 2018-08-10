@@ -22,7 +22,8 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** A4W-Managers ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+[Prev: A4W-is-a-"portable-object"](A4W-is-a-"portable-object") ************** A4W-Managers ************** [Next: A4W-Technical-Structure](A4W-Technical-Structure)  
+Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 

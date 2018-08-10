@@ -57,7 +57,8 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** How-To-Get-Paid ************** [Next: Autototes](Autototes)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home)|[The-Project](The-Project) 
+[Prev: Home](Home) ************** How-To-Get-Paid ************** [Next: implementation-notes](implementation-notes)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Home](Home)|[The-Project](The-Project) 
 

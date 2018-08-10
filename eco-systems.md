@@ -17,7 +17,8 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** eco-systems ************** [Next: Autototes](Autototes)  
-Referenced by [Home](Home) 
+[Prev: Economics-of-Software](Economics-of-Software) ************** eco-systems ************** [Next: Everything-is-a-NVH](Everything-is-a-NVH)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Economics-of-Software](Economics-of-Software)|[Home](Home)|[Open-Product-Licence](Open-Product-Licence) 
 

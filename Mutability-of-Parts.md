@@ -18,7 +18,8 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Mutability-of-Parts ************** [Next: Autototes](Autototes)  
-Referenced by [Contents](Contents) 
+[Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) ************** Mutability-of-Parts ************** [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) 
 

@@ -59,7 +59,8 @@ It is not the solution to all problems,  it is an organization of data and progr
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** The-Digital-Product ************** [Next: Autototes](Autototes)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home)|[The-Project](The-Project) 
+[Prev: The-Billion-Dollar-App](The-Billion-Dollar-App) ************** The-Digital-Product ************** [Next: The-Garment-Industry](The-Garment-Industry)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Project](The-Project)|[Types-and-Schemas](Types-and-Schemas) 
 

@@ -24,7 +24,8 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** History-of-the-name ************** [Next: Autototes](Autototes)  
-Referenced by [Contents](Contents) 
+[Prev: Hardware-mindset](Hardware-mindset) ************** History-of-the-name ************** [Next: Home](Home)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Hardware-mindset](Hardware-mindset) 
 

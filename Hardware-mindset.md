@@ -20,7 +20,8 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Hardware-mindset ************** [Next: Autototes](Autototes)  
-Referenced by [Home](Home) 
+[Prev: Glossary](Glossary) ************** Hardware-mindset ************** [Next: History-of-the-name](History-of-the-name)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Glossary](Glossary)|[Home](Home) 
 

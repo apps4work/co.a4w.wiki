@@ -75,7 +75,8 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Part-Factory:---creating-a-part ************** [Next: Autototes](Autototes)  
-Referenced by  
+[Prev: Part-Diff](Part-Diff) ************** Part-Factory:---creating-a-part ************** [Next: Priming-The-Pump](Priming-The-Pump)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Part-Diff](Part-Diff) 
 

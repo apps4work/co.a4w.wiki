@@ -21,7 +21,8 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Making-an-A4W-a-service ************** [Next: Autototes](Autototes)  
-Referenced by [A4W-Technical-Structure](A4W-Technical-Structure) 
+[Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) ************** Making-an-A4W-a-service ************** [Next: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)  
+Referenced by [A4W-Technical-Structure](A4W-Technical-Structure)|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 

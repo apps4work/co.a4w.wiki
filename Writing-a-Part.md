@@ -50,7 +50,8 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part ************** [Next: Autototes](Autototes)  
-Referenced by [Traversing-a-Part](Traversing-a-Part)|[Writing-a-Mutable-Part](Writing-a-Mutable-Part)|[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
+[Prev: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) ************** Writing-a-Part ************** [Next: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Traversing-a-Part](Traversing-a-Part)|[Writing-a-Mutable-Part](Writing-a-Mutable-Part)|[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)|[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 

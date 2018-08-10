@@ -18,7 +18,8 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Mutable-Part ************** [Next: Autototes](Autototes)  
-Referenced by [Writing-a-Part](Writing-a-Part) 
+[Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) ************** Writing-a-Mutable-Part ************** [Next: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Why-we-Might-Succeed](Why-we-Might-Succeed)|[Writing-a-Part](Writing-a-Part) 
 

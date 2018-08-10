@@ -53,7 +53,8 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Remote-Parts-and-Remote-Functions ************** [Next: Autototes](Autototes)  
-Referenced by [Contents](Contents) 
+[Prev: Programming-System](Programming-System) ************** Remote-Parts-and-Remote-Functions ************** [Next: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Programming-System](Programming-System) 
 

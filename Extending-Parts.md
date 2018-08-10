@@ -65,7 +65,8 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Extending-Parts ************** [Next: Autototes](Autototes)  
-Referenced by [Contents](Contents) 
+[Prev: Exception-Handling](Exception-Handling) ************** Extending-Parts ************** [Next: Function-Part-Piping](Function-Part-Piping)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Exception-Handling](Exception-Handling) 
 

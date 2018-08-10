@@ -11,7 +11,8 @@ The `Part interface` is how programs deal with the Object content that's in an A
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[The-Part-Interface---Details](The-Part-Interface---Details)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project) 
+[Prev: The-Part-Interface---Details](The-Part-Interface---Details) ************** The-Part-Interface ************** [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[The-Part-Interface---Details](The-Part-Interface---Details)|[The-Part-Interface---Principles](The-Part-Interface---Principles)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project) 
 

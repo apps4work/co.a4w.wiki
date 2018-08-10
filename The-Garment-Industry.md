@@ -57,7 +57,8 @@
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** The-Garment-Industry ************** [Next: Autototes](Autototes)  
-Referenced by [Home](Home) 
+[Prev: The-Digital-Product](The-Digital-Product) ************** The-Garment-Industry ************** [Next: The-On-Demand-Business](The-On-Demand-Business)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[The-Digital-Product](The-Digital-Product) 
 

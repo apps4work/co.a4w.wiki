@@ -37,7 +37,8 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Economics-of-Software ************** [Next: Autototes](Autototes)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home) 
+[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) ************** Economics-of-Software ************** [Next: eco-systems](eco-systems)  
+Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Home](Home)|[Programming-System](Programming-System)|[The-Part-Interface](The-Part-Interface) 
 

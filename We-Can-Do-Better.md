@@ -37,7 +37,8 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** We-Can-Do-Better ************** [Next: Autototes](Autototes)  
-Referenced by [Home](Home) 
+[Prev: VDY-3D-file-parsing](VDY-3D-file-parsing) ************** We-Can-Do-Better ************** [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 

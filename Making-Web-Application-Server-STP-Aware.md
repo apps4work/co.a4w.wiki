@@ -95,7 +95,8 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Making-Web-Application-Server-STP-Aware ************** [Next: Autototes](Autototes)  
-Referenced by  
+[Prev: Making-an-A4W-a-service](Making-an-A4W-a-service) ************** Making-Web-Application-Server-STP-Aware ************** [Next: Mutability-of-Parts](Mutability-of-Parts)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 

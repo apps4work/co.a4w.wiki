@@ -33,7 +33,8 @@ FIXME:
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Technical-Characteristics-of-ValueType-objects ************** [Next: Autototes](Autototes)  
-Referenced by [ValueTypes](ValueTypes) 
+[Prev: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) ************** Technical-Characteristics-of-ValueType-objects ************** [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[ValueTypes](ValueTypes) 
 

@@ -23,7 +23,8 @@ My solution involves multiple steps:
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Priming-The-Pump ************** [Next: Autototes](Autototes)  
-Referenced by [The-Project](The-Project) 
+[Prev: Part-Factory:---creating-a-part](Part-Factory:---creating-a-part) ************** Priming-The-Pump ************** [Next: Programming-System](Programming-System)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[The-Project](The-Project) 
 

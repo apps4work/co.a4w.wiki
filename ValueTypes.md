@@ -52,7 +52,8 @@ Valuetypes.
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** ValueTypes ************** [Next: Autototes](Autototes)  
-Referenced by [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas) 
+[Prev: Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) ************** ValueTypes ************** [Next: VDY-3D-file-parsing](VDY-3D-file-parsing)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas)|[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 

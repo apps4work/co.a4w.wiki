@@ -7,7 +7,8 @@
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** A4W-Technical-Structure ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Contents](Contents) 
+[Prev: A4W-Managers](A4W-Managers) ************** A4W-Technical-Structure ************** [Next: An-A4W-file](An-A4W-file)  
+Referenced by [A4W-Managers](A4W-Managers)|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 

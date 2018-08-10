@@ -18,7 +18,8 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** On-Demand-Manufacturing-Factory ************** [Next: Autototes](Autototes)  
-Referenced by [The-On-Demand-Business](The-On-Demand-Business) 
+[Prev: Mutability-of-Parts](Mutability-of-Parts) ************** On-Demand-Manufacturing-Factory ************** [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Mutability-of-Parts](Mutability-of-Parts)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)|[The-On-Demand-Business](The-On-Demand-Business) 
 

@@ -47,7 +47,8 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** The-Part-Interface---Principles ************** [Next: Autototes](Autototes)  
-Referenced by [The-Part-Interface---Details](The-Part-Interface---Details)|[The-Part-Interface](The-Part-Interface) 
+[Prev: The-Part-Interface---Overview](The-Part-Interface---Overview) ************** The-Part-Interface---Principles ************** [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Details](The-Part-Interface---Details)|[The-Part-Interface](The-Part-Interface)|[The-Part-Interface---Overview](The-Part-Interface---Overview) 
 

@@ -42,7 +42,8 @@ If neither party knows, it can't be done, and the question becomes can we detect
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Converting-Measurements ************** [Next: Autototes](Autototes)  
-Referenced by [Use-Cases](Use-Cases) 
+[Prev: Contents](Contents) ************** Converting-Measurements ************** [Next: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Use-Cases](Use-Cases) 
 

@@ -3,7 +3,8 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Part-Diff ************** [Next: Autototes](Autototes)  
-Referenced by [implementation-notes](implementation-notes) 
+[Prev: Open-Product-Licence](Open-Product-Licence) ************** Part-Diff ************** [Next: Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)  
+Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[implementation-notes](implementation-notes)|[Open-Product-Licence](Open-Product-Licence) 
 

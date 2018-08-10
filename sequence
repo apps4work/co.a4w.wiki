@@ -9,7 +9,7 @@ referers () {
    SOURCE=$1
    echo "## $1 linked to from " >> referers.md
    grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md ` | sed 's/.md//g' | awk '{print "["$1"]("$1")"}' | paste -s -d\| | awk '{print "Referenced by "$0}'
-        #>> referers.md
+        
 }
 
 prev () {
@@ -34,7 +34,7 @@ next () {
 
 pointers () {
   SOURCE=$1
-  echo "`prev Apps-For-Work ` ************** $SOURCE ************** `next Apps-For-Work `  "
+  echo "`prev $SOURCE ` ************** $SOURCE ************** `next $SOURCE `  "
 }
 remove () {
   SOURCE=$1
@@ -42,9 +42,9 @@ remove () {
      
      head -n-4 $SOURCE.md > _temp_file
      cp -pb _temp_file $SOURCE.md
-     echo "old index removed from $SOURCE"
+     INFO "old index removed from $SOURCE"
   else
-     echo "no existing index in $SOURCE"
+     INFO "no existing index in $SOURCE"
   fi
 }
 
@@ -63,9 +63,9 @@ update_index () {
 
 
 ACTION=update_index
-if [[ "$1" == "remove" ]] ; then
-   ACTION=remove
-   WARN "Removing indexes from all files"
+if [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "referers" || "$1" == "pointers" ]] ; then
+   ACTION=$1
+   WARN "Doing $ACTION for all files"
 elif ! [[ "$1" == "" ]] ; then
    ABORT "unknown command! $1"
 fi
