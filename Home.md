@@ -29,7 +29,7 @@ What people want: “what I want, how I want it, when I want it”
 * Specific to garments, and general: books, coffee, “etc”
 *  [garment industry focus on cost not value, 150% of price spent on alternations, money left on table](Leaving-Money-on-the-Table)
 * inefficient unsociable awful  [utilization of programming talent](Utilization-of-Programming-Talent).
-* [Awful software value appropriation](How-To-Get-Paid)
+* [Awful software value appropriation](Getting-Paid-for-Software)
 * [economics of software – Amazon is scale](Economics-of-Software)
 * The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 
