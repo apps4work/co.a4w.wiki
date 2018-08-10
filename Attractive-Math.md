@@ -5,4 +5,6 @@ Humans have been subject to countless generations of sexual selection, and we ar
 
 The most obvious mathematical characteristic we look for is [bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry) aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
 
+This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
+
 
