@@ -21,6 +21,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
+
 ***
 [Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Writing-a-Mutable-Part \| [Next: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
 Referenced by [Why-we-Might-Succeed](Why-we-Might-Succeed)|[Writing-a-Part](Writing-a-Part) 

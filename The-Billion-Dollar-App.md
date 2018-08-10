@@ -47,6 +47,7 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
 ***
 [Prev: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) \| The-Billion-Dollar-App \| [Next: The-Digital-Product](The-Digital-Product)  
 Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 

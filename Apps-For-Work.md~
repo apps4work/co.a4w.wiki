@@ -37,7 +37,8 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) ************** Apps-For-Work ************** [Next: Autototes](Autototes)  
+[Prev: An-A4W-file](An-A4W-file) \| Apps-For-Work \| [Next: Autototes](Autototes)  
 Referenced by [An-A4W-file](An-A4W-file)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 

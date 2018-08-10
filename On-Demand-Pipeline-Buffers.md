@@ -41,6 +41,7 @@ The physical implementation of buffer using conveyor system leaves much to be de
 
 
 
+
 ***
 [Prev: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) \| On-Demand-Pipeline-Buffers \| [Next: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
 Referenced by [Autototes](Autototes)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 

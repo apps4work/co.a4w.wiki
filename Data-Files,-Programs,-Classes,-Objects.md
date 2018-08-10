@@ -33,6 +33,7 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
 ***
 [Prev: Converting-Measurements](Converting-Measurements) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Economics-of-Software](Economics-of-Software)  
 Referenced by [Converting-Measurements](Converting-Measurements) 

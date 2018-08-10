@@ -39,6 +39,7 @@ Undoubtedly some companies in established advantageous positions will drag their
 
 
 
+
 ***
 [Prev: We-Can-Do-Better](We-Can-Do-Better) \| Why-we-Might-Succeed \| [Next: Writing-a-Mutable-Part](Writing-a-Mutable-Part)  
 Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[Home](Home)|[Programming-System](Programming-System)|[We-Can-Do-Better](We-Can-Do-Better) 

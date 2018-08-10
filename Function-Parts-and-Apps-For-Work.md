@@ -30,6 +30,7 @@ PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which
 
 
 
+
 ***
 [Prev: Function-Part-Piping](Function-Part-Piping) \| Function-Parts-and-Apps-For-Work \| [Next: Glossary](Glossary)  
 Referenced by [A4W-Managers](A4W-Managers)|[An-A4W-file](An-A4W-file)|[Contents](Contents)|[Function-Part-Piping](Function-Part-Piping)|[The-Production-Process-diagram](The-Production-Process-diagram) 

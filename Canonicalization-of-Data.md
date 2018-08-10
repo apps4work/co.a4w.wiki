@@ -62,6 +62,7 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
+
 ***
 [Prev: Autototes](Autototes) \| Canonicalization-of-Data \| [Next: Changing-Style-Size](Changing-Style-Size)  
 Referenced by [Autototes](Autototes)|[The-Project](The-Project) 
