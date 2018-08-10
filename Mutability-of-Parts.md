@@ -14,3 +14,7 @@ A `Part` is connection between a `name` and a `value` (of a particular `valueTyp
 A `value` may also be mutable. (non-smart)-Primitives are not. Smart-primitives, Arrays, and Objects are composed of primitives, and therefore are technically mutable, and choose to expose their mutability if they want to. Exposing mutable `values` and/or sharing mutable `values` has benefits, but also dangers.
 
 The immutability of a `value` can be determined by asking the valueType(). `part.valueType().isMutable()` is *not* the same as `part.isMutable()`.
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Mutability-of-Parts ************** [Next: Autototes](Autototes)  
+	Referenced by [Contents](Contents) 
+	

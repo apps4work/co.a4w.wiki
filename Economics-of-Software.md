@@ -32,3 +32,8 @@ Just because programs know data does not mean that everyone that knows the data.
 A program that ran on the Amazon website to help an Amazon retail customer reconfigure some parameters of a commercially sensitive product design does not mean that the authors of the program or indeed anybody else even the retail customer have access to the commercially sensitive product design.
 
 The bringing together of a lot of programs to do clever things to make products that are more valuable combined with the ability to make such products on demand has to be the ultimate form all product value scaling.
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Economics-of-Software ************** [Next: Autototes](Autototes)  
+	Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home) 
+	

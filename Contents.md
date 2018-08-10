@@ -23,3 +23,8 @@ fixme: this is way out of date and should be automatic.
 
 
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Contents ************** [Next: Autototes](Autototes)  
+	Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[A4W-Technical-Structure](A4W-Technical-Structure)|[Home](Home) 
+	

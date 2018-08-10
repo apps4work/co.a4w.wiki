@@ -29,3 +29,8 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 * `asIterable()` wraps each subpart individually before returning.
 
 ***
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** VDY-3D-file-parsing ************** [Next: Autototes](Autototes)  
+	Referenced by [implementation-notes](implementation-notes) 
+	

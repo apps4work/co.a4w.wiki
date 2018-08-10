@@ -13,3 +13,8 @@ The `|` composes the two commands by making the output of the first command be t
 Writing the commands `find` and `wc` is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.
 
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Function-Part-Piping ************** [Next: Autototes](Autototes)  
+	Referenced by [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
+	

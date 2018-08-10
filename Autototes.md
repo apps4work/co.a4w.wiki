@@ -39,3 +39,8 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
 
 1. A questionable design point is whether it can pick up and put down its payload without human intervention. This is largely a matter of price.  It is somewhat a matter of size. If the goals is to have a 100 totes sit in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention, then may be they dont need pick up /put down capabilities. 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Autototes ************** [Next: Autototes](Autototes)  
+	Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[A4W-Managers](A4W-Managers)|[A4W-Technical-Structure](A4W-Technical-Structure)|[An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
+	

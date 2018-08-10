@@ -9,3 +9,8 @@ For adding new use cases there is [a template in the repository](https://github.
 
  1. [Converting Measurements](Converting-Measurements)
  2. [Changing Style Size](Changing-Style-Size)
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Use-Cases ************** [Next: Autototes](Autototes)  
+	Referenced by [Changing-Style-Size](Changing-Style-Size)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements) 
+	

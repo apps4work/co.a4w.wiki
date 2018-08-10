@@ -53,3 +53,7 @@
 * Sizing Problem
 * 	size fiasco
 * 	Understanding Fit and ease
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** The-Garment-Industry ************** [Next: Autototes](Autototes)  
+	Referenced by [Home](Home) 
+	

@@ -22,3 +22,7 @@ The important things that humans do with an A4W are
 
 
 See [A4W file Technical Structure](A4W-Technical-Structure)
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** An-A4W-file ************** [Next: Autototes](Autototes)  
+	Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[A4W-Managers](A4W-Managers)|[A4W-Technical-Structure](A4W-Technical-Structure)|[Apps-For-Work](Apps-For-Work) 
+	

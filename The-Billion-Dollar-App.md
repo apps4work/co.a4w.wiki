@@ -34,3 +34,8 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** The-Billion-Dollar-App ************** [Next: Autototes](Autototes)  
+	Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home) 
+	

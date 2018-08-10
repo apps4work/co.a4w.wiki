@@ -71,3 +71,7 @@ Another example
               }
                   
 ```
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** JSON-and-the-Parts-Interface ************** [Next: Autototes](Autototes)  
+	Referenced by [Contents](Contents) 
+	

@@ -84,3 +84,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
   This means that a class present in one of the `/WEB-INF` locations will _always_ be loaded in favor of the same class in the `$CATALINA_HOME/lib` directory.
 
   However, in order to make this shared library approach work, the `delegate` flag on in the `context.xml` file causes the `/WEB-INF` locations to be search last meaning that the shared library classes will always be loaded by and referenced from the common class loader.
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Technical-details-for-A4W-registration ************** [Next: Autototes](Autototes)  
+	Referenced by [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)|[implementation-notes](implementation-notes)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+	

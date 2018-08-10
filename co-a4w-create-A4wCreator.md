@@ -23,3 +23,8 @@ The default registry implementation provides a classloader that gets its class f
 but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. They MUST be in the WAS shared lib.
 
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** co-a4w-create-A4wCreator ************** [Next: Autototes](Autototes)  
+	Referenced by [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+	

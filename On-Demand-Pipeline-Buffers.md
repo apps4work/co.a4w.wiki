@@ -34,3 +34,7 @@ The advantages of a shared buffer are:
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** On-Demand-Pipeline-Buffers ************** [Next: Autototes](Autototes)  
+	Referenced by [Autototes](Autototes)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
+	

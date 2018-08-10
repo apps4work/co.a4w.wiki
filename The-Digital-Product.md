@@ -55,3 +55,7 @@ More specifically one should expect A4Ws that handle [schema](Types-and-Schemas)
 These things become possible because the `Part Interface` creates the fiction that there exists such a thing as a digital product who's actual reality is hitting behind the part interface, and so programs can be written that perform operations on such data without caring about the complexities of the realities of the product digital representation.
 
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** The-Digital-Product ************** [Next: Autototes](Autototes)  
+	Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home)|[The-Project](The-Project) 
+	

@@ -76,3 +76,7 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 ***
 Or you can start with the [Contents](Contents) (but it is way out of date; fixme) 
 ***
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Home ************** [Next: Autototes](Autototes)  
+	Referenced by [Apps-For-Work](Apps-For-Work)|[Contents](Contents)|[Economics-of-Software](Economics-of-Software)|[eco-systems](eco-systems)|[Glossary](Glossary)|[Hardware-mindset](Hardware-mindset) 
+	

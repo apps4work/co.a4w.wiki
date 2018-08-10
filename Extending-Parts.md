@@ -60,3 +60,8 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Extending-Parts ************** [Next: Autototes](Autototes)  
+	Referenced by [Contents](Contents) 
+	

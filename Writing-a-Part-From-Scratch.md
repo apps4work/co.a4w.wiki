@@ -116,3 +116,8 @@ You may notice that this structure is essentially JSON, with "{" replaced by "ob
 And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json_string` equals the above String, then you will get the same `Part` as created above.
 (`PartFromStructure` avoids the runtime overhead of parsing the string.)
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part-From-Scratch ************** [Next: Autototes](Autototes)  
+	Referenced by [Writing-a-Part](Writing-a-Part) 
+	

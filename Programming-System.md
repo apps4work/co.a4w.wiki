@@ -17,3 +17,7 @@
 6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
 
 7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Programming-System ************** [Next: Autototes](Autototes)  
+	Referenced by [Economics-of-Software](Economics-of-Software)|[Home](Home)|[The-Project](The-Project)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+	

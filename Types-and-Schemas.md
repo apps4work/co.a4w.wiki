@@ -29,3 +29,7 @@ This is a relatively simple example, but the same technological approach works f
 The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Types-and-Schemas ************** [Next: Autototes](Autototes)  
+	Referenced by [Apps-For-Work](Apps-For-Work)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Everything-is-a-NVH](Everything-is-a-NVH)|[The-Digital-Product](The-Digital-Product)|[ValueTypes](ValueTypes) 
+	

@@ -46,3 +46,7 @@ These are not mutually exclusive. Many Parts might do many of these.
 The most generic form is a Part that is created from zero or more existing parts, possibly adding value to them, possibly at the direction of a human.
 
 see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part ************** [Next: Autototes](Autototes)  
+	Referenced by [Traversing-a-Part](Traversing-a-Part)|[Writing-a-Mutable-Part](Writing-a-Mutable-Part)|[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
+	

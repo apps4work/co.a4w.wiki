@@ -22,3 +22,8 @@ For a moment, let's pretend that the cost of manufacturing a garment is actually
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Leaving-Money-on-the-Table ************** [Next: Autototes](Autototes)  
+	Referenced by [Home](Home) 
+	

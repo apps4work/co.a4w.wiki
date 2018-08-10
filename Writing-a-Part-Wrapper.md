@@ -45,3 +45,8 @@ Wrappers often need to change Part's that are deeper than the direct descendants
 For example, suppose the function of the Area wrapper it to add the Area value to any Part of a Part that has Height and Width properties.
 > May be that's what `Parts.wrappingIterable(wrapped_part, Part p -> new AreaWrapper(p));` does anyway?
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part-Wrapper ************** [Next: Autototes](Autototes)  
+	Referenced by [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[Writing-a-Part](Writing-a-Part) 
+	

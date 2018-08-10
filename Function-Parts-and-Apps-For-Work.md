@@ -22,3 +22,8 @@ An App For Work is a specialized WAR containing a PartFunction as it's mainpart,
 The function would work equally well if its invocation is directly programmed, ` fp.apply(parts) ` by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that's what an A4W manager actually does.)
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Function-Parts-and-Apps-For-Work ************** [Next: Autototes](Autototes)  
+	Referenced by [A4W-Managers](A4W-Managers)|[An-A4W-file](An-A4W-file)|[Contents](Contents)|[Function-Part-Piping](Function-Part-Piping)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+	

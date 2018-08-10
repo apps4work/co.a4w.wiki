@@ -54,3 +54,7 @@ Apps for Work that make Apps For Work into different Apps for Work use the "[Fun
 "Apps For Work" are things human's manipulate, in the same that humans manipulate files or emails or MicroSD cards. A MicroSD card is actually mostly plastic and copper connections. The "meat" of a MicroSD is a silicon chip that is almost too small to see, and far too small for human fingers to manipulate or connect. Nor would normal humans know what to with it, beyond plugging it into something that knows what to do with it.
 
 The "meat" of an "App for Work" is called a "Part" which is a JVM programming Object that programmers makes and know what to do with. A "Part" can have the "plastic and connections" added to it to make it into an "App For Work". This can be done automatically using the default "plastic and connections", which take care of the housekeeping for a default display of the part and registering the Parts existence.  Except for Programmers who want to provide custom "plastic and connections", programming concentrate on the "meat": the Part.
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** The-Production-Process-diagram ************** [Next: Autototes](Autototes)  
+	Referenced by [A4W-Managers](A4W-Managers)|[Apps-For-Work](Apps-For-Work)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[Home](Home)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)|[The-Part-Interface](The-Part-Interface) 
+	

@@ -47,3 +47,8 @@ Valuetypes.
 
 
 ### See [Technical Characteristics of `ValueType` objects](Technical-Characteristics-of-ValueType-objects)
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** ValueTypes ************** [Next: Autototes](Autototes)  
+	Referenced by [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas) 
+	

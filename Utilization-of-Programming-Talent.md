@@ -9,3 +9,8 @@ Malware is often an incredible feat of programming, but how is that a useful dep
 
 Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard, and have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for Software to be made to help the physical product industries, how better off would consumers be, how much better would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it?
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Utilization-of-Programming-Talent ************** [Next: Autototes](Autototes)  
+	Referenced by [Home](Home) 
+	

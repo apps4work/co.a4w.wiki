@@ -32,3 +32,7 @@ This is similar to  a design decision that The program must be written in Java, 
 
 (*)
 Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , CLforJava, Cypher , JavaScript , Nashorn, Mercury , Oberon , Pascal , MIDletPascal, Oxygene, Perl 6 , PHP , Prolog , TuProlog, Python , R , Rexx , Ruby , Mirah, Scheme , Kawa, SISC, JScheme, Tcl , Visual Basic
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** A4W-is-a-"portable-object" ************** [Next: Autototes](Autototes)  
+	Referenced by [Contents](Contents)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+	

@@ -69,3 +69,7 @@ makes B a permanently existing part, that is different from part A (by whatever 
 
 Subtle issues are what happens if A is mutable and someone changes part A, but not through the captured interface that B has. It starts to cry out for a listener interface for B to know when A changes.
  
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Changing-Style-Size ************** [Next: Autototes](Autototes)  
+	Referenced by [Use-Cases](Use-Cases) 
+	

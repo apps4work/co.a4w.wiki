@@ -14,3 +14,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 2. `.remove(partname)`  remove any existing property with the argument partname.
 
 2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Mutable-Part ************** [Next: Autototes](Autototes)  
+	Referenced by [Writing-a-Part](Writing-a-Part) 
+	

@@ -28,3 +28,8 @@ FIXME:
  (Which implies that a "receiving system" for a Part(STP) should have a ValueType class available (in its classpath) for each valueType that it needs to deserialize [if not  you are stuck with the /n/v/pair/hierachy of the values of that valueType] [unless you object-serialized the valueType object from the source system, which might also object-serialise the value].
 
 
+
+	***
+	[Prev: An-A4W-file](An-A4W-file) ************** Technical-Characteristics-of-ValueType-objects ************** [Next: Autototes](Autototes)  
+	Referenced by [ValueTypes](ValueTypes) 
+	
