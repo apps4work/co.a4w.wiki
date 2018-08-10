@@ -2,12 +2,13 @@
 How Apps For Work revolutionize Product Development
 
 ## Start Here; Read This First
-> The point of this section is to address Kirby's issue that there are many different audiences interest in differeent aspects of what we are doing and dont care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (Tabs?)
+> The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a big problem for us.
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
-When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity](The-On-Demand-Business) - provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing the right problem the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
+When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity - the On Demand Business](The-On-Demand-Business) 
+and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing the right problem the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
