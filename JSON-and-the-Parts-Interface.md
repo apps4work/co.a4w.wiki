@@ -76,7 +76,8 @@ Another example
 
 
 
+
 ***
 [Prev: implementation-notes](implementation-notes) ************** JSON-and-the-Parts-Interface ************** [Next: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[implementation-notes](implementation-notes) 
+Referenced by [Contents](Contents)|[implementation-notes](implementation-notes) 
 

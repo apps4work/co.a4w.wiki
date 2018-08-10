@@ -51,7 +51,8 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
+
 ***
 [Prev: Writing-a-Part](Writing-a-Part) ************** Writing-a-Part-Wrapper ************** [Next: none]  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[Writing-a-Part](Writing-a-Part) 
+Referenced by [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[Writing-a-Part](Writing-a-Part) 
 

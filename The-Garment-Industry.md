@@ -58,7 +58,8 @@
 
 
 
+
 ***
 [Prev: The-Digital-Product](The-Digital-Product) ************** The-Garment-Industry ************** [Next: The-On-Demand-Business](The-On-Demand-Business)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[The-Digital-Product](The-Digital-Product) 
+Referenced by [Home](Home)|[The-Digital-Product](The-Digital-Product) 
 

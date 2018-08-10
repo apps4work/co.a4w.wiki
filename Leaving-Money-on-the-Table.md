@@ -28,7 +28,8 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 
 
 
+
 ***
 [Prev: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) ************** Leaving-Money-on-the-Table ************** [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[The-On-Demand-Business](The-On-Demand-Business) 
+Referenced by [Home](Home)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
 

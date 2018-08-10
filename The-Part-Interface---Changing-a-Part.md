@@ -12,7 +12,8 @@ Our default implementations of PartObject and PartList permits a Part to be buil
 
 
 
+
 ***
 [Prev: The-On-Demand-Business](The-On-Demand-Business) ************** The-Part-Interface---Changing-a-Part ************** [Next: The-Part-Interface---Details](The-Part-Interface---Details)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-On-Demand-Business](The-On-Demand-Business)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+Referenced by [The-On-Demand-Business](The-On-Demand-Business)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 

@@ -74,7 +74,8 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+
 ***
 [Prev: Canonicalization-of-Data](Canonicalization-of-Data) ************** Changing-Style-Size ************** [Next: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Use-Cases](Use-Cases) 
+Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Use-Cases](Use-Cases) 
 

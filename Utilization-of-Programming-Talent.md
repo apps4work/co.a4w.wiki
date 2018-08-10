@@ -15,7 +15,8 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
+
 ***
 [Prev: Use-Cases](Use-Cases) ************** Utilization-of-Programming-Talent ************** [Next: ValueTypes](ValueTypes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[Use-Cases](Use-Cases) 
+Referenced by [Home](Home)|[Use-Cases](Use-Cases) 
 

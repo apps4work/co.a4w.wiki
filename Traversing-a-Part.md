@@ -36,7 +36,8 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
 ***
 [Prev: The-Project](The-Project) ************** Traversing-a-Part ************** [Next: Types-and-Schemas](Types-and-Schemas)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[The-Project](The-Project)|[Writing-a-Part](Writing-a-Part) 
+Referenced by [Contents](Contents)|[The-Project](The-Project)|[Writing-a-Part](Writing-a-Part) 
 

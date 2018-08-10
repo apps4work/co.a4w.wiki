@@ -89,7 +89,8 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 ***
 [Prev: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) ************** Technical-details-for-A4W-registration ************** [Next: The-Billion-Dollar-App](The-Billion-Dollar-App)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)|[implementation-notes](implementation-notes)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+Referenced by [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)|[implementation-notes](implementation-notes)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 

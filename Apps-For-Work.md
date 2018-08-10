@@ -36,7 +36,8 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Apps-For-Work ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Economics-of-Software](Economics-of-Software)|[Home](Home)|[How-To-Get-Paid](How-To-Get-Paid)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Digital-Product](The-Digital-Product)|[The-Part-Interface](The-Part-Interface)|[The-Production-Process-diagram](The-Production-Process-diagram)|[Types-and-Schemas](Types-and-Schemas) 
+Referenced by [An-A4W-file](An-A4W-file)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 

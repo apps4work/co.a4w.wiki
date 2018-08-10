@@ -38,7 +38,8 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
 ***
 [Prev: VDY-3D-file-parsing](VDY-3D-file-parsing) ************** We-Can-Do-Better ************** [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[VDY-3D-file-parsing](VDY-3D-file-parsing) 
+Referenced by [Home](Home)|[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 

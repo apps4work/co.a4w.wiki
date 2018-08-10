@@ -37,7 +37,8 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
 ***
 [Prev: none] ************** A4W-is-a-"portable-object" ************** [Next: A4W-Managers](A4W-Managers)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+Referenced by [Contents](Contents)|[Why-we-Might-Succeed](Why-we-Might-Succeed) 
 

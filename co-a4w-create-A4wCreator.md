@@ -29,7 +29,8 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 ***
 [Prev: Changing-Style-Size](Changing-Style-Size) ************** co-a4w-create-A4wCreator ************** [Next: Contents](Contents)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Changing-Style-Size](Changing-Style-Size)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+Referenced by [Changing-Style-Size](Changing-Style-Size)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 

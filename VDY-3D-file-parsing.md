@@ -35,7 +35,8 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 
 
 
+
 ***
 [Prev: ValueTypes](ValueTypes) ************** VDY-3D-file-parsing ************** [Next: We-Can-Do-Better](We-Can-Do-Better)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[implementation-notes](implementation-notes)|[ValueTypes](ValueTypes) 
+Referenced by [implementation-notes](implementation-notes)|[ValueTypes](ValueTypes) 
 

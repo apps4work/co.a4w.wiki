@@ -58,7 +58,8 @@ are also permitted)
 
 
 
+
 ***
 [Prev: The-Part-Interface](The-Part-Interface) ************** The-Part-Interface---Overview ************** [Next: The-Part-Interface---Principles](The-Part-Interface---Principles)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface](The-Part-Interface) 
+Referenced by [The-Part-Interface](The-Part-Interface) 
 
