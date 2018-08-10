@@ -18,7 +18,7 @@ The technology that delivers this is, of course, [On Demand Manufacturing](On-De
 
 If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, or that it's the only one, and you can keep up with all the Software Engineers that getting into new billion dollar apps.
 
-Or you could be skeptical. You might feel that garment industry problems aren't amenable to algorithms. The problem I described is impossible to solve; you don't need to worry about them. You would have plenty of supporters for this view. In fact, while surveys show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that their will be an exception.
+Or you could be skeptical. You might feel that garment industry problems aren't amenable to algorithms. The problem I described is impossible to solve; you don't need to worry about them. You would have plenty of supporters for this view. In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that their will be an exception.
 
 
 
