@@ -84,7 +84,8 @@ Another example
 
 
 
+
 ***
-[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| JSON-and-the-Parts-Interface \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Contents](Contents) 
+[Prev: Chapter-5](Chapter-5) \| JSON-and-the-Parts-Interface \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
+Referenced by [Chapter-5](Chapter-5)|[Contents](Contents) 
 

@@ -42,7 +42,8 @@ In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTy
 
 
 
+
 ***
-[Prev: An-A4W-file](An-A4W-file) \| Types-and-Schemas \| [Next: ValueTypes](ValueTypes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Everything-is-a-NVH](Everything-is-a-NVH)|[The-Digital-Product](The-Digital-Product)|[ValueTypes](ValueTypes) 
+[Prev: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) \| Types-and-Schemas \| [Next: ValueTypes](ValueTypes)  
+Referenced by [Apps-For-Work](Apps-For-Work)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Digital-Product](The-Digital-Product)|[ValueTypes](ValueTypes) 
 

@@ -66,6 +66,7 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 ***
 [Prev: Apps-For-Work](Apps-For-Work) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
 Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home)|[The-Project](The-Project) 

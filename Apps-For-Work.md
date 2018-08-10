@@ -44,6 +44,7 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
 ***
 [Prev: eco-systems](eco-systems) \| Apps-For-Work \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
 Referenced by [Economics-of-Software](Economics-of-Software)|[eco-systems](eco-systems)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Digital-Product](The-Digital-Product)|[The-Production-Process-diagram](The-Production-Process-diagram) 
