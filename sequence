@@ -52,18 +52,26 @@ update_index () {
 	SOURCE=$1
 	remove $1
 
+#DONT INDENT THE FOLLOWING LINES!
 	echo "
 ***
 `pointers $1`
 `referers $1` 
 " >> $1.md
-
+#UP TO HERE
 }
 
 
+ACTION=update_index
+if [[ "$1" == "remove" ]] ; then
+   ACTION=remove
+   WARN "Removing indexes from all files"
+elif ! [[ "$1" == "" ]] ; then
+   ABORT "unknown command! $1"
+fi
 while IFS='' read -r line || [[ -n "$line" ]]; do
-       echo "doing $line"
-       update_index $line
+       echo "doing $ACTION $line"
+       $ACTION $line
 done <  ${SEQUENCE_FILE} 
 
 

@@ -16,7 +16,9 @@ But it is easy to envisage a GUI that would have the same functional effect, but
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Function-Part-Piping ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
+Referenced by [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
 

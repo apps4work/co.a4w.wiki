@@ -28,7 +28,9 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Data-Files,-Programs,-Classes,-Objects ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes) 
+Referenced by  
 

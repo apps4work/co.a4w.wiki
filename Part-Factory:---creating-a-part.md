@@ -73,7 +73,9 @@ The protocol scheme requires that the source of the Part be describable as a Str
 not true. For example PartFromZip reads and inputStream to locate, within the inputstream, zipped files, that it wishes to create as corresponding parts.It cannot describe the sub-inputstream that contains the file as a URL string yet it wishes to create the Part using whatever Part constructor for the content of the file. Ignoring for the moment the [unsolved] problem of way it figures out what the file type is, it needs to use the scheme protocol structure to construct to the appropriate parts. It does this by subclassing PartURL, overriding getInputStream() to return the sub-inputStream from the source zip file. It initiates the scheme resolution process by `MasterPartFactory.getPart(new PartUrlSubclass(...))`. 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Part-Factory:---creating-a-part ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes) 
+Referenced by  
 

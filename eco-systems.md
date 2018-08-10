@@ -15,7 +15,9 @@ The eco-system we envisage will have a lot of open source software. The software
 But the operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of ["copy left"](https://www.gnu.org/licenses/copyleft.en.html), exploited by Open Source licences to keep people playing by the rules, to keep people playing by the [Apps for Work rules](Open-Product-Licence), so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share.
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** eco-systems ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[Open-Product-Licence](Open-Product-Licence) 
+Referenced by [Home](Home) 
 

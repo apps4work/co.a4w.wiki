@@ -33,7 +33,9 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 [The signatures for your methods are your choices. These suggested arguments are the ones you most like need to pay attention to.]
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Traversing-a-Part ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Writing-a-Part](Writing-a-Part) 
+Referenced by [Contents](Contents)|[Writing-a-Part](Writing-a-Part) 
 

@@ -71,7 +71,9 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
  
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Changing-Style-Size ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Use-Cases](Use-Cases) 
+Referenced by [Use-Cases](Use-Cases) 
 

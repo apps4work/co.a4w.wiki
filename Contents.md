@@ -26,7 +26,9 @@ fixme: this is way out of date and should be automatic.
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Contents ************** [Next: Autototes](Autototes)  
-Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[A4W-Technical-Structure](A4W-Technical-Structure)|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Exception-Handling](Exception-Handling)|[Extending-Parts](Extending-Parts)|[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)|[History-of-the-name](History-of-the-name)|[Home](Home)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Mutability-of-Parts](Mutability-of-Parts)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-Part-Interface](The-Part-Interface)|[Traversing-a-Part](Traversing-a-Part)|[Use-Cases](Use-Cases) 
+Referenced by [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")|[A4W-Technical-Structure](A4W-Technical-Structure)|[Home](Home) 
 

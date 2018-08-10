@@ -22,7 +22,9 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** History-of-the-name ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents) 
+Referenced by [Contents](Contents) 
 

@@ -63,7 +63,9 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** On--Demand-Pipeline-Math ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
+Referenced by [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 

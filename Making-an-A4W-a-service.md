@@ -19,7 +19,9 @@ An A4W is a Part stored in a file, in a standard file format (WAR), than can be 
 These behaviors are automatically added to a Part when an A4W is created by `CreateA4W`. These are default behavoirs but an A4W can provide its own implementation of them.
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Making-an-A4W-a-service ************** [Next: Autototes](Autototes)  
-Referenced by [A4W-Technical-Structure](A4W-Technical-Structure)|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+Referenced by [A4W-Technical-Structure](A4W-Technical-Structure) 
 

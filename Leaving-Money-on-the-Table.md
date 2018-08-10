@@ -25,7 +25,9 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Leaving-Money-on-the-Table ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[The-On-Demand-Business](The-On-Demand-Business) 
+Referenced by [Home](Home) 
 

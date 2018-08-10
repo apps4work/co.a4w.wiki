@@ -113,7 +113,9 @@ The On Demand Business will not take over the entire garment business. There wil
 The On Demand sector of the garment industry will have similarly interesting  interactions with the tradition garment industry. The ability have just exactly what you want will attract the crazies and the extremists, and the trendsetters and the early adopters. If you are invest a million unit run, to populate the shelves for the coming fall collations, you might wanted to pay attention to the On Demand Garment business as the place were trends that might jeopardize your investment or help you tune it, would show first.
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** The-On-Demand-Business ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[The-Project](The-Project) 
+Referenced by [Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[The-Project](The-Project) 
 

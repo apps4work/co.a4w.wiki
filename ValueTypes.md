@@ -50,7 +50,9 @@ Valuetypes.
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** ValueTypes ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas) 
+Referenced by [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)|[The-Part-Interface---Details](The-Part-Interface---Details)|[Types-and-Schemas](Types-and-Schemas) 
 

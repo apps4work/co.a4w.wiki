@@ -5,7 +5,9 @@
 * An A4W is a "service" (fixme: better word?) - meaning that Server functions can be applied to it. This requires a Web Application Server that has been enabled for Part Servicing, and the A4W WAR file created so that it is a "service". see [Making an A4W a service](Making-an-A4W-a-service).
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** A4W-Technical-Structure ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Making-an-A4W-a-service](Making-an-A4W-a-service) 
+Referenced by [An-A4W-file](An-A4W-file)|[Contents](Contents) 
 

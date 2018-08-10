@@ -35,7 +35,9 @@ We need an Integrated **Dress/Design** Environment in which the paraphenalia of 
 And just like the Programmer's IDE, the Integrated **Dress/Design** Environment isn't, and can't, one monolithic program; it must be a set of programs working together, open to new function, and advancing with the needs of its users.
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** We-Can-Do-Better ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
+Referenced by [Home](Home) 
 

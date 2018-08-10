@@ -12,7 +12,9 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** Utilization-of-Programming-Talent ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
+Referenced by [Home](Home) 
 

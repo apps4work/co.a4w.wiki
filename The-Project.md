@@ -21,7 +21,9 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
+
+
 ***
 [Prev: An-A4W-file](An-A4W-file) ************** The-Project ************** [Next: Autototes](Autototes)  
-Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Home](Home)|[How-To-Get-Paid](How-To-Get-Paid)|[Priming-The-Pump](Priming-The-Pump)|[Programming-System](Programming-System)|[The-Digital-Product](The-Digital-Product)|[The-On-Demand-Business](The-On-Demand-Business)|[The-Part-Interface](The-Part-Interface) 
+Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Home](Home)|[How-To-Get-Paid](How-To-Get-Paid)|[Priming-The-Pump](Priming-The-Pump)|[Programming-System](Programming-System)|[The-Digital-Product](The-Digital-Product)|[The-On-Demand-Business](The-On-Demand-Business)|[The-Part-Interface](The-Part-Interface) 
 
