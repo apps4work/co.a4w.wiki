@@ -14,11 +14,18 @@ That's a dream for many women, and a nightmare for the garment industry.
 
 It's a nightmare for the garment industry because it can't be done by their existing product development and manufacturing process. And it's worse than that, because it is just one example of how algorithms can be applied to the industry. Any good Software Engineer seeing the state of the industry,  could come up with dozens of algorithms that would change the industry - to make better products - what the customers want - or make products better - such as faster and more responsive to changing customer desires - what the industry must do to be more profitable.
 
-The technology that can deliver a dress customized to make a specific women look as attractive as possible this is, of course, [On Demand Manufacturing](On-Demand-Manufacturing).
+The technology that can deliver a dress customized to make a specific women look as attractive as possible (given that algorithm) is, of course, [On Demand Manufacturing](On-Demand-Manufacturing).
 
-If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, or that it's the only one, and you can keep up with all the Software Engineers that getting into new billion dollar apps.
+If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
 
-Or you could be skeptical. You might feel that garment industry problems aren't amenable to algorithms. The problem I described is impossible to solve; you don't need to worry about them. You would have plenty of supporters for this view. In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that their will be an exception.
+Or you could be skeptical. You might feel that garment industry problems aren't amenable to algorithms. The problem I described is impossible to solve; you don't need to worry about them. You would have plenty of supporters for this view. In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that there will be an exception. There's even consensus on what that exceptino is: "My Job". Everyone feels other peoples job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
+
+I have been assured, by professionals in the garment industry, that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a rover on Mars, an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
+
+Or you may be comfortable with the position that it can be done, but it _wont_ be done.
+
+You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. YOu can be the bleeding edge, or the early adopter, or just part of the herd that follows, as log as you don't become the johnny-come-lately who is likely to find john doesn't have a business or a job.
+
 
 
 
