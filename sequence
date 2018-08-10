@@ -6,12 +6,34 @@ HELP "make a sequence from the .md files"
 referers () {
    SOURCE=$1
    echo "## $1 linked to from " >> referers.md
-   grep -lFe "]($SOURCE)" `ls *.md` | sed 's/.md//g' | awk '{print "1. ["$1"]("$1")"}' >> referers.md
+   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md ` | sed 's/.md//g' | awk '{print "["$1"]("$1")"}' | paste -s -d\ | awk '{print "Referenced by "$0}'
+        #>> referers.md
 }
 
+prev () {
+  SOURCE=$1
+  cat sequence.md | grep -e ^"$SOURCE"$ -B1 | head -n1 | awk '{print "[Prev: "$0"]("$0")"}'
+}
+
+next () {
+  SOURCE=$1
+  cat sequence.md | grep -e ^"$SOURCE"$ -A1 | tail -n1 | awk '{print "[Next: "$0"]("$0")"}'
+}
+
+pointers () {
+  SOURCE=$1
+  echo " `next Apps-For-Work ` $SOURCE `prev Apps-For-Work `  "
+}
+
+
+ls *.md | sed 's/.md//g' | awk '{print $1}' > sequence.md
+cat sequence.md | awk '{print "1. ["$1"]("$1")"}' > index.md
+
+pointers Apps-For-Work
 referers Apps-For-Work
+
 
 exit 
 set +x
 
-ls *.md | sed 's/.md//g' | awk '{print "1. ["$1"]("$1")"}' > sequence.md
+
