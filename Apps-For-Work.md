@@ -27,4 +27,12 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 ***
-[previous page](name)=======================Page N [sequence x](sequence_x)=======================[Next Page](name)
+[previous page](name)=======================Page N [sequence x](sequence_x)=======================[Next Page](name)***
+[Next: Autototes](Autototes) Apps-For-Work [Prev: An-A4W-file](An-A4W-file)  
+Referenced by [Home](Home) [The-Billion-Dollar-App](The-Billion-Dollar-App) [The-Production-Process-diagram](The-Production-Process-diagram) 
+
+
+***
+[Next: Autototes](Autototes) Apps-For-Work [Prev: An-A4W-file](An-A4W-file)  
+Referenced by [Home](Home) [The-Billion-Dollar-App](The-Billion-Dollar-App) [The-Production-Process-diagram](The-Production-Process-diagram) 
+

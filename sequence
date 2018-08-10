@@ -25,10 +25,11 @@ pointers () {
   echo "`next Apps-For-Work ` $SOURCE `prev Apps-For-Work `  "
 }
 
-echo "***
+echo "
+***
 `pointers Apps-For-Work`
-`referers Apps-For-Work`
-"
+`referers Apps-For-Work` 
+" >> Apps-For-Work.md
 
 
 
