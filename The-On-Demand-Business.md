@@ -111,7 +111,8 @@ And $10 times the number of people that you can make look cuter, is probably a l
 The On Demand Business will not take over the entire garment business. There will always be a Long Run garment business. My socks and my tee shirts will continue be made in Long Runs of millions. Harry Potter novels will be printed in Long Runs, not On Demand. Broadcast TV isn't going away in favor or personalized On Demand content (although look at the effect of Facebook on TV consumption).  You-Tube hasn't replaced movies or cable TV -- but look at how they interact. (Take John Oliver's HBO show and its YouTube channel as an example).
 
 The On Demand sector of the garment industry will have similarly interesting  interactions with the tradition garment industry. The ability have just exactly what you want will attract the crazies and the extremists, and the trendsetters and the early adopters. If you are invest a million unit run, to populate the shelves for the coming fall collations, you might wanted to pay attention to the On Demand Garment business as the place were trends that might jeopardize your investment or help you tune it, would show first.
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** The-On-Demand-Business ************** [Next: Autototes](Autototes)  
-	Referenced by [Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[The-Project](The-Project) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)|[The-Project](The-Project) 
 	

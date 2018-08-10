@@ -33,7 +33,8 @@ There is no question whether new innovative software will break into the garment
 We need an Integrated **Dress/Design** Environment in which the paraphenalia of the development process is taken care of by the software. In which the process of creating a dress is little more than giving it a name and choosing the type. Where the dress is always a complete garment, one button click away from something that can be worn, on an avatar or a human, even if it starts only as the "Hello World" of dresses (a shift dress?). We need human time to be consumed adding value to the product specification, and the associated elapsed time to be a choice we make in exchange for the value we get, not unvoidable delay while we crank the wheels of an archaic process.
 
 And just like the Programmer's IDE, the Integrated **Dress/Design** Environment isn't, and can't, one monolithic program; it must be a set of programs working together, open to new function, and advancing with the needs of its users.
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** We-Can-Do-Better ************** [Next: Autototes](Autototes)  
-	Referenced by [Home](Home) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
 	

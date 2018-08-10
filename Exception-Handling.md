@@ -49,7 +49,8 @@ A client might:
  
 
 
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Exception-Handling ************** [Next: Autototes](Autototes)  
-	Referenced by [Contents](Contents) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents) 
 	

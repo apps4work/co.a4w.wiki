@@ -33,7 +33,8 @@ A program that ran on the Amazon website to help an Amazon retail customer recon
 
 The bringing together of a lot of programs to do clever things to make products that are more valuable combined with the ability to make such products on demand has to be the ultimate form all product value scaling.
 
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Economics-of-Software ************** [Next: Autototes](Autototes)  
-	Referenced by [Apps-For-Work](Apps-For-Work)|[Home](Home) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Home](Home)|[Programming-System](Programming-System)|[The-Part-Interface](The-Part-Interface) 
 	

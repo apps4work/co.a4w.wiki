@@ -23,7 +23,8 @@ The function would work equally well if its invocation is directly programmed, `
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
 
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Function-Parts-and-Apps-For-Work ************** [Next: Autototes](Autototes)  
-	Referenced by [A4W-Managers](A4W-Managers)|[An-A4W-file](An-A4W-file)|[Contents](Contents)|[Function-Part-Piping](Function-Part-Piping)|[The-Production-Process-diagram](The-Production-Process-diagram) 
+	Referenced by [A4W-Managers](A4W-Managers)|[An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Contents](Contents)|[Function-Part-Piping](Function-Part-Piping)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 	

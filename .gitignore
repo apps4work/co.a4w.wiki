@@ -1,0 +1,103 @@
+# This is the "coldlogic standard" .gitignore for netbeans projects
+# ignore nb build products - they dont get versioned or shared
+#  They get built by the programmer, or by the deployer
+#  it is taken from the github/gitignore project
+#
+
+## BEWARE solving the wrong problem. gitignore does NOT make git ignore files it is already tracking - .gitignore patterns only ignores during "add"
+## to get rid of aready tracked files, that be ignored
+## 1. get a clean git status! then:
+## git rm -r --cached .
+## git add .
+## commit "ignoring files that now ignored by gitignore"
+
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# For those of us on a Mac
+.DS_Store
+
+
+## also ignore linux and coldlogic backups
+*~
+*.backup
+
+
+automarker/build/
+automarker/dist/
+automarker/nbproject/private/
+automarker-rmi-client/build/
+automarker-rmi-client/dist/
+automarker-rmi-client/nbproject/private/
+AutomarkerWeb/build/
+AutomarkerWeb/dist/
+AutomarkerWeb/nbproject/private/
+com.smarttechpack/build/
+com.smarttechpack/dist/
+com.smarttechpack/nbproject/private/
+RemoteJar/build/
+RemoteJar/dist/
+RemoteJar/nbproject/private/
+remote-jar-loader/build/
+remote-jar-loader/dist/
+remote-jar-loader/nbproject/private/
+stp-creator/build/
+stp-creator/dist/
+stp-creator/nbproject/private/
+/rmi-wrapper-server/nbproject/private/
+/rmi-wrapper-server/build/
+/rmi-wrapper-server/dist/
+/stp-server/nbproject/private/
+/sample-stp-as-war/nbproject/private/
+/sample-stp-as-war/build/
+/stp-server/build/
+/stp-server/dist/
+/sample-stp-as-war/dist/
+/other-stp-as-war/nbproject/private/
+/other-stp-as-war/build/
+/other-stp-as-war/dist/
+/stp-client/nbproject/private/
+/stp-client/build/
+/stp-client/dist/
+/InterappCommunications/PoCRegistrationAndComs/nbproject/private/
+/InterappCommunications/registry-api/registry-api/nbproject/private/
+/InterappCommunications/registry-api/.nb-gradle/
+/InterappCommunications/nbproject/private/
+/InterappCommunications/build/
+/InterappCommunications/dist/
+/InterappCommunications/registry-api/nbproject/private/
+/InterappCommunications/stp-function/nbproject/private/
+
+#Generic folder structure that doesn't need to match a particular hierarchy
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+# getting really sick doing this
+**/nbproject/private/
+**/build/
+**/nbbuild/
+**/dist/
+**/nbdist/
+.nb-gradle/
+/InterappCommunications/stp-manager/nbproject/private/
+/InterappCommunications/registry/nbproject/private/
+
+
+/InterappCommunications/PolarCoordinatesStp/nbproject/private/
+/InterappCommunications/Vector2DStp/nbproject/private/
+/InterappCommunications/StpManager/nbproject/private/
+/InterappCommunications/CartesianStp/nbproject/private/
+**/genfiles.properties
+# why does not this work!?. get rid of this one explicitly!
+/stp-manager/nbproject/private/private.properties
+
+
+
+

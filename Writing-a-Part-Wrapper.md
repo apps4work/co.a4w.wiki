@@ -46,7 +46,8 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 > May be that's what `Parts.wrappingIterable(wrapped_part, Part p -> new AreaWrapper(p));` does anyway?
 
 
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Writing-a-Part-Wrapper ************** [Next: Autototes](Autototes)  
-	Referenced by [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[Writing-a-Part](Writing-a-Part) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)|[Writing-a-Part](Writing-a-Part) 
 	

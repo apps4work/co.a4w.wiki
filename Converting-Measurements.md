@@ -38,7 +38,8 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Converting-Measurements ************** [Next: Autototes](Autototes)  
-	Referenced by [Use-Cases](Use-Cases) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Use-Cases](Use-Cases) 
 	

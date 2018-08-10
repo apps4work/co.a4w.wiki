@@ -14,7 +14,8 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** On-Demand-Manufacturing-Factory ************** [Next: Autototes](Autototes)  
-	Referenced by [The-On-Demand-Business](The-On-Demand-Business) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)|[The-On-Demand-Business](The-On-Demand-Business) 
 	

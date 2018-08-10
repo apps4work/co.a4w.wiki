@@ -19,7 +19,8 @@ My solution involves multiple steps:
 5. we encourage programmers to write value added programs that do useful things to Taget's data, so Target gets some programs that can be run on current data and do something useful, re-paying them the debt.
 
 ![Prime The Pump](images/prime-the-pump.png)
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Priming-The-Pump ************** [Next: Autototes](Autototes)  
-	Referenced by [The-Project](The-Project) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[The-Project](The-Project) 
 	

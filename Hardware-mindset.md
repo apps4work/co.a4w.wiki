@@ -16,7 +16,8 @@ Throughout the product design and manufacturing process is it self-evident that 
 The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Hardware-mindset ************** [Next: Autototes](Autototes)  
-	Referenced by [Home](Home) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
 	

@@ -50,7 +50,8 @@ The Multiverse
                                                      /1 **Type="bit"**
 ```
 None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Everything-is-a-NVH ************** [Next: Autototes](Autototes)  
-	Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Economics-of-Software](Economics-of-Software) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Canonicalization-of-Data](Canonicalization-of-Data)|[Economics-of-Software](Economics-of-Software)|[Types-and-Schemas](Types-and-Schemas) 
 	

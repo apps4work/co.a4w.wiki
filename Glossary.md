@@ -134,7 +134,8 @@ A specialization of a ZIP file, that contains the data and programs need to run 
 Code name for a STP-aware Server, and a collection of initial STP operators, specificatin a Manager that handles multiple STP including “noun” STPs and “verb” STPs, and applied verbs STPs to noun STPs.
 
 
+
 	***
 	[Prev: An-A4W-file](An-A4W-file) ************** Glossary ************** [Next: Autototes](Autototes)  
-	Referenced by [Home](Home) 
+	Referenced by [An-A4W-file](An-A4W-file)|[Autototes](Autototes)|[Home](Home) 
 	
