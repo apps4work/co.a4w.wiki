@@ -4,6 +4,19 @@ shift $OPTION_SHIFTS
 HELP "make a sequence from the .md files"
 
 SEQUENCE_FILE=_sequence.md
+TEMPFILE=_temp_file~~
+
+init () {
+	if [ -e ${SEQUENCE_FILE} ] ; then
+	   if ! confirm "sequence already exists. Trash it and recreate?" ; then
+		ABORT
+	   fi
+	fi
+
+
+	ls *.md | grep -v ^"_" | grep -v ^"index.md" | sed 's/.md//g' | awk '{print $1}' > ${SEQUENCE_FILE}
+	cat ${SEQUENCE_FILE} | awk '{print "1. ["$1"]("$1")"}' > index.md
+}
 
 referers () {
    SOURCE=$1
@@ -40,8 +53,8 @@ remove () {
   SOURCE=$1
   if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Prev"`" ] ; then
      
-     head -n-4 $SOURCE.md > _temp_file
-     cp -pb _temp_file $SOURCE.md
+     head -n-4 $SOURCE.md > ${TEMPFILE}
+     cp -pb ${TEMPFILE} $SOURCE.md
      INFO "old index removed from $SOURCE"
   else
      INFO "no existing index in $SOURCE"
@@ -71,8 +84,12 @@ update_index () {
 }
 
 
+if [[ "$1" = "init" ]] ; then
+  init
+  WARN "new $SEQUENCE_FILE created"
+  exit
 
-if [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "referers" || "$1" == "pointers" ]] ; then
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "referers" || "$1" == "pointers" ]] ; then
    do_for_all $1
 elif [[ "$1" == "" ]] ; then
    do_for_all remove

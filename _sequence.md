@@ -3,6 +3,7 @@ A4W-Managers
 A4W-Technical-Structure
 An-A4W-file
 Apps-For-Work
+Attractive-Math
 Autototes
 Canonicalization-of-Data
 Changing-Style-Size
@@ -36,6 +37,7 @@ Part-Diff
 Part-Factory:---creating-a-part
 Priming-The-Pump
 Programming-System
+referers
 Remote-Parts-and-Remote-Functions
 Technical-Characteristics-of-ValueType-objects
 Technical-details-for-A4W-registration
