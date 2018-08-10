@@ -42,7 +42,8 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
 ***
-[Prev: Chapter-2](Chapter-2) \| Apps-For-Work \| [Next: ]()  
+[Prev: Chapter-2](Chapter-2) \| Apps-For-Work \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
 Referenced by [Chapter-2](Chapter-2)|[Economics-of-Software](Economics-of-Software)|[Home](Home)|[The-Billion-Dollar-App](The-Billion-Dollar-App)|[The-Production-Process-diagram](The-Production-Process-diagram) 
 

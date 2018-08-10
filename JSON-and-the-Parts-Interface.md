@@ -83,7 +83,8 @@ Another example
 
 
 
+
 ***
-[Prev: The-Digital-Product](The-Digital-Product) \| JSON-and-the-Parts-Interface \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by [Contents](Contents)|[The-Digital-Product](The-Digital-Product) 
+[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| JSON-and-the-Parts-Interface \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
+Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Contents](Contents) 
 

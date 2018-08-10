@@ -44,6 +44,7 @@ Undoubtedly some companies in established advantageous positions will drag their
 
 
 
+
 ***
 [Prev: Priming-The-Pump](Priming-The-Pump) \| Why-we-Might-Succeed \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
 Referenced by [Home](Home)|[Priming-The-Pump](Priming-The-Pump)|[Programming-System](Programming-System) 

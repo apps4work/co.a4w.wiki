@@ -36,6 +36,7 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 ***
 [Prev: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) \| co-a4w-create-A4wCreator \| [Next: A4W-is-a-"portable-object"](A4W-is-a-"portable-object")  
 Referenced by [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 

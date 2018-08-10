@@ -38,6 +38,7 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
 ***
 [Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Everything-is-a-NVH](Everything-is-a-NVH)  
 Referenced by [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 

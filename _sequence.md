@@ -10,12 +10,15 @@ Getting-Paid-for-Software
 Economics-of-Software
 
 Chapter-2
+The-Production-Process-diagram
+The-On-Demand-Business
+The-Digital-Product
+eco-systems
 Apps-For-Work
-
 How-To-Get-Paid
 Open-Product-Licence
-eco-systems
-The-On-Demand-Business
+
+
 
 Chapter-3
 The-Project
@@ -23,7 +26,7 @@ Programming-System
 Priming-The-Pump
 Why-we-Might-Succeed
 Canonicalization-of-Data
-The-Digital-Product
+
 JSON-and-the-Parts-Interface
 
 Making-an-A4W-a-service
@@ -63,7 +66,7 @@ ValueTypes
 
 Chapter-4
 The-Garment-Industry
-The-Production-Process-diagram
+
 On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math

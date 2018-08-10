@@ -123,7 +123,8 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
 ***
-[Prev: eco-systems](eco-systems) \| The-On-Demand-Business \| [Next: Chapter-3](Chapter-3)  
-Referenced by [eco-systems](eco-systems)|[Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[The-Project](The-Project) 
+[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| The-On-Demand-Business \| [Next: The-Digital-Product](The-Digital-Product)  
+Referenced by [Home](Home)|[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)|[The-Production-Process-diagram](The-Production-Process-diagram)|[The-Project](The-Project) 
 
