@@ -46,6 +46,7 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 ***
 [Prev: Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) \| An-A4W-file \| [Next: A4W-is-a-"portable-object"](A4W-is-a-"portable-object")  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [The-Part-Interface](The-Part-Interface)  

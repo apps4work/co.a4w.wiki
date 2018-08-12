@@ -38,6 +38,7 @@ But it is easy to envisage a GUI that would have the same functional effect, but
 
 
 
+
 ***
 [Prev: Extending-Parts](Extending-Parts) \| Function-Part-Piping \| [Next: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  
 Referenced by  [Extending-Parts](Extending-Parts) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  

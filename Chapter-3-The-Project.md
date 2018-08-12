@@ -17,6 +17,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 ***
 [Prev: Open-Product-Licence](Open-Product-Licence) \| Chapter-3-The-Project \| [Next: The-Project](The-Project)  
 Referenced by  [Open-Product-Licence](Open-Product-Licence)  
