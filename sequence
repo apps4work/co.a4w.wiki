@@ -89,10 +89,10 @@ do_for_all_in_sequence () {
 
 do_for_all_in_sorted_sequence () {
         DO_THIS=$1
-        WARN "Doing $DO_THIS for all files sorted "
+        # dont echo - it goes in the file! WARN "Doing $DO_THIS for all files sorted "
         for line in `cat ${SEQUENCE_FILE} | sort` ; do 
 	       if [[ "$line" ]] ; then
-		       INFO "doing $DO_THIS $line"
+		       #INFO "doing $DO_THIS $line"
 		       $DO_THIS $line
                fi
 	done 
