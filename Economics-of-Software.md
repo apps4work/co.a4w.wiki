@@ -48,7 +48,8 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
 ***
 [Prev: Getting-Paid-for-Software](Getting-Paid-for-Software) \| Economics-of-Software \| [Next: Chapter-2](Chapter-2)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Getting-Paid-for-Software](Getting-Paid-for-Software)|[Home](Home) 
+Referenced by [Apps-For-Work](Apps-For-Work)|[Chapter-1](Chapter-1)|[Contents](Contents)|[Getting-Paid-for-Software](Getting-Paid-for-Software) 
 
