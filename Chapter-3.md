@@ -1,5 +1,7 @@
 how to make the solution happen – how does it get done. Why we Might Succeed, what you should do
 
+> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 * paat, network effect, open programming, technology schematic, ref to techy definiton appendix, the Part Interface explained in crayons.
 * why we might succeed (vs estblaished players ...)
 * what we did before (LSI, ...)
