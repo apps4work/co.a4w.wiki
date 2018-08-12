@@ -73,4 +73,3 @@
 1. [Changing-Style-Size](Changing-Style-Size)
 1. [VDY-3D-file-parsing](VDY-3D-file-parsing)
 1. [Converting-Measurements](Converting-Measurements)
-1. [Contents](Contents)
