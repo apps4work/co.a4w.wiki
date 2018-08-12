@@ -1,4 +1,19 @@
-What the problem is – why do you care [because you have this pain]
+# What the problem is – why do you care [because you have this pain]
+
+How we got here what are the critical issues? ( what are we solving for?)
+* [old/bad/absent stuff in the industry, Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
+* [opportunity for better (margins, TAT, etc)](We-Can-Do-Better)
+* technology driving, customers driving, suppliers lagging?
+* how we got to here [us specifically in OPM – it’s a real problem]
+[we need a reason for there to be a on demand business, it’s not a problem, it’s a solution]
+What people want: “what I want, how I want it, when I want it”
+
+* Specific to garments, and general: books, coffee, “etc”
+*  [garment industry focus on cost not value, 150% of price spent on alternations, money left on table](Leaving-Money-on-the-Table)
+* inefficient unsociable awful  [utilization of programming talent](Utilization-of-Programming-Talent).
+* [Awful software value appropriation](Getting-Paid-for-Software)
+* [economics of software – Amazon is scale](Economics-of-Software)
+* The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 
 
 
