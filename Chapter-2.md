@@ -1,5 +1,7 @@
 # what the solution is – what can be done about it
 
+> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 * software, CS, Parts, Apps For Work
 * [The Solution](Apps-For-Work)
 * [the project](The-Project) 
