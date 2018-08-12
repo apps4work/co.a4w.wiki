@@ -74,6 +74,7 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
 ***
 [Prev: Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) \| Remote-Parts-and-Remote-Functions \| [Next: Types-and-Schemas](Types-and-Schemas)  
 Referenced by  [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  
