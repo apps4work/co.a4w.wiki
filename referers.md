@@ -1,826 +1,150 @@
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-##  linked to from 
-## Chapter-2 linked to from 
-## Apps-For-Work linked to from 
-##  linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## eco-systems linked to from 
-## The-On-Demand-Business linked to from 
-##  linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Canonicalization-of-Data linked to from 
-## The-Digital-Product linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-##  linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-##  linked to from 
-##  linked to from 
-## Everything-is-a-NVH linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-##  linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Managers linked to from 
-## A4W-Technical-Structure linked to from 
-## An-A4W-file linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-##  linked to from 
-##  linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## The-Production-Process-diagram linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-##  linked to from 
-## Chapter-5 linked to from 
-##  linked to from 
-## Appendix linked to from 
-##  linked to from 
-##  linked to from 
-## Glossary linked to from 
-##  linked to from 
-## History-of-the-name linked to from 
-##  linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-##  linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-##  linked to from 
-## Contents linked to from 
-##  linked to from 
-##  linked to from 
-##  linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## eco-systems linked to from 
-## The-On-Demand-Business linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Canonicalization-of-Data linked to from 
-## The-Digital-Product linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Everything-is-a-NVH linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Managers linked to from 
-## A4W-Technical-Structure linked to from 
-## An-A4W-file linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## The-Production-Process-diagram linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## eco-systems linked to from 
-## The-On-Demand-Business linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Canonicalization-of-Data linked to from 
-## The-Digital-Product linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Everything-is-a-NVH linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Managers linked to from 
-## A4W-Technical-Structure linked to from 
-## An-A4W-file linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## The-Production-Process-diagram linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Canonicalization-of-Data linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Everything-is-a-NVH linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Managers linked to from 
-## A4W-Technical-Structure linked to from 
-## An-A4W-file linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Chapter-6 linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Managers linked to from 
-## A4W-Technical-Structure linked to from 
-## An-A4W-file linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Chapter-6 linked to from 
-## An-A4W-file linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Technical-Structure linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## A4W-Managers linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Chapter-6 linked to from 
-## An-A4W-file linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Technical-Structure linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## A4W-Managers linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Chapter-6 linked to from 
-## An-A4W-file linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Technical-Structure linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## A4W-Managers linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Chapter-6 linked to from 
-## An-A4W-file linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Technical-Structure linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## A4W-Managers linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Chapter-6 linked to from 
-## An-A4W-file linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Technical-Structure linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## A4W-Managers linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
-## Home linked to from 
-## Chapter-1 linked to from 
-## Hardware-mindset linked to from 
-## We-Can-Do-Better linked to from 
-## Leaving-Money-on-the-Table linked to from 
-## The-Billion-Dollar-App linked to from 
-## Attractive-Math linked to from 
-## Utilization-of-Programming-Talent linked to from 
-## Getting-Paid-for-Software linked to from 
-## Economics-of-Software linked to from 
-## Chapter-2 linked to from 
-## The-Production-Process-diagram linked to from 
-## The-On-Demand-Business linked to from 
-## The-Digital-Product linked to from 
-## eco-systems linked to from 
-## Apps-For-Work linked to from 
-## How-To-Get-Paid linked to from 
-## Open-Product-Licence linked to from 
-## Chapter-3 linked to from 
-## The-Project linked to from 
-## Programming-System linked to from 
-## Priming-The-Pump linked to from 
-## Why-we-Might-Succeed linked to from 
-## Data-Files,-Programs,-Classes,-Objects linked to from 
-## Canonicalization-of-Data linked to from 
-## Everything-is-a-NVH linked to from 
-## Chapter-4 linked to from 
-## The-Garment-Industry linked to from 
-## On-Demand-Manufacturing-Factory linked to from 
-## On-Demand-Pipeline-Buffers linked to from 
-## On--Demand-Pipeline-Math linked to from 
-## Autototes linked to from 
-## Chapter-5 linked to from 
-## The-Part-Interface linked to from 
-## The-Part-Interface---Overview linked to from 
-## The-Part-Interface---Principles linked to from 
-## Traversing-a-Part linked to from 
-## Mutability-of-Parts linked to from 
-## The-Part-Interface---Changing-a-Part linked to from 
-## The-Part-Interface---Details linked to from 
-## Writing-a-Mutable-Part linked to from 
-## Writing-a-Part-From-Scratch linked to from 
-## Writing-a-Part linked to from 
-## Writing-a-Part-Wrapper linked to from 
-## JSON-and-the-Parts-Interface linked to from 
-## Exception-Handling linked to from 
-## Extending-Parts linked to from 
-## Function-Part-Piping linked to from 
-## Function-Parts-and-Apps-For-Work linked to from 
-## Part-Factory:---creating-a-part linked to from 
-## Remote-Parts-and-Remote-Functions linked to from 
-## Types-and-Schemas linked to from 
-## ValueTypes linked to from 
-## Technical-Characteristics-of-ValueType-objects linked to from 
-## Chapter-6 linked to from 
-## An-A4W-file linked to from 
-## A4W-is-a-"portable-object" linked to from 
-## A4W-Technical-Structure linked to from 
-## Making-an-A4W-a-service linked to from 
-## Making-Web-Application-Server-STP-Aware linked to from 
-## Technical-details-for-A4W-registration linked to from 
-## A4W-Managers linked to from 
-## co-a4w-create-A4wCreator linked to from 
-## Chapter-7 linked to from 
-## Appendix linked to from 
-## Glossary linked to from 
-## History-of-the-name linked to from 
-## implementation-notes linked to from 
-## Part-Diff linked to from 
-## Use-Cases linked to from 
-## Changing-Style-Size linked to from 
-## VDY-3D-file-parsing linked to from 
-## Converting-Measurements linked to from 
-## Contents linked to from 
+# Referers 
+[gx1:./sequence]WARNING [0;34mDoing referers for all files[0m
+## [Home](Home) 
+Referenced by  [Appendix](Appendix) | [Apps-For-Work](Apps-For-Work) | [Chapter-1](Chapter-1) | [Chapter-2](Chapter-2) | [Chapter-3](Chapter-3) | [Chapter-4](Chapter-4) | [Chapter-5](Chapter-5) | [Chapter-6](Chapter-6) | [Chapter-7](Chapter-7) | [Glossary](Glossary) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Programming-System](Programming-System) | [referers](referers) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Garment-Industry](The-Garment-Industry) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+## [Chapter-1](Chapter-1) 
+Referenced by  [Economics-of-Software](Economics-of-Software) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Hardware-mindset](Hardware-mindset) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [referers](referers) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) | [We-Can-Do-Better](We-Can-Do-Better) 
+## [Hardware-mindset](Hardware-mindset) 
+Referenced by  [Chapter-1](Chapter-1) | [referers](referers) | [We-Can-Do-Better](We-Can-Do-Better) 
+## [We-Can-Do-Better](We-Can-Do-Better) 
+Referenced by  [Chapter-1](Chapter-1) | [Hardware-mindset](Hardware-mindset) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [referers](referers) 
+## [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
+Referenced by  [Chapter-1](Chapter-1) | [Home](Home) | [referers](referers) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-On-Demand-Business](The-On-Demand-Business) | [We-Can-Do-Better](We-Can-Do-Better) 
+## [The-Billion-Dollar-App](The-Billion-Dollar-App) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Attractive-Math](Attractive-Math) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [referers](referers) 
+## [Attractive-Math](Attractive-Math) 
+Referenced by  [referers](referers) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
+## [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
+Referenced by  [Attractive-Math](Attractive-Math) | [Chapter-1](Chapter-1) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [referers](referers) 
+## [Getting-Paid-for-Software](Getting-Paid-for-Software) 
+Referenced by  [Chapter-1](Chapter-1) | [Economics-of-Software](Economics-of-Software) | [referers](referers) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
+## [Economics-of-Software](Economics-of-Software) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1](Chapter-1) | [Chapter-2](Chapter-2) | [Everything-is-a-NVH](Everything-is-a-NVH) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Programming-System](Programming-System) | [referers](referers) | [The-Part-Interface](The-Part-Interface) 
+## [Chapter-2](Chapter-2) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Economics-of-Software](Economics-of-Software) | [eco-systems](eco-systems) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [Open-Product-Licence](Open-Product-Licence) | [referers](referers) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) 
+## [The-Production-Process-diagram](The-Production-Process-diagram) 
+Referenced by  [A4W-Managers](A4W-Managers) | [Apps-For-Work](Apps-For-Work) | [Chapter-2](Chapter-2) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [Home](Home) | [referers](referers) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Part-Interface](The-Part-Interface) 
+## [The-On-Demand-Business](The-On-Demand-Business) 
+Referenced by  [Chapter-2](Chapter-2) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [referers](referers) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) 
+## [The-Digital-Product](The-Digital-Product) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [eco-systems](eco-systems) | [Home](Home) | [referers](referers) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Project](The-Project) | [Types-and-Schemas](Types-and-Schemas) 
+## [eco-systems](eco-systems) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2](Chapter-2) | [Open-Product-Licence](Open-Product-Licence) | [referers](referers) | [The-Digital-Product](The-Digital-Product) 
+## [Apps-For-Work](Apps-For-Work) 
+Referenced by  [An-A4W-file](An-A4W-file) | [Chapter-2](Chapter-2) | [Economics-of-Software](Economics-of-Software) | [eco-systems](eco-systems) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [referers](referers) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Part-Interface](The-Part-Interface) | [The-Production-Process-diagram](The-Production-Process-diagram) | [Types-and-Schemas](Types-and-Schemas) 
+## [How-To-Get-Paid](How-To-Get-Paid) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2](Chapter-2) | [Open-Product-Licence](Open-Product-Licence) | [referers](referers) | [The-Project](The-Project) 
+## [Open-Product-Licence](Open-Product-Licence) 
+Referenced by  [Chapter-2](Chapter-2) | [Chapter-3](Chapter-3) | [eco-systems](eco-systems) | [How-To-Get-Paid](How-To-Get-Paid) | [referers](referers) 
+## [Chapter-3](Chapter-3) 
+Referenced by  [Home](Home) | [Open-Product-Licence](Open-Product-Licence) | [referers](referers) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+## [The-Project](The-Project) 
+Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-2](Chapter-2) | [Chapter-3](Chapter-3) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [referers](referers) | [The-Digital-Product](The-Digital-Product) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Part-Interface](The-Part-Interface) 
+## [Programming-System](Programming-System) 
+Referenced by  [Economics-of-Software](Economics-of-Software) | [Home](Home) | [Priming-The-Pump](Priming-The-Pump) | [referers](referers) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+## [Priming-The-Pump](Priming-The-Pump) 
+Referenced by  [Programming-System](Programming-System) | [referers](referers) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+## [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [Chapter-3](Chapter-3) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [Home](Home) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [referers](referers) 
+## [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
+Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [referers](referers) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+## [Canonicalization-of-Data](Canonicalization-of-Data) 
+Referenced by  [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [Everything-is-a-NVH](Everything-is-a-NVH) | [referers](referers) | [The-Project](The-Project) | [Types-and-Schemas](Types-and-Schemas) 
+## [Everything-is-a-NVH](Everything-is-a-NVH) 
+Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-4](Chapter-4) | [Economics-of-Software](Economics-of-Software) | [referers](referers) | [Types-and-Schemas](Types-and-Schemas) 
+## [Chapter-4](Chapter-4) 
+Referenced by  [Everything-is-a-NVH](Everything-is-a-NVH) | [Home](Home) | [referers](referers) | [The-Garment-Industry](The-Garment-Industry) 
+## [The-Garment-Industry](The-Garment-Industry) 
+Referenced by  [Chapter-4](Chapter-4) | [Home](Home) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [referers](referers) 
+## [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
+Referenced by  [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [referers](referers) | [The-Garment-Industry](The-Garment-Industry) | [The-On-Demand-Business](The-On-Demand-Business) 
+## [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
+Referenced by  [Autototes](Autototes) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [referers](referers) 
+## [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
+Referenced by  [Autototes](Autototes) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [referers](referers) 
+## [Autototes](Autototes) 
+Referenced by  [Chapter-5](Chapter-5) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [referers](referers) 
+## [Chapter-5](Chapter-5) 
+Referenced by  [Autototes](Autototes) | [Home](Home) | [referers](referers) | [The-Part-Interface](The-Part-Interface) 
+## [The-Part-Interface](The-Part-Interface) 
+Referenced by  [An-A4W-file](An-A4W-file) | [Apps-For-Work](Apps-For-Work) | [Chapter-5](Chapter-5) | [Economics-of-Software](Economics-of-Software) | [referers](referers) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) 
+## [The-Part-Interface---Overview](The-Part-Interface---Overview) 
+Referenced by  [referers](referers) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Principles](The-Part-Interface---Principles) 
+## [The-Part-Interface---Principles](The-Part-Interface---Principles) 
+Referenced by  [referers](referers) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [Traversing-a-Part](Traversing-a-Part) 
+## [Traversing-a-Part](Traversing-a-Part) 
+Referenced by  [Mutability-of-Parts](Mutability-of-Parts) | [referers](referers) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [Writing-a-Part](Writing-a-Part) 
+## [Mutability-of-Parts](Mutability-of-Parts) 
+Referenced by  [referers](referers) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [Traversing-a-Part](Traversing-a-Part) 
+## [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
+Referenced by  [Mutability-of-Parts](Mutability-of-Parts) | [referers](referers) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+## [The-Part-Interface---Details](The-Part-Interface---Details) 
+Referenced by  [referers](referers) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [ValueTypes](ValueTypes) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
+## [Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
+Referenced by  [referers](referers) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) | [Writing-a-Part](Writing-a-Part) 
+## [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
+Referenced by  [referers](referers) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part](Writing-a-Part) 
+## [Writing-a-Part](Writing-a-Part) 
+Referenced by  [referers](referers) | [Traversing-a-Part](Traversing-a-Part) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+## [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+Referenced by  [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) | [referers](referers) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [Writing-a-Part](Writing-a-Part) 
+## [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
+Referenced by  [Exception-Handling](Exception-Handling) | [referers](referers) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+## [Exception-Handling](Exception-Handling) 
+Referenced by  [Extending-Parts](Extending-Parts) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) | [referers](referers) 
+## [Extending-Parts](Extending-Parts) 
+Referenced by  [Exception-Handling](Exception-Handling) | [Function-Part-Piping](Function-Part-Piping) | [referers](referers) 
+## [Function-Part-Piping](Function-Part-Piping) 
+Referenced by  [Extending-Parts](Extending-Parts) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [referers](referers) 
+## [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
+Referenced by  [A4W-Managers](A4W-Managers) | [An-A4W-file](An-A4W-file) | [Function-Part-Piping](Function-Part-Piping) | [Part-Factory:---creating-a-part](Part-Factory:---creating-a-part) | [referers](referers) | [The-Production-Process-diagram](The-Production-Process-diagram) 
+## [Part-Factory:---creating-a-part](Part-Factory:---creating-a-part) 
+Referenced by  [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [referers](referers) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
+## [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
+Referenced by  [Part-Factory:---creating-a-part](Part-Factory:---creating-a-part) | [referers](referers) | [Types-and-Schemas](Types-and-Schemas) 
+## [Types-and-Schemas](Types-and-Schemas) 
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Everything-is-a-NVH](Everything-is-a-NVH) | [referers](referers) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) | [The-Digital-Product](The-Digital-Product) | [ValueTypes](ValueTypes) 
+## [ValueTypes](ValueTypes) 
+Referenced by  [referers](referers) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Types-and-Schemas](Types-and-Schemas) 
+## [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
+Referenced by  [Chapter-6](Chapter-6) | [referers](referers) | [ValueTypes](ValueTypes) 
+## [Chapter-6](Chapter-6) 
+Referenced by  [An-A4W-file](An-A4W-file) | [Home](Home) | [referers](referers) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
+## [An-A4W-file](An-A4W-file) 
+Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [A4W-Managers](A4W-Managers) | [A4W-Technical-Structure](A4W-Technical-Structure) | [Apps-For-Work](Apps-For-Work) | [Chapter-6](Chapter-6) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [referers](referers) | [The-Part-Interface](The-Part-Interface) 
+## [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") 
+Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [An-A4W-file](An-A4W-file) | [referers](referers) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
+## [A4W-Technical-Structure](A4W-Technical-Structure) 
+Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [An-A4W-file](An-A4W-file) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [referers](referers) 
+## [Making-an-A4W-a-service](Making-an-A4W-a-service) 
+Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) | [referers](referers) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+## [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) 
+Referenced by  [Making-an-A4W-a-service](Making-an-A4W-a-service) | [referers](referers) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+## [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+Referenced by  [A4W-Managers](A4W-Managers) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [implementation-notes](implementation-notes) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) | [referers](referers) | [The-Production-Process-diagram](The-Production-Process-diagram) 
+## [A4W-Managers](A4W-Managers) 
+Referenced by  [An-A4W-file](An-A4W-file) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [referers](referers) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Production-Process-diagram](The-Production-Process-diagram) 
+## [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
+Referenced by  [A4W-Managers](A4W-Managers) | [Chapter-7](Chapter-7) | [referers](referers) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+## [Chapter-7](Chapter-7) 
+Referenced by  [Appendix](Appendix) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Home](Home) | [referers](referers) 
+## [Appendix](Appendix) 
+Referenced by  [Chapter-7](Chapter-7) | [Glossary](Glossary) | [Home](Home) | [referers](referers) 
+## [Glossary](Glossary) 
+Referenced by  [Appendix](Appendix) | [History-of-the-name](History-of-the-name) | [Home](Home) | [referers](referers) 
+## [History-of-the-name](History-of-the-name) 
+Referenced by  [Glossary](Glossary) | [implementation-notes](implementation-notes) | [referers](referers) 
+## [implementation-notes](implementation-notes) 
+Referenced by  [History-of-the-name](History-of-the-name) | [Part-Diff](Part-Diff) | [referers](referers) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [VDY-3D-file-parsing](VDY-3D-file-parsing) 
+## [Part-Diff](Part-Diff) 
+Referenced by  [implementation-notes](implementation-notes) | [referers](referers) | [Use-Cases](Use-Cases) 
+## [Use-Cases](Use-Cases) 
+Referenced by  [Changing-Style-Size](Changing-Style-Size) | [Converting-Measurements](Converting-Measurements) | [Part-Diff](Part-Diff) | [referers](referers) 
+## [Changing-Style-Size](Changing-Style-Size) 
+Referenced by  [referers](referers) | [Use-Cases](Use-Cases) | [VDY-3D-file-parsing](VDY-3D-file-parsing) 
+## [VDY-3D-file-parsing](VDY-3D-file-parsing) 
+Referenced by  [Changing-Style-Size](Changing-Style-Size) | [Converting-Measurements](Converting-Measurements) | [implementation-notes](implementation-notes) | [referers](referers) 
+## [Converting-Measurements](Converting-Measurements) 
+Referenced by  [referers](referers) | [Use-Cases](Use-Cases) | [VDY-3D-file-parsing](VDY-3D-file-parsing) 
+## [Contents](Contents) 
+Referenced by  [Converting-Measurements](Converting-Measurements) | [Home](Home) | [referers](referers) 

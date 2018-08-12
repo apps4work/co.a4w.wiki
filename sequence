@@ -21,9 +21,15 @@ init () {
 
 referers () {
    SOURCE=$1
-   echo "## $1 linked to from " >> referers.md
-   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${CONTENTS_FILE} ` | sed 's/.md//g' | awk '{print " ["$1"]("$1")"} ' | paste -s -d\| | awk '{print "Referenced by "$0}'
+   echo "## [$1]($1) " >> referers.md
+   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${CONTENTS_FILE} | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         
+}
+
+make_referers () {
+   echo "# Referers " > referers.md
+   do_for_all_in_sequence referers >> referers.md
+   WARN "referers.md replaced"       
 }
 
 prev () {
@@ -103,7 +109,11 @@ elif [[ "$1" = "contents" ]] ; then
   
   exit
 
-elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "referers" || "$1" == "pointers" ]] ; then
+elif [[ "$1" == "referers"  ]] ; then
+  make_referers
+  exit
+
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers"  ]] ; then
    do_for_all_in_sequence $1
 elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence remove
