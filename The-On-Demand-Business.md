@@ -131,7 +131,9 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
+
 ***
 [Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| The-On-Demand-Business \| [Next: The-Digital-Product](The-Digital-Product)  
-Referenced by  [Chapter-2](Chapter-2) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  
+Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  
 

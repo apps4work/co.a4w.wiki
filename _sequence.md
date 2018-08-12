@@ -1,5 +1,5 @@
 Home
-Chapter-1
+Chapter-1-The-Problem
 Hardware-mindset
 We-Can-Do-Better
 Leaving-Money-on-the-Table
@@ -9,7 +9,7 @@ Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
 
-Chapter-2
+Chapter-2-The-Solution
 The-Production-Process-diagram
 The-On-Demand-Business
 The-Digital-Product
@@ -18,7 +18,7 @@ Apps-For-Work
 How-To-Get-Paid
 Open-Product-Licence
 
-Chapter-3
+Chapter-3 The-Project
 The-Project
 Programming-System
 Priming-The-Pump
@@ -27,7 +27,7 @@ Data-Files,-Programs,-Classes,-Objects
 Canonicalization-of-Data
 Everything-is-a-NVH
 
-Chapter-4
+Chapter-4-Apps-For-Work-in-the-Garment-Industry
 The-Garment-Industry
 
 On-Demand-Manufacturing-Factory
@@ -35,7 +35,7 @@ On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Autototes
 
-Chapter-5
+Chapter-5-The-Part-Interface
 The-Part-Interface
 The-Part-Interface---Overview
 The-Part-Interface---Principles
@@ -59,7 +59,7 @@ Types-and-Schemas
 ValueTypes
 Technical-Characteristics-of-ValueType-objects
 
-Chapter-6
+Chapter-6-Apps-For-Work
 An-A4W-file
 A4W-is-a-"portable-object"
 A4W-Technical-Structure
@@ -70,7 +70,7 @@ A4W-Managers
 co-a4w-create-A4wCreator
 
 
-Chapter-7
+Chapter-7-Conclusion
 
 Appendix
 

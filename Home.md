@@ -70,7 +70,9 @@ Or you can start with the [Contents](Contents) (which is automatically generated
 
 
 
+
+
 ***
-[Prev: none] \| Home \| [Next: Chapter-1](Chapter-1)  
-Referenced by  
+[Prev: none] \| Home \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
+Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project)  
 
