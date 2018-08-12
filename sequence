@@ -63,7 +63,8 @@ remove () {
 }
 
 contents () {
-  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  > $CONTENTS_FILE 
+  echo "> The Conetnts page is generated automatically from $SEQUENCE_FILE. Do not edit " > $CONTENTS_FILE
+  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
 }
 
 do_for_all () {

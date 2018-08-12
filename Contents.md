@@ -1,3 +1,4 @@
+> The Conetnts page is generated automatically from _sequence.md. Do not edit 
 1. [Home](Home)
 ## [Chapter-1](Chapter-1)
 1. [Hardware-mindset](Hardware-mindset)
