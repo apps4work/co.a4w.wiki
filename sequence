@@ -29,6 +29,7 @@ referers () {
 
 make_referers () {
    echo "# Referers " > ${REFERER_FILE}
+   echo "> This page is automatically built. Do not edit it" >> ${REFERER_FILE}
    do_for_all_in_sorted_sequence referers >> ${REFERER_FILE}
    WARN "${REFERER_FILE} replaced"       
 }
