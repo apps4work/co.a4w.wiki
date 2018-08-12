@@ -18,13 +18,12 @@ Apps-For-Work
 How-To-Get-Paid
 Open-Product-Licence
 
-
-
 Chapter-3
 The-Project
 Programming-System
 Priming-The-Pump
 Why-we-Might-Succeed
+Data-Files,-Programs,-Classes,-Objects
 Canonicalization-of-Data
 Everything-is-a-NVH
 
@@ -37,8 +36,6 @@ On--Demand-Pipeline-Math
 Autototes
 
 Chapter-5
-
-
 The-Part-Interface
 The-Part-Interface---Overview
 The-Part-Interface---Principles
@@ -50,17 +47,14 @@ Writing-a-Mutable-Part
 Writing-a-Part-From-Scratch
 Writing-a-Part
 Writing-a-Part-Wrapper
-Data-Files,-Programs,-Classes,-Objects
-JSON-and-the-Parts-Interface
 
+JSON-and-the-Parts-Interface
 Exception-Handling
 Extending-Parts
 Function-Part-Piping
 Function-Parts-and-Apps-For-Work
 Part-Factory:---creating-a-part
-
 Remote-Parts-and-Remote-Functions
-
 Types-and-Schemas
 ValueTypes
 Technical-Characteristics-of-ValueType-objects

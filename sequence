@@ -4,6 +4,7 @@ shift $OPTION_SHIFTS
 HELP "make a sequence from the .md files"
 
 SEQUENCE_FILE=_sequence.md
+CONTENTS_FILE=Contents.md
 TEMPFILE=_temp_file~~
 
 init () {
@@ -61,6 +62,10 @@ remove () {
   fi
 }
 
+contents () {
+  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{print "1. "$0"]("$0")"}'  > $CONTENTS_FILE 
+}
+
 do_for_all () {
         DO_THIS=$1
         WARN "Doing $DO_THIS for all files"
@@ -76,7 +81,7 @@ update_index () {
 	SOURCE=$1
 	remove $1
 
-#DONT INDENT THE FOLLOWING LINES!
+#DONT INDENT THE FOLLOWING LINES! (leading blanks causes the markdown syntax not to be interpreted by the markdown processor)
 	echo "
 ***
 `pointers $1`
@@ -89,6 +94,11 @@ update_index () {
 if [[ "$1" = "init" ]] ; then
   init
   WARN "new $SEQUENCE_FILE created"
+  exit
+
+elif [[ "$1" = "contents" ]] ; then
+  contents
+  WARN "new $CONTENTS_FILE created"
   exit
 
 elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "referers" || "$1" == "pointers" ]] ; then
