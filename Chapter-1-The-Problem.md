@@ -28,7 +28,8 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
+
 ***
-[Prev: Home](Home) \| Chapter-1-The-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
-Referenced by  [Home](Home)  
+[Prev: Contents](Contents) \| Chapter-1-The-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
+Referenced by  
 

@@ -42,6 +42,7 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
+
 ***
 [Prev: Glossary](Glossary) \| History-of-the-name \| [Next: implementation-notes](implementation-notes)  
 Referenced by  [Glossary](Glossary)  

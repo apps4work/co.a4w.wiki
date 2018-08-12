@@ -39,6 +39,7 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
+
 ***
 [Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| Making-an-A4W-a-service \| [Next: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)  
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure)  

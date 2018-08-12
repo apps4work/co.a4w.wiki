@@ -1,5 +1,6 @@
 > This Contents page is generated automatically from _sequence.md. Do not edit 
 1. [Home](Home)
+1. [Contents](Contents)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)
 1. [Hardware-mindset](Hardware-mindset)
 1. [We-Can-Do-Better](We-Can-Do-Better)
