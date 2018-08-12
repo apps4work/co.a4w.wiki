@@ -1,6 +1,11 @@
 FIXME: Tricks used to get paid for software
 
-* free
+It's a manifestly obvious that software can great, and has created, enormous value
+
+fixme: add image of company market values
+
+But creating value and appropriating value are two different issues.
+* free marketing supportwith hardware
 * monopoly
 * lock in
 * dongles
@@ -8,6 +13,7 @@ FIXME: Tricks used to get paid for software
 * ads
 * malware
 * trials
+* you are the product
 * subscriptions
 * SAS
 
