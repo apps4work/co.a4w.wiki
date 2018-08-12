@@ -1,5 +1,7 @@
 # What the problem is – why do you care [because you have this pain]
 
+> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 How we got here what are the critical issues? ( what are we solving for?)
 * [old/bad/absent stuff in the industry, Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
 * [opportunity for better (margins, TAT, etc)](We-Can-Do-Better)
