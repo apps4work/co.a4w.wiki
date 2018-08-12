@@ -8,6 +8,7 @@ CONTENTS_NAME="Contents"
 CONTENTS_FILE="CONTENTS_NAME.md"
 TEMP_FILE="_temp_file~~"
 REFERER_FILE="referers.md"
+WHOLE_FILE="_whole.md"
 
 init () {
 	if [ -e ${SEQUENCE_FILE} ] ; then
@@ -26,6 +27,13 @@ referers () {
    echo "## [$1]($1) " >> ${REFERER_FILE}
    grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${REFERER_FILE} | grep -v ${CONTENTS_FILE} | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         
+}
+
+file_part () {
+   SOURCE=$1
+   remove $SOURCE
+   echo "# FILE[$1]($1) " 
+   cat $SOURCE.md
 }
 
 make_referers () {
@@ -81,7 +89,7 @@ contents () {
 
 do_for_all_in_sequence () {
         DO_THIS=$1
-        WARN "Doing $DO_THIS for all files"
+        INFO "Doing $DO_THIS for all files"
 	while IFS='' read -r line || [[ -n "$line" ]]; do
                if [[ "$line" ]] ; then
 		       #INFO "doing $DO_THIS $line"
@@ -129,8 +137,17 @@ elif [[ "$1" == "referers"  ]] ; then
   make_referers
   exit
 
-elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers"  ]] ; then
-   do_for_all_in_sequence $1
+elif [[ "$1" == "whole"  ]] ; then
+  echo "Whole file automatically generated" > $WHOLE_FILE
+  do_for_all_in_sequence file_part >> $WHOLE_FILE
+  exit
+
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part"  ]] ; then
+   if [[ "$2" ]] ; then
+     $1 $2
+   else
+     do_for_all_in_sequence $1
+   fi
 elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence remove
    do_for_all_in_sequence update_index

@@ -164,7 +164,3 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-***
-[Prev: Appendix](Appendix) \| Glossary \| [Next: History-of-the-name](History-of-the-name)  
-Referenced by  [Appendix](Appendix) | [Contents](Contents) | [Home](Home)  
-

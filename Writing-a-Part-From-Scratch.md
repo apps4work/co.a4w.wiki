@@ -147,7 +147,3 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
-***
-[Prev: Writing-a-Mutable-Part](Writing-a-Mutable-Part) \| Writing-a-Part-From-Scratch \| [Next: Writing-a-Part](Writing-a-Part)  
-Referenced by  [Contents](Contents) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part](Writing-a-Part)  
-

@@ -1,3 +1,6 @@
+Whole file automatically generated
+[gx1:./sequence]WARNING [0;34mDoing file_part for all files[0m
+# FILE[Home](Home) 
 # The On-Demand Business
 How Apps For Work revolutionize Product Development
 
@@ -80,10 +83,7 @@ Or you can start with the [Contents](Contents) (which is automatically generated
 
 
 
-***
-[Prev: none] \| Home \| [Next: Contents](Contents)  
-Referenced by  [Chapter-3](Chapter-3) | [Contents](Contents)  
-
+# FILE[Contents](Contents) 
 > This Contents page is generated automatically from [_sequence.md](_sequence.md). Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
@@ -168,10 +168,7 @@ Referenced by  [Chapter-3](Chapter-3) | [Contents](Contents)
 
 
 
-***
-[Prev: Home](Home) \| Contents \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
-Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [A4W-Managers](A4W-Managers) | [A4W-Technical-Structure](A4W-Technical-Structure) | [An-A4W-file](An-A4W-file) | [Appendix](Appendix) | [Apps-For-Work](Apps-For-Work) | [Attractive-Math](Attractive-Math) | [Autototes](Autototes) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Changing-Style-Size](Changing-Style-Size) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) | [Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) | [Chapter-7-Conclusion](Chapter-7-Conclusion) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [Economics-of-Software](Economics-of-Software) | [eco-systems](eco-systems) | [Everything-is-a-NVH](Everything-is-a-NVH) | [Exception-Handling](Exception-Handling) | [Extending-Parts](Extending-Parts) | [Function-Part-Piping](Function-Part-Piping) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Glossary](Glossary) | [Hardware-mindset](Hardware-mindset) | [History-of-the-name](History-of-the-name) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [implementation-notes](implementation-notes) | [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) | [Mutability-of-Parts](Mutability-of-Parts) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [Open-Product-Licence](Open-Product-Licence) | [Part-Diff](Part-Diff) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Garment-Industry](The-Garment-Industry) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) | [Traversing-a-Part](Traversing-a-Part) | [Types-and-Schemas](Types-and-Schemas) | [Use-Cases](Use-Cases) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) | [ValueTypes](ValueTypes) | [We-Can-Do-Better](We-Can-Do-Better) | [Why-we-Might-Succeed](Why-we-Might-Succeed) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) | [Writing-a-Part](Writing-a-Part) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
-
+# FILE[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 # What the problem is – why do you care [because you have this pain]
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -210,10 +207,7 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
-***
-[Prev: Contents](Contents) \| Chapter-1-The-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
-Referenced by  [Contents](Contents)  
-
+# FILE[Hardware-mindset](Hardware-mindset) 
 
 The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many many pairs of scissors and the hands wielding them.
 
@@ -262,10 +256,7 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
-***
-[Prev: Chapter-1-The-Problem](Chapter-1-The-Problem) \| Hardware-mindset \| [Next: We-Can-Do-Better](We-Can-Do-Better)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents)  
-
+# FILE[We-Can-Do-Better](We-Can-Do-Better) 
 
 30 years ago the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
 It involved something like
@@ -331,10 +322,7 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
-***
-[Prev: Hardware-mindset](Hardware-mindset) \| We-Can-Do-Better \| [Next: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Hardware-mindset](Hardware-mindset)  
-
+# FILE[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
 The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going out of business even with that 100% markup.
 
@@ -390,10 +378,7 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 
 
 
-***
-[Prev: We-Can-Do-Better](We-Can-Do-Better) \| Leaving-Money-on-the-Table \| [Next: The-Billion-Dollar-App](The-Billion-Dollar-App)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Home](Home) | [We-Can-Do-Better](We-Can-Do-Better)  
-
+# FILE[The-Billion-Dollar-App](The-Billion-Dollar-App) 
 
 Consider this problem (and bear with me if this makes no sense to you):
 
@@ -466,10 +451,7 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
-***
-[Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) \| The-Billion-Dollar-App \| [Next: Attractive-Math](Attractive-Math)  
-Referenced by  [Contents](Contents) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
-
+# FILE[Attractive-Math](Attractive-Math) 
 FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
 
 A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.
@@ -507,10 +489,7 @@ This is clearly true not only of faces but bodies. Including the fact that "attr
 
 
 
-***
-[Prev: The-Billion-Dollar-App](The-Billion-Dollar-App) \| Attractive-Math \| [Next: Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  
-Referenced by  [Contents](Contents) | [The-Billion-Dollar-App](The-Billion-Dollar-App)  
-
+# FILE[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 
 The world has more programming talent than it is usefully deploying.
 
@@ -553,10 +532,7 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
-***
-[Prev: Attractive-Math](Attractive-Math) \| Utilization-of-Programming-Talent \| [Next: Getting-Paid-for-Software](Getting-Paid-for-Software)  
-Referenced by  [Attractive-Math](Attractive-Math) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents)  
-
+# FILE[Getting-Paid-for-Software](Getting-Paid-for-Software) 
 FIXME: Tricks used to get paid for software
 
 
@@ -579,10 +555,7 @@ FIXME: Tricks used to get paid for software
 
 
 
-***
-[Prev: Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) \| Getting-Paid-for-Software \| [Next: Economics-of-Software](Economics-of-Software)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  
-
+# FILE[Economics-of-Software](Economics-of-Software) 
 fixme: editing, context, refs
 
 ## The business of Amazon is scale
@@ -648,34 +621,7 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
-***
-[Prev: Getting-Paid-for-Software](Getting-Paid-for-Software) \| Economics-of-Software \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -706,10 +652,7 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
-***
-[Prev: Economics-of-Software](Economics-of-Software) \| Chapter-2-The-Solution \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
-Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software)  
-
+# FILE[The-Production-Process-diagram](The-Production-Process-diagram) 
 Imagine a fully automated product design and manufacturing process.
 
 A human describes what they want, and  a series of robots and machines in a process orchestrated by computers turn the concept into a physical manifestation.
@@ -796,10 +739,7 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
-***
-[Prev: Chapter-2-The-Solution](Chapter-2-The-Solution) \| The-Production-Process-diagram \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Home](Home)  
-
+# FILE[The-On-Demand-Business](The-On-Demand-Business) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
 The Industrial Revolution introduced "dumb machines" that were really good at making the same thing over and over again. Machines were dumb; that's all they could do.
@@ -943,10 +883,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
-***
-[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| The-On-Demand-Business \| [Next: The-Digital-Product](The-Digital-Product)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  
-
+# FILE[The-Digital-Product](The-Digital-Product) 
 ## The Digital Product - Stranger than Fact.
 
 Nowadays everybody knows how to do computing. Everybody knows how to click on a button with a mouse and make a window open. They understand that a window can be partially obscured if  another window is on top of it.
@@ -1034,10 +971,7 @@ It is not the solution to all problems,  it is an organization of data and progr
 
 
 
-***
-[Prev: The-On-Demand-Business](The-On-Demand-Business) \| The-Digital-Product \| [Next: eco-systems](eco-systems)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Contents](Contents) | [Home](Home) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Project](The-Project)  
-
+# FILE[eco-systems](eco-systems) 
 
 "Let's create an eco-system in which lots of programmers invest their time in making my product line better" is much easier said than done. 
 
@@ -1083,10 +1017,7 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
-***
-[Prev: The-Digital-Product](The-Digital-Product) \| eco-systems \| [Next: Apps-For-Work](Apps-For-Work)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [The-Digital-Product](The-Digital-Product)  
-
+# FILE[Apps-For-Work](Apps-For-Work) 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
 
 Our technical objective is for third-party programming (which means any programmer) to be able to fill "gaps" (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be "dropped into " a system as easily as adding a App to a phone. "Apps for Work" to get work done just like Apps for phones get play done.
@@ -1150,10 +1081,7 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
-***
-[Prev: eco-systems](eco-systems) \| Apps-For-Work \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [eco-systems](eco-systems) | [Home](Home) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram)  
-
+# FILE[How-To-Get-Paid](How-To-Get-Paid) 
 tl;dr;
 We use the fact that peple expect to pay for physical products to pay for software that helps created the products.
 
@@ -1239,10 +1167,7 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
-***
-[Prev: Apps-For-Work](Apps-For-Work) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [The-Project](The-Project)  
-
+# FILE[Open-Product-Licence](Open-Product-Licence) 
 fixme
 
 
@@ -1274,34 +1199,7 @@ fixme
 
 
 
-***
-[Prev: How-To-Get-Paid](How-To-Get-Paid) \| Open-Product-Licence \| [Next: Chapter-3-The-Project](Chapter-3-The-Project)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [How-To-Get-Paid](How-To-Get-Paid)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Chapter-3-The-Project](Chapter-3-The-Project) 
 how to make the solution happen – how does it get done. Why we Might Succeed, what you should do
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -1327,10 +1225,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
-***
-[Prev: Open-Product-Licence](Open-Product-Licence) \| Chapter-3-The-Project \| [Next: The-Project](The-Project)  
-Referenced by  [Contents](Contents) | [Open-Product-Licence](Open-Product-Licence)  
-
+# FILE[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
 
@@ -1382,10 +1277,7 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
-***
-[Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| The-Project \| [Next: Programming-System](Programming-System)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [The-Digital-Product](The-Digital-Product) | [The-On-Demand-Business](The-On-Demand-Business)  
-
+# FILE[Programming-System](Programming-System) 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
 
 1. Product data exists in all sorts of files such as DXF, OBJ, JPG. The normal way to send a bunch of files is to collect them into a ZIP file.
@@ -1435,10 +1327,7 @@ Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The
 
 
 
-***
-[Prev: The-Project](The-Project) \| Programming-System \| [Next: Priming-The-Pump](Priming-The-Pump)  
-Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [Home](Home) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
-
+# FILE[Priming-The-Pump](Priming-The-Pump) 
 ### tl;dr;
 Get data owners to provide data as their chosen NVH format.
 
@@ -1490,10 +1379,7 @@ My solution involves multiple steps:
 
 
 
-***
-[Prev: Programming-System](Programming-System) \| Priming-The-Pump \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
-Referenced by  [Contents](Contents) | [Programming-System](Programming-System) | [The-Project](The-Project)  
-
+# FILE[Why-we-Might-Succeed](Why-we-Might-Succeed) 
 
 "All we need is everyone to follow our new standards API/file format/etc" is hardly a new clarion call. Many have tried; most have failed. Why should we think we have a chance?
 
@@ -1558,10 +1444,7 @@ Undoubtedly some companies in established advantageous positions will drag their
 
 
 
-***
-[Prev: Priming-The-Pump](Priming-The-Pump) \| Why-we-Might-Succeed \| [Next: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  
-Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Home](Home) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System)  
-
+# FILE[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
 # Data Files, Programs, Classes, Objects 
 
 ## Data files
@@ -1620,10 +1503,7 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
-***
-[Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
-Referenced by  [Contents](Contents) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
-
+# FILE[Canonicalization-of-Data](Canonicalization-of-Data) 
 #### tl;dr
 Any 'thing' can be represented in JSON. Add 'Types' so programs can understand what the 'thing' is. And we don't need syntax.
 ***
@@ -1711,10 +1591,7 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
-***
-[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| Canonicalization-of-Data \| [Next: Everything-is-a-NVH](Everything-is-a-NVH)  
-Referenced by  [Contents](Contents) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [The-Project](The-Project)  
-
+# FILE[Everything-is-a-NVH](Everything-is-a-NVH) 
 ```
 The Multiverse
   /Our_universe
@@ -1797,34 +1674,7 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
-***
-[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| Everything-is-a-NVH \| [Next: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  
-Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 Apps For Work in the Garment Industry – what is does for everyone
 (ie what it does for you) “a case study for a specific industry”
 
@@ -1854,10 +1704,7 @@ Apps For Work in the Garment Industry – what is does for everyone
 
 
 
-***
-[Prev: Everything-is-a-NVH](Everything-is-a-NVH) \| Chapter-4-Apps-For-Work-in-the-Garment-Industry \| [Next: The-Garment-Industry](The-Garment-Industry)  
-Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH)  
-
+# FILE[The-Garment-Industry](The-Garment-Industry) 
 > fixme. this is the outline only. Kirby has the lead. 
 
 ## Apps For Work in the Garment Industry – what is does for everyone
@@ -1943,34 +1790,7 @@ Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH)
 
 
 
-***
-[Prev: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) \| The-Garment-Industry \| [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
-Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Contents](Contents) | [Home](Home)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
 The idea of an On-demand Manufacturing Factory is that takes in digital Specifications of product that needs to be manufactured and the factory manufactures it.
 
 The digital specification is a fully resolved A4W file (or the equivalent Part). Fully resolved means that all choices have been made. At one time the A4W may have said that it can made in Small, Medium or Large, in Red, White or Blue. The fully resolved A4W would say, for example, "Large", "Blue".
@@ -2017,10 +1837,7 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
-***
-[Prev: The-Garment-Industry](The-Garment-Industry) \| On-Demand-Manufacturing-Factory \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
-Referenced by  [Contents](Contents) | [The-Garment-Industry](The-Garment-Industry) | [The-On-Demand-Business](The-On-Demand-Business)  
-
+# FILE[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 On linear pipeline it is only possible (or at least only practical) to have buffers between operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
 
 The advantage of a dedicated input queue for an operator is
@@ -2087,10 +1904,7 @@ The physical implementation of buffer using conveyor system leaves much to be de
 
 
 
-***
-[Prev: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) \| On-Demand-Pipeline-Buffers \| [Next: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
-Referenced by  [Contents](Contents) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
-
+# FILE[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
 A manufacturing production line is a pipe: a series of operations done in a particular order.
 
  a>b>c>d>e  _(fixme: draw nicely)_
@@ -2184,10 +1998,7 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
-***
-[Prev: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) \| On--Demand-Pipeline-Math \| [Next: Autototes](Autototes)  
-Referenced by  [Contents](Contents) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
-
+# FILE[Autototes](Autototes) 
 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
 
@@ -2260,34 +2071,7 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
-***
-[Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Autototes \| [Next: Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface)  
-Referenced by  [Contents](Contents) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -2311,10 +2095,7 @@ Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Au
 
 
 
-***
-[Prev: Autototes](Autototes) \| Chapter-5-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
-Referenced by  [Autototes](Autototes) | [Contents](Contents)  
-
+# FILE[The-Part-Interface](The-Part-Interface) 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](An-A4W-File) which is used by real people.
 
 
@@ -2354,10 +2135,7 @@ The `Part interface` is how programs deal with the Object content that's in an A
 
 
 
-***
-[Prev: Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) \| The-Part-Interface \| [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
-Referenced by  [An-A4W-file](An-A4W-file) | [Apps-For-Work](Apps-For-Work) | [Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  
-
+# FILE[The-Part-Interface---Overview](The-Part-Interface---Overview) 
 This is the necessary and sufficient interface to make an Object be a
 Part.You should not write dependencies on any Part supporting any interface
 except this interface.
@@ -2443,10 +2221,7 @@ are also permitted)
 
 
 
-***
-[Prev: The-Part-Interface](The-Part-Interface) \| The-Part-Interface---Overview \| [Next: The-Part-Interface---Principles](The-Part-Interface---Principles)  
-Referenced by  [Contents](Contents) | [The-Part-Interface](The-Part-Interface)  
-
+# FILE[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
 
@@ -2522,10 +2297,7 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
-***
-[Prev: The-Part-Interface---Overview](The-Part-Interface---Overview) \| The-Part-Interface---Principles \| [Next: Traversing-a-Part](Traversing-a-Part)  
-Referenced by  [Contents](Contents) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview)  
-
+# FILE[Traversing-a-Part](Traversing-a-Part) 
 It is essential to the purpose of the `Part` interface that there is a well defined, singular, way for a program to process all of the content of as `Part` without any necessary dependence on knowledge of what the `Part` might contain.
 
 #### Dealing with All the content of a Part
@@ -2589,10 +2361,7 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
-***
-[Prev: The-Part-Interface---Principles](The-Part-Interface---Principles) \| Traversing-a-Part \| [Next: Mutability-of-Parts](Mutability-of-Parts)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [Writing-a-Part](Writing-a-Part)  
-
+# FILE[Mutability-of-Parts](Mutability-of-Parts) 
 ## Can a Part be changed?
 
 The `Part interface` includes methods that change the information stored in a Part.
@@ -2639,10 +2408,7 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
-***
-[Prev: Traversing-a-Part](Traversing-a-Part) \| Mutability-of-Parts \| [Next: The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)  
-Referenced by  [Contents](Contents) | [Traversing-a-Part](Traversing-a-Part)  
-
+# FILE[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
 Changing a Part is different from deriving a Part form an existing Part. The former actually changes teh Part; the latter makes it appear like a changed part. See [Writing a Part Wrapper](Writing-a-Part-Wrapper).
@@ -2682,10 +2448,7 @@ Our default implementations of PartObject and PartList permits a Part to be buil
 
 
 
-***
-[Prev: Mutability-of-Parts](Mutability-of-Parts) \| The-Part-Interface---Changing-a-Part \| [Next: The-Part-Interface---Details](The-Part-Interface---Details)  
-Referenced by  [Contents](Contents) | [Mutability-of-Parts](Mutability-of-Parts) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
-
+# FILE[The-Part-Interface---Details](The-Part-Interface---Details) 
 
 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs. The `Part interface` is how programs deal with theat `Part` Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
@@ -2729,10 +2492,7 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
-***
-[Prev: The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) \| The-Part-Interface---Details \| [Next: Writing-a-Mutable-Part](Writing-a-Mutable-Part)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Principles](The-Part-Interface---Principles)  
-
+# FILE[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
 
@@ -2779,10 +2539,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
-***
-[Prev: The-Part-Interface---Details](The-Part-Interface---Details) \| Writing-a-Mutable-Part \| [Next: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part](Writing-a-Part)  
-
+# FILE[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
 (fixme: outdent the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
 
 ## PartFromStructure
@@ -2932,10 +2689,7 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
-***
-[Prev: Writing-a-Mutable-Part](Writing-a-Mutable-Part) \| Writing-a-Part-From-Scratch \| [Next: Writing-a-Part](Writing-a-Part)  
-Referenced by  [Contents](Contents) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part](Writing-a-Part)  
-
+# FILE[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
 
@@ -3014,10 +2768,7 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
-***
-[Prev: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) \| Writing-a-Part \| [Next: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
-Referenced by  [Contents](Contents) | [Traversing-a-Part](Traversing-a-Part) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
-
+# FILE[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 
 A `Part Wrapper` adds value to (ie. changes!) an existing `Part` and  presents the result as a `Part`. It does not actually change the Part - it just makes it appear to have changed. See [Changing a Part](The-Part-Interface---Changing-a-Part) to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.
 
@@ -3096,34 +2847,7 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
-***
-[Prev: Writing-a-Part](Writing-a-Part) \| Writing-a-Part-Wrapper \| [Next: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [Writing-a-Part](Writing-a-Part)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
 The Parts Interface is intended to have a close relationship to JSON.
 
 1. JSON is a character syntax for expressing a data structure as a string, that uses special characters to separate the entities, to imply typing of the entities, and to convey the nested structure, and, necessarily, to escape the 'String end' character when not meaning a 'String end'. The Part's interface is a programming interface that has no data syntax; no reserved characters; explicit typing, and explicit nested structure, and no escaping in data characters.
@@ -3227,10 +2951,7 @@ Another example
 
 
 
-***
-[Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| JSON-and-the-Parts-Interface \| [Next: Exception-Handling](Exception-Handling)  
-Referenced by  [Contents](Contents) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
-
+# FILE[Exception-Handling](Exception-Handling) 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
 
 Rather than pepper every method with a long list of possible exceptions, or with a blanket "throws Exception", the `Part` exception handling rules are:
@@ -3312,10 +3033,7 @@ A client might:
 
 
 
-***
-[Prev: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) \| Exception-Handling \| [Next: Extending-Parts](Extending-Parts)  
-Referenced by  [Contents](Contents) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
-
+# FILE[Extending-Parts](Extending-Parts) 
 The objectives of the design of Part interface are, *in priority order*
 1. to allow future extension of the *information* without limitation. ie. there should be no object that cannot represented at the Part interface.
 2. to prevent parts or part clients being created that will be broken by new Parts or part clients.
@@ -3409,10 +3127,7 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
-***
-[Prev: Exception-Handling](Exception-Handling) \| Extending-Parts \| [Next: Function-Part-Piping](Function-Part-Piping)  
-Referenced by  [Contents](Contents) | [Exception-Handling](Exception-Handling)  
-
+# FILE[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
 
@@ -3459,10 +3174,7 @@ But it is easy to envisage a GUI that would have the same functional effect, but
 
 
 
-***
-[Prev: Extending-Parts](Extending-Parts) \| Function-Part-Piping \| [Next: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  
-Referenced by  [Contents](Contents) | [Extending-Parts](Extending-Parts) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  
-
+# FILE[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
 
 ### The paradigm for operating on Parts is
 ```
@@ -3518,10 +3230,7 @@ PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which
 
 
 
-***
-[Prev: Function-Part-Piping](Function-Part-Piping) \| Function-Parts-and-Apps-For-Work \| [Next: Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  
-Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [Function-Part-Piping](Function-Part-Piping) | [The-Production-Process-diagram](The-Production-Process-diagram)  
-
+# FILE[Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) 
 
 A Part can be created from an existing data source. How that is done is the business of whoever owns or knows about the data source, and may be done any way he wants. By convention he creates a Class PartFromSomething with a constructor 
 ```
@@ -3625,10 +3334,7 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
-***
-[Prev: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) \| Instantiating-a-Part-Using-the-Part-Factory \| [Next: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)  
-Referenced by  [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  
-
+# FILE[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Function-STPs). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
 The following mechanism (Using `com.smarttechpack.remote.` classes `RemotePartServer`, `RemotePart`, `RemoteFunctionServer`, and `RemoteFunction`) uses java's RMI mechanism, while hiding all the RMI details from the Part supplier and the Part client. _Other remoting mechanisms can be written_.
@@ -3710,10 +3416,7 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
-***
-[Prev: Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) \| Remote-Parts-and-Remote-Functions \| [Next: Types-and-Schemas](Types-and-Schemas)  
-Referenced by  [Contents](Contents) | [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  
-
+# FILE[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
 NVH's on their own aren't enough to modularize the semantics of the data. We need to describe semantics from the  "leaves" (tends to be tend to be called "types") , to  the whole tree (which tends to be called "Schemas") **and** all the way from leaves to the whole tree.
@@ -3775,10 +3478,7 @@ In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTy
 
 
 
-***
-[Prev: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) \| Types-and-Schemas \| [Next: ValueTypes](ValueTypes)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) | [The-Digital-Product](The-Digital-Product) | [ValueTypes](ValueTypes)  
-
+# FILE[ValueTypes](ValueTypes) 
 A `Part` is an object that connects a `name` to a typed `value`. *`ValueType`* describes that type of the value.
 
 In the Part Interface, the 'type' isn't identified by just a name such as "number" or "string". It is identified by an object that `implements ValueType`.  A `ValueType` is a java `Object` that knows how to deal with a particular type of value. Typically a `Part` object delegates most of the work on a `value` to the `ValueType`.
@@ -3859,10 +3559,7 @@ Valuetypes.
 
 
 
-***
-[Prev: Types-and-Schemas](Types-and-Schemas) \| ValueTypes \| [Next: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Types-and-Schemas](Types-and-Schemas)  
-
+# FILE[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
 1. It knows how to do things to the value on behalf of the Part.
@@ -3924,34 +3621,7 @@ FIXME:
 
 
 
-***
-[Prev: ValueTypes](ValueTypes) \| Technical-Characteristics-of-ValueType-objects \| [Next: Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work)  
-Referenced by  [Contents](Contents) | [ValueTypes](ValueTypes)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) 
 This chapter is the detailed explanation of Apps For Work
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -3971,10 +3641,7 @@ This chapter is the detailed explanation of Apps For Work
 
 
 
-***
-[Prev: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) \| Chapter-6-Apps-For-Work \| [Next: An-A4W-file](An-A4W-file)  
-Referenced by  [Contents](Contents) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
-
+# FILE[An-A4W-file](An-A4W-file) 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs using the [Part Interface](The-Part-Interface).
@@ -4029,10 +3696,7 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
-***
-[Prev: Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) \| An-A4W-file \| [Next: A4W-is-a-"portable-object"](A4W-is-a-"portable-object")  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) | [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [The-Part-Interface](The-Part-Interface)  
-
+# FILE[A4W-is-a-"portable-object"](A4W-is-a-"portable-object") 
 # An Application For Work (A4W, formerly The STP) is a "Portable Object".
 
 ## It is an "Object" in the Computer Science meaning of the word.
@@ -4097,10 +3761,7 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
-***
-[Prev: An-A4W-file](An-A4W-file) \| A4W-is-a-"portable-object" \| [Next: A4W-Technical-Structure](A4W-Technical-Structure)  
-Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
-
+# FILE[A4W-Technical-Structure](A4W-Technical-Structure) 
 * An A4W is a file - it can be manipulated using well known file operations such as copy, delete and attach to email
 * An A4W contains a collection of files, in a collection of folders, so it is actually a file in a well-known specialized format - a ZIP file. It can be created by "zipping" a folders, containing the appropriate files and folders.
 * (Fixme: the following is true but not yet useful. It depends on significant function derive from the JAR's Main program.) An A4W is "executable" meaning that it can be interpreted as a program by an appropriate programming system; specifically by a (Java Virtual Machine) JVM. To make this possible, the A4W is a specialized form of ZIP in a well-known format - a Java ARchive (JAR) file.
@@ -4136,10 +3797,7 @@ Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [Why-we-Might
 
 
 
-***
-[Prev: A4W-is-a-"portable-object"](A4W-is-a-"portable-object") \| A4W-Technical-Structure \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [An-A4W-file](An-A4W-file) | [Contents](Contents)  
-
+# FILE[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 #### tl;dr
 An A4W is a Part stored in a file, in a standard file format (WAR), than can be "dropped into" a Standard Web Application Server,  with automatically added files that make it browsable by a human and accessible data and/or function to other A4Ws running on the same server or other servers.
 
@@ -4189,10 +3847,7 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
-***
-[Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| Making-an-A4W-a-service \| [Next: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)  
-Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Contents](Contents)  
-
+# FILE[Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) 
 An STP is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "STP Aware", the deployed STP is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "STP Aware" each STP that is deployed on the WAS is capable of discovering other STPs deployed on the same WAS.
 
 This anables suitable STPs to provide services (to humans and programs) that involve multiple STPs. 
@@ -4316,10 +3971,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
-***
-[Prev: Making-an-A4W-a-service](Making-an-A4W-a-service) \| Making-Web-Application-Server-STP-Aware \| [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
-Referenced by  [Contents](Contents) | [Making-an-A4W-a-service](Making-an-A4W-a-service)  
-
+# FILE[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
 
@@ -4436,10 +4088,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
-***
-[Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) \| Technical-details-for-A4W-registration \| [Next: A4W-Managers](A4W-Managers)  
-Referenced by  [Contents](Contents) | [implementation-notes](implementation-notes) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) | [The-Production-Process-diagram](The-Production-Process-diagram)  
-
+# FILE[A4W-Managers](A4W-Managers) 
 
 
 The purpose of a A4W Manager is to permit many A4W's to inter-operate in a server. (Actually "in the internet"?).
@@ -4490,10 +4139,7 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
-***
-[Prev: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) \| A4W-Managers \| [Next: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  
-Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Production-Process-diagram](The-Production-Process-diagram)  
-
+# FILE[co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
 
 A4wCreator creates an A4W that can be deployed in a WAS.
 
@@ -4550,58 +4196,7 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
-***
-[Prev: A4W-Managers](A4W-Managers) \| co-a4w-create-A4wCreator \| [Next: Chapter-7-Conclusion](Chapter-7-Conclusion)  
-Referenced by  [A4W-Managers](A4W-Managers) | [Contents](Contents) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Chapter-7-Conclusion](Chapter-7-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -4621,34 +4216,7 @@ Concluding Arguments – which are …? Call to action?
 
 
 
-***
-[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-7-Conclusion \| [Next: Appendix](Appendix)  
-Referenced by  [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Appendix](Appendix) 
 Appendix
 
 
@@ -4670,58 +4238,7 @@ Appendix
 
 
 
-***
-[Prev: Chapter-7-Conclusion](Chapter-7-Conclusion) \| Appendix \| [Next: Glossary](Glossary)  
-Referenced by  [Chapter-7-Conclusion](Chapter-7-Conclusion) | [Contents](Contents) | [Home](Home)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Glossary](Glossary) 
 Note this glossary is sort of automatically generated (and sorted) from Kirby's glossary.xlsx, omitting internal use only terms.
 
 fixme: getting a complete glossary ( at least finiding the words, if not the description) and linking the pages to the glossary (and vice versa) should be a delegatable task (and partially programmed).
@@ -4888,34 +4405,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-***
-[Prev: Appendix](Appendix) \| Glossary \| [Next: History-of-the-name](History-of-the-name)  
-Referenced by  [Appendix](Appendix) | [Contents](Contents) | [Home](Home)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[History-of-the-name](History-of-the-name) 
 
 We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
 
@@ -4968,34 +4458,7 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
-***
-[Prev: Glossary](Glossary) \| History-of-the-name \| [Next: implementation-notes](implementation-notes)  
-Referenced by  [Contents](Contents) | [Glossary](Glossary)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[implementation-notes](implementation-notes) 
 ## Implementation Notes
 #### [Technical details for A4W registration](Technical-details-for-A4W-registration)
 #### [VDY-3D-file-parsing](VDY-3D-file-parsing)
@@ -5030,10 +4493,7 @@ Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Au
 
 
 
-***
-[Prev: History-of-the-name](History-of-the-name) \| implementation-notes \| [Next: Part-Diff](Part-Diff)  
-Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
-
+# FILE[Part-Diff](Part-Diff) 
 PartDiff.java contains code to determine the differences between two parts. It has an equals method to compare leaf nodes of two part hierarchies. The code is incomplete in the sense that when left of one part is compared with leaf nodes of other part, it cannot move to the next leaf. That is it couldn't traverse two part hierarchies simultaneously. 
 
 
@@ -5065,34 +4525,7 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
-***
-[Prev: implementation-notes](implementation-notes) \| Part-Diff \| [Next: Use-Cases](Use-Cases)  
-Referenced by  [Contents](Contents) | [implementation-notes](implementation-notes)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
+# FILE[Use-Cases](Use-Cases) 
 ## Use Cases
 We want the STP to be used by other programmers. Therefore it should be simple to use, at least for simple tasks.
 Nobody can foresee all possible use cases, so additions are welcome. Each use case should get a page of its own.
@@ -5135,10 +4568,7 @@ For adding new use cases there is [a template in the repository](https://github.
 
 
 
-***
-[Prev: Part-Diff](Part-Diff) \| Use-Cases \| [Next: Changing-Style-Size](Changing-Style-Size)  
-Referenced by  [Contents](Contents) | [Part-Diff](Part-Diff)  
-
+# FILE[Changing-Style-Size](Changing-Style-Size) 
 # Simple Use Case: Changing Style Size
 
 ## What We Have
@@ -5240,10 +4670,7 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
-***
-[Prev: Use-Cases](Use-Cases) \| Changing-Style-Size \| [Next: VDY-3D-file-parsing](VDY-3D-file-parsing)  
-Referenced by  [Contents](Contents) | [Use-Cases](Use-Cases)  
-
+# FILE[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
 ### `com.smarttechpack.io.PartFromXml.java`
@@ -5306,10 +4733,7 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 
 
 
-***
-[Prev: Changing-Style-Size](Changing-Style-Size) \| VDY-3D-file-parsing \| [Next: Converting-Measurements](Converting-Measurements)  
-Referenced by  [Changing-Style-Size](Changing-Style-Size) | [implementation-notes](implementation-notes)  
-
+# FILE[Converting-Measurements](Converting-Measurements) 
 # Simple Use Case: Converting Measurements
 
 ## What We Have
@@ -5379,128 +4803,4 @@ If neither party knows, it can't be done, and the question becomes can we detect
 
 
 
-
-***
-[Prev: VDY-3D-file-parsing](VDY-3D-file-parsing) \| Converting-Measurements \| [Next: none]  
-Referenced by  [Use-Cases](Use-Cases) | [VDY-3D-file-parsing](VDY-3D-file-parsing)  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-[Prev: Economics-of-Software](Economics-of-Software) \|  \| [Next: none]  
-Referenced by [Appendix](Appendix)|[Apps-For-Work](Apps-For-Work)|[Autototes](Autototes)|[Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Chapter-4](Chapter-4)|[Chapter-5](Chapter-5)|[Contents](Contents)|[Converting-Measurements](Converting-Measurements)|[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)|[Economics-of-Software](Economics-of-Software)|[Everything-is-a-NVH](Everything-is-a-NVH)|[Glossary](Glossary)|[History-of-the-name](History-of-the-name)|[How-To-Get-Paid](How-To-Get-Paid)|[implementation-notes](implementation-notes)|[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)|[Making-an-A4W-a-service](Making-an-A4W-a-service)|[Part-Diff](Part-Diff)|[Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)|[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)|[The-On-Demand-Business](The-On-Demand-Business)|[Use-Cases](Use-Cases)|[ValueTypes](ValueTypes) 
 
