@@ -53,7 +53,7 @@ Exception-Handling
 Extending-Parts
 Function-Part-Piping
 Function-Parts-and-Apps-For-Work
-Part-Factory:---creating-a-part
+Instantiating-a-Part-Using-the-Part-Factory
 Remote-Parts-and-Remote-Functions
 Types-and-Schemas
 ValueTypes
