@@ -63,7 +63,7 @@ remove () {
 }
 
 contents () {
-  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{print "1. "$0"]("$0")"}'  > $CONTENTS_FILE 
+  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{print "1. ["$0"]("$0")"}'  > $CONTENTS_FILE 
 }
 
 do_for_all () {
