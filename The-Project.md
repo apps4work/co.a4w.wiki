@@ -37,7 +37,8 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
+
 ***
 [Prev: Chapter-3](Chapter-3) \| The-Project \| [Next: Programming-System](Programming-System)  
-Referenced by [Chapter-2](Chapter-2)|[Chapter-3](Chapter-3)|[Home](Home)|[How-To-Get-Paid](How-To-Get-Paid)|[The-Digital-Product](The-Digital-Product)|[The-On-Demand-Business](The-On-Demand-Business) 
+Referenced by  [Chapter-2](Chapter-2)| [Chapter-3](Chapter-3)| [Home](Home)| [How-To-Get-Paid](How-To-Get-Paid)| [The-Digital-Product](The-Digital-Product)| [The-On-Demand-Business](The-On-Demand-Business) 
 

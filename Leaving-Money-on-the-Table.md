@@ -41,7 +41,8 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 
 
 
+
 ***
 [Prev: We-Can-Do-Better](We-Can-Do-Better) \| Leaving-Money-on-the-Table \| [Next: The-Billion-Dollar-App](The-Billion-Dollar-App)  
-Referenced by [Chapter-1](Chapter-1)|[Home](Home)|[We-Can-Do-Better](We-Can-Do-Better) 
+Referenced by  [Chapter-1](Chapter-1)| [Home](Home)| [We-Can-Do-Better](We-Can-Do-Better) 
 
