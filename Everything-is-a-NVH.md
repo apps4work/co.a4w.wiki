@@ -67,6 +67,7 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 ***
 [Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| Everything-is-a-NVH \| [Next: Chapter-4](Chapter-4)  
 Referenced by [Canonicalization-of-Data](Canonicalization-of-Data)|[Economics-of-Software](Economics-of-Software) 
