@@ -17,7 +17,9 @@
 
 
 
+
+
 ***
 [Prev: Autototes](Autototes) \| Chapter-5-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
-Referenced by  [Autototes](Autototes)  
+Referenced by  [Autototes](Autototes) | [Contents](Contents)  
 

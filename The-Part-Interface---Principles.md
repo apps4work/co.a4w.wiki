@@ -69,7 +69,9 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
+
 ***
 [Prev: The-Part-Interface---Overview](The-Part-Interface---Overview) \| The-Part-Interface---Principles \| [Next: Traversing-a-Part](Traversing-a-Part)  
-Referenced by  [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview)  
+Referenced by  [Contents](Contents) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview)  
 
