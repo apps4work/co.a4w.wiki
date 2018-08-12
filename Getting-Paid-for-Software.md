@@ -10,7 +10,9 @@ FIXME: Tricks used to get paid for software
 * trials
 * subscriptions
 * SAS
+
 vs
+
 a proper market
 
 
