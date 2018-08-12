@@ -1,6 +1,17 @@
 FIXME: Tricks used to get paid for software
 
-
+* free
+* monopoly
+* lock in
+* dongles
+* open source
+* ads
+* malware
+* trials
+* subscriptions
+* SAS
+vs
+a proper market
 
 
 
