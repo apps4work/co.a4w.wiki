@@ -48,7 +48,7 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 * Technical definition of the Parts Interface, A4W file , OPL
 
 ***
-Or you can start with the [Contents](Contents) (but it is way out of date; fixme) 
+Or you can start with the [Contents](Contents) (which is automatically generated) 
 ***
 
 
