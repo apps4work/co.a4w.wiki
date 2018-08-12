@@ -32,7 +32,8 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
+
 ***
 [Prev: The-Digital-Product](The-Digital-Product) \| eco-systems \| [Next: Apps-For-Work](Apps-For-Work)  
-Referenced by  [Chapter-2](Chapter-2)| [The-Digital-Product](The-Digital-Product) 
+Referenced by  [Chapter-2](Chapter-2) | [The-Digital-Product](The-Digital-Product)  
 

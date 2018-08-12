@@ -48,7 +48,7 @@
 1. [Extending-Parts](Extending-Parts)
 1. [Function-Part-Piping](Function-Part-Piping)
 1. [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)
-1. [Part-Factory:---creating-a-part](Part-Factory:---creating-a-part)
+1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)
 1. [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [ValueTypes](ValueTypes)
