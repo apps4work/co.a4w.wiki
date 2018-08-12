@@ -22,7 +22,7 @@ init () {
 referers () {
    SOURCE=$1
    echo "## $1 linked to from " >> referers.md
-   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md ` | sed 's/.md//g' | awk '{print "["$1"]("$1")"}' | paste -s -d\| | awk '{print "Referenced by "$0}'
+   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${CONTENTS_FILE} ` | sed 's/.md//g' | awk '{print "["$1"]("$1")"}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         
 }
 
@@ -65,9 +65,10 @@ remove () {
 contents () {
   echo "> This Contents page is generated automatically from $SEQUENCE_FILE. Do not edit " > $CONTENTS_FILE
   cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
+  WARN "new $CONTENTS_FILE created"
 }
 
-do_for_all () {
+do_for_all_in_sequence () {
         DO_THIS=$1
         WARN "Doing $DO_THIS for all files"
 	while IFS='' read -r line || [[ -n "$line" ]]; do
@@ -99,14 +100,15 @@ if [[ "$1" = "init" ]] ; then
 
 elif [[ "$1" = "contents" ]] ; then
   contents
-  WARN "new $CONTENTS_FILE created"
+  
   exit
 
 elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "referers" || "$1" == "pointers" ]] ; then
-   do_for_all $1
+   do_for_all_in_sequence $1
 elif [[ "$1" == "" ]] ; then
-   do_for_all remove
-   do_for_all update_index
+   do_for_all_in_sequence remove
+   do_for_all_in_sequence update_index
+   contents
 else
    ABORT "unknown command! $1"
 fi

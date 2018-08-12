@@ -40,7 +40,8 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 ***
 [Prev: A4W-Managers](A4W-Managers) \| co-a4w-create-A4wCreator \| [Next: Chapter-7](Chapter-7)  
-Referenced by [A4W-Managers](A4W-Managers)|[Contents](Contents)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+Referenced by [A4W-Managers](A4W-Managers)|[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 

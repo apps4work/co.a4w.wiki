@@ -70,7 +70,8 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
 ***
 [Prev: Chapter-2](Chapter-2) \| The-Production-Process-diagram \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
-Referenced by [Apps-For-Work](Apps-For-Work)|[Chapter-2](Chapter-2)|[Contents](Contents)|[Home](Home) 
+Referenced by [Apps-For-Work](Apps-For-Work)|[Chapter-2](Chapter-2)|[Home](Home) 
 

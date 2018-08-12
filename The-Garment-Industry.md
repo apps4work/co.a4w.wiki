@@ -69,7 +69,8 @@
 
 
 
+
 ***
 [Prev: Chapter-4](Chapter-4) \| The-Garment-Industry \| [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
-Referenced by [Chapter-4](Chapter-4)|[Contents](Contents)|[Home](Home) 
+Referenced by [Chapter-4](Chapter-4)|[Home](Home) 
 

@@ -66,7 +66,8 @@ Or you can start with the [Contents](Contents) (which is automatically generated
 
 
 
+
 ***
 [Prev: none] \| Home \| [Next: Chapter-1](Chapter-1)  
-Referenced by [Contents](Contents) 
+Referenced by  
 
