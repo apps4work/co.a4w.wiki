@@ -1,5 +1,4 @@
 Whole file automatically generated
-[gx1:./sequence]WARNING [0;34mDoing file_part for all files[0m
 # FILE[Home](Home) 
 # The On-Demand Business
 How Apps For Work revolutionize Product Development

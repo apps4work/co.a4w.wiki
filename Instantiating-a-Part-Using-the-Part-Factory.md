@@ -101,3 +101,8 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
+***
+[Prev: Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) \| Instantiating-a-Part-Using-the-Part-Factory \| [Next: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)  
+Referenced by  [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [_whole](_whole)  
+

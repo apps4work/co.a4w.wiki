@@ -36,6 +36,11 @@ file_part () {
    cat $SOURCE.md
 }
 
+make_whole () {
+   echo "Whole file automatically generated" > $WHOLE_FILE
+   do_for_all_in_sequence file_part >> $WHOLE_FILE
+}
+
 make_referers () {
    echo "# Referers " > ${REFERER_FILE}
    echo "> This page is automatically built. Do not edit it" >> ${REFERER_FILE}
@@ -138,8 +143,7 @@ elif [[ "$1" == "referers"  ]] ; then
   exit
 
 elif [[ "$1" == "whole"  ]] ; then
-  echo "Whole file automatically generated" > $WHOLE_FILE
-  do_for_all_in_sequence file_part >> $WHOLE_FILE
+  make_whole
   exit
 
 elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part"  ]] ; then
@@ -150,8 +154,9 @@ elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointer
    fi
 elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence remove
-   do_for_all_in_sequence update_index
+   make_whole
    contents
+   do_for_all_in_sequence update_index
    make_referers
 else
    ABORT "unknown command! $1"

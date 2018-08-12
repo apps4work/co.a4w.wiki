@@ -37,3 +37,8 @@ Our default implementations of PartObject and PartList permits a Part to be buil
 
 
 
+
+***
+[Prev: Mutability-of-Parts](Mutability-of-Parts) \| The-Part-Interface---Changing-a-Part \| [Next: The-Part-Interface---Details](The-Part-Interface---Details)  
+Referenced by  [Contents](Contents) | [Mutability-of-Parts](Mutability-of-Parts) | [The-Part-Interface---Details](The-Part-Interface---Details) | [_whole](_whole) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
+

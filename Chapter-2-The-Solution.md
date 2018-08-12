@@ -28,3 +28,8 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
+
+***
+[Prev: Economics-of-Software](Economics-of-Software) \| Chapter-2-The-Solution \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
+Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [_whole](_whole)  
+
