@@ -41,7 +41,8 @@ For adding new use cases there is [a template in the repository](https://github.
 
 
 
+
 ***
 [Prev: Part-Diff](Part-Diff) \| Use-Cases \| [Next: Changing-Style-Size](Changing-Style-Size)  
-Referenced by  [Contents](Contents) | [Part-Diff](Part-Diff) | [_whole](_whole)  
+Referenced by  [Contents](Contents) | [Part-Diff](Part-Diff)  
 

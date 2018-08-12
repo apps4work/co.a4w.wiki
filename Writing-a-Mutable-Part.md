@@ -45,7 +45,8 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
+
 ***
 [Prev: The-Part-Interface---Details](The-Part-Interface---Details) \| Writing-a-Mutable-Part \| [Next: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Details](The-Part-Interface---Details) | [_whole](_whole) | [Writing-a-Part](Writing-a-Part)  
+Referenced by  [Contents](Contents) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part](Writing-a-Part)  
 

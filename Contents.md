@@ -84,7 +84,9 @@
 
 
 
+
+
 ***
 [Prev: Home](Home) \| Contents \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
-Referenced by  [Contents](Contents) | [Home](Home) | [_whole](_whole)  
+Referenced by  [Contents](Contents) | [Home](Home)  
 

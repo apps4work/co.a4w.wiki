@@ -102,7 +102,8 @@ Another example
 
 
 
+
 ***
 [Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| JSON-and-the-Parts-Interface \| [Next: Exception-Handling](Exception-Handling)  
-Referenced by  [Contents](Contents) | [_whole](_whole) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
+Referenced by  [Contents](Contents) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
 

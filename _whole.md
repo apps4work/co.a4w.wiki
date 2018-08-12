@@ -1,5 +1,5 @@
 Whole file automatically generated
-# FILE[Home](Home) 
+# FILE:[Home](Home) 
 # The On-Demand Business
 How Apps For Work revolutionize Product Development
 
@@ -15,74 +15,8 @@ and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- p
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
 Our initial focus is the [Garment Industry](The-Garment-Industry), and we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
-***
-> This is the outline of the book, and a dumping places for thoughts that might be included, or links to content, or the beginning of content:
 
-## [Chapter 1](Chapter-1) What the problem is – why do you care [because you have this pain]
-
-
-## [Chapter 2](Chapter-2)  [what the solution is](The-Production-Process-diagram) – what can be done about it
-
-
-
-## [Chapter 3](Chapter-3) how to make the solution happen – how does it get done. [Why we Might Succeed](Why-we-Might-Succeed), what you should do
-
-
-
-## [Chapter 4](Chapter-4) [Apps For Work in the Garment Industry – what is does for everyone](The-Garment-Industry)
- (ie what it does for you) “a case study for a specific industry”
-
-
-
-## [Chapter 5](Chapter-5) Part Interface
-
-## [Chapter 6](Chapter-6) Apps For Work 
-
-## [Chapter 7](Chapter-7) Concluding Arguments – which are …?  Call to action?
-
-## [Appendix](Appendix) 
-
-
-### Terminology /[Glossary](Glossary)
-         * end notes?
-### Technology 
-* [Schematic of the technology in detail](Programming-System)
-* Technical definition of the Parts Interface, A4W file , OPL
-
-***
-Or you can start with the [Contents](Contents) (which is automatically generated) 
-***
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE[Contents](Contents) 
+# FILE:[Contents](Contents) 
 > This Contents page is generated automatically from [_sequence.md](_sequence.md). Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
@@ -167,7 +101,9 @@ Or you can start with the [Contents](Contents) (which is automatically generated
 
 
 
-# FILE[Chapter-1-The-Problem](Chapter-1-The-Problem) 
+
+
+# FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 # What the problem is – why do you care [because you have this pain]
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -206,7 +142,8 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
-# FILE[Hardware-mindset](Hardware-mindset) 
+
+# FILE:[Hardware-mindset](Hardware-mindset) 
 
 The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many many pairs of scissors and the hands wielding them.
 
@@ -255,7 +192,8 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
-# FILE[We-Can-Do-Better](We-Can-Do-Better) 
+
+# FILE:[We-Can-Do-Better](We-Can-Do-Better) 
 
 30 years ago the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
 It involved something like
@@ -321,7 +259,8 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
-# FILE[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
+
+# FILE:[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
 The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going out of business even with that 100% markup.
 
@@ -377,7 +316,8 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 
 
 
-# FILE[The-Billion-Dollar-App](The-Billion-Dollar-App) 
+
+# FILE:[The-Billion-Dollar-App](The-Billion-Dollar-App) 
 
 Consider this problem (and bear with me if this makes no sense to you):
 
@@ -450,7 +390,8 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
-# FILE[Attractive-Math](Attractive-Math) 
+
+# FILE:[Attractive-Math](Attractive-Math) 
 FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
 
 A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.
@@ -488,7 +429,8 @@ This is clearly true not only of faces but bodies. Including the fact that "attr
 
 
 
-# FILE[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
+
+# FILE:[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 
 The world has more programming talent than it is usefully deploying.
 
@@ -531,9 +473,30 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
-# FILE[Getting-Paid-for-Software](Getting-Paid-for-Software) 
+
+# FILE:[Getting-Paid-for-Software](Getting-Paid-for-Software) 
 FIXME: Tricks used to get paid for software
 
+It's a manifestly obvious that software can great, and has created, enormous value
+
+fixme: add image of company market values
+
+But creating value and appropriating value are two different issues.
+* free marketing supportwith hardware
+* monopoly
+* lock in
+* dongles
+* open source
+* ads
+* malware
+* trials
+* you are the product
+* subscriptions
+* SAS
+
+vs
+
+a proper market
 
 
 
@@ -554,7 +517,7 @@ FIXME: Tricks used to get paid for software
 
 
 
-# FILE[Economics-of-Software](Economics-of-Software) 
+# FILE:[Economics-of-Software](Economics-of-Software) 
 fixme: editing, context, refs
 
 ## The business of Amazon is scale
@@ -620,7 +583,8 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
-# FILE[Chapter-2-The-Solution](Chapter-2-The-Solution) 
+
+# FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -651,7 +615,8 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
-# FILE[The-Production-Process-diagram](The-Production-Process-diagram) 
+
+# FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
 Imagine a fully automated product design and manufacturing process.
 
 A human describes what they want, and  a series of robots and machines in a process orchestrated by computers turn the concept into a physical manifestation.
@@ -738,7 +703,8 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
-# FILE[The-On-Demand-Business](The-On-Demand-Business) 
+
+# FILE:[The-On-Demand-Business](The-On-Demand-Business) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
 The Industrial Revolution introduced "dumb machines" that were really good at making the same thing over and over again. Machines were dumb; that's all they could do.
@@ -882,7 +848,8 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
-# FILE[The-Digital-Product](The-Digital-Product) 
+
+# FILE:[The-Digital-Product](The-Digital-Product) 
 ## The Digital Product - Stranger than Fact.
 
 Nowadays everybody knows how to do computing. Everybody knows how to click on a button with a mouse and make a window open. They understand that a window can be partially obscured if  another window is on top of it.
@@ -970,7 +937,8 @@ It is not the solution to all problems,  it is an organization of data and progr
 
 
 
-# FILE[eco-systems](eco-systems) 
+
+# FILE:[eco-systems](eco-systems) 
 
 "Let's create an eco-system in which lots of programmers invest their time in making my product line better" is much easier said than done. 
 
@@ -1016,7 +984,8 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
-# FILE[Apps-For-Work](Apps-For-Work) 
+
+# FILE:[Apps-For-Work](Apps-For-Work) 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
 
 Our technical objective is for third-party programming (which means any programmer) to be able to fill "gaps" (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be "dropped into " a system as easily as adding a App to a phone. "Apps for Work" to get work done just like Apps for phones get play done.
@@ -1080,7 +1049,8 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
-# FILE[How-To-Get-Paid](How-To-Get-Paid) 
+
+# FILE:[How-To-Get-Paid](How-To-Get-Paid) 
 tl;dr;
 We use the fact that peple expect to pay for physical products to pay for software that helps created the products.
 
@@ -1166,7 +1136,8 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
-# FILE[Open-Product-Licence](Open-Product-Licence) 
+
+# FILE:[Open-Product-Licence](Open-Product-Licence) 
 fixme
 
 
@@ -1198,7 +1169,8 @@ fixme
 
 
 
-# FILE[Chapter-3-The-Project](Chapter-3-The-Project) 
+
+# FILE:[Chapter-3-The-Project](Chapter-3-The-Project) 
 how to make the solution happen – how does it get done. Why we Might Succeed, what you should do
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -1224,7 +1196,8 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
-# FILE[The-Project](The-Project) 
+
+# FILE:[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
 
@@ -1276,7 +1249,8 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
-# FILE[Programming-System](Programming-System) 
+
+# FILE:[Programming-System](Programming-System) 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
 
 1. Product data exists in all sorts of files such as DXF, OBJ, JPG. The normal way to send a bunch of files is to collect them into a ZIP file.
@@ -1326,7 +1300,8 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
-# FILE[Priming-The-Pump](Priming-The-Pump) 
+
+# FILE:[Priming-The-Pump](Priming-The-Pump) 
 ### tl;dr;
 Get data owners to provide data as their chosen NVH format.
 
@@ -1378,7 +1353,8 @@ My solution involves multiple steps:
 
 
 
-# FILE[Why-we-Might-Succeed](Why-we-Might-Succeed) 
+
+# FILE:[Why-we-Might-Succeed](Why-we-Might-Succeed) 
 
 "All we need is everyone to follow our new standards API/file format/etc" is hardly a new clarion call. Many have tried; most have failed. Why should we think we have a chance?
 
@@ -1443,7 +1419,8 @@ Undoubtedly some companies in established advantageous positions will drag their
 
 
 
-# FILE[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
+
+# FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
 # Data Files, Programs, Classes, Objects 
 
 ## Data files
@@ -1502,7 +1479,8 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
-# FILE[Canonicalization-of-Data](Canonicalization-of-Data) 
+
+# FILE:[Canonicalization-of-Data](Canonicalization-of-Data) 
 #### tl;dr
 Any 'thing' can be represented in JSON. Add 'Types' so programs can understand what the 'thing' is. And we don't need syntax.
 ***
@@ -1590,7 +1568,10 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
-# FILE[Everything-is-a-NVH](Everything-is-a-NVH) 
+
+# FILE:[Everything-is-a-NVH](Everything-is-a-NVH) 
+> FIXME should be a sidebar
+
 ```
 The Multiverse
   /Our_universe
@@ -1673,7 +1654,8 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
-# FILE[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
+
+# FILE:[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 Apps For Work in the Garment Industry – what is does for everyone
 (ie what it does for you) “a case study for a specific industry”
 
@@ -1703,7 +1685,8 @@ Apps For Work in the Garment Industry – what is does for everyone
 
 
 
-# FILE[The-Garment-Industry](The-Garment-Industry) 
+
+# FILE:[The-Garment-Industry](The-Garment-Industry) 
 > fixme. this is the outline only. Kirby has the lead. 
 
 ## Apps For Work in the Garment Industry – what is does for everyone
@@ -1789,7 +1772,8 @@ Apps For Work in the Garment Industry – what is does for everyone
 
 
 
-# FILE[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
+
+# FILE:[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
 The idea of an On-demand Manufacturing Factory is that takes in digital Specifications of product that needs to be manufactured and the factory manufactures it.
 
 The digital specification is a fully resolved A4W file (or the equivalent Part). Fully resolved means that all choices have been made. At one time the A4W may have said that it can made in Small, Medium or Large, in Red, White or Blue. The fully resolved A4W would say, for example, "Large", "Blue".
@@ -1836,7 +1820,8 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
-# FILE[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
+
+# FILE:[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 On linear pipeline it is only possible (or at least only practical) to have buffers between operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
 
 The advantage of a dedicated input queue for an operator is
@@ -1903,7 +1888,8 @@ The physical implementation of buffer using conveyor system leaves much to be de
 
 
 
-# FILE[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
+
+# FILE:[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
 A manufacturing production line is a pipe: a series of operations done in a particular order.
 
  a>b>c>d>e  _(fixme: draw nicely)_
@@ -1997,7 +1983,8 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
-# FILE[Autototes](Autototes) 
+
+# FILE:[Autototes](Autototes) 
 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
 
@@ -2070,7 +2057,8 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
-# FILE[Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) 
+
+# FILE:[Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -2094,7 +2082,8 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
-# FILE[The-Part-Interface](The-Part-Interface) 
+
+# FILE:[The-Part-Interface](The-Part-Interface) 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](An-A4W-File) which is used by real people.
 
 
@@ -2134,7 +2123,8 @@ The `Part interface` is how programs deal with the Object content that's in an A
 
 
 
-# FILE[The-Part-Interface---Overview](The-Part-Interface---Overview) 
+
+# FILE:[The-Part-Interface---Overview](The-Part-Interface---Overview) 
 This is the necessary and sufficient interface to make an Object be a
 Part.You should not write dependencies on any Part supporting any interface
 except this interface.
@@ -2220,7 +2210,8 @@ are also permitted)
 
 
 
-# FILE[The-Part-Interface---Principles](The-Part-Interface---Principles) 
+
+# FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
 
@@ -2296,7 +2287,8 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
-# FILE[Traversing-a-Part](Traversing-a-Part) 
+
+# FILE:[Traversing-a-Part](Traversing-a-Part) 
 It is essential to the purpose of the `Part` interface that there is a well defined, singular, way for a program to process all of the content of as `Part` without any necessary dependence on knowledge of what the `Part` might contain.
 
 #### Dealing with All the content of a Part
@@ -2360,7 +2352,8 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
-# FILE[Mutability-of-Parts](Mutability-of-Parts) 
+
+# FILE:[Mutability-of-Parts](Mutability-of-Parts) 
 ## Can a Part be changed?
 
 The `Part interface` includes methods that change the information stored in a Part.
@@ -2407,7 +2400,8 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
-# FILE[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
+
+# FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
 Changing a Part is different from deriving a Part form an existing Part. The former actually changes teh Part; the latter makes it appear like a changed part. See [Writing a Part Wrapper](Writing-a-Part-Wrapper).
@@ -2447,7 +2441,8 @@ Our default implementations of PartObject and PartList permits a Part to be buil
 
 
 
-# FILE[The-Part-Interface---Details](The-Part-Interface---Details) 
+
+# FILE:[The-Part-Interface---Details](The-Part-Interface---Details) 
 
 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs. The `Part interface` is how programs deal with theat `Part` Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
@@ -2491,7 +2486,8 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
-# FILE[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
+
+# FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
 
@@ -2538,7 +2534,8 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
-# FILE[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
+
+# FILE:[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
 (fixme: outdent the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
 
 ## PartFromStructure
@@ -2688,7 +2685,8 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
-# FILE[Writing-a-Part](Writing-a-Part) 
+
+# FILE:[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
 
@@ -2767,7 +2765,8 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
-# FILE[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
+
+# FILE:[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 
 A `Part Wrapper` adds value to (ie. changes!) an existing `Part` and  presents the result as a `Part`. It does not actually change the Part - it just makes it appear to have changed. See [Changing a Part](The-Part-Interface---Changing-a-Part) to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.
 
@@ -2846,7 +2845,8 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
-# FILE[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
+
+# FILE:[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
 The Parts Interface is intended to have a close relationship to JSON.
 
 1. JSON is a character syntax for expressing a data structure as a string, that uses special characters to separate the entities, to imply typing of the entities, and to convey the nested structure, and, necessarily, to escape the 'String end' character when not meaning a 'String end'. The Part's interface is a programming interface that has no data syntax; no reserved characters; explicit typing, and explicit nested structure, and no escaping in data characters.
@@ -2950,7 +2950,8 @@ Another example
 
 
 
-# FILE[Exception-Handling](Exception-Handling) 
+
+# FILE:[Exception-Handling](Exception-Handling) 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
 
 Rather than pepper every method with a long list of possible exceptions, or with a blanket "throws Exception", the `Part` exception handling rules are:
@@ -3032,7 +3033,8 @@ A client might:
 
 
 
-# FILE[Extending-Parts](Extending-Parts) 
+
+# FILE:[Extending-Parts](Extending-Parts) 
 The objectives of the design of Part interface are, *in priority order*
 1. to allow future extension of the *information* without limitation. ie. there should be no object that cannot represented at the Part interface.
 2. to prevent parts or part clients being created that will be broken by new Parts or part clients.
@@ -3126,7 +3128,8 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
-# FILE[Function-Part-Piping](Function-Part-Piping) 
+
+# FILE:[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
 
@@ -3173,7 +3176,8 @@ But it is easy to envisage a GUI that would have the same functional effect, but
 
 
 
-# FILE[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
+
+# FILE:[Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) 
 
 ### The paradigm for operating on Parts is
 ```
@@ -3229,7 +3233,8 @@ PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which
 
 
 
-# FILE[Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) 
+
+# FILE:[Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) 
 
 A Part can be created from an existing data source. How that is done is the business of whoever owns or knows about the data source, and may be done any way he wants. By convention he creates a Class PartFromSomething with a constructor 
 ```
@@ -3333,7 +3338,8 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
-# FILE[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
+
+# FILE:[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Function-STPs). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
 The following mechanism (Using `com.smarttechpack.remote.` classes `RemotePartServer`, `RemotePart`, `RemoteFunctionServer`, and `RemoteFunction`) uses java's RMI mechanism, while hiding all the RMI details from the Part supplier and the Part client. _Other remoting mechanisms can be written_.
@@ -3415,7 +3421,8 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
-# FILE[Types-and-Schemas](Types-and-Schemas) 
+
+# FILE:[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
 NVH's on their own aren't enough to modularize the semantics of the data. We need to describe semantics from the  "leaves" (tends to be tend to be called "types") , to  the whole tree (which tends to be called "Schemas") **and** all the way from leaves to the whole tree.
@@ -3477,7 +3484,8 @@ In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTy
 
 
 
-# FILE[ValueTypes](ValueTypes) 
+
+# FILE:[ValueTypes](ValueTypes) 
 A `Part` is an object that connects a `name` to a typed `value`. *`ValueType`* describes that type of the value.
 
 In the Part Interface, the 'type' isn't identified by just a name such as "number" or "string". It is identified by an object that `implements ValueType`.  A `ValueType` is a java `Object` that knows how to deal with a particular type of value. Typically a `Part` object delegates most of the work on a `value` to the `ValueType`.
@@ -3558,7 +3566,8 @@ Valuetypes.
 
 
 
-# FILE[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
+
+# FILE:[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
 1. It knows how to do things to the value on behalf of the Part.
@@ -3620,7 +3629,8 @@ FIXME:
 
 
 
-# FILE[Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) 
+
+# FILE:[Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) 
 This chapter is the detailed explanation of Apps For Work
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -3640,7 +3650,8 @@ This chapter is the detailed explanation of Apps For Work
 
 
 
-# FILE[An-A4W-file](An-A4W-file) 
+
+# FILE:[An-A4W-file](An-A4W-file) 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs using the [Part Interface](The-Part-Interface).
@@ -3695,7 +3706,8 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
-# FILE[A4W-is-a-"portable-object"](A4W-is-a-"portable-object") 
+
+# FILE:[A4W-is-a-"portable-object"](A4W-is-a-"portable-object") 
 # An Application For Work (A4W, formerly The STP) is a "Portable Object".
 
 ## It is an "Object" in the Computer Science meaning of the word.
@@ -3760,7 +3772,8 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
-# FILE[A4W-Technical-Structure](A4W-Technical-Structure) 
+
+# FILE:[A4W-Technical-Structure](A4W-Technical-Structure) 
 * An A4W is a file - it can be manipulated using well known file operations such as copy, delete and attach to email
 * An A4W contains a collection of files, in a collection of folders, so it is actually a file in a well-known specialized format - a ZIP file. It can be created by "zipping" a folders, containing the appropriate files and folders.
 * (Fixme: the following is true but not yet useful. It depends on significant function derive from the JAR's Main program.) An A4W is "executable" meaning that it can be interpreted as a program by an appropriate programming system; specifically by a (Java Virtual Machine) JVM. To make this possible, the A4W is a specialized form of ZIP in a well-known format - a Java ARchive (JAR) file.
@@ -3796,7 +3809,8 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
-# FILE[Making-an-A4W-a-service](Making-an-A4W-a-service) 
+
+# FILE:[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 #### tl;dr
 An A4W is a Part stored in a file, in a standard file format (WAR), than can be "dropped into" a Standard Web Application Server,  with automatically added files that make it browsable by a human and accessible data and/or function to other A4Ws running on the same server or other servers.
 
@@ -3846,7 +3860,8 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
-# FILE[Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) 
+
+# FILE:[Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) 
 An STP is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "STP Aware", the deployed STP is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "STP Aware" each STP that is deployed on the WAS is capable of discovering other STPs deployed on the same WAS.
 
 This anables suitable STPs to provide services (to humans and programs) that involve multiple STPs. 
@@ -3970,7 +3985,8 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
-# FILE[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+
+# FILE:[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
 
@@ -4087,7 +4103,8 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
-# FILE[A4W-Managers](A4W-Managers) 
+
+# FILE:[A4W-Managers](A4W-Managers) 
 
 
 The purpose of a A4W Manager is to permit many A4W's to inter-operate in a server. (Actually "in the internet"?).
@@ -4138,7 +4155,8 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
-# FILE[co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
+
+# FILE:[co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
 
 A4wCreator creates an A4W that can be deployed in a WAS.
 
@@ -4195,7 +4213,8 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
-# FILE[Chapter-7-Conclusion](Chapter-7-Conclusion) 
+
+# FILE:[Chapter-7-Conclusion](Chapter-7-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
@@ -4215,7 +4234,8 @@ Concluding Arguments – which are …? Call to action?
 
 
 
-# FILE[Appendix](Appendix) 
+
+# FILE:[Appendix](Appendix) 
 Appendix
 
 
@@ -4237,7 +4257,8 @@ Appendix
 
 
 
-# FILE[Glossary](Glossary) 
+
+# FILE:[Glossary](Glossary) 
 Note this glossary is sort of automatically generated (and sorted) from Kirby's glossary.xlsx, omitting internal use only terms.
 
 fixme: getting a complete glossary ( at least finiding the words, if not the description) and linking the pages to the glossary (and vice versa) should be a delegatable task (and partially programmed).
@@ -4404,7 +4425,8 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-# FILE[History-of-the-name](History-of-the-name) 
+
+# FILE:[History-of-the-name](History-of-the-name) 
 
 We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
 
@@ -4457,7 +4479,8 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
-# FILE[implementation-notes](implementation-notes) 
+
+# FILE:[implementation-notes](implementation-notes) 
 ## Implementation Notes
 #### [Technical details for A4W registration](Technical-details-for-A4W-registration)
 #### [VDY-3D-file-parsing](VDY-3D-file-parsing)
@@ -4492,7 +4515,8 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
-# FILE[Part-Diff](Part-Diff) 
+
+# FILE:[Part-Diff](Part-Diff) 
 PartDiff.java contains code to determine the differences between two parts. It has an equals method to compare leaf nodes of two part hierarchies. The code is incomplete in the sense that when left of one part is compared with leaf nodes of other part, it cannot move to the next leaf. That is it couldn't traverse two part hierarchies simultaneously. 
 
 
@@ -4524,7 +4548,8 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
-# FILE[Use-Cases](Use-Cases) 
+
+# FILE:[Use-Cases](Use-Cases) 
 ## Use Cases
 We want the STP to be used by other programmers. Therefore it should be simple to use, at least for simple tasks.
 Nobody can foresee all possible use cases, so additions are welcome. Each use case should get a page of its own.
@@ -4567,7 +4592,8 @@ For adding new use cases there is [a template in the repository](https://github.
 
 
 
-# FILE[Changing-Style-Size](Changing-Style-Size) 
+
+# FILE:[Changing-Style-Size](Changing-Style-Size) 
 # Simple Use Case: Changing Style Size
 
 ## What We Have
@@ -4669,7 +4695,8 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
-# FILE[VDY-3D-file-parsing](VDY-3D-file-parsing) 
+
+# FILE:[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
 ### `com.smarttechpack.io.PartFromXml.java`
@@ -4732,7 +4759,8 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 
 
 
-# FILE[Converting-Measurements](Converting-Measurements) 
+
+# FILE:[Converting-Measurements](Converting-Measurements) 
 # Simple Use Case: Converting Measurements
 
 ## What We Have
@@ -4773,6 +4801,7 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
 
 
 

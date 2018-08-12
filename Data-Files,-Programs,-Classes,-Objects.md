@@ -57,7 +57,8 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
 ***
 [Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
-Referenced by  [Contents](Contents) | [_whole](_whole) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by  [Contents](Contents) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
 

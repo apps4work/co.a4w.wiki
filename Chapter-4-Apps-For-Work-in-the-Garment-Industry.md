@@ -28,7 +28,8 @@ Apps For Work in the Garment Industry – what is does for everyone
 
 
 
+
 ***
 [Prev: Everything-is-a-NVH](Everything-is-a-NVH) \| Chapter-4-Apps-For-Work-in-the-Garment-Industry \| [Next: The-Garment-Industry](The-Garment-Industry)  
-Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [_whole](_whole)  
+Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH)  
 

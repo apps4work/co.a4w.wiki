@@ -45,7 +45,8 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
 ***
 [Prev: Traversing-a-Part](Traversing-a-Part) \| Mutability-of-Parts \| [Next: The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)  
-Referenced by  [Contents](Contents) | [Traversing-a-Part](Traversing-a-Part) | [_whole](_whole)  
+Referenced by  [Contents](Contents) | [Traversing-a-Part](Traversing-a-Part)  
 

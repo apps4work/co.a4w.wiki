@@ -50,7 +50,8 @@ My solution involves multiple steps:
 
 
 
+
 ***
 [Prev: Programming-System](Programming-System) \| Priming-The-Pump \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
-Referenced by  [Contents](Contents) | [Programming-System](Programming-System) | [The-Project](The-Project) | [_whole](_whole)  
+Referenced by  [Contents](Contents) | [Programming-System](Programming-System) | [The-Project](The-Project)  
 

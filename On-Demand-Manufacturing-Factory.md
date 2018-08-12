@@ -45,7 +45,8 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 ***
 [Prev: The-Garment-Industry](The-Garment-Industry) \| On-Demand-Manufacturing-Factory \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
-Referenced by  [Contents](Contents) | [The-Garment-Industry](The-Garment-Industry) | [The-On-Demand-Business](The-On-Demand-Business) | [_whole](_whole)  
+Referenced by  [Contents](Contents) | [The-Garment-Industry](The-Garment-Industry) | [The-On-Demand-Business](The-On-Demand-Business)  
 

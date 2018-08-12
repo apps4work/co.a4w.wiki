@@ -34,7 +34,8 @@
 
 
 
+
 ***
 [Prev: A4W-is-a-"portable-object"](A4W-is-a-"portable-object") \| A4W-Technical-Structure \| [Next: Making-an-A4W-a-service](Making-an-A4W-a-service)  
-Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [An-A4W-file](An-A4W-file) | [Contents](Contents) | [_whole](_whole)  
+Referenced by  [A4W-is-a-"portable-object"](A4W-is-a-"portable-object") | [An-A4W-file](An-A4W-file) | [Contents](Contents)  
 
