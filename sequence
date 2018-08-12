@@ -3,9 +3,10 @@ source /data/conf/init_script.sh $*
 shift $OPTION_SHIFTS 
 HELP "make a sequence from the .md files"
 
-SEQUENCE_FILE=_sequence.md
-CONTENTS_FILE=Contents.md
-TEMPFILE=_temp_file~~
+SEQUENCE_FILE="_sequence.md"
+CONTENTS_FILE="Contents.md"
+TEMP_FILE="_temp_file~~"
+REFERER_FILE="referers.md"
 
 init () {
 	if [ -e ${SEQUENCE_FILE} ] ; then
@@ -21,15 +22,15 @@ init () {
 
 referers () {
    SOURCE=$1
-   echo "## [$1]($1) " >> referers.md
-   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${CONTENTS_FILE} | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
+   echo "## [$1]($1) " >> ${REFERER_FILE}
+   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${REFERER_FILE} | grep -v ${CONTENTS_FILE} | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         
 }
 
 make_referers () {
-   echo "# Referers " > referers.md
-   do_for_all_in_sequence referers >> referers.md
-   WARN "referers.md replaced"       
+   echo "# Referers " > ${REFERER_FILE}
+   do_for_all_in_sorted_sequence referers >> ${REFERER_FILE}
+   WARN "${REFERER_FILE} replaced"       
 }
 
 prev () {
@@ -56,12 +57,13 @@ pointers () {
   SOURCE=$1
   echo "`prev $SOURCE ` \| $SOURCE \| `next $SOURCE `  "
 }
+
 remove () {
   SOURCE=$1
   if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Prev"`" ] ; then
      
-     head -n-4 $SOURCE.md > ${TEMPFILE}
-     cp -pb ${TEMPFILE} $SOURCE.md
+     head -n-4 $SOURCE.md > ${TEMP_FILE}
+     cp -pb ${TEMP_FILE} $SOURCE.md
      INFO "old index removed from $SOURCE"
   else
      INFO "no existing index in $SOURCE"
@@ -83,6 +85,17 @@ do_for_all_in_sequence () {
 		       $DO_THIS $line
                fi
 	done <  ${SEQUENCE_FILE} 
+}
+
+do_for_all_in_sorted_sequence () {
+        DO_THIS=$1
+        WARN "Doing $DO_THIS for all files sorted "
+        for line in `cat ${SEQUENCE_FILE} | sort` ; do 
+	       if [[ "$line" ]] ; then
+		       INFO "doing $DO_THIS $line"
+		       $DO_THIS $line
+               fi
+	done 
 }
 
 update_index () {
