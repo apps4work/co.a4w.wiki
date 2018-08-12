@@ -30,6 +30,7 @@ The `Part interface` is how programs deal with the Object content that's in an A
 
 
 
+
 ***
 [Prev: Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) \| The-Part-Interface \| [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
 Referenced by  [An-A4W-file](An-A4W-file) | [Apps-For-Work](Apps-For-Work) | [Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) | [Economics-of-Software](Economics-of-Software) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  

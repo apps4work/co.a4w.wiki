@@ -78,6 +78,7 @@ It is not the solution to all problems,  it is an organization of data and progr
 
 
 
+
 ***
 [Prev: The-On-Demand-Business](The-On-Demand-Business) \| The-Digital-Product \| [Next: eco-systems](eco-systems)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Home](Home) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Project](The-Project)  

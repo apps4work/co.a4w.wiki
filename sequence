@@ -72,7 +72,7 @@ remove () {
 }
 
 contents () {
-  echo "> This Contents page is generated automatically from $SEQUENCE_FILE. Do not edit " > $CONTENTS_FILE
+  echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE). Do not edit this page." > $CONTENTS_FILE
   cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
   WARN "new $CONTENTS_FILE created"
 }
