@@ -24,7 +24,7 @@ But it's not. The rising curve of Net Present Value of the future technology is 
 
 The point at which the company would decide to change moves out forever, until the company and its established customer base is no more.
 
-Rip IBM Kodak Etc. This is the same conclusion although represented in economics as that guy had in the innovators dilemma.
+Rip IBM Kodak Etc. This is the same conclusion, although represented in economics, as [that guy had in the innovators dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
 
 If you're a customer that is part of the established customer base all such a company you have to wonder when you should take the leap. 
 
