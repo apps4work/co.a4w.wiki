@@ -1,3 +1,5 @@
+> FIXME: dictation garbling !
+
 A company with an established customer base is an incumbent in a market position. Would-be new entrants to that market are typically jealous of the power wielded by the incumbent. 
 
 In reality there isn't anywhere near as much power as it appears, particularly when there is a significant change in that market. 
