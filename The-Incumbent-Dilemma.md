@@ -1,0 +1,33 @@
+A company with an established customer base is an incumbent in a market position. Would be new entrances to that market are typically jealous of the power wielded by the incumbent. 
+
+In reality there isn't anywhere near as much power as it appears, particularly when there is a significant change in the customer set in that market. 
+
+The advantage the incumbent has is a predictable Revenue stream. Plenty of income to spend. The problem is that that income is spoken for. It is already allocated either to serve investors or to serve customers. 
+
+If the market has seen an opportunity to extract extraordinary profit then it has priced into the company's value dividends reaped from that profit. If the company doesn't pay them it has at best some difficult conversations with its shareholders.
+
+Customers have expectations also. They expect the company to make investments in better products to suit their needs. If a company does not it has at best a difficult conversation with his customers.
+
+Given wolf streets fairly short-term attitude and high discounting of future Revenue, and an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections.
+
+Consider the Dilemma facing such a company when it has to choose the level I'll reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging Knology to serve a somewhat different customer set. 
+
+The likely net revenue from the emerging technology is going to be negative for some time and rise slowly. The net present value of that net revenue can easily be much less than the net present value of the revenue from the established customers even allowing for defections. this is particularly true if a high time and or risk discounting rate is applied.
+
+It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
+
+And every year the net present value Bob the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
+
+There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future technology. That would appeared to be the point at which the accountant flips the decision.
+
+But it's not. The rising curve of Net Present Value of the future technology is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to curve C which is just starting off at that point. It doesn't crossover curve A until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new technology path, and so on.
+
+The point at which the company would decide to change moves out forever, until the company and its established customer base is no more.
+
+Rip IBM Kodak Etc. This is the same conclusion although represented in economics as that guy had in the innovators dilemma.
+
+If you're a customer that is part of the established customer base all such a company you have to wonder when you should take the leap. 
+
+If you are a customer developing garments or retailing garments or manufacturing garments, the rise of Apps For Work is an opportunity. 
+
+if you're an established provider of software in the Garment industry it is an opportunity but also a threat.
