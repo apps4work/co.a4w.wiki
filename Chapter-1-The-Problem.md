@@ -16,6 +16,8 @@ What people want: “what I want, how I want it, when I want it”
 * [Awful software value appropriation](Getting-Paid-for-Software)
 * [economics of software – Amazon is scale](Economics-of-Software)
 * The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
+* There a particular challenge facing established companies in the sector - 
+[The Incumbent Dilemma](The-Incumbent-Dilemma)
 
 
 
