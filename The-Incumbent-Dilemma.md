@@ -1,3 +1,5 @@
+> FIXME: add context. "Imagine you are an IBM salesman in the 1970's...
+
 > FIXME: dictation garbling !
 
 A company with an established customer base is an incumbent in a market position. Would-be new entrants to that market are typically jealous of the power wielded by the incumbent. 
@@ -32,4 +34,8 @@ If you're a customer that is part of the established customer base all such a co
 
 If you are a customer developing garments or retailing garments or manufacturing garments, the rise of Apps For Work is an opportunity. 
 
-if you're an established provider of software in the Garment industry it is an opportunity but also a threat.
+If you're an established provider of software in the Garment industry it is an opportunity but also a threat.
+
+> fixme: add payload. 
+
+BUT ... that death spiral of delayed investment decision "works" only if the invest in the new technology does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
