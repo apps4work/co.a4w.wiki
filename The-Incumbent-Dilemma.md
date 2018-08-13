@@ -1,6 +1,6 @@
-A company with an established customer base is an incumbent in a market position. Would be new entrances to that market are typically jealous of the power wielded by the incumbent. 
+A company with an established customer base is an incumbent in a market position. Would-be new entrants to that market are typically jealous of the power wielded by the incumbent. 
 
-In reality there isn't anywhere near as much power as it appears, particularly when there is a significant change in the customer set in that market. 
+In reality there isn't anywhere near as much power as it appears, particularly when there is a significant change in that market. 
 
 The advantage the incumbent has is a predictable Revenue stream. Plenty of income to spend. The problem is that that income is spoken for. It is already allocated either to serve investors or to serve customers. 
 
