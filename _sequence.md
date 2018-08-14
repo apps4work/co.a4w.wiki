@@ -62,7 +62,7 @@ Technical-Characteristics-of-ValueType-objects
 
 Chapter-6-Apps-For-Work
 An-A4W-file
-A4W-is-a-"portable-object"
+A4W-is-a-Portable-Object
 A4W-Technical-Structure
 Making-an-A4W-a-service
 Making-Web-Application-Server-STP-Aware
