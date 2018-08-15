@@ -1,4 +1,4 @@
-# What the problem is – why do you care [because you have this pain]
+# What the problem is – You care because you have this pain.
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
