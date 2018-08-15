@@ -9,11 +9,17 @@ To achieve an early version of “on-demand” one customer allowed us to print 
 We knew we had to start somewhere but there was no road map so we started in the two areas we enjoyed the most – computers and manufacturing equipment.
 
 We realized very quickly that by focusing on a single format would enable us to streamline many parts of the manufacturing process. We chose the size 6” x 9” size format ( Tom Clancy / John Grisham type authors size) because we thought it was one of the most common sizes and we could get two other common sizes out of the same size of paper size and all you had to do was change one piece of equipment. to accommodate those two sizes    (6 1/8 X 9 ¼   and  5½  X 8 ½ and in the startup phase you need as much business as you can possibly got get. 
+
+> (dave) so this is a link to the (as yet undocumented) 20x20 principle?
+
 We then focused on driving equipment through the use of computers and automating set-up.  Painful first steps and a very rudimentary beginning.
 
  The concept worked beautifully the books were being delivered in some cases in 24 hours.  At our opening we  bused in a group of publishers from Boston - took pictures of their arrival and an initial part of the tour,  and after lunch we handed them a hard cover, cloth bound book with those pictures bound inside -it was a neat trick and got a lot of attention.  (keep in mind that the rest of the book had been preprinted and was ready to be bound - just waiting for that one 32 page signature of photographs from earlier in the day. 
 
 In the end we made a blundering mistake by not telling the world about our capabilities until after we had open we hearing. We had kept this magnificent plant shrouded in secrecy right up until the moment it opened.  This fantastic new tool was not easy to sell.  We had to teach the publishers how to use it and take full advantage of its capabilities. Keep in mind that at that time publishers had almost no visibility into the supply chain of where the books were going and what books for coming back.  Visability was zero – worse then any Canadian blizzard.  It was a crazy complicated and very inefficient system and a lot of it remains even today.   But it was also the start of something – ColdLogic and a friendship that has spanned almost 20 years, and the start  See the introduction of Dr. Dave Pullin and IBM.
+
+> big point here shouldn't be me, it should be the "100% utiliation 6 week backlog" vs "on Demand"
+
 Unfortunately it takes months and months for the publishers print cycle to test and approve the use of a new plant,  and the burn rate was too much to sustain and eventually we had to sell out.  The exciting part was that we proved that we can deliver books much faster than before.  
 
 We learned so much in those days, but it is a drop in the bucket to what we know today, and I am not sure we have even begun to scratch the surface. 
