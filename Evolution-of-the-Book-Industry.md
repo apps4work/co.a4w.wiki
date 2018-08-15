@@ -1,4 +1,6 @@
-Evolution of the book industry
+> FIXME these are Kirby's words. My (Dave) problems with this: (a) where does it fit in the flow of the book (b) where's the "so what's"? ie. how so we use these facts to make points about what we are doing 
+
+# Evolution of the book industry
 
 My involvement in the on-demand sector started in the book industry, it wasn’t called that in those days, it was called just in time JIT a name used in the automotive business.  We had an old family company that printed books in long runs, the “on the shelf “ model.  And in those days it went from shelf to shelf to shelf – as many as 5 times the books were packed up and moved to the next set of shelves. Once printed they shipped to the publishers warehouse,  from there they could go to the distributors warehouse, from there they could go to the wholesalers Warehouse, the DC warehouse and finally to the stores shelves for a customer to come into the retail store and buy.   The number of times a book is touched is quite appalling. Not only is the waste horrendous, the cost to the environment was staggering.  At one point 55% of all softcover books were being brought back ( yes, back through all those steps!) and destroyed – and 35% of all hardcovers were being brought back and destroyed.  What a horrible mess, and when you hear the reasons why it was such an unavoidable and tragic waste.
 
