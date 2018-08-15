@@ -9,7 +9,8 @@ Attractive-Math
 Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
-Evolution of the book industry
+Evolution-of-the-Book-Industry
+Lightning-Source-–-Ingram-Content
 
 Chapter-2-The-Solution
 The-Production-Process-diagram
