@@ -9,6 +9,7 @@ Attractive-Math
 Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
+Evolution of the book industry
 
 Chapter-2-The-Solution
 The-Production-Process-diagram
