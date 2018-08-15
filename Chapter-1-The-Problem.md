@@ -40,7 +40,11 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
+
+
+
+
 ***
-[Prev: Contents](Contents) \| Chapter-1-The-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
-Referenced by  [Contents](Contents)  
+[Prev: Contents-Kirby](Contents-Kirby) \| Chapter-1-The-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
+Referenced by  [Contents-Kirby](Contents-Kirby)  
 

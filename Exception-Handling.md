@@ -81,7 +81,11 @@ A client might:
 
 
 
+
+
+
+
 ***
 [Prev: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) \| Exception-Handling \| [Next: Extending-Parts](Extending-Parts)  
-Referenced by  [Contents](Contents) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
+Referenced by  [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
 

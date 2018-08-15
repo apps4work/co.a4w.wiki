@@ -19,3 +19,11 @@ What is not quite clear is that everything was aligned to make this happen – i
 
 The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
 
+
+
+
+
+***
+[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| Introduction-To-The-On-Demand-Business \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
+Referenced by  [The-Production-Process-diagram](The-Production-Process-diagram)  
+

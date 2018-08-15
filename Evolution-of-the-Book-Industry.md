@@ -23,3 +23,10 @@ In the end we made a blundering mistake by not telling the world about our capab
 Unfortunately it takes months and months for the publishers print cycle to test and approve the use of a new plant,  and the burn rate was too much to sustain and eventually we had to sell out.  The exciting part was that we proved that we can deliver books much faster than before.  
 
 We learned so much in those days, but it is a drop in the bucket to what we know today, and I am not sure we have even begun to scratch the surface. 
+
+
+
+***
+[Prev: Economics-of-Software](Economics-of-Software) \| Evolution-of-the-Book-Industry \| [Next: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  
+Referenced by  [Economics-of-Software](Economics-of-Software)  
+

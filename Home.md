@@ -15,7 +15,11 @@ Having formulated the problem, and envisaged [what it would look like if we solv
 Our initial focus is the [Garment Industry](The-Garment-Industry), and we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
 
+
+
+
+
 ***
 [Prev: none] \| Home \| [Next: Contents](Contents)  
-Referenced by  [Chapter-3](Chapter-3) | [Contents](Contents)  
+Referenced by  [Chapter-3](Chapter-3)  
 

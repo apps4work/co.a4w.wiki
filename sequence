@@ -4,8 +4,8 @@ shift $OPTION_SHIFTS
 HELP "make a sequence from the .md files"
 
 SEQUENCE_FILE="_sequence.md"
-CONTENTS_NAME="Contents"
-CONTENTS_FILE="CONTENTS_NAME.md"
+NAME_FOR_CONTENTS="Contents"
+CONTENTS_FILE="${NAME_FOR_CONTENTS}.md"
 TEMP_FILE="_temp_file~~"
 REFERER_FILE="referers.md"
 WHOLE_FILE="_whole.md"
@@ -88,7 +88,7 @@ remove () {
 contents () {
   echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE). Do not edit this page." > $CONTENTS_FILE
   cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
-  update_index $CONTENTS_NAME
+  update_index $NAME_FOR_CONTENTS
   WARN "new $CONTENTS_FILE created"
 }
 

@@ -13,3 +13,11 @@ One challenge in converting the industry, much like it once was in the book busi
 The philosophy is one of “on the shelf” versus “on demand and direct to customer.” Both models could be considered successful, depending on how one measures. _dave: too vague. They ARE successful, and the measure is the correct one, not a matter of 'maybe' or 'chose the ,measure that works'_ The “sweet spot” is to determine how much inventory needs to be on the shelf to entice the purchase, and how much needs to be fulfilled on demand and direct to consumer to make the sale. This shits the focus to customer satisfaction, i.e. providing consumer with the garments they want in the sizes they need, making products both readily available and with the right fit. The primary difficulty is that we cannot measure sales that don’t happen, which makes it difficult to estimate market size and anticipate the “sweet spot.”
 
 In addition to the sales and fulfillment argument, the dramatic reduction of waste and the eco-friendly approach to reduced inventory and direct fulfillment should be explored.
+
+
+
+
+***
+[Prev: Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) \| Lightning-Source-–-Ingram-Content \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
+Referenced by  [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  
+

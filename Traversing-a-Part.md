@@ -63,7 +63,11 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
+
+
+
 ***
 [Prev: The-Part-Interface---Principles](The-Part-Interface---Principles) \| Traversing-a-Part \| [Next: Mutability-of-Parts](Mutability-of-Parts)  
-Referenced by  [Contents](Contents) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [Writing-a-Part](Writing-a-Part)  
+Referenced by  [The-Part-Interface---Principles](The-Part-Interface---Principles) | [Writing-a-Part](Writing-a-Part)  
 

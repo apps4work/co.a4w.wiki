@@ -1,6 +1,7 @@
 > This Contents page is generated automatically from [_sequence.md](_sequence.md). Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
+1. [Contents-Kirby](Contents-Kirby)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)
 1. [Hardware-mindset](Hardware-mindset)
 1. [We-Can-Do-Better](We-Can-Do-Better)
@@ -10,8 +11,11 @@
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)
 1. [Economics-of-Software](Economics-of-Software)
+1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)
+1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
+1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 1. [The-On-Demand-Business](The-On-Demand-Business)
 1. [The-Digital-Product](The-Digital-Product)
 1. [eco-systems](eco-systems)
@@ -56,7 +60,7 @@
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)
 ## [Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work)
 1. [An-A4W-file](An-A4W-file)
-1. [A4W-is-a-"portable-object"](A4W-is-a-"portable-object")
+1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)
 1. [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
@@ -71,22 +75,10 @@
 1. [Part-Diff](Part-Diff)
 1. [Use-Cases](Use-Cases)
 1. [Changing-Style-Size](Changing-Style-Size)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+1. [VDY-3D-file-parsing](VDY-3D-file-parsing)
+1. [Converting-Measurements](Converting-Measurements)
 
 ***
-[Prev: Home](Home) \| Contents \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
-Referenced by  [Contents](Contents) | [Home](Home)  
+[Prev: Home](Home) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
+Referenced by  [Contents-Kirby](Contents-Kirby) | [Home](Home)  
 
