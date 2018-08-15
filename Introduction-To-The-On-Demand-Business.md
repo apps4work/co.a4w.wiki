@@ -1,4 +1,4 @@
-> Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem"
+> Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
 
 # Introduction
 To us the world is broken into two models – “on-demand” or  “on the shelf”.
