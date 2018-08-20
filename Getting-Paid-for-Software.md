@@ -9,7 +9,11 @@ The ability for the producers of this commodity to appropriate value it has, thr
 
 
 
+In the beginning, software was free marketing support for hardware. Computers cost multiple millions of dollars and did (by today's standards) almost nothing. Programming was entirely specific to the computer being sold, and it was tossed in for free.
 
+Then Lawyers fixed the problem. The Justice department thought IBM was getting too big for it's boots, and decided to create a market for software, by forcing IBM to charge for the software it provided. Since lawyers are experts at everything, including computers and market economics, it failed. But it created a handy, highly profitable, revenue stream for IBM that lasted longer than it's hardware profits: the software monopoly. For all practical purposes customer of IBM computer hardware had no choice but to buy the software, and as soon as he used that software to join with programming or data that ran his business, he had no choice but to continue paying for the IBM software.
+
+At one point in my career it was my job to explain o customers why we had increased the price of the software. The reasons we showed had the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. The real reason we put the price up was "because we can and you have no choice but to pay it". (This is the stratgey discussed [here]());
 
 
 
