@@ -87,14 +87,19 @@ Again the price being paid for the use of FaceBook software has no bearing on th
 Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
 I put Freeware in the same group because you can't tell the difference.
 
-## Trialware 
+## Trialware, Limited Use, and Free for personal use
 Trialware is a half decent way of allowing the consumer to see the value of what they are getting before they pay for it.
 
+It fails when for the consumer the Trail version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce,  but also tends to cause price distortions and perverse incentives.
+
+Customers who 'buy' into something 'for free', typically do not understand the costs. They are surrendering to ransonware, because they are coming dependent. No company has a business model that is "give all our products for free forever". Somewhere customers are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand.
+
 ## Subscriptions
-The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription. Legal ransonware.
+The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription. Legal ransomware.
 
-Intuit did this with Quicken for more than 20 years; a defacto subscription service but not called that. Every couple of years you had to pay 100% of the pruchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). THe consumer must keep paying Intuit for software they have already bought for a service from a bank that provides the service for free. Legal ransomware.
+Intuit did this with Quicken for more than 20 years; a de facto subscription service but not called that. Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). The consumer must keep paying Intuit for software they have already bought for a service provided for free by a bank. Legal ransomware. Note that Quicken keeps your data in a impenetrable private binary format with no API, and crappy GUI-driven import/export functions. Sound familiar?
 
+## free for personal use
 * SAS
 
 vs
