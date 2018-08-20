@@ -56,6 +56,8 @@ These things become possible because the `Part Interface` creates the fiction th
 
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
 
+It's not Rocket Science, It's Computer Science!
+
 
 
 
