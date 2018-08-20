@@ -13,7 +13,7 @@ that will:
 My solution to get it started is to get some early adopter to take a bet with some data, to use as bait for programmers to add some value too.
 
 My solution involves multiple steps: 
-1. data owner [eg Target] gets their software provider [eg Optitex] to write a program that reads proprietary data [eg. Target's patterns in Optitex format] and creates a NHV [eg JSON]. 
+1. data owner [eg Target] gets their software provider [eg Optitex] to write a program that reads proprietary data [eg. Target's patterns in Optitex format] and creates a NHV [eg JSON].  Alternative, if the early adopter is a software provider (eg Gerber , Browswear, Human Solutions) they should write the program and encourage a favorite customer to be an early adopter.
 
 2. Data owner executes that program on a statistically significant number of instances of products, but not commercially sensitive current data. 
 3. We provide NVH to Part [eg JSON to Part], and publicize the data as available as Parts. 
