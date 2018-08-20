@@ -79,9 +79,9 @@ It is certainly no way to establish the value of a software product.
 ## You Are The Product, not the customer
 Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. It is not a process where you buy something for the price that it is worth to you. It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
 
-Facebook is a company worth hundreds of billions whose market value is build solely on its ability to sell the private property of the people dumb enough to entrust it to them. It is analogous to a parking lock company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino; it's on Wall Street).
+Facebook is a company worth hundreds of billions whose market value is build solely on its ability to sell the private property of the people dumb enough to entrust it to them. It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
 
-Again the price being paid for the use of FaceBook software has no bearing on the value you get.
+Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
 
 ## Freeware and Malware
 Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
@@ -92,19 +92,18 @@ Trialware is a half decent way of allowing the consumer to see the value of what
 
 It fails when for the consumer the Trail version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce,  but also tends to cause price distortions and perverse incentives.
 
-Customers who 'buy' into something 'for free', typically do not understand the costs. They are surrendering to ransonware, because they are coming dependent. No company has a business model that is "give all our products for free forever". Somewhere customers are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand.
+Customers who 'buy' into something 'for free', typically do not understand the costs. They are surrendering to ransonware, because they are coming dependent. No company has a business model that is "give all our products for free forever". Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand. For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the "free" level and what it will cost you when you do. 
 
 ## Subscriptions
 The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription. Legal ransomware.
 
 Intuit did this with Quicken for more than 20 years; a de facto subscription service but not called that. Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). The consumer must keep paying Intuit for software they have already bought for a service provided for free by a bank. Legal ransomware. Note that Quicken keeps your data in a impenetrable private binary format with no API, and crappy GUI-driven import/export functions. Sound familiar?
 
-## free for personal use
-* SAS
+## A Proper market for Software
+It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, but I still haven't found the shelf of holes for sale in Home Depot.
 
-vs
+Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. That is the real measure of the value of the software. A real market for software would display (ideally, literally) what the software does for that product, to he consumer who also sees the price for that value-add.
 
-a proper market
 
 
 
