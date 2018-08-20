@@ -1,12 +1,14 @@
 ### tl;dr;
 Get data owners to provide data as their chosen [NVH format](Everything-is-a-NVH).
 
-Get programs to 
-1. turn NVH into Parts (which already exists for JSON and XML)
-2. propose Schemas
-3. propose data transforms based on [Schemas](Types-and-Schemas)
-4. convert data into canonical NVTH Parts
-5. get programs to add value to the Parts
+Get Programs (by writing them, paying for them to be written, or encouraging the programming community to write them)
+that will: 
+
+1. Turn NVH into Parts (which already exists for JSON and XML)
+2. Propose Schemas by analyzing statistically significant instances Parts in the same Schema. 
+3. Propose data transforms based on [Schemas](Types-and-Schemas) by analyzing Schemas from different data sources,
+4. Convert data into canonical NVTH Parts
+5. Add value to the Parts
 
 My solution to get it started is to get some early adopter to take a bet with some data, to use as bait for programmers to add some value too.
 
