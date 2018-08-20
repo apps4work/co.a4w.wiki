@@ -1,4 +1,5 @@
 Authors and editor please note: This is a draft for a book in a form that can be automatically manipulated.
+* The purpose of this book is described [here](_Purpose-Of-Book)
 * The  linear sequence of the book is defined [here](_sequence). You can change the sequence by moving lines within that file.
 * The previous and next links at the bottom of each page link to the next and previous page in the linear sequence of the book. 
 * Do not change automatically generated content. Your changes will be lost.
