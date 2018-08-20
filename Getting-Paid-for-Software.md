@@ -69,6 +69,13 @@ The is an awful trick. If the software is good software you should be able to us
 ## Advertising
 The early Internet was all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated in Apps and any form of information services.
 
+Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. It is most certainly not the way a valuable product, should determine its value in the marketplace. 
+
+It is anti-market. The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. The cost of advertising is Attention and the costs associated with loosing that attention. I have something I need to do or want to do, and I am not helped, and actively hurt by advertisement intentionally, and often successfully, distracting my attention to something else. 
+I have a limited supply of attention; I value the resource. Why should any one be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my purse?
+
+It is certainly no way to establish the value of a software product.
+
 * open source
 * ads
 * malware
