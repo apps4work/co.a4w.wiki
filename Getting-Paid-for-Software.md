@@ -46,10 +46,22 @@ This worked ok for Shrink-wrap software since the dongle was included in the box
 
 In the consumer shrinkage-wrap software business, dongles went out of fashion quickly, and well before The Internet, which would have wiped them out were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which Dongles are obviously not going to work.
 
-Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. THeir customer know they are still a huge hassle. And hackers knows that they still aren't hacker proof. BUt hey do destry many of the benefits of The Internet.
-.
-* lock in
-* dongles
+Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of The Internet.
+
+## Open Source
+Before delving into the Software Tricks of The Internet, we should consider Open Source. The Open Source movement started a few years before The Internet became Big. This is not a coincidence because without open source the internet would unlikely to have become big, or at least not the internet as we know.
+
+The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the life style of humans.
+
+So why should the creators of this wealth give their creation for free?
+
+Richard Stallman, one of the founders of the open source movement virgorously distingusihs between "free" as in "Free Beer" and "Free" as in "Free Speech". In French, between gratuite and liberte. He asserts that Open Source -- Free software - is free like free speech. Programmers are at liberty to do what the like with it.
+He is right in theory, but he's not living in reality.
+In reality, open source software is free, as in free beer; you dont pay for it.
+
+So if you a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
+
+# Services
 * open source
 * ads
 * malware
