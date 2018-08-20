@@ -64,15 +64,15 @@ So if you a software company creating open source software, you have to come up 
 ## Services
 Services is the trick most commonly used by open source software companies. You get the software for free but you pay us for services to help you use it.
 
-The is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. The trick forces the software company to write bad software.
+The is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. The trick incents the software company to write bad software. In a proper market the value of the software should standalone from the value of services.
 
 ## Advertising
 The early Internet was all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated in Apps and any form of information services.
 
-Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. It is most certainly not the way a valuable product, should determine its value in the marketplace. 
+Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. It is most certainly not the way a valuable product should determine its value in the marketplace. 
 
-It is anti-market. The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. The cost of advertising is Attention and the costs associated with loosing that attention. I have something I need to do or want to do, and I am not helped, and actively hurt by advertisement intentionally, and often successfully, distracting my attention to something else. 
-I have a limited supply of attention; I value the resource. Why should any one be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my purse?
+It is anti-market. The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. The cost of advertising is Attention and the costs associated with loosing that attention. I have something I need to do or want to do, and I am not helped, and actively hurt by ,advertisement intentionally, and often successfully, distracting my attention to something else. 
+I have a limited supply of attention; I value the resource. Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
 
 It is certainly no way to establish the value of a software product.
 
@@ -88,10 +88,13 @@ Malware is clearly the limiting case of "undisclosed cost". You are getting soft
 I put Freeware in the same group because you can't tell the difference.
 
 ## Trialware 
-
+Trialware is a half decent way of allowing the consumer to see the value of what they are getting before they pay for it.
 
 ## Subscriptions
-The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Qicken
+The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription. Legal ransonware.
+
+Intuit did this with Quicken for more than 20 years; a defacto subscription service but not called that. Every couple of years you had to pay 100% of the pruchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). THe consumer must keep paying Intuit for software they have already bought for a service from a bank that provides the service for free. Legal ransomware.
+
 * SAS
 
 vs
