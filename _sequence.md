@@ -39,6 +39,8 @@ On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Autototes
+Potential-Factory-Apps
+Potential-Industry-Apps
 
 Chapter-5-The-Part-Interface
 The-Part-Interface
