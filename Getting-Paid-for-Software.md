@@ -38,12 +38,16 @@ Because it doesn't cost anything to make a copy of software, and you can't charg
 
 When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than only big companies for thousands of dollars, pirating software flourished too.
 
-This was the days of "Shrink-wrap" software. So-called because it came in a big box, mostly containing air, that was shrink wrapped in cellophane. 
+This was the days of "Shrink-wrap" software. So-called because it came in a big box, mostly containing air, that was shrink wrapped in cellophane. [And a "manual", which, for younger readers,  is a dead-tree edition of a website]
 
-The industry became briefly infatuated with "Dongles". A dongle is a piece of hardware [and therefore hard to copy] that was required to be present in your computer for the software to run. This meant that you could not run a pirated copy of software without a dongle, and it was hard, expensive, and perhaps impossible, to copy the dongle, or at least harder than it was worth. 
+The industry became briefly infatuated with "Dongles". A dongle is a piece of hardware whose soles purpose that was required to be attached to your computer for the software to run. If it wasn't there, the software refused to work. This meant that you could not run a pirated copy of software without a dongle, and it was hard, expensive, and perhaps impossible, to copy the dongle, or at least harder than it was worth. 
 
-The 
+This worked ok for Shrink-wrap software since the dongle was included in the box. IT was unpopular with consumers for various reasons: it is an extra hassle, sometimes it didn't work, and why can I run my software (that I have paid for) on both of my computers?  It wasn't that great for software companies either: it was a cost, and it was not foul proof, more significantly it's not hacker proof since the dongle can be spoofed.
 
+In the consumer shrinkage-wrap software business, dongles went out of fashion quickly, and well before The Internet, which would have wiped them out were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which Dongles are obviously not going to work.
+
+Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. THeir customer know they are still a huge hassle. And hackers knows that they still aren't hacker proof. BUt hey do destry many of the benefits of The Internet.
+.
 * lock in
 * dongles
 * open source
