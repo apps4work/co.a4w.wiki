@@ -102,7 +102,10 @@ Intuit did this with Quicken for more than 20 years; a de facto subscription ser
 ## A Proper market for Software
 It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, but I still haven't found the shelf of holes for sale in Home Depot.
 
-Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. That is the real measure of the value of the software. A real market for software would display (ideally, literally) what the software does for that product, to he consumer who also sees the price for that value-add.
+Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. That is the real measure of the value of the software. A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
+
+I mean the consumer. Almost all software associated with product development is consumed by people on the development process, not the consumer of the product.
+... fixme
 
 
 
