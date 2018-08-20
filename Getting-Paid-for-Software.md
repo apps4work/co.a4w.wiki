@@ -16,14 +16,14 @@ Then Lawyers fixed the problem. The Justice department thought IBM was getting t
 
 At one point in my career it was my job to explain to customers why we had increased the price of the software. The reasons we showed had the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. The real reason we put the price up was "because we can and you have no choice but to pay it". (This is the strategy discussed [here](The-Billion-Dollar-App)). Ironically IBM accidentally chose to make the charge for charging of software a monthly  licence charge (rental) rather than one-time-charge (purchase). It was "an accident" because they just copied what they were doing for Hardware (because "Hardware Mindset"). The irony is because IBM stopped renting hardware (see [how to screw your company and retire rich](How-to-screw-Your-Company-and-Retire) ) and learnt the hard way, before they did it to software (which was always second to hardware in IBM).
 
-# Lock In
+## Lock In
 "Lock In" is where the customer can't stop using your product. They are captive customers. This is the aspect of computing that the lawyers didn't get, and it works for software vendors even if they aren't hardware vendors.
 
 As soon as customer uses your software they are building an asset that they own, but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (btw "API"s aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things have existed for ages. If the Auto industry followed the lead, we would see cars advertised with slogans like "Now With Wheels").
 
 Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can use it.  We didn't call it "Ransonware" back then, but that's what it was.
 
-# Maintenance Fees
+## Maintenance Fees
 Ah, but why it matter that the customer is locked in to your software if the customer has bought your software. The answer "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the sofwtare company). (CAn you tell IBM was not a softwrae company?).
 
 Under this trick, not only did the customer pay the software comany a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". The charge was typically a fixed percentage of the one time charge. Not the one time charge that this customer paid, but the current list price. Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
@@ -61,7 +61,14 @@ In reality, open source software is free, as in free beer; you dont pay for it.
 
 So if you a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
 
-# Services
+## Services
+Services is the trick most commonly used by open source software companies. You get the software for free but you pay us for services to help you use it.
+
+The is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. The trick forces the software company to write bad software.
+
+## Advertising
+The early Internet was all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated in Apps and any form of information services.
+
 * open source
 * ads
 * malware
