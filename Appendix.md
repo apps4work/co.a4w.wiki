@@ -1,5 +1,6 @@
 Appendix
 
+this also includes stuff that probably wont be in the book, and stuff which has not found its place yet.
 
 
 
