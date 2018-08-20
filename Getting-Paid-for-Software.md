@@ -76,12 +76,22 @@ I have a limited supply of attention; I value the resource. Why should any one b
 
 It is certainly no way to establish the value of a software product.
 
-* open source
-* ads
-* malware
-* trials
-* you are the product
-* subscriptions
+## You Are The Product, not the customer
+Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. It is not a process where you buy something for the price that it is worth to you. It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
+
+Facebook is a company worth hundreds of billions whose market value is build solely on its ability to sell the private property of the people dumb enough to entrust it to them. It is analogous to a parking lock company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino; it's on Wall Street).
+
+Again the price being paid for the use of FaceBook software has no bearing on the value you get.
+
+## Freeware and Malware
+Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
+I put Freeware in the same group because you can't tell the difference.
+
+## Trialware 
+
+
+## Subscriptions
+The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Qicken
 * SAS
 
 vs
