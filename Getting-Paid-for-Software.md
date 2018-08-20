@@ -32,6 +32,17 @@ This was the entire strategy of Computer Associates. They bought up companies wi
 
 ... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
 
+## Dongles
+Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
+(Notice that they are a problem with other people pulling tricks that prevent software companies' tricks working)..
+
+When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than only big companies for thousands of dollars, pirating software flourished too.
+
+This was the days of "Shrink-wrap" software. So-called because it came in a big box, mostly containing air, that was shrink wrapped in cellophane. 
+
+The industry became briefly infatuated with "Dongles". A dongle is a piece of hardware [and therefore hard to copy] that was required to be present in your computer for the software to run. This meant that you could not run a pirated copy of software without a dongle, and it was hard, expensive, and perhaps impossible, to copy the dongle, or at least harder than it was worth. 
+
+The 
 
 * lock in
 * dongles
