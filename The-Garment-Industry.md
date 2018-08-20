@@ -89,6 +89,7 @@
 
 
 
+
 ***
 [Prev: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) \| The-Garment-Industry \| [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
 Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Home](Home)  

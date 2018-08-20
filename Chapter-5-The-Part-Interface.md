@@ -27,7 +27,8 @@
 
 
 
+
 ***
-[Prev: Autototes](Autototes) \| Chapter-5-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
-Referenced by  [Autototes](Autototes)  
+[Prev: Potential-Industry-Apps](Potential-Industry-Apps) \| Chapter-5-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
+Referenced by  [Potential-Industry-Apps](Potential-Industry-Apps)  
 

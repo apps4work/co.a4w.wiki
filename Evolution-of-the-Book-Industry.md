@@ -26,6 +26,7 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
 ***
 [Prev: Economics-of-Software](Economics-of-Software) \| Evolution-of-the-Book-Industry \| [Next: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  
 Referenced by  [Economics-of-Software](Economics-of-Software)  

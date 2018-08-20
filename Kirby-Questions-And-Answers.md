@@ -67,3 +67,8 @@ Nobody wants to pay more for anything than they have to. But try some Market sur
 
 Common consumers pay for full price for brand new products and then pay 50% hundred percent or a hundred 50% more to have those garments made to fit them. The difference in the cost of on demand Manufacturing in the US compared to Long Run Manufacturing in Asia is trivial tiny compared to the value that this industry is leaving on the table.
 
+
+***
+[Prev: Appendix](Appendix) \| Kirby-Questions-And-Answers \| [Next: Webinar-Questions](Webinar-Questions)  
+Referenced by  [Appendix](Appendix)  
+

@@ -36,6 +36,8 @@
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)
 1. [Autototes](Autototes)
+1. [Potential-Factory-Apps](Potential-Factory-Apps)
+1. [Potential-Industry-Apps](Potential-Industry-Apps)
 ## [Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface)
 1. [The-Part-Interface](The-Part-Interface)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)
@@ -69,6 +71,8 @@
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 ## [Chapter-7-Conclusion](Chapter-7-Conclusion)
 1. [Appendix](Appendix)
+1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
+1. [Webinar-Questions](Webinar-Questions)
 1. [Glossary](Glossary)
 1. [History-of-the-name](History-of-the-name)
 1. [implementation-notes](implementation-notes)
@@ -78,7 +82,8 @@
 1. [VDY-3D-file-parsing](VDY-3D-file-parsing)
 1. [Converting-Measurements](Converting-Measurements)
 
+
 ***
 [Prev: Home](Home) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
-Referenced by  [Contents-Kirby](Contents-Kirby) | [Home](Home)  
+Referenced by  [Home](Home)  
 
