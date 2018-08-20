@@ -1,10 +1,10 @@
 ### tl;dr;
-Get data owners to provide data as their chosen NVH format.
+Get data owners to provide data as their chosen [NVH format](Everything-is-a-NVH).
 
 Get programs to 
-1. turn NVH into Parts
+1. turn NVH into Parts (which already exists for JSON and XML)
 2. propose Schemas
-3. propose data transforms based on Schemas
+3. propose data transforms based on [Schemas](Types-and-Schemas)
 4. convert data into canonical NVTH Parts
 5. get programs to add value to the Parts
 
