@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md). Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Aug 19 21:23:19 EDT 2018. Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)

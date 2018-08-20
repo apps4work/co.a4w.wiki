@@ -23,6 +23,7 @@ Factory –
 	* Inventories – ATS – Available to Sell
 * Augmented Reality (order of operations, sewing instructions) app, should we really be writing and creating this?
 
+
 ***
 [Prev: Autototes](Autototes) \| Potential-Factory-Apps \| [Next: Potential-Industry-Apps](Potential-Industry-Apps)  
 Referenced by  [Autototes](Autototes)  

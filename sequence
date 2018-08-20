@@ -37,13 +37,13 @@ file_part () {
 }
 
 make_whole () {
-   echo "Whole file automatically generated" > $WHOLE_FILE
+   echo "Whole file automatically generated on `date`. Do not edit it" > $WHOLE_FILE
    do_for_all_in_sequence file_part >> $WHOLE_FILE
 }
 
 make_referers () {
    echo "# Referers " > ${REFERER_FILE}
-   echo "> This page is automatically built. Do not edit it" >> ${REFERER_FILE}
+   echo "> This page is automatically built on `date`. Do not edit it" >> ${REFERER_FILE}
    do_for_all_in_sorted_sequence referers >> ${REFERER_FILE}
    WARN "${REFERER_FILE} replaced"       
 }
@@ -86,7 +86,7 @@ remove () {
 }
 
 contents () {
-  echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE). Do not edit this page." > $CONTENTS_FILE
+  echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE) on `date`. Do not edit this page." > $CONTENTS_FILE
   cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/ || /Appendix/ ){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
   update_index $NAME_FOR_CONTENTS
   WARN "new $CONTENTS_FILE created"
