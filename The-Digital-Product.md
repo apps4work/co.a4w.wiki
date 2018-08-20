@@ -24,7 +24,7 @@ But you can drag the video you took on your phone and drop it on the YouTube ico
 
 The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
 
-Fixme. May be "Big deals" are a distraction in this flow.
+> Fixme. May be "Big deals" are a distraction in this flow.
 
 If an app for work is that fiction that there exists a digital product what is an actual digital product? It is of course anything the app for wants it to be.
 
