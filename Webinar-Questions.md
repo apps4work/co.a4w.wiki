@@ -27,6 +27,7 @@ Webinar Questions
 		1. Yes, costs are super important but it’s not fair to do them in isolation. Cost of manufacturing is just one. Transportation, duties, taxes, cost of $$$, warehouse, multiple handling, returns, mark downs, to say nothing of people’s time, minimum run lengths, and risk management. 
 
 
+
 ***
 [Prev: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) \| Webinar-Questions \| [Next: Glossary](Glossary)  
 Referenced by  [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  

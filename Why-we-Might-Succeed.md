@@ -96,7 +96,8 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
+
 ***
 [Prev: Priming-The-Pump](Priming-The-Pump) \| Why-we-Might-Succeed \| [Next: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  
-Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project) | [Home](Home) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System)  
+Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Home](Home) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System)  
 

@@ -22,7 +22,8 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 
 
 
+
 ***
 [Prev: none] \| Home \| [Next: Contents](Contents)  
-Referenced by  [Chapter-3](Chapter-3)  
+Referenced by  
 

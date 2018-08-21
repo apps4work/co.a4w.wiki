@@ -1,4 +1,4 @@
-Whole file automatically generated on Sun Aug 19 21:23:19 EDT 2018. Do not edit it
+Whole file automatically generated on Tue Aug 21 18:04:35 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
 How Apps For Work revolutionize Product Development
@@ -23,8 +23,9 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 
 
 
+
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md). Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Aug 19 21:23:19 EDT 2018. Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)
@@ -173,6 +174,7 @@ b.	Online
 
 
 
+
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 # What the problem is – You care because you have this pain.
 
@@ -222,6 +224,7 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
+
 # FILE:[Hardware-mindset](Hardware-mindset) 
 
 The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many many pairs of scissors and the hands wielding them.
@@ -241,6 +244,7 @@ Throughout the product design and manufacturing process is it self-evident that 
 The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+
 
 
 
@@ -353,6 +357,7 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
 # FILE:[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
 The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going out of business even with that 100% markup.
@@ -378,6 +383,7 @@ For a moment, let's pretend that the cost of manufacturing a garment is actually
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
+
 
 
 
@@ -498,6 +504,7 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
 # FILE:[Attractive-Math](Attractive-Math) 
 FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
 
@@ -512,6 +519,7 @@ The most obvious mathematical characteristic we look for is
 aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
 
 This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
+
 
 
 
@@ -595,29 +603,118 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
-# FILE:[Getting-Paid-for-Software](Getting-Paid-for-Software) 
-FIXME: Tricks used to get paid for software
 
-It's a manifestly obvious that software can great, and has created, enormous value
+# FILE:[Getting-Paid-for-Software](Getting-Paid-for-Software) 
+I am older than software. At least I am older than the word 'software', if not the concept.
+
+It's a manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'Brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
 fixme: add image of company market values
 
 But creating value and appropriating value are two different issues.
-* free marketing supportwith hardware
-* monopoly
-* lock in
-* dongles
-* open source
-* ads
-* malware
-* trials
-* you are the product
-* subscriptions
-* SAS
+The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found get people to play for it.
 
-vs
 
-a proper market
+## Free
+In the beginning, software was free marketing support for hardware. Computers cost multiple millions of dollars and did (by today's standards) almost nothing. Programming was entirely specific to the computer being sold, and it was tossed in for free.
+
+## Monopoly
+Then Lawyers fixed the problem. The Justice department thought IBM was getting too big for it's boots, and decided to create a market for software, by forcing IBM to charge for the software it provided. Since lawyers are experts at everything, including computers and market economics, it failed. But it created a handy, highly profitable, revenue stream for IBM that lasted longer than it's hardware profits: the software monopoly. For all practical purposes customer of IBM computer hardware had no choice but to buy the software, and as soon as he used that software to join with programming or data that ran his business, he had no choice but to continue paying for the IBM software.
+
+At one point in my career it was my job to explain to customers why we had increased the price of the software. The reasons we showed had the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. The real reason we put the price up was "because we can and you have no choice but to pay it". (This is the strategy discussed [here](The-Billion-Dollar-App)). Ironically IBM accidentally chose to make the charge for charging of software a monthly  licence charge (rental) rather than one-time-charge (purchase). It was "an accident" because they just copied what they were doing for Hardware (because "Hardware Mindset"). The irony is because IBM stopped renting hardware (see [how to screw your company and retire rich](How-to-screw-Your-Company-and-Retire) ) and learnt the hard way, before they did it to software (which was always second to hardware in IBM).
+
+## Lock In
+"Lock In" is where the customer can't stop using your product. They are captive customers. This is the aspect of computing that the lawyers didn't get, and it works for software vendors even if they aren't hardware vendors.
+
+As soon as customer uses your software they are building an asset that they own, but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (btw "API"s aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things have existed for ages. If the Auto industry followed the lead, we would see cars advertised with slogans like "Now With Wheels").
+
+Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can use it.  We didn't call it "Ransonware" back then, but that's what it was.
+
+## Maintenance Fees
+Ah, but why it matter that the customer is locked in to your software if the customer has bought your software. The answer "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the sofwtare company). (CAn you tell IBM was not a softwrae company?).
+
+Under this trick, not only did the customer pay the software comany a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". The charge was typically a fixed percentage of the one time charge. Not the one time charge that this customer paid, but the current list price. Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
+
+This was the entire strategy of Computer Associates. They bought up companies with lock in customers and maintenance contracts, and screwed them.
+
+... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
+
+## Dongles
+Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
+(Notice that they are a problem with other people pulling tricks that prevent software companies' tricks working)..
+
+When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than only big companies for thousands of dollars, pirating software flourished too.
+
+This was the days of "Shrink-wrap" software. So-called because it came in a big box, mostly containing air, that was shrink wrapped in cellophane. [And a "manual", which, for younger readers,  is a dead-tree edition of a website]
+
+The industry became briefly infatuated with "Dongles". A dongle is a piece of hardware whose soles purpose that was required to be attached to your computer for the software to run. If it wasn't there, the software refused to work. This meant that you could not run a pirated copy of software without a dongle, and it was hard, expensive, and perhaps impossible, to copy the dongle, or at least harder than it was worth. 
+
+This worked ok for Shrink-wrap software since the dongle was included in the box. IT was unpopular with consumers for various reasons: it is an extra hassle, sometimes it didn't work, and why can I run my software (that I have paid for) on both of my computers?  It wasn't that great for software companies either: it was a cost, and it was not foul proof, more significantly it's not hacker proof since the dongle can be spoofed.
+
+In the consumer shrinkage-wrap software business, dongles went out of fashion quickly, and well before The Internet, which would have wiped them out were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which Dongles are obviously not going to work.
+
+Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of The Internet.
+
+## Open Source
+Before delving into the Software Tricks of The Internet, we should consider Open Source. The Open Source movement started a few years before The Internet became Big. This is not a coincidence because without open source the internet would unlikely to have become big, or at least not the internet as we know.
+
+The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the life style of humans.
+
+So why should the creators of this wealth give their creation for free?
+
+Richard Stallman, one of the founders of the open source movement virgorously distingusihs between "free" as in "Free Beer" and "Free" as in "Free Speech". In French, between gratuite and liberte. He asserts that Open Source -- Free software - is free like free speech. Programmers are at liberty to do what the like with it.
+He is right in theory, but he's not living in reality.
+In reality, open source software is free, as in free beer; you dont pay for it.
+
+So if you a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
+
+## Services
+Services is the trick most commonly used by open source software companies. You get the software for free but you pay us for services to help you use it.
+
+The is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. The trick incents the software company to write bad software. In a proper market the value of the software should standalone from the value of services.
+
+## Advertising
+The early Internet was all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated in Apps and any form of information services.
+
+Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. It is most certainly not the way a valuable product should determine its value in the marketplace. 
+
+It is anti-market. The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. The cost of advertising is Attention and the costs associated with loosing that attention. I have something I need to do or want to do, and I am not helped, and actively hurt by ,advertisement intentionally, and often successfully, distracting my attention to something else. 
+I have a limited supply of attention; I value the resource. Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
+
+It is certainly no way to establish the value of a software product.
+
+## You Are The Product, not the customer
+Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. It is not a process where you buy something for the price that it is worth to you. It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
+
+Facebook is a company worth hundreds of billions whose market value is build solely on its ability to sell the private property of the people dumb enough to entrust it to them. It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
+
+Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
+
+## Freeware and Malware
+Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
+I put Freeware in the same group because you can't tell the difference.
+
+## Trialware, Limited Use, and Free for personal use
+Trialware is a half decent way of allowing the consumer to see the value of what they are getting before they pay for it.
+
+It fails when for the consumer the Trail version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce,  but also tends to cause price distortions and perverse incentives.
+
+Customers who 'buy' into something 'for free', typically do not understand the costs. They are surrendering to ransonware, because they are coming dependent. No company has a business model that is "give all our products for free forever". Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand. For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the "free" level and what it will cost you when you do. 
+
+## Subscriptions
+The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription. Legal ransomware.
+
+Intuit did this with Quicken for more than 20 years; a de facto subscription service but not called that. Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). The consumer must keep paying Intuit for software they have already bought for a service provided for free by a bank. Legal ransomware. Note that Quicken keeps your data in a impenetrable private binary format with no API, and crappy GUI-driven import/export functions. Sound familiar?
+
+## A Proper market for Software
+It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, but I still haven't found the shelf of holes for sale in Home Depot.
+
+Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. That is the real measure of the value of the software. A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
+
+I mean the consumer. Almost all software associated with product development is consumed by people on the development process, not the consumer of the product.
+... fixme
+
+
 
 
 
@@ -719,6 +816,7 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
 # FILE:[Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) 
 > FIXME these are Kirby's words. My (Dave) problems with this: (a) where does it fit in the flow of the book (b) where's the "so what's"? ie. how so we use these facts to make points about what we are doing 
 
@@ -750,6 +848,7 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
 # FILE:[Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) 
 > Kirby's words. daves problem: where does it fit and what's the the 'so what?'
 
@@ -772,6 +871,7 @@ In addition to the sales and fulfillment argument, the dramatic reduction of was
 
 
 
+
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
@@ -785,6 +885,7 @@ In addition to the sales and fulfillment argument, the dramatic reduction of was
 * [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
 * [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
 Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
+
 
 
 
@@ -906,6 +1007,7 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
 # FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
 > Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
 
@@ -927,6 +1029,7 @@ Speed, and value – exactly what you wanted when you wanted it….and you paid 
 What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
 
 The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
+
 
 
 
@@ -1086,6 +1189,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
 # FILE:[The-Digital-Product](The-Digital-Product) 
 ## The Digital Product - Stranger than Fact.
 
@@ -1113,7 +1217,7 @@ But you can drag the video you took on your phone and drop it on the YouTube ico
 
 The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
 
-Fixme. May be "Big deals" are a distraction in this flow.
+> Fixme. May be "Big deals" are a distraction in this flow.
 
 If an app for work is that fiction that there exists a digital product what is an actual digital product? It is of course anything the app for wants it to be.
 
@@ -1144,6 +1248,9 @@ More specifically one should expect A4Ws that handle [schema](Types-and-Schemas)
 These things become possible because the `Part Interface` creates the fiction that there exists such a thing as a digital product who's actual reality is hitting behind the part interface, and so programs can be written that perform operations on such data without caring about the complexities of the realities of the product digital representation.
 
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
+
+It's not Rocket Science, It's Computer Science!
+
 
 
 
@@ -1236,6 +1343,7 @@ But the operational Apps For Work system will be mixture of open source and prop
 
 
 
+
 # FILE:[Apps-For-Work](Apps-For-Work) 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
 
@@ -1265,6 +1373,7 @@ The intention of the Part interface is to eliminate the second case. It cannot, 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
 	
+
 
 
 
@@ -1402,8 +1511,10 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 fixme
+
 
 
 
@@ -1476,6 +1587,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 # FILE:[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
@@ -1496,6 +1608,7 @@ This make this happen, we need
 3. and a [way to get paid](How-To-Get-Paid).
 
 And we have to get some [data and programs to prime the pump](Priming-The-Pump).
+
 
 
 
@@ -1594,28 +1707,34 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
+
 # FILE:[Priming-The-Pump](Priming-The-Pump) 
+This is how we start [The Project](The-Project) going.
+
 ### tl;dr;
-Get data owners to provide data as their chosen NVH format.
+Get data owners to provide data as their chosen [NVH format](Everything-is-a-NVH).
 
-Get programs to 
-1. turn NVH into Parts
-2. propose Schemas
-3. propose data transforms based on Schemas
-4. convert data into canonical NVTH Parts
-5. get programs to add value to the Parts
+Get Programs (by writing them, paying for them to be written, or encouraging the programming community to write them)
+that will: 
 
-My solution to get it started is to get some early adopter to take a bet with some data, to use as bait for programmers to add some value too.
+1. Turn NVH into Parts (which already exists for JSON and XML)
+2. Propose Schemas by analyzing statistically significant instances Parts in the same Schema. 
+3. Propose data transforms based on [Schemas](Types-and-Schemas) by analyzing Schemas from different data sources,
+4. Convert data into canonical NVTH Parts
+5. Add value to the Parts
 
-My solution involves multiple steps: 
-1. data owner [eg Target] gets their software provider [eg Optitex] to write a program that reads proprietary data [eg. Target's patterns in Optitex format] and creates a NHV [eg JSON]. 
+Our solution to get it started is to get some [early adopters](Early-Adopters) to take a bet with some data, to use as bait for programmers to add some value too.
 
-2. Data owner executes that program on a statistically significant number of instances of products, but not commercially sensitive current data. 
+Our solution involves multiple steps: 
+1. A Data owner [eg Target] gets their software provider [eg Optitex] to write a program that reads proprietary data [eg. Target's patterns in Optitex format] and creates a NHV [eg JSON].  Alternative, if the early adopter is a software provider (eg Gerber , Browswear, Human Solutions) they should write the program and encourage a favorite customer to be an early adopter.
+
+2. The Data owner executes that program on a statistically significant number of instances of products, but not commercially sensitive current data. 
 3. We provide NVH to Part [eg JSON to Part], and publicize the data as available as Parts. 
 4. We encourage programmers of schema analyzers to analyser that data so the it is now NVHT 
 5. we encourage programmers to write value added programs that do useful things to Taget's data, so Target gets some programs that can be run on current data and do something useful, re-paying them the debt.
 
 ![Prime The Pump](images/prime-the-pump.png)
+
 
 
 
@@ -1664,7 +1783,9 @@ Is what we propose technologically daunting or boringly old-hat? Is it magic pip
 
 The [technological solution](Programming-System) we are proposing is very demanding. Or it would be, if it did not already exist.
 
-We want a programming environment that exists, or can be deployed, on essentially every computer. One that runs many programming languages. One that is battle-tested, documented as a standard, has multiple compatibility implementations, actively supported by major software companies. And free.
+We want a programming environment that exists, or can be deployed, on essentially every computer. One that runs many programming languages. One that is battle-tested, documented as a standard, has multiple compatibility implementations, actively supported by major software companies. 
+
+And free.
 
 And we have such a programming environment.  
 
@@ -1675,9 +1796,7 @@ We wish to presume the existence of network connections among any computers that
 Technical Revolutions have happened -- the explosion of the PC market, Apps and Smart Phones, or even back to IBM's coup in the 1960's. In each case, good planning or dumb luck substantially and suddenly eased the creation of new software, and other innovations, and the ability appropriate value for them. If it is technically practical for them to do it and they can make money doing it, they will do it. Big time.
 
 
-
-fixme!
-(almost) all the players have vested interest
+Almost all the players have vested interest
 * customers want better products (unique, fitting, their way)
 * product retailers want to be the ones selling the better products - high value products
 * product developers want their products to be the better products, and produced better, and faster
@@ -1685,33 +1804,59 @@ fixme!
 * Programmers and software engineers want to create algorithms that create value and to get compensated for it.
 
 There are a few conflicts ...
-* Much of the industry's data is locked up in proprietary data stores, and companies exercise power based on lock in.
-* Everyone would prefer that the extra margin comes to them. Their programmers deliver the smart new algorithms, so their company appropriates the value.
+* Much of the industry's data is locked up in proprietary data stores, and [companies exercise power based on lock in](Getting-Paid-for-Software).
+* Everyone would prefer that the extra margin comes to them. If their programmers deliver the smart new algorithms, so their company appropriates the value, why give any aid to other providing algorithms?
 
 Undoubtedly some companies in established advantageous positions will drag their feet. It is mathematically arguable that this is the best strategy for short term gain, but it is a "going out of business" strategy. It is possible that this is the only industry that will resist the wave of software algorithms - will not find uses for Machine Learning, AI, Big Data, may be even Blockchain and IoT.  That the task for turning a Medium Size dress into a Large dress is truly insoluble for software - while beating Chess Grand Masters, winning Jeopardy and landing on Mars is quite doable. But I doubt it.
 
+## In the late 1980's a relatively small innovation happened. 
+
+The driving force was to make it easier for Universities to share information about research. It was not the invention 'Universities', or 'Research', or of a means to communicate with universities - mail, phones, and the Internet already existed. Universities already communicated. The innovation was to make it easier. It had three parts
+
+1. It named a thing.
+2. It created a way of asking for the thing with that name.
+3. It created a format in which the answer could be understood.
+
+Specifically
+1. It defined the URL - the Universal Resource Locator - that you recognize as things like http://my.domain.com/mypage.html , and also names like file:///c:/my documents/accounts.txt
+2. It define the HTTP protocol which how one computer says "get /mypage.html" to the computer at the internet address my.domain.com, and also names like file:///c:/my documents/accounts.txt
+3. It defined HTML which is the format of the file it would receive back.
+
+And the Web was born.
+
+But observe that the audience for Web information was and is humans. Information is presented on screens for humans to understand, or just look, at least. Early web pages were simple, but current web pages are typically immensely complicated structures, enhanced to look attractive and to cram in as much content as the web designer can. The program that can 'understand' it is the browser, but it does some just to determine what pixels to  light up on the screen. It is a terrible format for a program to consume the information (stripped of the human sought decoration).
+
+The A4W purpose to make it easier for algorithms to share data, in a way that algorithms can understand the data, add value to the data, and share it with other algorithms. This means data that is precise in format, and described so the algorithms can be as general as possible. So A4W defines
+
+1. The name of a thing.
+2. A way, for a program, to ask another program for it
+3. A format, for a program, to understand it.
+
+Specifically 
+1. The name is a URL, and subordinate names in a NVH,
+2. The Part interface which is a way for a program to ask another program for it.
+3. The name, values, and types in the NVH so the program can understand it.
+
+May be it can succeed like the web?
+
+***
+
+> fixme: side bar anecdote
+
+My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
+While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
+The dealer charge $100/hour for its employees time. 
+
+I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. $25's worth of employee time to find a number to sell a part overpriced at $5. 
+
+Why could I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!
+
+Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
 
 
+***
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Your company has a website. Has anyone, since the early nineties *not* had one? Do you recall a strategic or tactical decision - as to whether you should implement your website with HTTP and HTML and have a URL?
 
 
 
@@ -1755,6 +1900,7 @@ In reality there's a lot more to being a Shirt than its color. More realisticall
 Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
 
 Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
+
 
 
 
@@ -1890,9 +2036,11 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
+
 # FILE:[Everything-is-a-NVH](Everything-is-a-NVH) 
 > FIXME should be a sidebar
 
+A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
 ```
 The Multiverse
   /Our_universe
@@ -1983,6 +2131,7 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 # FILE:[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 Apps For Work in the Garment Industry – what is does for everyone
 (ie what it does for you) “a case study for a specific industry”
@@ -1996,6 +2145,7 @@ Apps For Work in the Garment Industry – what is does for everyone
 * Website Design
    * the ServerTop, 
     * retail websites
+
 
 
 
@@ -2115,6 +2265,7 @@ Apps For Work in the Garment Industry – what is does for everyone
 
 
 
+
 # FILE:[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
 The idea of an On-demand Manufacturing Factory is that takes in digital Specifications of product that needs to be manufactured and the factory manufactures it.
 
@@ -2128,6 +2279,7 @@ On-Demand manufacturing is not 1-Off manufacturing; It is 100,000 "1-offs". It d
 
 fixme: so optimization is different
 fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
+
 
 
 
@@ -2207,6 +2359,7 @@ The advantages of a shared buffer are:
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+
 
 
 
@@ -2347,6 +2500,7 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
 # FILE:[Autototes](Autototes) 
 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
@@ -2428,6 +2582,7 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
+
 # FILE:[Potential-Factory-Apps](Potential-Factory-Apps) 
 Factory – 
 * Production Planning
@@ -2453,6 +2608,7 @@ Factory –
 	* Invoicing – outstanding, paid, etc.
 	* Inventories – ATS – Available to Sell
 * Augmented Reality (order of operations, sewing instructions) app, should we really be writing and creating this?
+
 
 # FILE:[Potential-Industry-Apps](Potential-Industry-Apps) 
 Industry – 
@@ -2490,10 +2646,12 @@ Industry –
 * MDM (Master Data Management) apps – plug in’s to more specific and acute tools within specific categories and segments
 * All should be Desktop, Mobile & Web apps – 
 
+
 # FILE:[Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -2530,6 +2688,7 @@ The `Part interface` is how programs deal with the Object content that's in an A
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -2664,6 +2823,7 @@ are also permitted)
 
 
 
+
 # FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
@@ -2705,6 +2865,7 @@ For example, it may be expensive in elapsed time, computation resources or real 
 1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
 
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -2820,6 +2981,7 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
 # FILE:[Mutability-of-Parts](Mutability-of-Parts) 
 ## Can a Part be changed?
 
@@ -2875,6 +3037,7 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
 # FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
@@ -2885,6 +3048,7 @@ Recall that a Part is a connection from a name to a ValueType and Value, and it 
 Where a Part's value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.
 
 Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
+
 
 
 
@@ -2975,6 +3139,7 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
+
 # FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
@@ -2992,6 +3157,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 2. `.remove(partname)`  remove any existing property with the argument partname.
 
 2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
+
 
 
 
@@ -3188,6 +3354,7 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
+
 # FILE:[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
@@ -3237,6 +3404,7 @@ These are not mutually exclusive. Many Parts might do many of these.
 The most generic form is a Part that is created from zero or more existing parts, possibly adding value to them, possibly at the direction of a human.
 
 see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
+
 
 
 
@@ -3362,8 +3530,9 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
+
 # FILE:[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
-The Parts Interface is intended to have a close relationship to JSON.
+The Parts Interface is intended to have a close relationship to [JSON](http://www.json.org/).
 
 1. JSON is a character syntax for expressing a data structure as a string, that uses special characters to separate the entities, to imply typing of the entities, and to convey the nested structure, and, necessarily, to escape the 'String end' character when not meaning a 'String end'. The Part's interface is a programming interface that has no data syntax; no reserved characters; explicit typing, and explicit nested structure, and no escaping in data characters.
 
@@ -3474,6 +3643,7 @@ Another example
 
 
 
+
 # FILE:[Exception-Handling](Exception-Handling) 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
 
@@ -3524,6 +3694,7 @@ A client might:
 ```
 
  
+
 
 
 
@@ -3666,6 +3837,7 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
 # FILE:[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
@@ -3682,6 +3854,7 @@ The `|` composes the two commands by making the output of the first command be t
 Writing the commands `find` and `wc` is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.
 
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
+
 
 
 
@@ -3746,6 +3919,7 @@ An App For Work is a specialized WAR containing a PartFunction as it's mainpart,
 The function would work equally well if its invocation is directly programmed, ` fp.apply(parts) ` by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that's what an A4W manager actually does.)
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
+
 
 
 
@@ -3897,8 +4071,9 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
 # FILE:[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
-A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Function-STPs). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
+A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
 The following mechanism (Using `com.smarttechpack.remote.` classes `RemotePartServer`, `RemotePart`, `RemoteFunctionServer`, and `RemoteFunction`) uses java's RMI mechanism, while hiding all the RMI details from the Part supplier and the Part client. _Other remoting mechanisms can be written_.
 
@@ -3987,6 +4162,7 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
 # FILE:[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
@@ -4019,6 +4195,7 @@ This is a relatively simple example, but the same technological approach works f
 The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
+
 
 
 
@@ -4146,6 +4323,7 @@ Valuetypes.
 
 
 
+
 # FILE:[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
@@ -4216,10 +4394,12 @@ FIXME:
 
 
 
+
 # FILE:[Chapter-6-Apps-For-Work](Chapter-6-Apps-For-Work) 
 This chapter is the detailed explanation of Apps For Work
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -4307,8 +4487,9 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 # FILE:[A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
-# An Application For Work (A4W, formerly The STP) is a "Portable Object".
+# An Application For Work (A4W, [formerly The STP](History-of-the-name) is a "Portable Object".
 
 ## It is an "Object" in the Computer Science meaning of the word.
 Computers only deal with 1's and 0's, but Computer Scientists combine 1's and 0's to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1's and 0's, as what they call "an object".  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as "an object".
@@ -4342,6 +4523,7 @@ This is similar to  a design decision that The program must be written in Java, 
 
 (*)
 Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , CLforJava, Cypher , JavaScript , Nashorn, Mercury , Oberon , Pascal , MIDletPascal, Oxygene, Perl 6 , PHP , Prolog , TuProlog, Python , R , Rexx , Ruby , Mirah, Scheme , Kawa, SISC, JScheme, Tcl , Visual Basic
+
 
 
 
@@ -4424,6 +4606,7 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
 # FILE:[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 #### tl;dr
 An A4W is a Part stored in a file, in a standard file format (WAR), than can be "dropped into" a Standard Web Application Server,  with automatically added files that make it browsable by a human and accessible data and/or function to other A4Ws running on the same server or other servers.
@@ -4444,6 +4627,7 @@ An A4W is a Part stored in a file, in a standard file format (WAR), than can be 
 3. Registering the A4W in the Server's A4W Registry  (which is available if the server is [A4W Aware](Making-a-Server-A4W-aware)) so that the Part is available to other Part's in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See [Technical details](Technical-details-for-A4W-registration)
 
 These behaviors are automatically added to a Part when an A4W is created by `CreateA4W`. These are default behavoirs but an A4W can provide its own implementation of them.
+
 
 
 
@@ -4614,6 +4798,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
@@ -4739,6 +4924,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[A4W-Managers](A4W-Managers) 
 
 
@@ -4754,6 +4940,7 @@ The way that the A4W Manager shows that choices of A4Ws and the way that it perm
 
 An A4W Manager is a specialized form of A4W Function.
 The implementation of an A4W Manager is an A4W that contains a Part that is a specialized Part Function. That is to say it is that function that this particular Part has that makes it special; there is nothing special about how it is made into an A4W or used as an A4W. [fixme. the exception is the first manager which has to be bootstrapped in the creation process.] Therefore an A4W manager might be acquired, installed and opened just like any other A4W. Since this typically involves using an A4W Manager, there is the "bootstrap" exception. The first A4W manager on a server must be installed without an A4W manager, so the Web Application Server's WAR deployment mechanism must be used. This gives the Server owner control of the system; for example by deploying an A4W Manager that does or does not permit the installation of 'user' A4W Managers.
+
 
 
 
@@ -4863,6 +5050,7 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 # FILE:[Chapter-7-Conclusion](Chapter-7-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
@@ -4891,8 +5079,11 @@ Concluding Arguments – which are …? Call to action?
 
 
 
+
 # FILE:[Appendix](Appendix) 
 Appendix
+
+this also includes stuff that probably wont be in the book, and stuff which has not found its place yet.
 
 
 
@@ -4993,6 +5184,7 @@ Common consumers pay for full price for brand new products and then pay 50% hund
 
 
 
+
 # FILE:[Webinar-Questions](Webinar-Questions) 
 Webinar Questions
 
@@ -5021,6 +5213,7 @@ Webinar Questions
 	1. Two answers: 
 		1. I would start by saying value—Focus on the value you can bring your customers by giving them what they want. I believe the industry leaves money on the table—Let them choose what they want, how they want it, in the color they want, etc. etc. 
 		1. Yes, costs are super important but it’s not fair to do them in isolation. Cost of manufacturing is just one. Transportation, duties, taxes, cost of $$$, warehouse, multiple handling, returns, mark downs, to say nothing of people’s time, minimum run lengths, and risk management. 
+
 
 # FILE:[Glossary](Glossary) 
 Note this glossary is sort of automatically generated (and sorted) from Kirby's glossary.xlsx, omitting internal use only terms.
@@ -5199,13 +5392,14 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[History-of-the-name](History-of-the-name) 
 
 We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
 
-The collection of information that connects to he CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email or a zip file of computer files than can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
+The collection of information that connects to the CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) - is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email,  or a zip file of computer files that can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
 
-So the Zip file of files about one product has the starting of the digital definition of the input to automated manufacturing.
+So the Zip file of files about one product was our starting of the digital definition of the input to automated manufacturing.
 
 This is where we went perversely wrong. We thought we were doing automation just like everyone else in the industry was doing automation, but we were wrong. Everyone is automating the traditional manufacturing industry - which acutely cost-focused, very low-cost (by using low cost labor), and optimized to long run manufacturing. Very large quantities of identical products. We were automating On Demand Products. On Demand Products are quantity-of-one products. On Demand Products sell on their uniqueness and immediacy - What the customer wants, how they want them, when they want them. On Demand Product manufacturing competes a long run manufacturing not on cost but on value.
 
@@ -5218,6 +5412,10 @@ Being a ZIP file that contains data and programming isn't good enough. A program
 There is a model of a complex computer system into which programs can be introduced and become operation trivially easily: Apps on a Smart Phone. A lay person can find (from the Play Store or iTunes) an App, choose it, install it, grant permissions and run it, and it has been done more a quarter trillion times. (Google reporting, for example of the order 100 billion App downloads per year). A lay person doesn't know what is happening and may think that a App is something trivial and a Smart phone a simple computer system. If is not. It is a complex operation of a sophiscated program on a powerful and complicated computer.  It is easy to have an "App for it" because it has been made easy.
 
 Our goal is to make it as easy as that for Apps for work and as it is for Apps on your phone, and therefore adopted the term _**"Apps For Work"**_ to convey that notion.
+
+Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
+> you can have "Apps For Work for your work computers as easily as you can have Apps for your phone."
+
 
 
 
@@ -5303,8 +5501,10 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 
 
+
 # FILE:[Part-Diff](Part-Diff) 
 PartDiff.java contains code to determine the differences between two parts. It has an equals method to compare leaf nodes of two part hierarchies. The code is incomplete in the sense that when left of one part is compared with leaf nodes of other part, it cannot move to the next leaf. That is it couldn't traverse two part hierarchies simultaneously. 
+
 
 
 
@@ -5355,6 +5555,7 @@ For adding new use cases there is [a template in the repository](https://github.
 
  1. [Converting Measurements](Converting-Measurements)
  2. [Changing Style Size](Changing-Style-Size)
+
 
 
 
@@ -5504,6 +5705,7 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+
 # FILE:[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
@@ -5536,6 +5738,7 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 * `asIterable()` wraps each subpart individually before returning.
 
 ***
+
 
 
 
@@ -5616,6 +5819,7 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
 
 
 
