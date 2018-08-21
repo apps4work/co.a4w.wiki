@@ -8,7 +8,7 @@ If data needs to be transferred between software components it is typically the 
 
 This is not good enough for real automation. At best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [construction information](construction-information).
 
-The `Part Interface` and the `Apps for Work` system is designed as a solution to this problem. It is intended to enable existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to e work together in the process for the same product.
+The `Part Interface` and the [Apps for Work](Apps-For-Work) system is designed to solve to this problem. It enables existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to work together in the development process of a single product.
 
 There are several ways to adapt existing programs and data to `Apps For Work` depending on the circumstances.
 
