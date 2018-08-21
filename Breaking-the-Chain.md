@@ -15,7 +15,7 @@ The result of doing this is always a program written in a [language that compile
 There are several ways to adapt existing programs and data to `Apps For Work` depending on the circumstances.
 
 1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is most likely to be true if the existing program is purely a GUI program a human to create and edit data. 
-(It is not likely to sufficient for an existing program that can usefully run without huam intervention.)
+(It is not likely to sufficient for an existing program that can usefully run without human intervention.)
 
 The automation would place data into the existing program's datastore and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java provided the existing program's datastore is accessible and understandable to a Java program. (An example where this would *not* be true is where the datastore is a 1980's binary export block structure defined only by C header files - in case a C program interfacing to JNI like would be easier to write).
 
