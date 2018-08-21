@@ -10,11 +10,19 @@ This is not good enough for real automation. At best it is using a human for som
 
 The `Part Interface` and the `Apps for Work` system is designed as a solution to this problem. It is intended to enable existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to e work together in the process for the same product.
 
-It is easiest to do this if the existing software is written in Java, but that is not a requirement. Next easiest is  [any language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages). Reconciling an existing products written in a language that is compatible to the jvm is one solution but we assume that is rarely going to be practical.
+There are several ways to adapt existing programs and data to `Apps For Work` depending on the circumstances.
 
-Solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic, or it may be a data source that is accessible directly from java even though the original applications use some other language. 
+1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is more likely to be true if the data is purely a GUI program a human to create and edit data. The automation would place data into the data store and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java.
 
-in the case of functionality of existing programs that are written in other languages Java has the facility called the j & i the Java native interface that enables Java programs to connect two for example C programs. 
+1. It is easiest to do this if the existing software is written in Java, but that is not a requirement. The adapter would be a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface)
+
+2. Next easiest is  [any language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages). Recompiling an existing product written in a language that is compilable to the JVM is one solution but may not be practical it all cases.
+
+
+
+3. Solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic, or it may be a data source that is accessible directly from java even though the original applications use some other language. 
+
+in the case of functionality of existing programs that are written in other languages Java has the facility called the JNI the Java native interface that enables Java programs to connect two for example C programs. 
 
 Fix me draw this in pictures.
 
