@@ -7,4 +7,35 @@ This is not necessarily a problem because each tends to be a stand-alone product
 If Data needs to be transferred between software components it is typically the job of a human to request the export of a file from one component and the import of that file into the next component. 
 
 
-This is not good enough for automated design and Manufacturing. at best it is using a human for something that a human does not need to do. At worst
+This is not good enough for automated design and Manufacturing. at best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [construction information](construction-information).
+
+The part interface and the apps for work system is designed as a solution to this problem. It is intended to enable existing software to be adapted two automated processing.
+
+Wow it is easiest to do this if the existing software is written in Java it is not a requirement. Strictly speaking Java isn't the condition that makes it easy it is any language that compiles to the jvm. Reconciling an existing products written in a language that is compatible to the jvm is one solution but we assume that is rarely going to be practical.
+
+Solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic, or it may be a data source that is accessible directly from java even though the original applications use some other language. 
+
+in the case of functionality of existing programs that are written in other languages Java has the facility called the j & i the Java native interface that enables Java programs to connect two for example C programs. 
+
+Fix me draw this in pictures.
+
+In all cases but your objective is to present information at the park interface and to consume information from the part interface.
+
+this means that programs including the existing programs can exchange information and control flow with David that is a canonical nvh.
+
+This does not solve all problems. It leaves the schema problem.
+
+The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. 
+
+Consider for example the schema of things that are close to Primitives. For example a Point. A point can be represented as a pair of coordinates or it can be represented as an object with a x value and a y value. Those are two different schemas for a point. but it's a relatively simple thing to make software that doesn't care which one it gets or to make software that transforms from one to the other once we have everything labeled as a type. So the possibilities are the whole world agrees on a singles game of four point, or agrees on several of them and software takes care of the differences.
+
+It's also possible that we will have a great event at the high level. For example that a sewn product contains a part called polygons which contains the geometry of the product. Again transforming between knowing the difference is such as the name of the entity there's a straightforward problem we can give to software Humans can't make up their own mind. Or more likely if accidents create differences.
+
+A vendor with existing software and data mites be able to transform there internal schema into a schema that is agreed by other people. But more likely he will use fragments of agreed schema, and in the worst case create the data in his own unique schema. 
+
+This makes the problem easier to solve even though it doesn't solve the complete problem. Data analysis in order to discern a schema is an algorithm worth writing or rather improving upon the algorithms that already do it is a worthy goal for programmers.
+
+Similarly once data is described in schemas the problem of determining the differences and similarities between schemas is a good programming task, and then the transformation between schemas becomes relatively straightforward.
+
+You'll note that there is a continuing strategy here of making problems into computable problems, making it easier and more valuable to solve those problems and then looking to the programming Community to solve them. August 8th that programming Community includes the existing software product vendors as well as the open source community, and hopefully a new community that is built upon the open source Community but provides a income source to them.
+
