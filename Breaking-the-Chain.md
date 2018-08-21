@@ -32,7 +32,9 @@ This means that programs, including the existing programs, can exchange informat
 
 We use Java (JVM languages) because they are [portable](A4W-is-a-Portable-Object). Often porgrams written in other languages are not, and that reason, and other reasons, you may prefer a program structure in which the existing program is executed in a server, and referenced by a A4W that is local, portable facade. The function of the existing (non-GUI) program then appears to be 'local' and 'portable'.  Additional reasons for you to chose this structure, other than non-portable language implementations, are security of data and/or programs, and performance.
 
-This does not solve all problems. It leaves the schema problem.
+This does not solve all problems. It leaves the schema problem. The adapters provide the red boxes in the diagram: see [Priming The Pump](Priming-The-Pump)
+
+![Prime The Pump](images/prime-the-pump.png)
 
 The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. The easiest schema for existing to to created in is the natural schema of the existing data. It has one, even if it only known to the programmers who write code using it. Such programmer given the job of producing the data as an NVH would most likely, and definitely most easily, would produce the NVH is the existing data's natural schema. That schema would not, except for the odd coincidence, match any other existing schema.
 
