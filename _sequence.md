@@ -24,6 +24,7 @@ How-To-Get-Paid
 Open-Product-Licence
 
 Chapter-3-The-Project
+Early-Adopters
 The-Project
 Programming-System
 Priming-The-Pump

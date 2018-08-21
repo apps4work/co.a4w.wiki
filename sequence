@@ -186,6 +186,7 @@ elif [[ "$1" == "" ]] ; then
    contents
    do_for_all_in_sequence update_index
    make_referers
+   make_orphans
 else
    ABORT "unknown command! $1"
 fi

@@ -35,6 +35,7 @@ Industry –
 
 
 
+
 ***
 [Prev: Potential-Factory-Apps](Potential-Factory-Apps) \| Potential-Industry-Apps \| [Next: Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface)  
 Referenced by  [Potential-Factory-Apps](Potential-Factory-Apps)  

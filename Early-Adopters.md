@@ -6,3 +6,8 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 
 3. Algorithm providers. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to pursue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two established players who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture.
 
+
+***
+[Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| Early-Adopters \| [Next: The-Project](The-Project)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Priming-The-Pump](Priming-The-Pump)  
+
