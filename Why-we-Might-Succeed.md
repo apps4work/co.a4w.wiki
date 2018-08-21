@@ -42,11 +42,11 @@ The driving force was to make it easier for Universities to share information ab
 3. It created a format in which the answer could be understood.
 
 Specifically
-1. It defined the URL - the Universal Resource Locator - that you recognize as things like http://my.domdain.com/mypage.html , and also names like file:///c:/my documents/accounts.txt
+1. It defined the URL - the Universal Resource Locator - that you recognize as things like http://my.domain.com/mypage.html , and also names like file:///c:/my documents/accounts.txt
 2. It define the HTTP protocol which how one computer says "get /mypage.html" to the computer at the internet address my.domain.com, and also names like file:///c:/my documents/accounts.txt
 3. It defined HTML which is the format of the file it would receive back.
 
-And the Web has born.
+And the Web was born.
 
 But observe that the audience for Web information was and is humans. Information is presented on screens for humans to understand, or just look, at least. Early web pages were simple, but current web pages are typically immensely complicated structures, enhanced to look attractive and to cram in as much content as the web designer can. The program that can 'understand' it is the browser, but it does some just to determine what pixels to  light up on the screen. It is a terrible format for a program to consume the information (stripped of the human sought decoration).
 
@@ -57,9 +57,13 @@ The A4W purpose to make it easier for algorithms to share data, in a way that al
 3. A format, for a program, to understand it.
 
 Specifically 
-1. The name is is URL, and subordinate names in a NVH,
+1. The name is a URL, and subordinate names in a NVH,
 2. The Part interface which is a way for a program to ask another program for it.
-3. The name, values and types in the NVH so the program can understand it.
+3. The name, values, and types in the NVH so the program can understand it.
+
+May be it can succeed like the web?
+
+***
 
 > fixme: side bar anecdote
 My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
@@ -72,6 +76,8 @@ Why could I just Google it? Because the manufacturers data isn't available to Go
 
 Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
 
+
+***
 
 
 
