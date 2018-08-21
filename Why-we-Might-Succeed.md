@@ -42,13 +42,35 @@ The driving force was to make it easier for Universities to share information ab
 3. It created a format in which the answer could be understood.
 
 Specifically
-1. It defined the URL - the Universal Resource Locator - that you recognize as things like http://my.domdain.com/mypage.html
-2. It define the HTTP protocol which how one computer says "get /mypage.html" to the computer at the internet address my.domain.com
+1. It defined the URL - the Universal Resource Locator - that you recognize as things like http://my.domdain.com/mypage.html , and also names like file:///c:/my documents/accounts.txt
+2. It define the HTTP protocol which how one computer says "get /mypage.html" to the computer at the internet address my.domain.com, and also names like file:///c:/my documents/accounts.txt
 3. It defined HTML which is the format of the file it would receive back.
 
 And the Web has born.
 
 But observe that the audience for Web information was and is humans. Information is presented on screens for humans to understand, or just look, at least. Early web pages were simple, but current web pages are typically immensely complicated structures, enhanced to look attractive and to cram in as much content as the web designer can. The program that can 'understand' it is the browser, but it does some just to determine what pixels to  light up on the screen. It is a terrible format for a program to consume the information (stripped of the human sought decoration).
+
+The A4W purpose to make it easier for algorithms to share data, in a way that algorithms can understand the data, add value to the data, and share it with other algorithms. This means data that is precise in format, and described so the algorithms can be as general as possible. So A4W defines
+
+1. The name of a thing.
+2. A way, for a program, to ask another program for it
+3. A format, for a program, to understand it.
+
+Specifically 
+1. The name is is URL, and subordinate names in a NVH,
+2. The Part interface which is a way for a program to ask another program for it.
+3. The name, values and types in the NVH so the program can understand it.
+
+> fixme: side bar anecdote
+My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
+While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
+The dealer charge $100/hour for its employees time. 
+
+I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. $25's worth of employee time to find a number to sell a part overpriced at $5. 
+
+Why could I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!
+
+Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
 
 
 
