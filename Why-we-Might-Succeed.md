@@ -33,6 +33,22 @@ There are a few conflicts ...
 
 Undoubtedly some companies in established advantageous positions will drag their feet. It is mathematically arguable that this is the best strategy for short term gain, but it is a "going out of business" strategy. It is possible that this is the only industry that will resist the wave of software algorithms - will not find uses for Machine Learning, AI, Big Data, may be even Blockchain and IoT.  That the task for turning a Medium Size dress into a Large dress is truly insoluble for software - while beating Chess Grand Masters, winning Jeopardy and landing on Mars is quite doable. But I doubt it.
 
+## In the late 1980's a relatively small innovation happened. 
+
+The driving force was to make it easier for Universities to share information about research. It was not the invention 'Universities', or 'Research', or of a means to communicate with universities - mail, phones, and the Internet already existed. Universities already communicated. The innovation was to make it easier. It had three parts
+
+1. It named a thing.
+2. It created a way of asking for the thing with that name.
+3. It created a format in which the answer could be understood.
+
+Specifically
+1. It defined the URL - the Universal Resource Locator - that you recognize as things like http://my.domdain.com/mypage.html
+2. It define the HTTP protocol which how one computer says "get /mypage.html" to the computer at the internet address my.domain.com
+3. It defined HTML which is the format of the file it would receive back.
+
+And the Web has born.
+
+But observe that the audience for Web information was and is humans. Information is presented on screens for humans to understand, or just look, at least. Early web pages were simple, but current web pages are typically immensely complicated structures, enhanced to look attractive and to cram in as much content as the web designer can. The program that can 'understand' it is the browser, but it does some just to determine what pixels to  light up on the screen. It is a terrible format for a program to consume the information (stripped of the human sought decoration).
 
 
 
