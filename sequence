@@ -55,15 +55,19 @@ is_orphan () {
     FIND="`grep -lFe "]($SOURCE)" $FILE_LIST | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s `"
     if ! [ "$FIND" ] ; then
 	echo "[$SOURCE]($SOURCE)"
-   else
-        echo "not:${FIND};"
     fi 
 }
 
 make_orphans () {
    echo "# Orphans (pages not referenced anywhere) " > ${ORPHANS_FILE}
    echo "> This page is automatically built on `date`. Do not edit it" >> ${ORPHANS_FILE}
-   ls *.md | sed 's/.md//g' | awk '{print $1}' > ${ORPHANS_FILE}
+   for line in `ls *.md | sed 's/.md//g' ` ; do 
+	       if [[ "$line" ]] ; then
+		       
+		       is_orphan $line  >> ${ORPHANS_FILE}
+               fi
+   done 
+    
    WARN "${ORPHANS_FILE} replaced"       
 }
 
