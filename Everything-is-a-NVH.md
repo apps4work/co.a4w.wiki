@@ -1,6 +1,6 @@
 > FIXME should be a sidebar
 
-A Name Value Hierarchy is how everyone - programmers and normal people - describes everything.
+A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of JSON and XML and programming Objects.
 ```
 The Multiverse
   /Our_universe
