@@ -17,6 +17,8 @@ There is a model of a complex computer system into which programs can be introdu
 
 Our goal is to make it as easy as that for Apps for work and as it is for Apps on your phone, and therefore adopted the term _**"Apps For Work"**_ to convey that notion.
 
+Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network. That means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is you can have "Apps For Work for your work computers as easily as you can have Apps for your phone."
+
 
 
 
