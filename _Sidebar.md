@@ -5,6 +5,6 @@ Authors and editor please note: This is a draft for a book in a form that can be
 * Do not change automatically generated content. Your changes will be lost.
 * The bash script file 'sequence' that's in the wiki project regenerates the automatic content.
 * The entire document in one file is [here](_whole)
-* Across reference of pages is [here](referers.md)
+* Across reference of pages is [here](referers)
 
 > Stuff that looks like this is typically commentary to you and not the reader!
