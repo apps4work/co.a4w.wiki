@@ -1,4 +1,4 @@
-A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Function-STPs). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
+A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
 The following mechanism (Using `com.smarttechpack.remote.` classes `RemotePartServer`, `RemotePart`, `RemoteFunctionServer`, and `RemoteFunction`) uses java's RMI mechanism, while hiding all the RMI details from the Part supplier and the Part client. _Other remoting mechanisms can be written_.
 
