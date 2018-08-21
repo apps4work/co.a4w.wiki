@@ -1,5 +1,6 @@
 > FIXME should be a sidebar
 
+A Name Value Hierarchy is how everyone - programmers and normal people - describes everything.
 ```
 The Multiverse
   /Our_universe
