@@ -10,25 +10,23 @@ This is not good enough for real automation. At best it is using a human for som
 
 The `Part Interface` and the [Apps for Work](Apps-For-Work) system is designed to solve to this problem. It enables existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to work together in the development process of a single product.
 
+The result of doing this is always a program written in a [language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages), that implements a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface).
+
 There are several ways to adapt existing programs and data to `Apps For Work` depending on the circumstances.
 
-1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is more likely to be true if the data is purely a GUI program a human to create and edit data. The automation would place data into the data store and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java.
+1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is most likely to be true if the existing program is purely a GUI program a human to create and edit data. The automation would place data into the existing program's datastore and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java provided the existing program's datastore is accessible and understandable to a Java program. (An example where this would *not* be true is where the datastore is a 1980's binary export block structure defined only by C header files - in case a C program interfacing to JNI like would be easier to write).
 
-1. It is easiest to do this if the existing software is written in Java, but that is not a requirement. The adapter would be a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface)
+1. It is easiest to do an existing program if the existing software is written in Java, but that is not a requirement. The adapter would be a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface)
 
 2. Next easiest is  [any language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages). Recompiling an existing product written in a language that is compilable to the JVM is one solution but may not be practical it all cases.
 
+3. The solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic.  For the case of functionality of existing programs that are written in other languages Java has the facility called the JNI the Java native interface that enables Java programs to connect two for example C programs. 
 
+> Fixme draw this in pictures.
 
-3. Solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic, or it may be a data source that is accessible directly from java even though the original applications use some other language. 
+In all cases your objective is to present information at the park interface and to consume information from the part interface.
 
-in the case of functionality of existing programs that are written in other languages Java has the facility called the JNI the Java native interface that enables Java programs to connect two for example C programs. 
-
-Fix me draw this in pictures.
-
-In all cases but your objective is to present information at the park interface and to consume information from the part interface.
-
-this means that programs including the existing programs can exchange information and control flow with David that is a canonical nvh.
+This means that programs, including the existing programs, can exchange information and control flow with data that is a canonical nvh.
 
 This does not solve all problems. It leaves the schema problem.
 
