@@ -16,7 +16,6 @@ There are several ways to adapt existing programs and data to `Apps For Work` de
 
 1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is most likely to be true if the existing program is purely a GUI program a human to create and edit data. 
 (It is not likely to sufficient for an existing program that can usefully run without human intervention.)
-
 The automation would place data into the existing program's datastore and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java provided the existing program's datastore is accessible and understandable to a Java program. (An example where this would *not* be true is where the datastore is a 1980's binary export block structure defined only by C header files - in case a C program interfacing to JNI like would be easier to write).
 
 1. It is easiest to do an existing program if the existing software is written in Java, but that is not a requirement. The adapter would be a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface)
@@ -29,11 +28,11 @@ The automation would place data into the existing program's datastore and retrie
 
 In all cases your objective is to present information at the park interface and to consume information from the part interface.
 
-This means that programs, including the existing programs, can exchange information and control flow with data that is a canonical nvh.
+This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Everything-is-a-NVH).
 
 This does not solve all problems. It leaves the schema problem.
 
-The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. 
+The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. The easiest schema for existing to to created in is the natural schema of the existing data. It has one, even if it only known to the programmers who write code using it. Such programmer given the job of producing the data as an NVH would most likely, and definitely most easily, would produce the NVH is the existing data's natural schema. That schema would not, except for the odd coincidence, match any other existing schema.
 
 Consider for example the schema of things that are close to Primitives. For example a 2D Point. A point can be represented as a pair of coordinates or it can be represented as an object with a x value and a y value. Those are two different schemas for a point. but it's a relatively simple thing to make software that doesn't care which one it gets or to make software that transforms from one to the other once we have everything labeled as a type. So the possibilities are the whole world agrees on a singles game of four point, or agrees on several of them and software takes care of the differences.
 
