@@ -7,7 +7,9 @@ Is what we propose technologically daunting or boringly old-hat? Is it magic pip
 
 The [technological solution](Programming-System) we are proposing is very demanding. Or it would be, if it did not already exist.
 
-We want a programming environment that exists, or can be deployed, on essentially every computer. One that runs many programming languages. One that is battle-tested, documented as a standard, has multiple compatibility implementations, actively supported by major software companies. And free.
+We want a programming environment that exists, or can be deployed, on essentially every computer. One that runs many programming languages. One that is battle-tested, documented as a standard, has multiple compatibility implementations, actively supported by major software companies. 
+
+And free.
 
 And we have such a programming environment.  
 
