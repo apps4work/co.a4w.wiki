@@ -1,3 +1,5 @@
+This is how we start [The Project](The-Project) going.
+
 ### tl;dr;
 Get data owners to provide data as their chosen [NVH format](Everything-is-a-NVH).
 
