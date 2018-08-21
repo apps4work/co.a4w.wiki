@@ -46,6 +46,7 @@ Dr. David Pullin 6/28/18
 
   2. Prospective Early adopters, having been caught by something, who want the whole story and will be convinced by it.
 
+(C) Existing software and Tool providers to the Garment industry. The people whose customers are Target Ralph Lauren Etc. They need to see the opportunity that this creates and the threat that it presents to them if they do nothing.
 
            (a) Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to persue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two monoliths who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture.
 
