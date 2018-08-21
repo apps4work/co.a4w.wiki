@@ -29,7 +29,7 @@ Almost all the players have vested interest
 
 There are a few conflicts ...
 * Much of the industry's data is locked up in proprietary data stores, and [companies exercise power based on lock in](Getting-Paid-for-Software).
-* Everyone would prefer that the extra margin comes to them. Their programmers deliver the smart new algorithms, so their company appropriates the value.
+* Everyone would prefer that the extra margin comes to them. If their programmers deliver the smart new algorithms, so their company appropriates the value, why give any aid to other providing algorithms?
 
 Undoubtedly some companies in established advantageous positions will drag their feet. It is mathematically arguable that this is the best strategy for short term gain, but it is a "going out of business" strategy. It is possible that this is the only industry that will resist the wave of software algorithms - will not find uses for Machine Learning, AI, Big Data, may be even Blockchain and IoT.  That the task for turning a Medium Size dress into a Large dress is truly insoluble for software - while beating Chess Grand Masters, winning Jeopardy and landing on Mars is quite doable. But I doubt it.
 
