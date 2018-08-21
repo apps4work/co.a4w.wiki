@@ -6,7 +6,7 @@ This is not necessarily a problem because each tends to be a stand-alone product
 
 If data needs to be transferred between software components it is typically the job of a human to request the export of a file from one component and the import of that file into the next component. This is often the hand-off between one human and the next in the workflow. "Automation" is when they use a shared file system rather than sneaker-net.
 
-This is not good enough for real automation. At best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [construction information](construction-information).
+This is not good enough for real automation. At best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [Construction Information](Construction-Information).
 
 The `Part Interface` and the [Apps for Work](Apps-For-Work) system is designed to solve to this problem. It enables existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to work together in the development process of a single product.
 
