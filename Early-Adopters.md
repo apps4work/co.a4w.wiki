@@ -7,6 +7,7 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 3. Algorithm providers. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to pursue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two established players who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture. We the [Schema processing algorithms](Priming-The-Pump) as something to cut your teeth on, and [Construction Information](Construction-Information) as a first industry specific app, and then there's [The-Billion-Dollar-App](The Billion Dollar App). We enumerated other opportunities in [Potential Industry Apps](Potential Industry Apps) and [Potential-Factory-Apps](Potential-Factory-Apps)
 
 > fixme: sidebar anecdote
+
 The early 1980's a young kid named Bill Gates fantasized of "a computer in every home". Conventinoal wisdom at the time questioned this prophecy:
 1. How would you a computer inside an ordinary house?
 2. How fit the support team in an ordinary house?
