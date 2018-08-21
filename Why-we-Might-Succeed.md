@@ -80,27 +80,7 @@ Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling w
 
 ***
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Your company has a website. Has anyone, since the early nineties *not* had one? Do you recall a strategic or tactical decision - as to whether you should implement your website with HTTP and HTML and have a URL?
 
 
 
