@@ -8,6 +8,7 @@ NAME_FOR_CONTENTS="Contents"
 CONTENTS_FILE="${NAME_FOR_CONTENTS}.md"
 TEMP_FILE="_temp_file~~"
 REFERER_FILE="referers.md"
+ORPHANS_FILE="_orphans.md"
 WHOLE_FILE="_whole.md"
 
 init () {
@@ -46,6 +47,24 @@ make_referers () {
    echo "> This page is automatically built on `date`. Do not edit it" >> ${REFERER_FILE}
    do_for_all_in_sorted_sequence referers >> ${REFERER_FILE}
    WARN "${REFERER_FILE} replaced"       
+}
+
+is_orphan () {
+    SOURCE=$1
+    FILE_LIST="`ls *.md `"
+    FIND="`grep -lFe "]($SOURCE)" $FILE_LIST | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s `"
+    if ! [ "$FIND" ] ; then
+	echo "[$SOURCE]($SOURCE)"
+   else
+        echo "not:${FIND};"
+    fi 
+}
+
+make_orphans () {
+   echo "# Orphans (pages not referenced anywhere) " > ${ORPHANS_FILE}
+   echo "> This page is automatically built on `date`. Do not edit it" >> ${ORPHANS_FILE}
+   ls *.md | sed 's/.md//g' | awk '{print $1}' > ${ORPHANS_FILE}
+   WARN "${ORPHANS_FILE} replaced"       
 }
 
 prev () {
@@ -142,11 +161,15 @@ elif [[ "$1" == "referers"  ]] ; then
   make_referers
   exit
 
+elif [[ "$1" == "orphans"  ]] ; then
+  make_orphans
+  exit
+
 elif [[ "$1" == "whole"  ]] ; then
   make_whole
   exit
 
-elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part"  ]] ; then
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan"  ]] ; then
    if [[ "$2" ]] ; then
      $1 $2
    else
