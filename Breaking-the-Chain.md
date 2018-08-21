@@ -10,7 +10,7 @@ This is not good enough for real automation. At best it is using a human for som
 
 The `Part Interface` and the `Apps for Work` system is designed as a solution to this problem. It is intended to enable existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to e work together in the process for the same product.
 
-It is easiest to do this if the existing software is written in Java, but that is not a requirement. Next easiest is  any language that compiles to the JVM. Reconciling an existing products written in a language that is compatible to the jvm is one solution but we assume that is rarely going to be practical.
+It is easiest to do this if the existing software is written in Java, but that is not a requirement. Next easiest is  [any language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages). Reconciling an existing products written in a language that is compatible to the jvm is one solution but we assume that is rarely going to be practical.
 
 Solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic, or it may be a data source that is accessible directly from java even though the original applications use some other language. 
 
