@@ -66,6 +66,7 @@ May be it can succeed like the web?
 ***
 
 > fixme: side bar anecdote
+
 My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
 While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
 The dealer charge $100/hour for its employees time. 
