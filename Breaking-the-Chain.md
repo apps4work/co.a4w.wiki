@@ -4,14 +4,13 @@ Frequently there is little integration between different software products. They
 
 This is not necessarily a problem because each tends to be a stand-alone product use to aid a human in some part of the computer aided design/ computer aided manufacturing system.
 
-If Data needs to be transferred between software components it is typically the job of a human to request the export of a file from one component and the import of that file into the next component. 
+If data needs to be transferred between software components it is typically the job of a human to request the export of a file from one component and the import of that file into the next component. This is often the hand-off between one human and the next in the workflow. "Automation" is when they use a shared file system rather than sneaker-net.
 
+This is not good enough for real automation. At best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [construction information](construction-information).
 
-This is not good enough for automated design and Manufacturing. at best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [construction information](construction-information).
+The `Part Interface` and the `Apps for Work` system is designed as a solution to this problem. It is intended to enable existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to e work together in the process for the same product.
 
-The part interface and the apps for work system is designed as a solution to this problem. It is intended to enable existing software to be adapted two automated processing.
-
-Wow it is easiest to do this if the existing software is written in Java it is not a requirement. Strictly speaking Java isn't the condition that makes it easy it is any language that compiles to the jvm. Reconciling an existing products written in a language that is compatible to the jvm is one solution but we assume that is rarely going to be practical.
+It is easiest to do this if the existing software is written in Java, but that is not a requirement. Next easiest is  any language that compiles to the JVM. Reconciling an existing products written in a language that is compatible to the jvm is one solution but we assume that is rarely going to be practical.
 
 Solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic, or it may be a data source that is accessible directly from java even though the original applications use some other language. 
 
