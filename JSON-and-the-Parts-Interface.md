@@ -1,4 +1,4 @@
-The Parts Interface is intended to have a close relationship to JSON.
+The Parts Interface is intended to have a close relationship to [JSON](http://www.json.org/).
 
 1. JSON is a character syntax for expressing a data structure as a string, that uses special characters to separate the entities, to imply typing of the entities, and to convey the nested structure, and, necessarily, to escape the 'String end' character when not meaning a 'String end'. The Part's interface is a programming interface that has no data syntax; no reserved characters; explicit typing, and explicit nested structure, and no escaping in data characters.
 
