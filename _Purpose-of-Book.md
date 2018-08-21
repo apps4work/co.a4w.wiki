@@ -5,7 +5,7 @@ Dr. David Pullin 6/28/18
 
   <para/>
 
-1. Objectives for the book: what should the book accomplish for your business, your brand, you as an expert/author, etc.?
+## Objectives for the book: what should the book accomplish for your business, your brand, you as an expert/author, etc.?
 
 
   OPM and PAAT success depend upon getting other people to act.
@@ -26,7 +26,7 @@ Dr. David Pullin 6/28/18
   Brand: OPM and Paat brands are irrelevant. We want "On Demand Business" (ie the opportunity) and "Apps For Work" (ie the solution ) to be words in peoples' head. (we want business people, investors, etc. wondering or being asked if they should be in the "On Demand Business" and technical people asking or being asked what their plans for "Apps For Work" are). We want panels/articles to be created that ask which of "Blockchain, Apps For Works, and IoT" are going to be the most disruptive; I want consultants estimating when the On Demand Business will reach a Trillion dollars/year. I want Starbucks and LSI arguing over who was the first "true" On Demand Business.
 
 
-2. Types of promotion: do you want reviews, interviews, trade or industry media attention, industry speaking gigs, etc.?
+## Types of promotion: do you want reviews, interviews, trade or industry media attention, industry speaking gigs, etc.?
 
 
     YES, YES YES the purpose of the book is to cause there to be reviews, interviews, trade or industry media attention, industry speaking gigs, etc..   Those are not to sell the book, the book is help create the opportunity for those things. The purpose of those opportunities is to sell The Story. (And if someone actually buys the book and reads it, that's a bonus).
@@ -38,7 +38,7 @@ Dr. David Pullin 6/28/18
  So part of the purpose of the book it for Kirby/me to be seen as experts on the subject so that we get invited to things and listened to and written about.
 
 
-3. Audience: who is the primary readership for the book?
+## Audience: who is the primary readership for the book?
 
 
   1. reviewers, article writers, youtube video makers, people who distill it into something small enough for people to actually read, including our own staff and hired PR/market comms people.
@@ -46,15 +46,17 @@ Dr. David Pullin 6/28/18
 
   2. Prospective Early adopters, having been caught by something, who want the whole story and will be convinced by it.
 
-(C) Existing software and Tool providers to the Garment industry. The people whose customers are Target Ralph Lauren Etc. They need to see the opportunity that this creates and the threat that it presents to them if they do nothing.
+
 
            (a) Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to persue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two monoliths who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture.
 
 
            (b) Product companies (which is biased towards Garment companies - Ralph Lauren, Levis, Target) who see the opportunity to make better products in better ways quicker.
 
+           (C) Existing software and Tool providers to the Garment industry. The people whose customers are Target Ralph Lauren Etc. They need to see the opportunity that this creates and the threat that it presents to them if they do nothing.
 
-4. Book summary:  a paragraph or two of what the book will be about, timeframe it will cover, markets it will address, etc.
+
+## Book summary:  a paragraph or two of what the book will be about, timeframe it will cover, markets it will address, etc.
 
 
   The preliminary title is "The On Demand Business".
@@ -72,7 +74,7 @@ Dr. David Pullin 6/28/18
        
 
 
-5. Book content: narrative text, charts and graphs, personal founder story, business analysis, or what?
+## Book content: narrative text, charts and graphs, personal founder story, business analysis, or what?
 
 
   All of the above.  (but 'personal founder story", anecdotes etc, as the means of getting, keeping, convincing the audiences, not as the purpose of the book per se).
@@ -117,7 +119,7 @@ Dr. David Pullin 6/28/18
  Jokes and cartoons and self-predicating humor [to make points that need making]: In today's world things get read only if they are entertaining. that means funny, controversial, sensational etc. We are not going to be heard if we are dull and boring. There's no point in being heard if we dont say things people aren't thinking or only say things that people will readily agree with. We need to get them to agree with something that they wont, at first take, agree with. We cant afford to be "agreeable".
 
 
-6. Target delivery date: when do you want it completed?
+## Target delivery date: when do you want it completed?
 
 
   today. If I wanted it tomorrow I'd ask for it tomorrow. See "On Demand Business"
@@ -126,7 +128,7 @@ Dr. David Pullin 6/28/18
 August 31
 
 
-7. Financial model/goals: is it meant to make a profit, pay for itself, is it a marketing expense, or something else?
+## Financial model/goals: is it meant to make a profit, pay for itself, is it a marketing expense, or something else?
 
 
     NO. It is a marketing expense. It's actually the most important stay-in-business expense. [so we want to pay to make the book look credible, and not a vanity-author thing]
