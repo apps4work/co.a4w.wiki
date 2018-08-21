@@ -54,7 +54,8 @@ is_orphan () {
     FILE_LIST="`ls *.md `"
     FIND="`grep -lFe "]($SOURCE)" $FILE_LIST | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s `"
     if ! [ "$FIND" ] ; then
-	echo "[$SOURCE]($SOURCE)"
+	echo "
+1. [$SOURCE]($SOURCE)"
     fi 
 }
 
