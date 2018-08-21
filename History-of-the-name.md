@@ -1,9 +1,9 @@
 
 We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
 
-The collection of information that connects to he CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email or a zip file of computer files than can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
+The collection of information that connects to the CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) - is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email,  or a zip file of computer files that can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
 
-So the Zip file of files about one product has the starting of the digital definition of the input to automated manufacturing.
+So the Zip file of files about one product was our starting of the digital definition of the input to automated manufacturing.
 
 This is where we went perversely wrong. We thought we were doing automation just like everyone else in the industry was doing automation, but we were wrong. Everyone is automating the traditional manufacturing industry - which acutely cost-focused, very low-cost (by using low cost labor), and optimized to long run manufacturing. Very large quantities of identical products. We were automating On Demand Products. On Demand Products are quantity-of-one products. On Demand Products sell on their uniqueness and immediacy - What the customer wants, how they want them, when they want them. On Demand Product manufacturing competes a long run manufacturing not on cost but on value.
 
