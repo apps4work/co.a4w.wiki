@@ -12,7 +12,7 @@ that will:
 4. Convert data into canonical NVTH Parts
 5. Add value to the Parts
 
-Our solution to get it started is to get some early adopter to take a bet with some data, to use as bait for programmers to add some value too.
+Our solution to get it started is to get some [early adopters](Early-Adopters) to take a bet with some data, to use as bait for programmers to add some value too.
 
 Our solution involves multiple steps: 
 1. A Data owner [eg Target] gets their software provider [eg Optitex] to write a program that reads proprietary data [eg. Target's patterns in Optitex format] and creates a NHV [eg JSON].  Alternative, if the early adopter is a software provider (eg Gerber , Browswear, Human Solutions) they should write the program and encourage a favorite customer to be an early adopter.
