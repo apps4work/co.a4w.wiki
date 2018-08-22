@@ -6,7 +6,14 @@ Prior to this, I had written Kirby's website that accepted customer orders, orga
 
 Now we had a fancy top-of-the-line high speed numerically controlled cutter (and the guy with scissors was out of a job). And a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to tell give the cutter the instructions as what to cut, like I have for the person with the scissors, and the instructions for the laser to drive the picking. Of course the numerically controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the Cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
 
-And the big innovation of Kirby's factory - the RBT system - needs to know where to send totes.
+And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - needs to know where to send totes.
+
+So my job was simply to join the parts together, all but the RBT system being bought from the same vendor.
+
+That was the small problem. It turned out to be a big problem.
+
+
+
 
 
 
