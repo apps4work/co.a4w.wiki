@@ -9,13 +9,13 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 > fixme: sidebar anecdote
 
 The early 1980's a young kid named Bill Gates fantasized of "a computer in every home". Conventinoal wisdom at the time questioned this prophecy:
-1. How would you a computer inside an ordinary house?
+1. How would you fit a computer inside an ordinary house?
 2. How fit the support team in an ordinary house?
-3. What would an ordinary use a computer for?
+3. What would an ordinary family use a computer for?
 
-Technology, and hot lines to India, fixed the first two. But the go-to answer, at that time, for third question was "Organizing Your Recipes". You spend a lot of time Organizing Your Recipes?
+Technology and hot lines to India fixed the first two. But the go-to answer, at that time, for third question was "Organizing Your Recipes". You spend a lot of time Organizing Your Recipes, right?
 
-Nobody actually had clue what ordinary people would do with a computer in their home, and more than than would have had a clue at the inconceivable idea with a computer, vastly more powerful than the mainframes of the day, that fitted in your pocket, or even the idea that making phone calls would become a minor function of a phone.
+Nobody had clue what ordinary people would do with a computer in their home, any more than than would have had a clue at the inconceivable idea with a computer, vastly more powerful than the mainframes of the day, that fitted in your pocket, or even the idea that making phone calls would become a minor function of a phone.
 
 And Bill Gates was wrong. There are very few homes in the US that have only *one* computer.
 
