@@ -4,7 +4,7 @@ How Apps For Work revolutionize Product Development
 ## Start Here; Read This First
 > The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
-We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a big problem for us.
+We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity - the On Demand Business](The-On-Demand-Business) 
