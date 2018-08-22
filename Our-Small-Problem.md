@@ -2,4 +2,9 @@ We hit a problem in automating some manufacturing; a small problem in the grand 
 
 Kirby and I had been working together for ages, so when he decided to turn his little cottage industry manufacturing company into a serious manufacturing plant, he asked if I would 'do the software'. No big deal. He had purchased the industry leading automation hardware and he just wanted me to do the software joined it together. Can't be much for a problem given the best working tools.
 
-Prior to this, I had written Kirby's website that accepted customer orders, organized them and delivered to the production ladies a lists of lists. A list of what 
+Prior to this, I had written Kirby's website that accepted customer orders, organized them and delivered to the production ladies as a list of work orders. Each work order contained a list of which patterns the cutter (a person with scissors and a stack of cardboard patterns) should cut from a particular color of cloth, and checklist of the operations that sewers had to do to construct each garment in the work order.
+
+Now we had a fancy top-of-the-line high speed numerically controlled cutter (and the guy with scissors was out of a job). And a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to tell give the cutter the instructions as what to cut, like I have for the person with the scissors, and the instructions for the laser to drive the picking.
+
+
+
