@@ -20,7 +20,7 @@ Our solution involves multiple steps:
 2. The Data owner executes that program on a statistically significant number of instances of products, but not commercially sensitive current data. 
 3. We provide NVH to Part [eg JSON to Part], and publicize the data as available as Parts. 
 4. We encourage programmers of schema analyzers to analyser that data so the it is now NVHT 
-5. we encourage programmers to write value added programs that do useful things to Taget's data, so Target gets some programs that can be run on current data and do something useful, re-paying them the debt.
+5. we encourage programmers to write value added programs that do useful things to Target's data, so Target gets some programs that they can run on _current_ data and do something useful, re-paying them in their bet.
 
 ![Prime The Pump](images/prime-the-pump.png)
 
