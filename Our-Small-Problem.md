@@ -10,7 +10,13 @@ And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - n
 
 So my job was simply to join the parts together, all but the RBT system being bought from the same vendor.
 
-That was the small problem. It turned out to be a big problem.
+That was the small problem. It should have been a weekend job; may be week.
+
+It turned out to be a big problem. It took thousands of hours of programming to make it work. 
+
+And it took several years of swearing at the vendor. I could not fathom why the top vendor manufacturing automation in the industry had neither products nor expertise to support our manufacturing automation. Why they didn't understand the needs of their customers or the business they were in.
+
+
 
 
 
