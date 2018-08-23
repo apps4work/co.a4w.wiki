@@ -72,6 +72,7 @@ Common consumers pay for full price for brand new products and then pay 50% hund
 
 
 
+
 ***
 [Prev: Appendix](Appendix) \| Kirby-Questions-And-Answers \| [Next: Webinar-Questions](Webinar-Questions)  
 Referenced by  [Appendix](Appendix)  

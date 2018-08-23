@@ -81,6 +81,7 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
+
 ***
 [Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Autototes \| [Next: Potential-Factory-Apps](Potential-Factory-Apps)  
 Referenced by  [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  

@@ -22,6 +22,7 @@ And Bill Gates was wrong. There are very few homes in the US that have only *one
 I have no doubt that we have yet to conceive of the App For Work that will have the most beneficial effect on human life.
 
 
+
 ***
 [Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| Early-Adopters \| [Next: The-Project](The-Project)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Priming-The-Pump](Priming-The-Pump)  

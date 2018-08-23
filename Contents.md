@@ -1,8 +1,10 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Aug 21 19:05:07 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Aug 22 21:39:31 EDT 2018. Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)
+1. [Our-Small-Problem](Our-Small-Problem)
+1. [The-Picking-Problem](The-Picking-Problem)
 1. [Hardware-mindset](Hardware-mindset)
 1. [We-Can-Do-Better](We-Can-Do-Better)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)

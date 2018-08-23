@@ -30,3 +30,8 @@ Why is that a cardinality problem? Why don't other users of cutters with laser p
 
 We use a Marker once; it has to be created automatically, and to have the matching laser control file created automatically, and the cutter and laser files furnish correctly and in sync to the devices. We do this every few minutes. Long Run manufacturers that use the Laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
 
+
+***
+[Prev: Our-Small-Problem](Our-Small-Problem) \| The-Picking-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
+Referenced by  [Levels-of-Automation](Levels-of-Automation) | [Our-Small-Problem](Our-Small-Problem)  
+

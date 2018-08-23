@@ -26,7 +26,8 @@ Factory –
 
 
 
+
 ***
 [Prev: Autototes](Autototes) \| Potential-Factory-Apps \| [Next: Potential-Industry-Apps](Potential-Industry-Apps)  
-Referenced by  [Autototes](Autototes)  
+Referenced by  [Autototes](Autototes) | [Early-Adopters](Early-Adopters)  
 

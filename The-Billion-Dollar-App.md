@@ -81,6 +81,7 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
 ***
 [Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) \| The-Billion-Dollar-App \| [Next: Attractive-Math](Attractive-Math)  
 Referenced by  [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Home](Home) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
