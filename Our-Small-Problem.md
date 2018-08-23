@@ -37,7 +37,7 @@ We are talking about the difference between manufacturing 100,000 copies of the 
 
 So when I shocked to find that getting the numerical instructions into the cutter required a unique human action, and was not simply programs talking to programs, I didn't recognize that it our business that unique human action needed to be performed 100,000 times, but in the long run business, perhaps only once. That's the huge carnality difference.
 
-I'm pretty thick so it took me even longer to understand the [Picking Problem](The-Picking-Problem).
+I'm pretty thick so it took me even longer to understand 'cardinality' caused the [Picking Problem](The-Picking-Problem).
 
 
 
