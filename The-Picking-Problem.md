@@ -8,3 +8,21 @@ If the layout (the Marker, as it is called) contained left legs and right legs i
 In On Demand manufacturing, we never do the same thing twice. The marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is there position of all the rest of the pieces of that garment and they may be mixed in with pieces from a dozen garments, including perhaps sight variations in sizes of the same garment. The picker cannot learn the position of pieces because it is a one-off marker. What she might learn is shaped of frequent pieces but it is dangerous if she uses that knowledge because pieces with slight variations may appear the same, but they are not.
 
 Therefore our picking must be done by something that knows which pieces are where - specificity which piece of which garment in where on the table.
+
+This is an obvious task for a robot, but we could not find a suitable robot at the time 
+(See [Levels of Automation](Levels-of-Automation)).  Fortunately we are not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process identifying the piece to be picked up, in a specified order, into defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser Controlled Angel".
+
+We bought the Laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
+ 
+Surprisingly the salesman told me that I had to do work to provide it with the data, because how else would the laser know where the piece of cloth is to pick?
+
+   "Why do I need to tell?" I asked "Surely it obeys the dog-with-no-legs rule? (Where do you find a dog with no legs? Where you put it.). Your cutter just cut the piece; it knos exactly where it cut; it has no legs; pick it from there!"
+  
+But the Carnality got me again. I supposed I should not have been surprised to discover that in order to get the information into laser required a human to load a file, rather than a program to program communication, either from my program or the Vendor's Cutter  control software. And I had wriiten the crappiest, most unprofessional, piece of software I had every (yet) produced, to fake the actions of a human, to make their GUI work with a human.
+
+But that wasn't the big problem. The file isn't the same file that is sent to the cutter. It is a completely different file. It is dxf file. DXF being a Documented Standard File Format. But, happily, the pattern software could export a dxf file; what's more a "Standard dxf file".
+
+I guess I should not have been surprised to discover that it would only export the file if a human told it to. And it was a different GUI. So Yes, that was when I got to write the absolutely crappiest piece of software I have ever written, that operates like a blind person, feeling around a screen trying to find the button to press.
+
+By that wasn't the big problem. That was when I learnt that "Documented DXF Standard File Format" and  exported "Standard dxf file" are two completely different things.
+
