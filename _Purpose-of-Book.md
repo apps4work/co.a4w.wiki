@@ -47,12 +47,11 @@ Dr. David Pullin 6/28/18
 
 
 
-           1. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to persue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two monoliths who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture.
+    1. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to persue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two monoliths who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture.
 
+    1. Product companies (which is biased towards Garment companies - Ralph Lauren, Levis, Target) who see the opportunity to make better products in better ways quicker.
 
-           1. Product companies (which is biased towards Garment companies - Ralph Lauren, Levis, Target) who see the opportunity to make better products in better ways quicker.
-
-           1. Existing software and Tool providers to the Garment industry. The people whose customers are Target Ralph Lauren Etc. They need to see the opportunity that this creates and the threat that it presents to them if they do nothing.
+    1. Existing software and Tool providers to the Garment industry. The people whose customers are Target Ralph Lauren Etc. They need to see the opportunity that this creates and the threat that it presents to them if they do nothing.
 
 
 ## Book summary:  a paragraph or two of what the book will be about, timeframe it will cover, markets it will address, etc.
