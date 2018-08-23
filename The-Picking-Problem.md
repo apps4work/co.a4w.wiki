@@ -18,7 +18,7 @@ Surprisingly the salesman told me that I had to do work to provide it with the d
 
    "Why do I need to tell?" I asked "Surely it obeys the dog-with-no-legs rule? (Where do you find a dog with no legs? Where you put it.). Your cutter just cut the piece; it knos exactly where it cut; it has no legs; pick it from there!"
   
-But the Carnality got me again. I supposed I should not have been surprised to discover that in order to get the information into laser required a human to load a file, rather than a program to program communication, either from my program or the Vendor's Cutter  control software. And I had wriiten the crappiest, most unprofessional, piece of software I had every (yet) produced, to fake the actions of a human, to make their GUI work with a human.
+But the Carnality got me again. I supposed I should not have been surprised to discover that in order to get the information into laser required a human to load a file, rather than a program to program communication, neither from my manufacturing supervision program nor the Vendor's Cutter control software. And I had wriiten the crappiest, most unprofessional, piece of software I had every (yet) produced, to fake the actions of a human, to make their GUI work with a human.
 
 But that wasn't the big problem. The file isn't the same file that is sent to the cutter. It is a completely different file. It is dxf file. DXF being a Documented Standard File Format. But, happily, the pattern software could export a dxf file; what's more a "Standard dxf file".
 
