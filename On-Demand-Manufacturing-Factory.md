@@ -1,4 +1,4 @@
-The idea of an On-demand Manufacturing Factory is that takes in digital Specifications of product that needs to be manufactured and the factory manufactures it.
+The idea of an On-demand Manufacturing Factory is that takes in digital Specifications of product that needs to be manufactured and the factory manufactures it. It is clearly an job for automation but it is not necessarily automated or completely automated (see [Levels of Automation](Levels-of-Automation)) , but the absolute requirement is that it be possible to automate everything which means that specifications must be computer processable and provide directly or indirectly (i.e. by inclusion or reference) everything that needed to make the product.
 
 The digital specification is a fully resolved A4W file (or the equivalent Part). Fully resolved means that all choices have been made. At one time the A4W may have said that it can made in Small, Medium or Large, in Red, White or Blue. The fully resolved A4W would say, for example, "Large", "Blue".
 
