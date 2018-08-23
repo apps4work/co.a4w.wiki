@@ -24,5 +24,5 @@ But that wasn't the big problem. The file isn't the same file that is sent to th
 
 I guess I should not have been surprised to discover that it would only export the file if a human told it to. And it was a different GUI. So Yes, that was when I got to write the absolutely crappiest piece of software I have ever written, that operates like a blind person, feeling around a screen trying to find the button to press.
 
-By that wasn't the big problem. That was when I learnt that "Documented DXF Standard File Format" and  exported "Standard dxf file" are two completely different things.
+By that wasn't the big problem. That was when I learnt that "Documented DXF Standard File Format" and  exported "Standard dxf file" are two completely different things. It wasn't that the file format wasn't a PITA (that's a programming term; it stands for Pain In The Neck), it was, but that's a few days of work to overcome. It was that the exported "standard data file" did not contain the information that was needed to direct the laser. It contained the position and shapes of the pieces, but did not contain in a program-reliable way the identity of the pieces. It wasn't that the source program didn't know the data. It fact it "labelled" the pieces in the sense that if you printed the file a human could tell you 95% of the time which piece goes with which label.
 
