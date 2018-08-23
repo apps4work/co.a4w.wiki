@@ -16,6 +16,29 @@ It turned out to be a big problem. It took thousands of hours of programming to 
 
 And it took several years of swearing at the vendor. I could not fathom why the top vendor manufacturing automation in the industry had neither products nor expertise to support our manufacturing automation. Why they didn't understand the needs of their customers or the business they were in.
 
+It turned out that they did.
+
+They the needs of their customers and the business they were in, and had products and expertise to support them.
+
+But we weren't in that business.
+
+From the very outset we were in the the On Demand Business. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted.
+
+I use quotes around "SKUs" because there term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs" the majority of which had never been made. 
+
+While the steps you go through to make a garment are the same in the On Demand Garment Manufacturing are the same as in the Long Run Manufacturing, and the same in 1-Off garment manufacturing, the carnality is very different, which means the automation needs are very different.
+
+I'm not talking about the obvious carnality differences  with 1-Off manufacturing.
+My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. 
+There $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
+There's a recent fashion trend to put Numerically Control Cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesman, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
+
+We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments.
+
+So when I shocked to find that getting the numerical instructions into the cutter required a unique human action, and was not simply programs talking to programs, I didn't recognize that it our business that unique human action needed to be performed 100,000 times, but in the long run business, perhaps only once. That's the huge carnality difference.
+
+I'm pretty thick so it took me even longer to understand the [Picking Problem](The-Picking-Problem).
+
 
 
 
