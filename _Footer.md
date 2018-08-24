@@ -1,1 +1,1 @@
-&copy; ColdLogic LLC, PAAT Inc. All rights reserved. Information provided on these pages may describe proprietary property owned protected by copyright, patents, and pending patents owned by OnPointManufacturing Inc, Paat Inc,  ColdLogic LLC, their parents, subsidiaries, and/or owners.
+&copy; ColdLogic LLC, PAAT Inc. All rights reserved. Information provided on these pages may describe proprietary property owned/protected by copyright, patents, and pending patents by OnPointManufacturing Inc, PAAT Inc,  ColdLogic LLC, their parents, subsidiaries, and/or owners.
