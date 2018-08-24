@@ -26,7 +26,7 @@ The automation would place data into the existing program's datastore and retrie
 
 > Fixme draw this in pictures.
 
-In all cases your objective is to present information at the park interface and to consume information from the part interface.
+In all cases your objective is to present information at the [Part Interface](The-Part-Interface) and to consume information from the [Part Interface](The-Part-Interface).
 
 This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Everything-is-a-NVH).
 
