@@ -24,7 +24,7 @@ init () {
 }
 
 index () {
-	cat ${SEQUENCE_FILE} | awk '{print "1. ["$1"]("$1")"}' > index.md
+	cat ${SEQUENCE_FILE} | grep -v ^$ | sort | awk '{print "1. ["$1"]("$1")"}' > index.md
 }
 
 referers () {
