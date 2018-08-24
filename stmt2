@@ -1,0 +1,162 @@
+/* returns html for a button */ 
+
+reCREATE function <it> ( 
+in_user varchar(32) 
+, in_what varchar(254) 
+, in_which varchar(254) 
+, in_action varchar(254) 
+, in_new_value varchar(254) 
+) returns longtext 
+begin 
+DECLARE var_message text; 
+declare var_first_which, var_second_which int; 
+declare const_not_implemented varchar(254) default "Not Implemented yet<script>\nalert('Not Implemented yet');\n</script>\n"; 
+
+set @user=in_user; 
+
+SET var_message = 'Done'; 
+call rbt.log("<it>",'normal', concat_ws(' ','user=',in_user,'what=',in_what,'which=',in_which,'action=',in_action)); 
+set in_what = replace(in_what, "'", ""); /* bandaid .. why are quotes getting added? */ 
+set in_which = replace(in_which, "'", ""); /* bandaid .. why are quotes getting added? */ 
+set in_action = replace(in_action, "'", ""); /* bandaid .. why are quotes getting added? */ 
+set in_new_value = replace(in_new_value, "'", ""); /* bandaid .. why are quotes getting added? */ 
+
+set var_first_which = substring_index(in_which,'.',1); 
+set var_second_which = substring_index(in_which,'.',-1); 
+
+case 
+/* 20180816 Dave: added */ 
+when in_what='plan' and in_action in ('create','delete_displayed_plan') then 
+case 
+when in_action in ('create') 
+then 
+set @temp = (select count(*)+1 from rbt.plan); 
+SET var_message='Created Plan '||rbt.plan(current_date||'#'||@temp); 
+else 
+UPDATE rbt.plan 
+set plan_deleted=true 
+,plan_updated_by=in_user 
+,plan_updated_action=in_action 
+where planNbr=in_which; 
+set @temp=ifnull(rbt.plan_current_planNbr(),1); 
+end case; 
+SET var_message=var_message||'<script>\ndocument.location="/factory/view.jsp?w=plan&n='||@temp||'";\n</script>\n'; 
+
+when(in_what='plan' and in_action in ('build') )then 
+call rbt.plan_build(in_which); 
+
+when(in_what='plan' and in_action in ('acceptAllProposals') )then 
+UPDATE rbt.plan_groups set plan_group_target_date=plan_group_expected_date 
+,plan_group_updated_action=in_action 
+,plan_group_updated_by=in_user 
+where planNbr=in_which and plan_group_target_date<plan_group_expected_date; 
+
+when(in_what='plan' and in_action in ('deploy') )then 
+set var_message=rbt.plan_deploy(in_which); 
+
+
+when(in_what='order_group') and in_action in ('set_promised') then 
+UPDATE rbt.order_groups 
+set order_group_promised_date=in_new_value 
+,order_group_updated_action=in_action 
+,order_group_updated_by=in_user 
+where order_groupNbr=in_which 
+; 
+
+when(in_what='plan_group') then 
+case 
+
+when in_action in ('acceptProposal') then 
+UPDATE rbt.plan_groups set plan_group_target_date=plan_group_expected_date 
+,plan_group_updated_action=in_action 
+,plan_group_updated_by=in_user 
+
+where planNbr=var_first_which and order_groupNbr=var_second_which 
+and plan_group_target_date<plan_group_expected_date 
+; 
+when in_action in ('set_cutter') then 
+UPDATE rbt.plan_groups 
+set plan_group_cutterNbr=in_new_value 
+
+,plan_group_updated_action=in_action 
+,plan_group_updated_by=in_user 
+where planNbr=var_first_which and order_groupNbr=var_second_which 
+; 
+
+when in_action in ('Sacrifice','Improve','Today','First','set_target') then 
+UPDATE rbt.plan_groups 
+set plan_group_target_date= 
+case 
+when in_action in ('Sacrifice') then plan_group_expected_date + interval 1 day 
+when in_action in ('Improve') then plan_group_target_date - interval 1 day 
+when in_action in ('Today') then rbt.factory_cut_to_ship_date(current_date) 
+when in_action in ('set_target') then in_new_value 
+
+else plan_group_target_date 
+end 
+,plan_group_target_first =in_action in ('First') 
+,plan_group_updated_action=in_action 
+,plan_group_updated_by=in_user 
+where planNbr=var_first_which and order_groupNbr=var_second_which 
+; 
+call rbt.plan_build(var_first_which); 
+
+
+
+else SET var_message=const_not_implemented; 
+end case; 
+
+when(in_what='order_group' and in_action in ('changeColor') )then 
+UPDATE rbt.order_groups set order_group_color=cl.random_color() 
+where order_groupNbr=in_which; 
+
+
+
+when(in_what='plan_manu' and in_action in ('set_sequence') )then 
+UPDATE rbt.plan set plan_is_manual=true 
+,plan_updated_action=in_action 
+,plan_updated_by=in_user 
+where planNbr=var_first_which and not plan_is_manual; 
+
+/* 20170503 Dave: added 'repeat' - apparently not implemented :-( */ 
+when(in_what='action' and in_action in ('resubmit','retry','repeat') )then 
+UPDATE rbt.action_queue set action_status='retry' where actionNbr=in_which; 
+
+when(in_what='action' and in_action='skip')then 
+UPDATE rbt.action_queue set action_status='skipped' where actionNbr=in_which; 
+
+when (in_what='action' and in_action='SwapWithS') then 
+/* 02.11.17 TAS - Added function when ready to test*/ 
+call rbt.explore_Swap_Wip(in_which); 
+
+when (in_what='action' and in_action='hold') then 
+/* 02.13.17 TAS Added update to set E Wip to Hold*/ 
+UPDATE rbt.wip_lists join rbt.action_queue using (wip_listnbr) set wip_list_status='H' 
+where actionnbr=in_which and (wip_list_status='E' or wip_list_status='S'); 
+
+/* 20170819 TAS - Added to put WIP on hold for fabric being out of stock*/ 
+when (in_what='action' and in_action='HoldForFabric') then 
+call rbt.wip_list_hold_no_fabric(in_which); 
+
+when (in_what='fabric' ) then 
+/* 02.11.17 TAS - Added function when ready to test*/ 
+call rbt.fabric_in_stock(in_which); 
+
+
+when (in_what='action' and in_action='unhold') then 
+/* 02.13.17 TAS Added update to set H Wip to E*/ 
+UPDATE rbt.wip_lists join rbt.action_queue using (wip_listnbr) set wip_list_status='E' 
+where actionnbr=in_which and (wip_list_status='H'); 
+
+when (in_what='cutter' ) then 
+/* 20170909 Terri- Added function to switch cutter*/ 
+call rbt.log("<it>",'normal', 'SWITCHING what/whch/value '||ifnull(in_what, 'No what')||' '||ifnull(in_which, 'No Wwhich')||' ' ||ifnull(in_action, 'No value') ); 
+SET var_message = rbt.wip_switch_cutter(replace(in_which, "'", ""), replace(in_action, "'", "")); 
+else 
+SET var_message=const_not_implemented; 
+end case; 
+
+set var_message = '<div> '||var_message||' '||row_count()||' <it>('||quote(in_what)||','||quote(in_which)||','||quote(in_action)||');</div>'; 
+return var_message; 
+
+end;

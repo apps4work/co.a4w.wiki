@@ -61,6 +61,7 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
+
 ***
 [Prev: Early-Adopters](Early-Adopters) \| The-Project \| [Next: Programming-System](Programming-System)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Early-Adopters](Early-Adopters) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [Priming-The-Pump](Priming-The-Pump) | [The-Digital-Product](The-Digital-Product) | [The-On-Demand-Business](The-On-Demand-Business)  
