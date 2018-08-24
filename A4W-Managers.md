@@ -62,6 +62,7 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
+
 ***
 [Prev: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) \| A4W-Managers \| [Next: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  
 Referenced by  [An-A4W-file](An-A4W-file) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Production-Process-diagram](The-Production-Process-diagram)  

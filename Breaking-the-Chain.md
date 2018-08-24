@@ -51,7 +51,8 @@ Similarly once data is described in schemas the problem of determining the diffe
 You'll note that there is a continuing strategy here of making problems into computable problems, making it easier and more valuable to solve those problems and then looking to the programming Community to solve them. August 8th that programming Community includes the existing software product vendors as well as the open source community, and hopefully a new community that is built upon the open source Community but provides a income source to them.
 
 
+
 ***
 [Prev: The-Project](The-Project) \| Breaking-the-Chain \| [Next: Programming-System](Programming-System)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [_orphans](_orphans) | [The-Project](The-Project)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [The-Project](The-Project)  
 

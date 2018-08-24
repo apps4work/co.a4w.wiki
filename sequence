@@ -196,9 +196,14 @@ elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointer
    fi
 elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence remove
+# trash things to avoid gratuitous links appearing
+   echo "Being created ..." > $ORPHANS_FILE
+
+# may be move the following if you want more in the whole file?
    make_whole
    index
    contents
+
    do_for_all_in_sequence update_pointers
    make_referers
    make_orphans

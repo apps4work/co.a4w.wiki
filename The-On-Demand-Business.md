@@ -155,6 +155,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
 ***
 [Prev: Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) \| The-On-Demand-Business \| [Next: The-Digital-Product](The-Digital-Product)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Home](Home) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [The-Project](The-Project)  

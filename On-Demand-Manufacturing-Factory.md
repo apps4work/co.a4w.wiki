@@ -58,6 +58,7 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 ***
 [Prev: Levels-of-Automation](Levels-of-Automation) \| On-Demand-Manufacturing-Factory \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
 Referenced by  [Levels-of-Automation](Levels-of-Automation) | [The-On-Demand-Business](The-On-Demand-Business)  
