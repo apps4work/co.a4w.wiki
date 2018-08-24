@@ -3,7 +3,8 @@
 
 tl;dr; because [portability](A4W-is-a-Portable-Object) and "traffic cop" ref (example](OPM-Software-Structure)
 
+
 ***
 [Prev: Priming-The-Pump](Priming-The-Pump) \| Why-Java \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
-Referenced by  [OPM-Software-Structure](OPM-Software-Structure) | [Priming-The-Pump](Priming-The-Pump) | [The-Part-Interface](The-Part-Interface)  
+Referenced by  [Contents](Contents) | [index](index) | [OPM-Software-Structure](OPM-Software-Structure) | [Priming-The-Pump](Priming-The-Pump) | [The-Part-Interface](The-Part-Interface)  
 

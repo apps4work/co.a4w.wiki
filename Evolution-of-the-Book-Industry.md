@@ -35,7 +35,8 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
 ***
 [Prev: The-Incumbent-Dilemma](The-Incumbent-Dilemma) \| Evolution-of-the-Book-Industry \| [Next: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  
-Referenced by  [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
+Referenced by  [Contents](Contents) | [index](index) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
 

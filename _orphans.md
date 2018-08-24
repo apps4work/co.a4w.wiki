@@ -1,9 +1,7 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Fri Aug 24 10:15:56 EDT 2018. Do not edit it
+> This page is automatically built on Fri Aug 24 10:18:56 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
-
-1. [index](index)
 
 1. [_Purpose-of-Book](_Purpose-of-Book)
 

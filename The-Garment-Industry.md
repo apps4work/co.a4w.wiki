@@ -98,7 +98,8 @@
 
 
 
+
 ***
 [Prev: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) \| The-Garment-Industry \| [Next: The-RBT-System](The-RBT-System)  
-Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Home](Home)  
+Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Contents](Contents) | [Home](Home) | [index](index)  
 

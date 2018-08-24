@@ -30,7 +30,7 @@ index () {
 referers () {
    SOURCE=$1
    echo "## [$1]($1) " >> ${REFERER_FILE}
-   grep -lFe "]($SOURCE)" `ls *.md | grep -v index.md | grep -v ${WHOLE_FILE}| grep -v ${REFERER_FILE} | grep -v ${CONTENTS_FILE} | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
+   grep -lFe "]($SOURCE)" `ls *.md  | grep -v ${WHOLE_FILE}| grep -v ${REFERER_FILE}  | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         
 }
 

@@ -78,7 +78,8 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
 ***
 [Prev: Hardware-mindset](Hardware-mindset) \| We-Can-Do-Better \| [Next: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Hardware-mindset](Hardware-mindset)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Hardware-mindset](Hardware-mindset) | [index](index)  
 

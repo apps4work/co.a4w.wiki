@@ -68,7 +68,8 @@ b.	Online
 
 
 
+
 ***
 [Prev: Contents](Contents) \| Contents-Kirby \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
-Referenced by  
+Referenced by  [Contents](Contents) | [index](index)  
 

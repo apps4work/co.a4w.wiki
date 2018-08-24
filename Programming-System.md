@@ -62,7 +62,8 @@
 
 
 
+
 ***
 [Prev: Breaking-the-Chain](Breaking-the-Chain) \| Programming-System \| [Next: Priming-The-Pump](Priming-The-Pump)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Economics-of-Software](Economics-of-Software) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
 

@@ -40,7 +40,8 @@ Industry –
 
 
 
+
 ***
 [Prev: Potential-Factory-Apps](Potential-Factory-Apps) \| Potential-Industry-Apps \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
-Referenced by  [Potential-Factory-Apps](Potential-Factory-Apps)  
+Referenced by  [Contents](Contents) | [index](index) | [Potential-Factory-Apps](Potential-Factory-Apps)  
 
