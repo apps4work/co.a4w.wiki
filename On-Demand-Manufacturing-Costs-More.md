@@ -18,7 +18,7 @@ Commonly consumers pay for full price for brand new clothes and then pay 50%  to
 
 The majority of the Garment industry is *not* a low margin business. Outside of the bulk socks and underwear business the actual manufacturing cost is a small percentage of the Retail Price. It's like books, and the [Misunderstanding of Book Returns](Misunderstanding-Book-Returns). 
 
-Low-margin businesses move no choice but to focus on costs. If you buy for 99 cents and sell for a dollar, a ten-percent decrease in costs is a 10 fold increase in profit. If you buy for 1 cent and sell for a dollar, a 100% decrease in costs is a 1% increase in profits.
+Low-margin businesses have no choice but to focus on costs. If you buy for 99 cents and sell for a dollar, a ten-percent decrease in costs is a 10 fold increase in profit. If you buy for 1 cent and sell for a dollar, a 100% decrease in costs is a 1% increase in profits.
 
 High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar, but a change in product that increases your costs by 10 times, is worth it if it increases your sales by more that 10%.
 
