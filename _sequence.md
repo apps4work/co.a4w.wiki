@@ -8,6 +8,7 @@ The-Picking-Problem
 Hardware-mindset
 We-Can-Do-Better
 Leaving-Money-on-the-Table
+
 The-Billion-Dollar-App
 Attractive-Math
 Utilization-of-Programming-Talent
@@ -21,6 +22,8 @@ Chapter-2-The-Solution
 The-Production-Process-diagram
 Introduction-To-The-On-Demand-Business
 The-On-Demand-Business
+On-Demand-Manufacturing-Costs-More
+On-Demand-is-not-for-Everything
 The-Digital-Product
 eco-systems
 Apps-For-Work

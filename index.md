@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Fri Aug 24 10:55:16 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Aug 24 11:22:38 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -48,6 +48,8 @@
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)
 1. [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
 1. [Mutability-of-Parts](Mutability-of-Parts)
+1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
+1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)

@@ -44,6 +44,7 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
+
 ***
 [Prev: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) \| Chapter-2-The-Solution \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
 Referenced by  [Contents](Contents) | [index](index) | [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  

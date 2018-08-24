@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 24 10:18:54 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 24 11:22:38 EDT 2018. Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)
@@ -20,6 +20,8 @@
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 1. [The-On-Demand-Business](The-On-Demand-Business)
+1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)
+1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 1. [The-Digital-Product](The-Digital-Product)
 1. [eco-systems](eco-systems)
 1. [Apps-For-Work](Apps-For-Work)

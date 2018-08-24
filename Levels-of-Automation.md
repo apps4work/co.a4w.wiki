@@ -9,7 +9,8 @@ The principle innovative automation is [The RBT System](The-RBT-System) which au
 3. Packing and Shipping.  We order consolidation completely automatically. When an order of several garments arrives at the final packing and shipping station is is in a series of totes, that contain the order, the whole order, and nothing but that order, not matter how separated in time and space the constituent garments, or the parts of the garments, have been. However We look at leaders like Amazon and observe that while they automate materials movement, they use humans, not only to do order consolidation, but, like us, to pack and ship the end product. We don't know how to do that part with robots either!
 
 
+
 ***
 [Prev: The-RBT-System](The-RBT-System) \| Levels-of-Automation \| [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
-Referenced by  [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [The-Picking-Problem](The-Picking-Problem) | [The-RBT-System](The-RBT-System)  
+Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [The-Picking-Problem](The-Picking-Problem) | [The-RBT-System](The-RBT-System)  
 

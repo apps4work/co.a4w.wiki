@@ -14,3 +14,7 @@ They are Americans after all!
   
 
 Commonly consumers pay for full price for brand new products and then pay 50%  to  150% more to have those garments made to fit them. The difference in the cost of On Demand Manufacturing in the US compared to Long Run Manufacturing in Asia is tiny compared to the value that this industry is leaving on the table.
+***
+[Prev: The-On-Demand-Business](The-On-Demand-Business) \| On-Demand-Manufacturing-Costs-More \| [Next: On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  
+Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [The-On-Demand-Business](The-On-Demand-Business)  
+

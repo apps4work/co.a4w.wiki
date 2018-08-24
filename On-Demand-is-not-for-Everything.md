@@ -13,3 +13,8 @@ My socks and t-shirts will always be made by long-run manufacturing, possibly in
 
 Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
 
+
+***
+[Prev: On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) \| On-Demand-is-not-for-Everything \| [Next: The-Digital-Product](The-Digital-Product)  
+Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [The-On-Demand-Business](The-On-Demand-Business)  
+
