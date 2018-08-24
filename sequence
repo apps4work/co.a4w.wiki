@@ -24,7 +24,8 @@ init () {
 }
 
 index () {
-	cat ${SEQUENCE_FILE} | grep -v ^$ | sort | awk '{print "1. ["$1"]("$1")"}' > index.md
+        echo "> Index of files. This page is automatically built on `date`. Do not edit it" > index.md
+	cat ${SEQUENCE_FILE} | grep -v ^$ | sort | awk '{print "1. ["$1"]("$1")"}' >> index.md
 }
 
 referers () {
