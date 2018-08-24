@@ -34,7 +34,8 @@
 
 
 
+
 ***
-[Prev: Potential-Industry-Apps](Potential-Industry-Apps) \| Chapter-5-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
-Referenced by  [Potential-Industry-Apps](Potential-Industry-Apps)  
+[Prev: OPM-Software-Structure](OPM-Software-Structure) \| Chapter-5-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
+Referenced by  [OPM-Software-Structure](OPM-Software-Structure)  
 

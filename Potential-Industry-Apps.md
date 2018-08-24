@@ -38,7 +38,8 @@ Industry –
 
 
 
+
 ***
-[Prev: Potential-Factory-Apps](Potential-Factory-Apps) \| Potential-Industry-Apps \| [Next: Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface)  
+[Prev: Potential-Factory-Apps](Potential-Factory-Apps) \| Potential-Industry-Apps \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
 Referenced by  [Potential-Factory-Apps](Potential-Factory-Apps)  
 

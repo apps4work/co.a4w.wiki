@@ -1,6 +1,7 @@
 Home
 Contents
 Contents-Kirby
+
 Chapter-1-The-Problem
 Our-Small-Problem
 The-Picking-Problem
@@ -12,6 +13,7 @@ Attractive-Math
 Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
+The-Incumbent-Dilemma
 Evolution-of-the-Book-Industry
 Lightning-Source-–-Ingram-Content
 
@@ -28,8 +30,10 @@ Open-Product-Licence
 Chapter-3-The-Project
 Early-Adopters
 The-Project
+Breaking-the-Chain
 Programming-System
 Priming-The-Pump
+Why-Java
 Why-we-Might-Succeed
 Data-Files,-Programs,-Classes,-Objects
 Canonicalization-of-Data
@@ -38,12 +42,14 @@ Everything-is-a-NVH
 Chapter-4-Apps-For-Work-in-the-Garment-Industry
 The-Garment-Industry
 The-RBT-System
+Levels-of-Automation
 On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Autototes
 Potential-Factory-Apps
 Potential-Industry-Apps
+OPM-Software-Structure
 
 Chapter-5-The-Part-Interface
 The-Part-Interface

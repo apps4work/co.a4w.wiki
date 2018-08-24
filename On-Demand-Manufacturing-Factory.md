@@ -57,7 +57,8 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 ***
-[Prev: The-RBT-System](The-RBT-System) \| On-Demand-Manufacturing-Factory \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
-Referenced by  [The-On-Demand-Business](The-On-Demand-Business) | [The-RBT-System](The-RBT-System)  
+[Prev: Levels-of-Automation](Levels-of-Automation) \| On-Demand-Manufacturing-Factory \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
+Referenced by  [Levels-of-Automation](Levels-of-Automation) | [The-On-Demand-Business](The-On-Demand-Business)  
 

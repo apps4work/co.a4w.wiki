@@ -96,6 +96,7 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 ***
 [Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| Everything-is-a-NVH \| [Next: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  
 Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Economics-of-Software](Economics-of-Software) | [Priming-The-Pump](Priming-The-Pump)  

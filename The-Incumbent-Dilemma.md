@@ -39,3 +39,8 @@ If you're an established provider of software in the Garment industry it is an o
 > fixme: add payload. 
 
 BUT ... that death spiral of delayed investment decision "works" only if the invest in the new technology does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
+
+***
+[Prev: Economics-of-Software](Economics-of-Software) \| The-Incumbent-Dilemma \| [Next: Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Economics-of-Software](Economics-of-Software) | [_orphans](_orphans)  
+
