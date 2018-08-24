@@ -20,6 +20,10 @@ init () {
 
 
 	ls *.md | grep -v ^"_" | grep -v ^"index.md" | sed 's/.md//g' | awk '{print $1}' > ${SEQUENCE_FILE}
+        index 
+}
+
+index () {
 	cat ${SEQUENCE_FILE} | awk '{print "1. ["$1"]("$1")"}' > index.md
 }
 
@@ -59,15 +63,24 @@ is_orphan () {
     fi 
 }
 
+is_not_in_book () {
+    SOURCE=$1
+    if ! [ "`grep -e "]($SOURCE)" index.md`" ] ; then
+	echo "1. [$SOURCE]($SOURCE)"
+    fi 
+}
+
 make_orphans () {
    echo "# Orphans (pages not referenced anywhere) " > ${ORPHANS_FILE}
    echo "> This page is automatically built on `date`. Do not edit it" >> ${ORPHANS_FILE}
-   for line in `ls *.md | sed 's/.md//g' ` ; do 
-	       if [[ "$line" ]] ; then
-		       
+   for line in `ls *.md | sed 's/.md//g' ` ; do              
 		       is_orphan $line  >> ${ORPHANS_FILE}
-               fi
    done 
+
+   echo "# Not in Book (pages not referenced in _sequence.md ) " >> ${ORPHANS_FILE}
+   for line in `ls *.md | sed 's/.md//g' ` ; do              
+	is_not_in_book $line  >> ${ORPHANS_FILE}
+   done
     
    WARN "${ORPHANS_FILE} replaced"       
 }
@@ -112,7 +125,7 @@ remove () {
 contents () {
   echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE) on `date`. Do not edit this page." > $CONTENTS_FILE
   cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/ || /Appendix/ ){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
-  update_index $NAME_FOR_CONTENTS
+  update_pointers $NAME_FOR_CONTENTS
   WARN "new $CONTENTS_FILE created"
 }
 
@@ -138,7 +151,7 @@ do_for_all_in_sorted_sequence () {
 	done 
 }
 
-update_index () {
+update_pointers () {
 	SOURCE=$1
 	remove $1
 
@@ -167,6 +180,7 @@ elif [[ "$1" == "referers"  ]] ; then
   exit
 
 elif [[ "$1" == "orphans"  ]] ; then
+  index
   make_orphans
   exit
 
@@ -183,8 +197,9 @@ elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointer
 elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence remove
    make_whole
+   index
    contents
-   do_for_all_in_sequence update_index
+   do_for_all_in_sequence update_pointers
    make_referers
    make_orphans
 else
