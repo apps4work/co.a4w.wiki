@@ -1,4 +1,4 @@
 
 > fixme
 
-> Note that the information provided on these pages may included priopriary proproperty owned b y OnPaointManufacturing, Paat Inc, and/or ColdLogic LLC.
+> describe how the software that runs OPM uses SQL as the main engine to process A4W's (ie Java Parts), and how Java is used as the [traffic cop](Why-Java)
