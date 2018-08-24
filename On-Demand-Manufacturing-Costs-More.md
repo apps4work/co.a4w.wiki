@@ -14,7 +14,7 @@ Nobody wants to pay more for anything than they have to. But you should do Marke
 
 They are Americans after all!
 
-![coffee cup](coffee-cup.jpg)
+![coffee cup](images/coffee-cup.jpg)
 
 Commonly consumers pay for full price for brand new clothes and then pay 50%  to  150% more to have those garments made to fit them. The difference in the cost of On Demand Manufacturing in the US compared to Long Run Manufacturing in Asia is _tiny_ compared to the value that this industry is [leaving on the table](Leaving-Money-on-the-Table).
 
