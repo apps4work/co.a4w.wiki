@@ -12,9 +12,9 @@ If the market has seen an opportunity to extract extraordinary profit then it ha
 
 Customers have expectations also. They expect the company to make investments in better products to suit their needs. If a company does not it has at best a difficult conversation with his customers.
 
-Given wolf streets fairly short-term attitude and high discounting of future Revenue, and an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections.
+Given Wall Streets very short-term attitude and high discounting of future income, an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections. Recall, for example, how AT&T maintain high prices for long distance services while new incoming competition sucked their customers away with much lower prices. AT&T only tried to win back their customers (by matching the competitors, and possibly bribing the customer), only after the customer defected. The income from gouging the customers who hadn't noticed that uncompetitive prices exceeded bribes to win back, or the value of the loss of, the customers who did.
 
-Consider the Dilemma facing such a company when it has to choose the level I'll reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging Knology to serve a somewhat different customer set. 
+Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging technology to serve a somewhat different customer set. 
 
 The likely net revenue from the emerging technology is going to be negative for some time and rise slowly. The net present value of that net revenue can easily be much less than the net present value of the revenue from the established customers even allowing for defections. this is particularly true if a high time and or risk discounting rate is applied.
 
