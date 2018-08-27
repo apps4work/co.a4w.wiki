@@ -18,6 +18,7 @@
 
 
 ### You are working with about 50 brands that you create and fulfill e-commerce orders for on-demand. Tell us about your factory setup, capabilities and capacity
+[answer](Chapter-5-The-OnPointManufacturing-Factory)
 
   
 
