@@ -7,12 +7,13 @@ FROM
 WHERE barcode=barcode_just_read
  and  [rules-for-what-is-allowed]
 ORDER BY
-      [a expression for the priority for what is best to do next if there is a choice]
+      [a expression for the priority for what is best
+            to do next if there is a choice]
 LIMIT 1
 ```
 
 You will notice that the Factory logic is written in SQL, and, apart from a whole bunch of housekeeping, comes down to a single statement.
-That statement is executed when a tote passes under the Brain Barcode reader and the barcode is reported to the PLC, which reports it to the server, "asking where shall I send this Tote".
+That statement is executed when a tote passes under the Brain Barcode reader and the barcode is reported to the PLC, which reports it to the server,  "where shall I send this Tote".
 
 The server then has of the order of 1 second to respond with a destination code, that PLC will use to route the tote to a destination position in the factory - typically a sewing machine. 
 
