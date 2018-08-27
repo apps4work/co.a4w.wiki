@@ -33,7 +33,7 @@ My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine 
 There $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
 There's a recent fashion trend to put Numerically Control Cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesman, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
 
-We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments.
+We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments. We are talking about a series high-volume on-demand business, not a toy or a hobby.
 
 So when I shocked to find that getting the numerical instructions into the cutter required a unique human action, and was not simply programs talking to programs, I didn't recognize that it our business that unique human action needed to be performed 100,000 times, but in the long run business, perhaps only once. That's the huge carnality difference.
 
