@@ -20,11 +20,11 @@ It turned out that they did.
 
 They understood the needs of their customers and the business they were in, and had products and expertise to support them.
 
-_But it turned out that we weren't in that business._
+But it turned out that we weren't in **that** business.
 
 From the very outset we were in the the On Demand Business. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted.
 
-I use quotes around "SKUs" because there term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs" the majority of which had never been made. 
+I use quotes around "SKUs" because there term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs" the majority of which had never been made, but not a single item in stock. 
 
 While the steps you go through to make a garment are the same in the On Demand Garment Manufacturing are the same as in the Long Run Manufacturing, and the same in 1-Off garment manufacturing, the carnality is very different, which means the automation needs are very different.
 
