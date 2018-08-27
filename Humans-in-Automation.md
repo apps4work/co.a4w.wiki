@@ -1,30 +1,30 @@
 > fixme, dictated garbling, orphan page
 
-To err is human to really screw things up requires a computer.
+> To err is human. To really screw things up requires a computer.
 
 Anyone engaged in automation needs to understand the role of humans.
 
-The great thing about having humans involved is it when things go wrong they will be doing their level best to get the work done anyway.
+## Humans in the Factory
+The great thing about having humans involved is that when things go wrong they will be doing their level best to get the work done anyway.
 
-The other thing you need to understand is it when things are going right they will do their level best to get the work done anyway regardless of how the system is designed to work.
+The other thing you need to understand is that when things are going right they will do their level best to get the work done anyway, possibly in spite of how the system is designed to work.
 
 In some cases this means they're doing their level best to screw it up.
 
-It's not their fault. To give an example the PLC sends totes on a conveyor belt and diverts it at pieces of equipment known as Diverts. PLC is definitive knowledge of what tote is where is rather Limited it is limited to the locations where there are automatic barcode readers.
+It's not their fault. It's not their job to understand the automation technology. An example: the PLC sends totes on a conveyor belt and diverts it at branches in the conveyor  at places known as Diverts. The PLC's definitive knowledge of what tote is where is rather limited. It only knows for certain where at tote is where there are automatic barcode readers.
 
-At other locations there or electronic eyes that will identify that a tote is present but will not identify which tote it is. Since conveyors work fairly predictably the PLC determines which toad is at an electric eye by knowing the speed of the conveyor and the order and time that it sent the tote. 
+At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but which tote it is. Since conveyors work fairly predictably so the PLC determines which tote broke the beam knowing the speed of the conveyor and the order and time that it sent the tote. 
 
-so when a human decides to pick a tote off the conveyor belt study it for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is and when it next hits a electronic II either one know what time it is or it will believe that is a different tote and send it to the wrong place. 
+So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it next hits the next bean either it wont know what tote it is or it will believe that is a different tote and may send it to the wrong place. 
 
-My dog lunch that she could have the door on the deck open for her if she jumped up at my desk window. 
-She also learnt that it only worked if she went in a little circle between the window and the door. without the circle the door would not be opened by the time she got there. 
-of course this was really due to the time it took me to get from my desk to the door to open it. But the sacrament of turning in a little circle was a fixed part of her behavior. 
+My dog learntthat she could have the house door openned for her if she jumped up at the window next to my desk.
+She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed tis act would the dog god open the door. Of course this was really due to the time it took me to get from my desk to the door to open it. But the ritual dance was a fixed part of her behavior. 
 
-If she wanted to be on the other side of an electric fence she would go to particular places along the fence line in order to push her way through the fence. She had learned that it hurts to push yourself through an Appletree Place on offense but that certain places didn't hurt.
+If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through the fence. She had learned that it hurts to push yourself through an other places, but not at those places. 
 
-Dogs learn superstitions, and so did humans. The humans in the factory will notice certain patterns all of the Machinery that you'll programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
+Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
 
-Decision making humans.
+## Decision-making humans.
 Humans who are used to making decisions for other humans do not like having computers make those decisions. 
 
 It's important to understand how humans make decisions. 
