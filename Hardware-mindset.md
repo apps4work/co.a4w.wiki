@@ -64,6 +64,7 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
+
 ***
 [Prev: The-Picking-Problem](The-Picking-Problem) \| Hardware-mindset \| [Next: We-Can-Do-Better](We-Can-Do-Better)  
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Picking-Problem](The-Picking-Problem)  

@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Mon Aug 27 12:02:08 EDT 2018. Do not edit it
+> This page is automatically built on Mon Aug 27 15:05:34 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [An-A4W-file](An-A4W-file) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -31,7 +31,7 @@ Referenced by  [Contents](Contents) | [Early-Adopters](Early-Adopters) | [index]
 ## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [index](index) | [The-Garment-Industry](The-Garment-Industry) 
 ## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) 
-Referenced by  [Contents](Contents) | [index](index) | [Potential-Industry-Apps](Potential-Industry-Apps) | [The-RBT-System](The-RBT-System) 
+Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [Potential-Industry-Apps](Potential-Industry-Apps) | [The-RBT-System](The-RBT-System) 
 ## [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface) 
 Referenced by  [Contents](Contents) | [index](index) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Part-Interface](The-Part-Interface) 
 ## [Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work) 
@@ -89,7 +89,7 @@ Referenced by  [Contents](Contents) | [index](index) | [The-On-Demand-Business](
 ## [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
 Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [Exception-Handling](Exception-Handling) | [index](index) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 ## [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) 
-Referenced by  [Appendix](Appendix) | [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [Webinar-Questions](Webinar-Questions) 
+Referenced by  [Appendix](Appendix) | [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [Webinar-Questions](Webinar-Questions) 
 ## [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Home](Home) | [index](index) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-On-Demand-Business](The-On-Demand-Business) | [We-Can-Do-Better](We-Can-Do-Better) 
 ## [Levels-of-Automation](Levels-of-Automation) 

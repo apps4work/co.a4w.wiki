@@ -41,6 +41,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 ***
 [Prev: Open-Product-Licence](Open-Product-Licence) \| Chapter-3-The-Project \| [Next: Early-Adopters](Early-Adopters)  
 Referenced by  [Contents](Contents) | [index](index) | [Open-Product-Licence](Open-Product-Licence)  

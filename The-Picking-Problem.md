@@ -41,6 +41,7 @@ We use a Marker once; it has to be created automatically, and to have the matchi
 
 
 
+
 ***
 [Prev: Our-Small-Problem](Our-Small-Problem) \| The-Picking-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
 Referenced by  [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [Our-Small-Problem](Our-Small-Problem)  
