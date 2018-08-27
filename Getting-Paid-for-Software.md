@@ -50,40 +50,53 @@ This worked ok for Shrink-wrap software since the dongle was included in the box
 
 In the consumer shrinkage-wrap software business, dongles went out of fashion quickly, and well before The Internet, which would have wiped them out were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which Dongles are obviously not going to work.
 
-Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of The Internet.
+Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of The Internet for this particular software product.
 
 ## Open Source
-Before delving into the Software Tricks of The Internet, we should consider Open Source. The Open Source movement started a few years before The Internet became Big. This is not a coincidence because without open source the internet would unlikely to have become big, or at least not the internet as we know.
+Before delving into the Software Tricks of The Internet, we should consider Open Source. The Open Source movement started a few years before The Internet became Big. This is not a coincidence because without open source the internet would unlikely to have become big, or at least not the Internet as we know it.
 
 The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the life style of humans.
 
-So why should the creators of this wealth give their creation for free?
+But why should the creators of this wealth be obliged to give their creation for free?
 
-Richard Stallman, one of the founders of the open source movement virgorously distingusihs between "free" as in "Free Beer" and "Free" as in "Free Speech". In French, between gratuite and liberte. He asserts that Open Source -- Free software - is free like free speech. Programmers are at liberty to do what the like with it.
+Richard Stallman, one of the founders of the open source movement vigorously distinguishes between "free" as in "Free Beer" and "Free" as in "Free Speech". Or in French, between gratuite and liberte. He asserts that Open Source -- Free software - is free like free speech. 
+Programmers are at liberty to do what the like with it.
 He is right in theory, but he's not living in reality.
 In reality, open source software is free, as in free beer; you dont pay for it.
 
 So if you a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
+Services is the trick most commonly used by open source software companies.
 
 ## Services
-Services is the trick most commonly used by open source software companies. You get the software for free but you pay us for services to help you use it.
+You get our software for free but you pay us for services to help you use it.
 
-The is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. The trick incents the software company to write bad software. In a proper market the value of the software should standalone from the value of services.
+This is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. 
+The trick incents the software company to write bad software. In a proper market the value of the software should standalone from the value of services.
 
 ## Advertising
 The early Internet was all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated in Apps and any form of information services.
 
-Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. It is most certainly not the way a valuable product should determine its value in the marketplace. 
+Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. 
+Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. 
+It is most certainly not the way a valuable product should determine its value in the marketplace. 
 
-It is anti-market. The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. The cost of advertising is Attention and the costs associated with loosing that attention. I have something I need to do or want to do, and I am not helped, and actively hurt by ,advertisement intentionally, and often successfully, distracting my attention to something else. 
-I have a limited supply of attention; I value the resource. Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
+It is anti-market. 
+The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. 
+The cost of advertising is Attention and the costs associated with loosing that attention. 
+I have something I need to do or want to do, and I am not helped, and actively hurt by ,advertisement intentionally, and often successfully, distracting my attention to something else. 
+I have a limited supply of attention; I value the resource. 
+Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
 
-It is certainly no way to establish the value of a software product.
+The relative ability to steal peoples attention is certainly no way to establish the value of a software product.
 
 ## You Are The Product, not the customer
-Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. It is not a process where you buy something for the price that it is worth to you. It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
+Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. 
+It is not a process where you buy something for the price that it is worth to you. 
+It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
 
-Facebook is a company worth hundreds of billions whose market value is build solely on its ability to sell the private property of the people dumb enough to entrust it to them. It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
+Facebook is a company worth hundreds of billions whose market value is built largely on its ability to sell the private property of the people dumb enough to entrust it to them. 
+It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. 
+Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
 
 Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
 
@@ -94,21 +107,33 @@ I put Freeware in the same group because you can't tell the difference.
 ## Trialware, Limited Use, and Free for personal use
 Trialware is a half decent way of allowing the consumer to see the value of what they are getting before they pay for it.
 
-It fails when for the consumer the Trail version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce,  but also tends to cause price distortions and perverse incentives.
+It fails  for the consumer when the Trail version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). 
+Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce,  but also tends to cause price distortions and perverse incentives.
 
-Customers who 'buy' into something 'for free', typically do not understand the costs. They are surrendering to ransonware, because they are coming dependent. No company has a business model that is "give all our products for free forever". Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand. For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the "free" level and what it will cost you when you do. 
+Customers who 'buy' into something 'for free', typically do not understand the costs. 
+They are surrendering to ransonware, because they are coming dependent. 
+No company has a business model that is "give all our products for free forever". 
+Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand. 
+For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the "free" level and what it will cost you when you do. Good luck.
 
 ## Subscriptions
-The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription. Legal ransomware.
+The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription you can't get at it. Legal ransomware.
 
-Intuit did this with Quicken for more than 20 years; a de facto subscription service but not called that. Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). The consumer must keep paying Intuit for software they have already bought for a service provided for free by a bank. Legal ransomware. Note that Quicken keeps your data in a impenetrable private binary format with no API, and crappy GUI-driven import/export functions. Sound familiar?
+Intuit did this with Quicken for more than 20 years; a de facto subscription service but not called that. 
+Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). 
+The consumer must keep paying Intuit for software they have already bought for a service provided for free by a bank. Legal ransomware. 
+
+Note that Quicken keeps your data in a impenetrable private binary format with no API, and crappy GUI-driven import/export functions. Sound familiar?
 
 ## A Proper market for Software
-It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, but I still haven't found the shelf of holes for sale in Home Depot.
+It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, although I still haven't found the shelf of holes for sale in Home Depot.
 
-Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. That is the real measure of the value of the software. A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
+Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. 
+That is the real measure of the value of the software. 
+A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
 
-I mean the consumer. Almost all software associated with product development is consumed by people on the development process, not the consumer of the product.
+I mean the consumer. 
+Almost all software associated with product development is consumed by people in the development process, not the consumer of the product.
 ... fixme
 
 
