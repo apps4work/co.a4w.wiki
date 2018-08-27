@@ -37,7 +37,7 @@ All agents are in a poll loop reporting to the Server what has happened (includi
 
 * Where the agent is acting for the server to control the Zund Cutter, the agent is a Java daemon that chats using HPGL over TCP/IP to the cutter.
 
-In all cases the agents activity is canonicalized to to "this happened; what shall I do now?".
+In all cases the agents activity is canonicalized to to "this happened; what shall I do now?". We use the power of Java to act as the Traffic cop and to talk to anything it needs.
 
 Therefore the operation of the Server in response to an Agent Poll is
 
@@ -52,7 +52,9 @@ The server may at times have to be rebooted, or the application software may get
 
 Therefore it is obvious that the Server's state of the Factory is maintained in non-volatile storage.
 
-As the SQL statement at the beginning of this section makes clear, the database engines native functionality is incredibly powerful in executing the operation decisions for the factory.
+As the SQL statement at the beginning of this section makes clear, the database engines native functionality is incredibly powerful in executing the operation decisions for the factory, with great flexibility and real-time optimization.
+
+An early version of this software used Java to walk through the processing of an Agent poll. It rapidly become obvious that the Java code was almost exclusively marshalling and unmarshalling of java variables into SQL values. Therefore we move the entire processing into a SQL Procedure, which executes the 4 steps enumerated above.
 
 > fixme
 
