@@ -21,7 +21,7 @@ At one point in my career it was my job to explain to customers why we had incre
 
 As soon as customer uses your software they are building an asset that they own, but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (btw "API"s aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things have existed for ages. If the Auto industry followed the lead, we would see cars advertised with slogans like "Now With Wheels").
 
-Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can use it.  We didn't call it "Ransonware" back then, but that's what it was.
+Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
 
 ## Maintenance Fees
 Ah, but why it matter that the customer is locked in to your software if the customer has bought your software. The answer "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the sofwtare company). (CAn you tell IBM was not a softwrae company?).
