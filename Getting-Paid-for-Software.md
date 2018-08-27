@@ -24,17 +24,21 @@ As soon as customer uses your software they are building an asset that they own,
 Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
 
 ## Maintenance Fees
-Ah, but why it matter that the customer is locked in to your software if the customer has bought your software. The answer "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the sofwtare company). (CAn you tell IBM was not a softwrae company?).
+Ah, but why it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the software company, not the customer). (Can you tell IBM was not a software company?).
 
-Under this trick, not only did the customer pay the software comany a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". The charge was typically a fixed percentage of the one time charge. Not the one time charge that this customer paid, but the current list price. Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
+Under this trick, not only did the customer pay the software company a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". 
+The charge was typically a fixed percentage of the one time charge. 
+Not the one time charge that this customer paid, but the current list price. 
+Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. 
+And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
 
-This was the entire strategy of Computer Associates. They bought up companies with lock in customers and maintenance contracts, and screwed them.
+This was the entire strategy of Computer Associates. They bought up companies with locked-in customers and maintenance contracts, and screwed them.
 
 ... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
 
 ## Dongles
 Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
-(Notice that they are a problem with other people pulling tricks that prevent software companies' tricks working)..
+(Notice that Software companies have a problem with other people pulling tricks that prevent software companies' tricks working)..
 
 When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than only big companies for thousands of dollars, pirating software flourished too.
 
