@@ -37,7 +37,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 
+
 ***
-[Prev: Chapter-7-Conclusion](Chapter-7-Conclusion) \| Appendix \| [Next: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  
-Referenced by  [Chapter-7-Conclusion](Chapter-7-Conclusion) | [Contents](Contents) | [index](index)  
+[Prev: Chapter-8-Conclusion](Chapter-8-Conclusion) \| Appendix \| [Next: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  
+Referenced by  [Chapter-8-Conclusion](Chapter-8-Conclusion) | [Contents](Contents) | [index](index)  
 

@@ -3,7 +3,8 @@
 
 
 
+
 ***
-[Prev: The-Garment-Industry](The-Garment-Industry) \| The-RBT-System \| [Next: Levels-of-Automation](Levels-of-Automation)  
-Referenced by  [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [Our-Small-Problem](Our-Small-Problem) | [The-Garment-Industry](The-Garment-Industry)  
+[Prev: Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) \| The-RBT-System \| [Next: Humans-in-Automation](Humans-in-Automation)  
+Referenced by  [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [Our-Small-Problem](Our-Small-Problem)  
 

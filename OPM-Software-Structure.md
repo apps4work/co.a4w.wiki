@@ -5,7 +5,8 @@
 
 
 
+
 ***
-[Prev: Potential-Industry-Apps](Potential-Industry-Apps) \| OPM-Software-Structure \| [Next: Chapter-5-The-Part-Interface](Chapter-5-The-Part-Interface)  
-Referenced by  [Contents](Contents) | [index](index) | [Potential-Industry-Apps](Potential-Industry-Apps) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
+[Prev: Autototes](Autototes) \| OPM-Software-Structure \| [Next: Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  
+Referenced by  [Autototes](Autototes) | [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
 

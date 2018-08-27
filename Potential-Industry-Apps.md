@@ -42,7 +42,8 @@ Industry –
 
 
 
+
 ***
-[Prev: Potential-Factory-Apps](Potential-Factory-Apps) \| Potential-Industry-Apps \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
+[Prev: Potential-Factory-Apps](Potential-Factory-Apps) \| Potential-Industry-Apps \| [Next: Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)  
 Referenced by  [Contents](Contents) | [index](index) | [Potential-Factory-Apps](Potential-Factory-Apps)  
 

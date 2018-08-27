@@ -28,7 +28,8 @@ An important means making your product high margin is Branding. Talking to many 
 
 If that's true, the company that makes a size that actually fits the customer - which means On Demand - inevitably at higher cost - it will be the company that appropriates the high margin, not "The Brand".
 
+
 ***
 [Prev: The-On-Demand-Business](The-On-Demand-Business) \| On-Demand-Manufacturing-Costs-More \| [Next: On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  
-Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [The-On-Demand-Business](The-On-Demand-Business)  
+Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [The-On-Demand-Business](The-On-Demand-Business)  
 

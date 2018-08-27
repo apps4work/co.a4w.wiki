@@ -52,6 +52,7 @@ I'm pretty thick so it took me even longer to understand 'cardinality' caused th
 
 
 
+
 ***
 [Prev: Chapter-1-The-Problem](Chapter-1-The-Problem) \| Our-Small-Problem \| [Next: The-Picking-Problem](The-Picking-Problem)  
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Home](Home) | [index](index)  

@@ -37,7 +37,8 @@
 
 
 
+
 ***
-[Prev: Everything-is-a-NVH](Everything-is-a-NVH) \| Chapter-4-Apps-For-Work-in-the-Garment-Industry \| [Next: The-Garment-Industry](The-Garment-Industry)  
-Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [index](index)  
+[Prev: Potential-Industry-Apps](Potential-Industry-Apps) \| Chapter-5-The-OnPointManufacturing-Factory \| [Next: The-RBT-System](The-RBT-System)  
+Referenced by  [Contents](Contents) | [index](index) | [Potential-Industry-Apps](Potential-Industry-Apps)  
 
