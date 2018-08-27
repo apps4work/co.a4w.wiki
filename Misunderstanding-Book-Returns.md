@@ -41,6 +41,13 @@ Suppose I offered you the change to play a game. You guess a number between 2 an
 
 But if I charged you to play the game, if I charged you different amounts for the number you choose, or paid out different amounts depending on the number that came up, or if I offered you many different patterns of charging, now you have a decision to make. Not only to you have to decide which choices are best, you also have to decide whether it is worth playing the game at all. Even if you could work out that it might be cash positive, you have have to guess whether its worth figuring it out. You have bigger fish to fry.
 
+So the tactical pricing mistake was to make it a decision. To price it so that it might not be profitable, or so that it would profit only if the publisher "chose" the right titles. Of course it flattered the publisher to imply that he could make that choice, ignoring the reality that he could not. It insulted the publisher by implying that his extensive industry knowledge was no more valuable than random number generator, even though that was true.
+
+"what if it were free?" - if cost nothing to make a title available "On Demand", you should roll the dice as many times as you can. It is not a decision. Sometime you will win and sometimes you will not win, but you will never lose.
+
+Of course, _making it_ **cost** nothing to make a title available "On Demand" was a considerable effort but really piggy backed on the movement of all books into digital format, perhaps spurred by e-books, but also a necessary part of modernizing the book industry. Making it cost nothing means making all the work be done by computers and not people. ("If we touch it, we lose").
+
+Making it *cost* nothing, but *pricing* above nothing is a strategic blunder akin to Google charging for Web Searches.
 
 ***
 [Prev: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) \| Misunderstanding-Book-Returns \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
