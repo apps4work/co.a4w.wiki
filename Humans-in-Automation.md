@@ -17,10 +17,10 @@ At other locations there are IR beams that are broken by a tote passing, which i
 
 So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it next hits the next bean either it wont know what tote it is or it will believe that is a different tote and may send it to the wrong place. 
 
-My dog learntthat she could have the house door openned for her if she jumped up at the window next to my desk.
-She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed tis act would the dog god open the door. Of course this was really due to the time it took me to get from my desk to the door to open it. But the ritual dance was a fixed part of her behavior. 
+My dog learn tthat she could have the house door openned for her if she jumped up at the window next to my desk.
+She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed this act would the dog god open the door when she got there. Of course this was really due to the time it took me to get from my desk to the door. But the ritual dance was a fixed part of her behavior. 
 
-If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through the fence. She had learned that it hurts to push yourself through an other places, but not at those places. 
+If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through to otherside. She had learned that it hurts to push yourself through an other places, but not at those places. 
 
 Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
 
