@@ -30,6 +30,7 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
+
 ***
 [Prev: The-On-Demand-Business](The-On-Demand-Business) \| On-Demand-Manufacturing-Costs-More \| [Next: On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  
 Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [The-On-Demand-Business](The-On-Demand-Business)  

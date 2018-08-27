@@ -8,3 +8,8 @@ The first problem means that we have a unique incentive to do something, and the
 
 The Big Problem - for the industry - is that this is an archaic approach to information systems.
 
+
+***
+[Prev: The-Picking-Problem](The-Picking-Problem) \| The-Big-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
+Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Our-Small-Problem](Our-Small-Problem) | [The-Picking-Problem](The-Picking-Problem)  
+

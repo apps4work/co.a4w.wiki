@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Mon Aug 27 15:05:33 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Mon Aug 27 15:15:53 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -67,6 +67,7 @@
 1. [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)
+1. [The-Big-Problem](The-Big-Problem)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
 1. [The-Digital-Product](The-Digital-Product)
 1. [The-Garment-Industry](The-Garment-Industry)
