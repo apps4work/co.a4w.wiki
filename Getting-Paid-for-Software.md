@@ -147,7 +147,7 @@ The question is not which one she is going to buy. It is how much more she it wi
 
 No procurement officer risked his career. No Brand had to gamble on whether the software does what it claims, nor discount in its evaluation of the software the 90% of cases where it might not be perceived as working.
 
-It was a straightforward between the person who adds the value and the person who gets the benefit. 
+It was a straightforward bargain between the person who adds the value and the person who gets the benefit. 
 
 Like a market is supposed to be.
 
