@@ -36,6 +36,7 @@ It's important to understand how humans make decisions.
 The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
 
 Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their gut makes good decisions. They know that because their gut tells them. 
+> fixme : replace 'gut' sentences with quotes from Stephen Colbert a the White Correspondents dinner saying the same thing. + link to youtube video
 
 This means human decision-makers to distain facts especially when they are precise and in the form of data. They are not interested in rule or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells them.
 
@@ -57,3 +58,19 @@ In studying the volume of sales of titles for very low volume titles, one might 
 They would not look at the number of titles that sold one copy for each N months and then didn't. I observed (using actual statistics) that there was absolutely no predictive value in historical sales for low volume titles. I showed (using "equations") that the most effective treatment of the sales of low volume titles was _as if_ they were random events. Of course the idea that an important event - the most important event - in your business should be treated as if you knew nothing about it and should be treated like a coin toss in an anathema. It is insulting. It is also correct.
 
 Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry. It is an exact number that requires an infinite number of digits to be expressed precisely. It is known to millions of digits, and all the digits are knowable. They never change.  However if you didn't have the computing power to compute and you had to guess the trillionth digit, your best strategy is to randomly guess any digit from 0 to 9.  More interestingly, if you had to chance to gamble on getting right, you should accept any odds better than 9 to 1. That would be the correct business strategy. You would treat the answer as a random number even though is absolutely fixed and knowable. However the equivalent situation to a business person is not acceptable.
+
+## How Automation Software Engineers should deal with humans
+### Humans in the factory
+1. If possible, avoid having them
+1. If necessary to have them, treat them like Robots. Give them clear instructions on what they should do and monitor compliance. Given them good tools to do what they need to do, above recognize that if they don't do what you need need them to do **it's your fault** not theirs.
+
+## Human decision Makers
+1. See above, if possible.
+2. Give them what they think they want.
+     1. Show them all the data, optimized by the software
+     2. Allow them to change all the decisions.
+     3. Show them the results.
+
+
+
+
