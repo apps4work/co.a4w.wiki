@@ -28,15 +28,31 @@ The server has Agents all over the factory that are its eyes and its hands.
 
 All agents are in a poll loop reporting to the Server what has happened (including 'nothing') and asking the Server what to do next (which might be 'nothing').
 
-Where the agent is acting for the server to control a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server. The same is true if it is controlling a projected display.
+* Where the agent is acting for the server to control a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server. The same is true if it is controlling a projected display.
 
-Where the agent is acting for the server to control program that has no API but a GUI intended for a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server, and handshaking with an AutoHotKey program that controls and observes the GUI.
+* Where the agent is acting for the server to control program that has no API but a GUI intended for a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server, and handshaking with an AutoHotKey program that controls and observes the GUI.
 
-Where the agent is acting for the server to control the Allen-Bradley PLC, the agent is a C program running in the server that chats with the PLC using an Allen-Bradley private protocol, and to JNI interface to a Java daemon. 
+* Where the agent is acting for the server to control the Allen-Bradley PLC, the agent is a C program running in the server that chats with the PLC using an Allen-Bradley private protocol, and to JNI interface to a Java daemon. 
 
-Where the agent is acting for the server to control the Zund Cutter, the agent is a Java daemon that chats using HPGL over TCP/IP to the cutter.
+* Where the agent is acting for the server to control the Zund Cutter, the agent is a Java daemon that chats using HPGL over TCP/IP to the cutter.
 
-In all cases the agents activity is canonicalized to to "this happened; what shall I do now?"
+In all cases the agents activity is canonicalized to to "this happened; what shall I do now?".
+
+Therefore the operation of the Server in response to an Agent Poll is
+
+1. Record what happened in it 'state of the factory'
+2. Decide what to do next, giiven the now current state of the factory
+3. Record the decision of what to do next, into the state of the factory so that appropriate agent will know what to do in due course.
+4. Construct the instructions for the agent that asked, for it to do what the server want done next.
+
+All of the four steps are  writing to or reading from the Server's record of the State of The Factory.
+
+The server may at times have to be rebooted, or the application software may get restarted, but the physical Factory cannot be re-booted. We don't the luxury of switch it off and switching it on again, even if the power goes down. The pieces of cloth that are in totes, perhaps partially sewn, and totes on the conveyors, will still be in their positions after the power outage, or a server reboot or an application restart. We don't send them all back to their starting positions, un-sewing the seams and joining back the pieces into a whole roll.
+
+Therefore it is obvious that the Server's state of the Factory is maintained in non-volatile storage.
+
+As the SQL statement at the beginning of this section makes clear, the database engines native functionality is incredibly powerful in executing the operation decisions for the factory.
+
 > fixme
 
 > describe how the software that runs OPM uses SQL as the main engine to process A4W's (ie Java Parts), and how Java is used as the [traffic cop](Why-Java)
