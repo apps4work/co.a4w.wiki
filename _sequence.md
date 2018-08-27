@@ -17,6 +17,7 @@ Economics-of-Software
 The-Incumbent-Dilemma
 Evolution-of-the-Book-Industry
 Lightning-Source-–-Ingram-Content
+Misunderstanding-Book-Returns
 
 Chapter-2-The-Solution
 The-Production-Process-diagram
@@ -44,17 +45,22 @@ Everything-is-a-NVH
 
 Chapter-4-Apps-For-Work-in-the-Garment-Industry
 The-Garment-Industry
+
+Potential-Factory-Apps
+Potential-Industry-Apps
+
+
+Chapter-5-The-OnPointManufacturing-Factory
 The-RBT-System
+Humans-in-Automation
 Levels-of-Automation
 On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Autototes
-Potential-Factory-Apps
-Potential-Industry-Apps
 OPM-Software-Structure
 
-Chapter-5-The-Part-Interface
+Chapter-6-The-Part-Interface
 The-Part-Interface
 The-Part-Interface---Overview
 The-Part-Interface---Principles
@@ -78,7 +84,7 @@ Types-and-Schemas
 ValueTypes
 Technical-Characteristics-of-ValueType-objects
 
-Chapter-6-Apps-For-Work
+Chapter-7-Apps-For-Work
 An-A4W-file
 A4W-is-a-Portable-Object
 A4W-Technical-Structure
@@ -89,7 +95,7 @@ A4W-Managers
 co-a4w-create-A4wCreator
 
 
-Chapter-7-Conclusion
+Chapter-8-Conclusion
 
 Appendix
 Kirby-Questions-And-Answers
