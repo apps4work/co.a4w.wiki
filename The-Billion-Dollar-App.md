@@ -18,16 +18,27 @@ The technology that can deliver a dress customized to make a specific women look
 
 If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
 
-Or you could be skeptical. You might feel that garment industry problems aren't amenable to algorithms. The problem I described is impossible to solve; you don't need to worry about them. You would have plenty of supporters for this view. In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that there will be an exception. There's even consensus on what that exceptino is: "My Job". Everyone feels other peoples job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
+Or you could be skeptical. 
+You might feel that garment industry problems aren't amenable to algorithms. 
+Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about them. 
+You would have plenty of supporters for this view. 
+In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
+There's even consensus on what that exception is: it is "My Job". 
+Everyone feels other peoples job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
 
-I have been assured, by professionals in the garment industry, that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a rover on Mars, an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
+I have been assured, by professionals in the garment industry, that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
+an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
+
+> fixe: sidebar
 
 BTW if you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
 See [Attractive Maths](Attractive-Math).
 
+>fixme: end sidebar 
+
 Or you may be comfortable with the position that it can be done, but it _wont_ be done.
 
-You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. YOu can be the bleeding edge, or the early adopter, or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
+You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
 
 
 
