@@ -139,7 +139,7 @@ The software sales pitch is probably to a procurement professional measured on k
 It likely that neither the procurement professional nor the CAD/CAM professional has heard the VP of Sales pulling her hair out because it takes 14 months to get a product from concept to the retail shelf, nor, even if they have, would be able to relate what the software did to but a tiny proportion of that 14 month cycle.
 
 This is not only true of Software but also true of most of the supplies that go into the garment product. 
-See [The benefits to The Supply Chain](The benefits to The Supply Chain).
+See [The benefits to The Supply Chain](Benefits-to-The-Supply-Chain).
 
 But imagine instead that the Software presents it's results to the Lady who is buying the dress. "H_ere's is what you look like in the standard dress_" vs "_here is what you look like wearing the Pattern enhanced by our make-you-look-cute software_".
 
