@@ -26,12 +26,16 @@ As an established player in the Garment Industry your problem isn't picking the 
 
 Your problem is avoiding being the one who **can't** work with it. The problem of your competitor being able to do it, while you are still struggling with your archaic information systems.
 
+To make an absurd analogy, do you remember "Silly Bands"? For a few months wiggly elastic bands, where _the thing_ every child _had to have_. They sold a profit margins with more nines than you ever seen before. 
+Now I'm sure fashion industry is much more sane and stable and would never shot off on something as intrinsically silly as Silly Bands, such as pre-torn jeans, so let;s just pretend that there's a sudden fashion for pre-torn jeans sewn up with a silly band in the shape of your initials. So for 3 months you can't sell jeans unless they are like that. As a jean manufacturer who couldn't do, would that affect your quarterly results? As a jeans retailer, would you be inclined to change your supply to one who could do it?
 
+Of course that's not going to happen, is it? It's not going to be silly bands sewn into pre-torn jeans. It is not going to be anything like that. But how big a bet to do you want to place on it not being anything at all?
 
+I am absolutely certain that algorithms are going to working on product data to produce products that are better. 
+The question in doubt is whether it is going to be **your** data. Whether the data that you have, or that can be produced by your software can be the input to the algorithms, and whether the results produced by the algorithms can be consumed by your software and implemented by your processes, and whether your processes are open to the execution of algorithms. For you, it is a question of whether you can carry forward the established position you have and the value you bring to your customers, before they abandon you.
 
-The answer is Software.
+And that is largely a question about how software works.
 
-You cant just abandon what you have,
 
 ***
 [Prev: The-Picking-Problem](The-Picking-Problem) \| The-Big-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
