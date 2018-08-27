@@ -16,23 +16,31 @@ Secondly, let's look at the industry in a different way. Ask "What if it were fr
 
 When do you stop making copies of your "Lost Cat" poster? When there is no where else to post them. When do you stop making more copies of your book, when there is no where to put them that has any chance of being sold. When the cost is tiny, but not zero, you put them everywhere you can where the probability of sale covers the tiny cost of the copy.
 
-Publishers are behaving rationally in response to the economics of book manufacturing were the cost of manufacturing a copy is a small fraction of the retail price. The 50% return rate is a reflection of the number of places that exist that have a probably of a sell that justifies the (small) cost of placing a copy in there.
+Publishers are behaving rationally in response to the economics of book manufacturing were the cost of manufacturing a copy is a small fraction of the retail price. The 50% return rate is a reflection of the number of places that exist that have a probably of a sell that justifies the (small) cost of placing a copy in there. 
+The reason published appear to largely unconcerned about return rates, is that they actual don't care about return rates.
 
 Of course [On Demand Manufacturing](On Demand Manufacturing) turns this upside down.
 
-One of the problems of getting publishers to behave rationally (in their own interests) was their lack of understanding of why they have 50% returns, and, in particular, the management structure in place that reflects that purpose.  Of course they have someone who is motivated to avoid spending $infinity on copies of the book, but who is generally motivated to provide a large number of copies at least cost, without much concern about returns. That person looks at On Demand Manufacturing and rightfully scoffs at it. It is so absurdly expensive compared to "one more copy" in long run manufacturer he is not going to talk about.
+One of the problems of getting publishers to behave rationally (in their own interests) for On Demand books was their lack of understanding of why they have 50% returns, and, in particular, the management structure in place that reflects that reason.  Of course they have someone who is motivated to avoid spending $infinity on copies of the book, but who is generally motivated to provide a large number of copies at least cost, without much concern about returns. That person looks at On Demand Manufacturing and rightfully scoffs at it. It is so absurdly expensive compared to "one more copy" in long run manufacturing,  he is not even going to talk about.
 
-The second problem is the guy that __should__ be talking about it: the executives concerned with sales. IN books they were concerned with the sales of the next Harry Potter or Stephen King or John Grisham. They are looking at sales of millions of copies of one title. Why should they be interested in the sales of title that might amount to a dozen copies in a year?
+The second problem is the guy that __should__ be talking about it: the executives concerned with sales. They were concerned with the sales of the next Harry Potter or Stephen King or John Grisham. They are looking at sales of millions of copies of one title. Why should they be interested in the sales of title that might amount to a dozen copies in a year?
 
-Publishers are skilled at selecting, publishing and promoting Best Sellers. Why would they spend there time deciding which title will sale a dozen copies versus one the will sell only 1 copy.
+Publishers are skilled at selecting, publishing and promoting Best Sellers. Why would they spend their time  on a title may sell a dozen copies in a year.
 
 And why should they listen to a data-nerd who says that they should treat the sales of books as random numbers?
 
-While publishers may be great at publishing and promoting a Best Seller, the available evidence is that they are appalling at selecting Best Sellers. A single anecdote is sufficient to disprove the hypothesis that publishers can predict book sales: John Grisham was turned down by 28 publishers before one agree to publish his. Many best seller authors have similar stories. A huge proportion of published books turn out to be sales dudes.
+While publishers may be great at publishing and promoting a Best Seller, the available evidence suggests that they are appalling at selecting Best Sellers. A single anecdote is sufficient to disprove the hypothesis that publishers can predict book sales: John Grisham was turned down by 28 publishers before one agree to publish his. Many best seller authors have similar stories. A huge proportion of published books turn out to be sales dudes.
 
-It is likely (through not yet provable) that the best mechanism for a publisher to select books to publish would be random selection. Which is insulting to those whose job it is to select them. Even though it is true.
+It is likely (through not yet provable) that the best mechanism for a publisher to select which books (of unpublished authors) to publish would be random selection. Which is insulting to those whose job it is to select them. Even though it is true.
 
 For titles whose most recent  print-run is now exhausted and the sales rate is small, it is **provable** that the best strategy is to treat sales as random numbers. That is insulting too.
+
+And a dumb pricing mistake made that harder.
+
+Suppose I offered you the change to play a game. You guess a number between 2 and 12, and I roll a pair of dice, and if the total matches your number, I will pay you $1. That's the whole game. You can play the game as many times as you want. What's your strategy? Do you need to work out the probably of guess the number right, in order to decide on your strategy? Do you need a strategy for choosing the "guessed" number? No. You just play the game as many times as you can. Sometimes you win $1; sometimes you don't win $1. There's no downside. You play the game a million times, you get some fraction of a million dollars. 
+
+But if I charged you to play the game, if I charged you different amounts for the number you choose, or paid out different amounts depending on the number that came up, or if I offered you many different patterns of charging, now you have a decision to make. Not only to you have to decide which choices are best, you also have to decide whether it is worth playing the game at all. Even if you could work out that it might be cash positive, you have have to guess whether its worth figuring it out. You have bigger fish to fry.
+
 
 ***
 [Prev: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) \| Misunderstanding-Book-Returns \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
