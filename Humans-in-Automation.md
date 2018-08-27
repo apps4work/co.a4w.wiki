@@ -1,3 +1,5 @@
+> fixme, dictated garbling, orphan page
+
 To err is human to really screw things up requires a computer.
 
 Anyone engaged in automation needs to understand the role of humans.
