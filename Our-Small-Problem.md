@@ -18,9 +18,9 @@ And it took several years of swearing at the vendor. I could not fathom why the 
 
 It turned out that they did.
 
-They the needs of their customers and the business they were in, and had products and expertise to support them.
+They understood the needs of their customers and the business they were in, and had products and expertise to support them.
 
-But we weren't in that business.
+_But it turned out that we weren't in that business._
 
 From the very outset we were in the the On Demand Business. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted.
 
