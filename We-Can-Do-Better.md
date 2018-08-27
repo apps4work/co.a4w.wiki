@@ -20,7 +20,7 @@ Today a programmer can open his Integrate Development Environment (IDE), create 
 
 The task of programming isn't concerned with that paraphernalia; it is concerned the adding value to the "Hello World" to make the project do something useful.
 
-Product development life cycles for garments are measured in Quarters, several of them, sometimes more than 4. "Princess Michelle creates a new session with the dress she wore to the Royal Wedding; we'll have a dress like that in our store, _in less than a year and half_."
+Product development life cycles for garments are measured in Quarters, several of them, sometimes more than 4. "Princess Michelle creates a new sensation with the dress she wore to the Royal Wedding; we'll have a dress like that in our store, _in less than a year and half_."
 
 A high-end fashion website grabs the latest fashion from Paris and advertises to it customers, so that they can purchase a skirt, seen yesterday in Paris, for $1300, if the put 50% down and wait 6 to 12 months. "Yesterday's fashion, Next Year".
 
