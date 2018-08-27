@@ -14,13 +14,27 @@ No I'm in the zipper business. I buy ribbon from that guy to hang the hardware t
 
 No I'm in the Garment business. Specifically I design wetsuits. I buy zippers from that guy because we got to let the diver get in and keep the water out (does that make it a drysuit.?)
 
-Yes I'm in the information business. I make photo-realistic physically accurate movies such as a diver sitting on the edge of a boat and dropping backwards into the water. I can show a zipper that would kink and leak vs one that would bend and look cute. Depending of course how much carbon there was in the thread that made the ribbon that was used by the zipper. 
+Yes I'm in the information business, but I'm not in the garment business. I make photo-realistic physically accurate movies of people. 
+
+But given the right information I can make a photo-realistic physically accurate movies of a diver sitting on the edge of a boat and dropping backwards into the water. 
+I can show a zipper that would kink and leak vs one that would bend and look cute. 
+Depending of course how much carbon there was in the thread that made the ribbon that was used by the zipper. 
 
 Soon nobody is going to buy a wetsuit if they can't see themselves in action in the suit, all courtesy of my software. 
 
-You said the amount of carbon you put in the fiber in the ribbon in the zipper in the wetsuit makes a difference.  I want my software to show off that difference. I am not going to fight you for the data  - I have my own business to run. If you're not in the information business then I don't know how your carbon affects my movie and so I'm going to show somebody else's  wetsuit or zipper or Ribbon or thread. someone who is in the information business.
+You said the amount of carbon you put in the fiber in the ribbon in the zipper in the wetsuit makes a difference.
+I want my software to show off that difference. 
+I am not going to fight you for the data  - I have my own business to run. 
+If you're not in the information business then I don't know how your carbon affects my movie and so I'm going to show somebody else's  wetsuit or zipper or Ribbon or thread. 
+Someone who is in the information business.
 
-Yes I'm in the information business. I do on demand retail. I'm going to let the prospective purchaser choose how much carbon to put in the thread in the ribbon in the zip in the wetsuit. She won't know that that's what she's doing.  it's just a slider which has watertight on one end and really cute on the other end and she gets to choose the tradeoff she likes based on my movies. Of course I only work with thread from people who are in the information processing business because I'm going to feed her answer to an on-demand manufacturing system, then it's going to make the thread to make the ribbon to make the zipper to make the wet suit just the way she wants it when she wants it.
+Yes I'm in the information business. I do On Demand retail. I'm going to let the prospective purchaser choose how much carbon to put in the thread in the ribbon in the zip in the wetsuit. 
+She won't know that that's what she's doing.  
+It's just a slider which has watertight on one end and really cute on the other end and she gets to choose the tradeoff she likes based on my movies.  Or may it says $10 off/no carbon at one one end and $25 extra/full carbon at the other.
+
+Of course I only work with thread from people who are in the information processing business because I'm going to feed her answer to an On-Demand manufacturing system, then it's going to make the thread to make the ribbon to make the zipper to make the wet suit just the way she wants it when she wants it.
 
 Science fiction?? Want to bet your business on that never happening?
 Want to talk to the people who already doing it?
+
+May be we are all in the Information processing business.
