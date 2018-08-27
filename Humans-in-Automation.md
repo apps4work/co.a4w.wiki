@@ -29,24 +29,28 @@ Humans who are used to making decisions for other humans do not like having comp
 
 It's important to understand how humans make decisions. 
 
-He shot an arrow into the air where it lands he does not care ... But he will declare that that's what he was Amy at.
+> He shot an arrow into the air where it lands he does not care 
 
-The first and most important role for humans making decision is to Floyd making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
+... But he will declare that wherever it lands was the target he was aiming for.
 
-Given a complex decision with many facts and complex changing into relationships between those tanks, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their got makes the decision as to whether it was a good decision and their got grease with itself. 
+The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
 
-This means human decision-makers to stain facts especially when they are precise and in the form of data. They are not interested in rolls or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells gut.
+Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their gut makes good decisions. They know that because their gut tells them. 
 
-After the fact and the results of their decision or in they will studiously avoid studying data that measures the result against of course a Target that's never been declared, and if there's any issues that all merely select from that data that part which it was they were right. 
+This means human decision-makers to distain facts especially when they are precise and in the form of data. They are not interested in rule or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells them.
 
-To give a specific and real life event example, suppose human decision maker needed to predict the result of a coin toss. 
+After the fact, when the results of their decision are in, they will studiously avoid studying data that measures the result against the target. (which has, of course, never been declared), and their use of data is limited to cherry picking results that show they were right.
 
-They make predictions 4 10 plane crashes which for sake of argument they got right   of the time. They will now see that as success since it's bigger than 48%. And what's more can report a large number of cases
 
-Delete last paragraph try again.
+To give a specific example, (modelled closely on a real life instance), suppose human decision maker needed to predict the result of a coin toss. 
 
-They make predictions for 10: 20 crosses, and get 6 out of 10 right. ZZ to declare 6 out of 10 if you never declared what you guys would be. Also you can report the six cases where you were right and ignore the other four.
+They make predictions 10 predictions, and get 6 right. Obviously they are good at this, and can report the 6 right cases as proof of their perfection, and don't report the other 4 cases.  
 
-In studying the volume of sales of titles for very low volume tacos, one might observe a title that sold one copy every month for the last 12 months. Someone would argue there for that you could have safely predicted the sales of that volume after the third month. And therefore we could have safely printed 9 copies after the third months and have them sell over the next 12 months. 
+They will be insulted at the suggestion that a business decision is never as a random as a coin toss, nor can algorithms know their business better than they do.  People who used to be stock brokers knew that too.
 
-They would not look at the number of tacos that solved one copy for each months and then didn't. I did I am served that for low volume titles there was absolutely no predictive value in historical sales.
+
+In studying the volume of sales of titles for very low volume titles, one might observe a certain title that sold one copy every month for the last 12 months. Someone would argue therefore that you could have safely predicted the sales of that volume after the third month. And therefore we could have safely printed 9 copies after the third months and have them sell over the next 9 months. 
+
+They would not look at the number of titles that sold one copy for each N months and then didn't. I observed (using actual statistics) that there was absolutely no predictive value in historical sales for low volume titles. I showed (using "equations") that the most effective treatment of the sales of low volume titles was _as if_ they were random events. Of course the idea that an important event - the most important event - in your business should be treated as if you knew nothing about it and should be treated like a coin toss in an anathema. It is insulting. It is also correct.
+
+Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry. It is an exact number that requires an infinite number of digits to be expressed precisely. It is known to millions of digits, and all the digits are knowable. They never change.  However if you didn't have the computing power to compute and you had to guess the trillionth digit, your best strategy is to randomly guess any digit from 0 to 9.  More interestingly, if you had to chance to gamble on getting right, you should accept any odds better than 9 to 1. That would be the correct business strategy. You would treat the answer as a random number even though is absolutely fixed and knowable. However the equivalent situation to a business person is not acceptable.
