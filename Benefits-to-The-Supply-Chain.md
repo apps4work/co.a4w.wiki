@@ -1,12 +1,13 @@
 This book talks a lot about the benefit to the Brands, and the benefits and threats to establish tool vendors, and benefits to software nerds.
 
-There is a class of participants in the garment industry who are not any of those. The don't make garments, they makes supplies for making garments: fabric, threads, and the bit-and-bobs that the garment industry has a special name for but I have forgotten.
+There is a class of participants in the garment industry who are not any of those. They don't make garments, they make supplies for making garments: fabric, threads, and the bit-and-bobs that the garment industry has a special name for but I have forgotten.
 
-They, not definitely, __not in information technology__. So here are some different I's on the problem.
+They, are __not in information technology__. So here are some different I's on the problem.
 
 I am not in the Information processing business:
 
-I'm in the thread business, specifically carbon fiber thread. depending on how much carbon we put in your thread we can control the physical properties and do wonderful new things.
+I'm in the thread business, specifically carbon fiber thread. 
+Depending on how much carbon we put in your thread we can control the physical properties and do wonderful new things.
 
 No I'm in the ribbon business I buy thread from people like that carbon fiber guy and I make ribbons.
 
@@ -36,5 +37,12 @@ Of course I only work with thread from people who are in the information process
 
 Science fiction?? Want to bet your business on that never happening?
 Want to talk to the people who already doing it?
+
+I actually have no idea whether the carbon in the thread in the ribbon in the zipper in the wetsuit makes any difference to the customer. That's not my problem. It is your problem if you make carbon-fiber thread. Your job it to find the benefits so that there is  chain from the benefit you brig to the person who benefits from it.
+
+My goal to make it possible for the benefits your product has to get seen all the way through the person who gets the benefit. 
+So that that person can decide if the benefit is worth the extra you want to charge, and pay it if she does, and not if she doesn't.
+
+Like markets are supposed to work.
 
 May be we are all in the Information processing business.
