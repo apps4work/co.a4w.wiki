@@ -20,6 +20,20 @@ Publishers are behaving rationally in response to the economics of book manufact
 
 Of course [On Demand Manufacturing](On Demand Manufacturing) turns this upside down.
 
+One of the problems of getting publishers to behave rationally (in their own interests) was their lack of understanding of why they have 50% returns, and, in particular, the management structure in place that reflects that purpose.  Of course they have someone who is motivated to avoid spending $infinity on copies of the book, but who is generally motivated to provide a large number of copies at least cost, without much concern about returns. That person looks at On Demand Manufacturing and rightfully scoffs at it. It is so absurdly expensive compared to "one more copy" in long run manufacturer he is not going to talk about.
+
+The second problem is the guy that __should__ be talking about it: the executives concerned with sales. IN books they were concerned with the sales of the next Harry Potter or Stephen King or John Grisham. They are looking at sales of millions of copies of one title. Why should they be interested in the sales of title that might amount to a dozen copies in a year?
+
+Publishers are skilled at selecting, publishing and promoting Best Sellers. Why would they spend there time deciding which title will sale a dozen copies versus one the will sell only 1 copy.
+
+And why should they listen to a data-nerd who says that they should treat the sales of books as random numbers?
+
+While publishers may be great at publishing and promoting a Best Seller, the available evidence is that they are appalling at selecting Best Sellers. A single anecdote is sufficient to disprove the hypothesis that publishers can predict book sales: John Grisham was turned down by 28 publishers before one agree to publish his. Many best seller authors have similar stories. A huge proportion of published books turn out to be sales dudes.
+
+It is likely (through not yet provable) that the best mechanism for a publisher to select books to publish would be random selection. Which is insulting to those whose job it is to select them. Even though it is true.
+
+For titles whose most recent  print-run is now exhausted and the sales rate is small, it is **provable** that the best strategy is to treat sales as random numbers. That is insulting too.
+
 ***
 [Prev: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) \| Misunderstanding-Book-Returns \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
 Referenced by  [Contents](Contents) | [index](index) | [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
