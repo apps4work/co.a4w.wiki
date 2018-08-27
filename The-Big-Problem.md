@@ -8,7 +8,21 @@ The first problem means that we have a unique incentive to do something, and the
 
 The Big Problem - for the industry - is that this is an archaic approach to information systems.
 
+The industry looks to the future and sees technology like BlockChain and IoT, yet have as little clue as to what they will do with them as most other industries. They wonder which technology will be the most disruptive. 
+And they so this navel gazing while the real answer is staring them in the face. 
 
+
+
+If the answer is Blockchain (which most likely isn't) then for an establish player in the garment industry the question isn't "how do I become a BlockChain company", or "How do I make my garment company software engineers the leaders in BlockChain?" because
+1. You aren't going to be able to do those things.
+2. If you want to do those things you don't need to be, and wont be, a garment industry player.
+3. It is not going to be BlockChain.
+
+You can repeat the above replacing "BlockChain" with whatever your favorite technology is. 
+ 
+What is more is that you can be certain that almost all proponents of "favorite most disrupting technology" are goig to be wrong. If not "almost all", then "all". Like Gods. Because they can't all be right, but they can all be wrong.
+
+The answer is Software.
 
 ***
 [Prev: The-Picking-Problem](The-Picking-Problem) \| The-Big-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
