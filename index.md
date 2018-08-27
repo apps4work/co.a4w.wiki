@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Mon Aug 27 15:16:23 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Mon Aug 27 17:29:33 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -7,6 +7,7 @@
 1. [Apps-For-Work](Apps-For-Work)
 1. [Attractive-Math](Attractive-Math)
 1. [Autototes](Autototes)
+1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
 1. [Breaking-the-Chain](Breaking-the-Chain)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)
 1. [Changing-Style-Size](Changing-Style-Size)

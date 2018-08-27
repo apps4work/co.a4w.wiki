@@ -31,6 +31,7 @@ eco-systems
 Apps-For-Work
 How-To-Get-Paid
 Open-Product-Licence
+Benefits-to-The-Supply-Chain
 
 Chapter-3-The-Project
 Early-Adopters

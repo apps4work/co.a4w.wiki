@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Mon Aug 27 15:16:23 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Mon Aug 27 17:29:33 EDT 2018. Do not edit this page.
 1. [Home](Home)
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)
@@ -29,6 +29,7 @@
 1. [Apps-For-Work](Apps-For-Work)
 1. [How-To-Get-Paid](How-To-Get-Paid)
 1. [Open-Product-Licence](Open-Product-Licence)
+1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)
 1. [Early-Adopters](Early-Adopters)
 1. [The-Project](The-Project)

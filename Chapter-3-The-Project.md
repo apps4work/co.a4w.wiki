@@ -44,7 +44,8 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 ***
-[Prev: Open-Product-Licence](Open-Product-Licence) \| Chapter-3-The-Project \| [Next: Early-Adopters](Early-Adopters)  
-Referenced by  [Contents](Contents) | [index](index) | [Open-Product-Licence](Open-Product-Licence)  
+[Prev: Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) \| Chapter-3-The-Project \| [Next: Early-Adopters](Early-Adopters)  
+Referenced by  [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) | [Contents](Contents) | [index](index)  
 

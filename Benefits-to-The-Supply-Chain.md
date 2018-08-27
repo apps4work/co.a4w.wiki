@@ -49,3 +49,7 @@ So that that person can decide if the benefit is worth the extra you want to cha
 Like markets are supposed to work.
 
 May be we are all in the Information processing business.
+***
+[Prev: Open-Product-Licence](Open-Product-Licence) \| Benefits-to-The-Supply-Chain \| [Next: Chapter-3-The-Project](Chapter-3-The-Project)  
+Referenced by  [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [Open-Product-Licence](Open-Product-Licence)  
+

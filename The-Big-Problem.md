@@ -38,6 +38,7 @@ The question in doubt is whether it is going to be **your** data. Whether the da
 And that is largely a question about how software works.
 
 
+
 ***
 [Prev: The-Picking-Problem](The-Picking-Problem) \| The-Big-Problem \| [Next: Hardware-mindset](Hardware-mindset)  
 Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Our-Small-Problem](Our-Small-Problem) | [The-Picking-Problem](The-Picking-Problem)  
