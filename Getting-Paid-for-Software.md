@@ -134,7 +134,22 @@ A real market for software would display (ideally, literally) what the software 
 
 I mean the consumer. 
 Almost all software associated with product development is consumed by people in the development process, not the consumer of the product.
-... fixme
+The software sales pitch is probably to a procurement professional measured on keeping to budget, who must be convinced that the cost of the software will be handsomely returned, as increases product margin, by the use of it by some professional in the CAD/CAM. 
+
+It likely that neither the procurement professional nor the CAD/CAM professional has heard the VP of Sales pulling her hair out because it takes 14 months to get a product from concept to the retail shelf, nor, even if they have, would be able to relate what the software did to but a tiny proportion of that 14 month cycle.
+
+This is not only true of Software but also true of most of the supplies that go into the garment product. 
+See [The benefits to The Supply Chain](The benefits to The Supply Chain).
+
+But imagine instead that the Software presents it's results to the Lady who is buying the dress. "H_ere's is what you look like in the standard dress_" vs "_here is what you look like wearing the Pattern enhanced by our make-you-look-cute software_".
+
+The question is not which one she is going to buy. It is how much more she it willing to pay. And 100% of extra goes to the software creator.
+
+No procurement officer risked his career. No Brand had to gamble on whether the software does what it claims, nor discount in its evaluation of the software the 90% of cases where it might not be perceived as working.
+
+It was a straightforward between the person who adds the value and the person who gets the benefit. 
+
+Like a market is supposed to be.
 
 
 
