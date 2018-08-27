@@ -125,7 +125,7 @@ remove () {
 
 contents () {
   echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE) on `date`. Do not edit this page." > $CONTENTS_FILE
-  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/ || /Appendix/ ){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")"}}'  >> $CONTENTS_FILE 
+  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/ || /Appendix/ ){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")";print system("wc -w "$0".md")}}'  >> $CONTENTS_FILE 
   update_pointers $NAME_FOR_CONTENTS
   WARN "new $CONTENTS_FILE created"
 }
