@@ -22,6 +22,8 @@ You can repeat the above replacing "BlockChain" with whatever your favorite tech
  
 What is more is that you can be certain that almost all proponents of "favorite most disrupting technology" are goig to be wrong. If not "almost all", then "all". Like Gods. Because they can't all be right, but they can all be wrong.
 
+As an established player in the Garment Industry your problem isn't picking the disruptive technology. Your problem is living with it, or to be more precise, not dying from it.
+
 The answer is Software.
 
 ***
