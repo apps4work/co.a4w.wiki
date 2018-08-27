@@ -1,4 +1,5 @@
-
+> fixme: YES I intend that his level of technical gorp be in the main body of the book.
+ 
 The core of the software that runs the OPM factory manufacturing operation is this:
 ```
 SELECT destination_code
@@ -23,7 +24,7 @@ Our destination codes are simple minded. A destination code of 321 means "take t
 But I'm getting ahead of myself.
 
 The factory is run by a Server. (Actually a small server farm for redundancy and backup).
-One of the jobs over the Server is to give the humans the illusion that they are running the Factory, but they aren't.
+One of the jobs of the Server is to give the humans the illusion that they are running the Factory, but they aren't. The server is running the factory.
 
 The server has Agents all over the factory that are its eyes and its hands. 
 
@@ -48,17 +49,20 @@ Therefore the operation of the Server in response to an Agent Poll is
 
 All of the four steps are  writing to or reading from the Server's record of the State of The Factory.
 
-The server may at times have to be rebooted, or the application software may get restarted, but the physical Factory cannot be re-booted. We don't the luxury of switch it off and switching it on again, even if the power goes down. The pieces of cloth that are in totes, perhaps partially sewn, and totes on the conveyors, will still be in their positions after the power outage, or a server reboot or an application restart. We don't send them all back to their starting positions, un-sewing the seams and joining back the pieces into a whole roll.
+The server may, at times, have to be rebooted, or the application software may get restarted, but the physical Factory cannot be re-booted. We don't the luxury of switching it off and switching it on again, even if the power goes down. The pieces of cloth that are in totes, perhaps partially sewn, and totes on the conveyors, will still be in their positions after the power outage, or a server reboot or an application restart. We don't scrap the work-in-progress nor send them all back to their starting positions, un-sewing the seams and joining back the pieces into a whole roll.
 
 Therefore it is obvious that the Server's state of the Factory is maintained in non-volatile storage.
 
-As the SQL statement at the beginning of this section makes clear, the database engines native functionality is incredibly powerful in executing the operation decisions for the factory, with great flexibility and real-time optimization.
+As the SQL statement at the beginning of this section makes clear, the database engine's native functionality is incredibly powerful in executing the operational decisions for the factory, with great flexibility and real-time optimization.
 
-An early version of this software used Java to walk through the processing of an Agent poll. It rapidly become obvious that the Java code was almost exclusively marshalling and unmarshalling of java variables into SQL values. Therefore we move the entire processing into a SQL Procedure, which executes the 4 steps enumerated above.
+An early version of this software used Java to walk through the processing of an Agent poll. It rapidly become obvious that the Java code was almost exclusively marshalling and unmarshalling of java variables into SQL values. Therefore we move the entire processing into a SQL Procedure, which executes the 4 steps enumerated above. 
 
-> fixme
+And so the entire manufacturing operation software is described by this:
 
-> describe how the software that runs OPM uses SQL as the main engine to process A4W's (ie Java Parts), and how Java is used as the [traffic cop](Why-Java)
+> fixme: draw a picture.
+
+However, this is the process for manufacturing garments. Before we can do that we have [to work out what we should manufacturer](OPM-Ingestion-Process), which is where [Apps For Work](Apps-For-Work) quite literally come into the process.
+
 
 
 
