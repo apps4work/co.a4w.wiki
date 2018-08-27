@@ -8,6 +8,6 @@ For example, imagine that a Garment carries the semantic for a Part within the g
 
 These Apps would be executed in the ingestion process driven by OPM's [Apps For Work Manager](A4W-Managers).
 
-In the current implementation of the OPM factory's software, in which the operation control of the manufacturing is performed by SQL programming, the end of the OPM managers ingestion process is to pass the JSON of the final A4W to SQL. The JSON represents a complete but static (unchangeable) representation of the garment to be manufactured.
+In the current implementation of the [OPM factory's software](OPM-Software-Structure), in which the operation control of the manufacturing is performed by SQL programming, the end of the OPM managers ingestion process is to pass the JSON of the final A4W to SQL. The JSON represents a complete but static (unchangeable) representation of the garment to be manufactured.
 
 > fixme. more?
