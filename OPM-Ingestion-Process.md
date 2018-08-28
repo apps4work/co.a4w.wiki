@@ -4,7 +4,7 @@ The content of the A4W that is delivered to an On Demand Factory should not be s
 
 While no two factories will be identical (even identical factories aren't identical the moment they take on workload), we should expect that the types of operations performed in the ingestion process would be similar, and typically be composed out of existing programming, possibly with factory-specific parameter values. This programming is in the form of Apps For Works functions.
 
-The OPM Ingestion process starts with as instance of an [Apps For Work Manager](A4W-Managers) subclassed to notice registering Apps-For-Work and push them through the Ingestion Process, which means successively applying [Apps-For-Work Functions(Function-Parts-and-Apps-For-Work), in a sequence specified using [Part piping](Function-Part-Piping)  to alter the content of the garments required to be manufacturing.
+The OPM Ingestion process starts with as instance of an [Apps For Work Manager](A4W-Managers) subclassed to notice registering Apps-For-Work and push them through the Ingestion Process, which means successively applying [Apps-For-Work Functions(Function-Parts-and-Apps-For-Work), in a sequence specified using [Part piping](Function-Part-Piping)  to add content to the A4W that is needed to manufacture the garment in this particular factory at this time.
 
 These functions are currently OPM specific functions, but this in the place in the process where third party Apps4Work functions would get inserted.
 
@@ -18,9 +18,9 @@ The general information flow in OPM is
 
 1. Do house-keeping for the new orders. (Record that they exist, due dates, etc.)
 
-2. Manu Explosion. An Manu is the unit of manufacturing. It represents that pieces that will go into one tote at the beginning of the manufacturing process (after cutting). The degenerate case is that a manu is equal to a item for sale that the customer purchased in an order, but the general case is that she ordered several different items, in various quantities, and for items that may be composed of several garments (eg. a pants suit is a jacket and pants), that are composed out of multiple fabrics (which, obviously, can't be cut out the same roll of cloth, and therefore will initially go into a different totes). The manu explosion "explodes" the order into a manu for each case.
+2. Manu Explosion. An Manu is the unit of manufacturing. It represents that pieces that will go into one tote at the beginning of the manufacturing process (after cutting). The degenerate case is that a manu is equal to a item for sale that the customer purchased in an order, but the general case is that she ordered several different items, in various quantities, and for items that may be composed of several garments (eg. a pants suit is a jacket and pants), that are composed out of several fabrics (which, obviously, can't be cut out the same roll of cloth, and therefore will initially go into a different totes). The manu explosion "explodes" the order into all of the manus required.
 
-3. Product Specification translation. This translates the external specification of the product into internal specification of the product. The target specification is  whatever is called for by OPM designers and the tools that they used internally from whatever external designers used. In the origins of OPM this required human intervention for a class of product, which creates data needed for production and data for the translation process (which happens without human intervention).
+3. Product Specification translation. This translates the external specification of the product into internal specification of the product. The target specification is  whatever is called for by OPM designers and the tools that they used internally from whatever external designers used. In the origins of OPM this required human intervention for a class of product, which creates data needed for production and data for the translation process (which happens without human intervention). The purpose of Apps4Work is, from the manufacturing point of view, to eliminate this manual intervention.
 
 3. Operations compilation. Each manu is attached a list of operations that must be performed sequentially on this particular manu for manufacturing. This defines the particular type of machine and/operator that is required to perform the operation and variable parameters for that operation that are specific to this manu. It does not define the specific machine or operator since that will be chosen in real time, just in time.
 
@@ -44,7 +44,7 @@ The general information flow in OPM is
 
     4. order group. (which is in effect the unquantized promised date/time). This keeps manus of orders from the same group together, other things being equal.
 
-4. Manufacturing control.
+4. Manufacturing control. This is, in essence, [this SQL statement](OPM-Software-Structure). But hidden in the details of that statement, primary in 
 
 
 
