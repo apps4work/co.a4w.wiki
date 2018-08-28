@@ -17,15 +17,25 @@ In the current implementation of the [OPM factory's software](OPM-Software-Struc
 The general information flow in OPM is
 
 1. Do house-keeping for the new orders. (Record that they exist, due dates, etc.)
+
 2. Manu Explosion. An Manu is the unit of manufacturing. It represents that pieces that will go into one tote at the beginning of the manufacturing process (after cutting). The degenerate case is that a manu is equal to a item for sale that the customer purchased in an order, but the general case is that she ordered several different items, in various quantities, and for items that may be composed of several garments (eg. a pants suit is a jacket and pants), that are composed out of multiple fabrics (which, obviously, can't be cut out the same roll of cloth, and therefore will initially go into a different totes). The manu explosion "explodes" the order into a manu for each case.
-3. Product Specification translation. FIXME
-4. Pre-manufacturing testing FIXME
+
+3. Product Specification translation. This translates the external specification of the product into internal specification of the product. The target specification is called for by whatever OPM designers and the tools that they used internally from whatever external designers used. In the origins of OPM this required human intervention for a class of product, which creates data needed for production and data for the translation process (which happens without human intervention).
+
+4. Pre-manufacturing testing. When the manufacturing process involves the used of software tools that are opaque (have no API at all, including none that can interrogate the tool) the system is forced in to brute-force testing by running the step in advance to check for success. Failure of premanufacturing testing allows the manu to be but aside and other production to continue while waiting for the humans.
+
 3. Manufacturing Planning. Given the set of all Manus that have not started manufacturing, the server plans that relative priority for manufacturing them. The prioritization is:
+
     1. Order Completion controller. This is special prioritization overriding all other considerations, including manual override, in certain circumstances to prevent the factory deadlocking.
+
     2. Manual override. This permits the humans who think they know better than the automatic planning to act on their gut. This usually screws things up and prevents further occurrences.
+
     1. Promised Completion Date/Time.  For the On Demand Business this is always the number one priority. If the system isn't delivering product on or before the committed time, it isn't an On Demand Business. But there are two important additional considerations that prevents the prioritization being simply FIFO and allow other prioritazatin considerations to show throught.
+
         1. The promised Completion Date/Time can be (and almost invariably will be) quantized. For example, shipment trucks leave the Factory at fixed intervals. All packages leaving the Factory on the same truck are shipped at the same time (Well Duh!), so differences in the promised date/time for two orders that result in the orders being shipped on the same truck are irrelevant. Therefore the promised date/times can be quantized to the times that shipment trucks leave.
+
         2.On Demand Factory can [base-load](Base Loading On Demand Manufacturing). This results in some proportion of the throughput of the factory having promised date/times that are longer out than "now".
+
     2.
 
 
