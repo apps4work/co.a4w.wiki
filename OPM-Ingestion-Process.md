@@ -28,7 +28,7 @@ The general information flow in OPM is
 
     1. [Order Completion controller](Order-Consolidation). This is special prioritization overriding all other considerations, including manual override, in certain circumstances to prevent the factory deadlocking.
 
-    2. Manual override. This permits the humans who think they know better than the automatic planning to act on their gut. This usually screws things up and prevents further occurrences.
+    2. Manual override. This permits the humans who think they know better than the automatic planning to act on their gut. This usually screws things up which prevents further occurrences.
 
     1. Promised Completion Date/Time.  For the On Demand Business this is always the number one priority. If the system isn't delivering product on or before the committed time, it isn't an On Demand Business. But there are two important additional considerations that prevents the prioritization being simply FIFO and allow other prioritazatin considerations to show throught.
 
@@ -36,7 +36,11 @@ The general information flow in OPM is
 
         2.On Demand Factory can [base-load](Base Loading On Demand Manufacturing). This results in some proportion of the throughput of the factory having promised date/times that are longer out than "now".
 
-    2.
+    2. Fabric. It consumes less cloth and less cutting machine time if multiple manus are cut at once. Since I have [yet](On-Demand-Printing-of-Fabric) to find a way to cut blue pieces and red pieces out of the same roll of cloth, we group together manus with same fabric requirement. 
+
+    3. Order. Keeping manus from the same customer order together, other things being equal, reduces likelihood that the [Order Completion controller](Order-Consolidation) will take command.
+
+    4. order group. (which is in effect the unquantized promised date/time). This keeps manus of orders from the same group together, other things being equal.
 
 
 
