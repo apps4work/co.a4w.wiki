@@ -44,12 +44,20 @@ The general information flow in OPM is
 
     4. order group. (which is in effect the unquantized promised date/time). This keeps manus of orders from the same group together, other things being equal.
 
-4. Manufacturing control. This is, in essence, [this SQL statement](OPM-Software-Structure). But hidden in the details of that statement, primarily in `[a expression for the priority for what is best to do next if there is a choice]` is dynamic scheduling of the factory's work load. The reasons for doing this are:
+4. Realtime Manufacturing control. This is, in essence, [this SQL statement](OPM-Software-Structure). But hidden in the details of that statement, primarily in `[a expression for the priority for what is best to do next if there is a choice]` is dynamic scheduling of the factory's work load. The reasons for doing this are:
     1. The availability of equipment and operators.
     2. Optimization of the sequence of operations performed by a machine, in particular, a thread change or other change in operation parameters for the machine that requires set up time, decreases that throughput of the machine and operator. Therefore, other things being equal, it is better to process operations require the same thread or same value of the setup parameter.
     3. Bottleneck management. The business requirement is to operate the factory as efficiently as possible, and human instinct is to observe idles resources and feed them work to do. As usual, human instinct is wrong. You cannot increase the throughput of the factory by feeding work appropriate to underutilized resources. All that does is increase the backlog behind the bottle-necked resources. All focus on increasing the throughput should be on relieving the bottleneck. If possible re-deploy the underutilized resource to help with the bottleneck operations. Given knowledge of the flexibility of the resources this can be done automatically. Though humans, given control, usually deadlock the factory.
-    3. Adherence to manufacturing priority. The optimization of work through cutting is largely based on fabric type. Some of the optimization through sewing is based on thread color. Often manus with the same fabric have different threads, especially when thread is used as highlighting, or used to attach contrasting items like buttons or trim. And manus with the same fabric and same thread do not necessary have the same manufacturing priority (eg promised date). And even if all those factors match, they may belong to different orders, and should be completed one order before the other to limit factory deadlocks
+    3. Adherence to manufacturing priority. The optimization of work through cutting is largely based on fabric type. Some of the optimization through sewing is based on thread color. Often manus with the same fabric have different threads, especially when thread is used as highlighting, or used to attach contrasting items like buttons or trim. And manus with the same fabric and same thread do not necessary have the same manufacturing priority (eg promised date). And even if all those factors match, they may belong to different orders, and should be completed one order before the other to limit [factory deadlocks](Order-Consolidation).
 
+The difficultly in performing Realtime Manufacturing control in the current, conveyor based, OPM factory is that the 
+doesn't ask the right questions. The PLC session a tote and asks "what shall I do with this tote?". A better question would be "which of the totes that are waiting for operations shall I send to where?" 
+
+It is obvious that an [autotote](Autototes) implementation would not have that problem. The server would know that it has a crowd of autototes waiting for work, and would send the one that it chose to the workstation that it chose. The PLC can't do that because it can only see the one tote that just passed under the reader and it can only route that one tote.
+
+But programming can fix this, not unlike how programming turns "pull" protocols into "push" protocols.
+
+The server maintains a list of the manus, and the totes they are in, that are "in play". It determines among them the importance of getting their work done
 
 
 > fixme. more?
