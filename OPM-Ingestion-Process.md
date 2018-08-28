@@ -50,14 +50,46 @@ The general information flow in OPM is
     3. Bottleneck management. The business requirement is to operate the factory as efficiently as possible, and human instinct is to observe idles resources and feed them work to do. As usual, human instinct is wrong. You cannot increase the throughput of the factory by feeding work appropriate to underutilized resources. All that does is increase the backlog behind the bottle-necked resources. All focus on increasing the throughput should be on relieving the bottleneck. If possible re-deploy the underutilized resource to help with the bottleneck operations. Given knowledge of the flexibility of the resources this can be done automatically. Though humans, given control, usually deadlock the factory.
     3. Adherence to manufacturing priority. The optimization of work through cutting is largely based on fabric type. Some of the optimization through sewing is based on thread color. Often manus with the same fabric have different threads, especially when thread is used as highlighting, or used to attach contrasting items like buttons or trim. And manus with the same fabric and same thread do not necessary have the same manufacturing priority (eg promised date). And even if all those factors match, they may belong to different orders, and should be completed one order before the other to limit [factory deadlocks](Order-Consolidation).
 
-The difficultly in performing Realtime Manufacturing control in the current, conveyor based, OPM factory is that the 
-doesn't ask the right questions. The PLC session a tote and asks "what shall I do with this tote?". A better question would be "which of the totes that are waiting for operations shall I send to where?" 
+The difficultly in performing Realtime Manufacturing control in the current, conveyor based, OPM factory is that the PLC doesn't ask the right question. 
+The PLC sees at a tote and asks "what shall I do with this tote?". A better question would be "which of the totes that are waiting for operations shall I send to where?". A simple minded server response might to the question asked by the PLC might send a low priority tote to the bottle-necked resource and be forced to send the next tote, which might be high priority and require the same resource to the wait list.
 
 It is obvious that an [autotote](Autototes) implementation would not have that problem. The server would know that it has a crowd of autototes waiting for work, and would send the one that it chose to the workstation that it chose. The PLC can't do that because it can only see the one tote that just passed under the reader and it can only route that one tote.
 
 But programming can fix this, not unlike how programming turns "pull" protocols into "push" protocols.
 
-The server maintains a list of the manus, and the totes they are in, that are "in play". It determines among them the importance of getting their work done
+The server maintains a list of the manus, and the totes they are in, that are "in play". 
+It determines among them the importance of getting their work done. It has operational parameters which are the number of totes that it can keep on the conveyors without deadlocking or crashing (the extreme limit) and without degrading performance (the practical limit) and without starving the machines (the lower limit). 
+It identifies the totes up to the practical limit that are the highest priority. 
+Lower priority totes are not dispatched to do work, but are side lined. 
+Before the total number of totes gets to the deadlock limit it discards low priority totes send them to the inactive tote store. 
+It tracks high priority totes in case they get lost (humans!), or otherwise stuck in the system. 
+It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Completion) to prevent deadlock.
+This may cause a flood of low priority manus to come in also, but they not will be dispatched for work, and likely will be sent straight to the inactive queue.
+
+Before the number of totes that are in play falls below to operation minimum, the system calls for the next higher priority totes to be released from the inactive store.
+In the current OPM implementation the entry to and exit from the inactive store requires human intervention and is therefore error prone. 
+(By definition, since the system is calling for action when it cant keep the totes in a mechanically controlled state).
+Typical human failure modes are
+1. Not doing the action when called for.
+2. Removing the wrong tote
+3. Replacing the wrong.
+4. Unable to find the right tote.
+
+The first is mitigated by alerting the humans, with an escalation path, and then, of necessity, handling the cascading overload of the system which will in due course, at its limit,  stop all production. That will be noticed.
+
+The second is mitigated by sending the totes to a unique place and stopping them there. 
+And it is corrected by the system noticing the absence of a high priority tote.
+
+The third is fail-safe. A lower priority that is placed on the system, will to back to the active store.
+
+The system can provide only limited help for the fourth human failure mode. 
+It can report to the human where the tote was last seen and last sent to. 
+This helps especially if it was not sent the inactive store. 
+But the inactive store is necessarily human organized and cannot be seen by the system.
+The system can assist the organization, by for example, instructing the human to put inactive totes in named piles and to retrieve the whole of the pile by name, using the fail safe behavior.
+
+
+It considers
 
 
 > fixme. more?
