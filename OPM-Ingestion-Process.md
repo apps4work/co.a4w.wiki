@@ -26,7 +26,7 @@ The general information flow in OPM is
 
 3. Manufacturing Planning. Given the set of all Manus that have not started manufacturing, the server plans that relative priority for manufacturing them. The prioritization is:
 
-    1. Order Completion controller. This is special prioritization overriding all other considerations, including manual override, in certain circumstances to prevent the factory deadlocking.
+    1. [Order Completion controller](Order-Consolidation). This is special prioritization overriding all other considerations, including manual override, in certain circumstances to prevent the factory deadlocking.
 
     2. Manual override. This permits the humans who think they know better than the automatic planning to act on their gut. This usually screws things up and prevents further occurrences.
 
