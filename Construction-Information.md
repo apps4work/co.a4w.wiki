@@ -10,8 +10,7 @@ I once led a team of people who involved in making nuclear submarines. It's basi
 
 If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
 
-And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere".
-
+And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere". 
 So let's imagine that a woman is a naked sphere and our job, Mister programmer, is to put clothes on her.
 
 If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
