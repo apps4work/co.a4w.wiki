@@ -23,7 +23,13 @@ Actors, and artists, and inventors and designers get paid for the value of their
 The eco-system we envisage will have a lot of open source software. The software we have invested in to start the ball rolling will be be open source. 
 We hope that the "utility" Apps for Work that are obviously necessary will be open source, even if we dont write them. We hope that the open community will make better version of the ones we do make. 
 
-But the operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of ["copy left"](https://www.gnu.org/licenses/copyleft.en.html), exploited by Open Source licences to keep people playing by the rules, to keep people playing by the [Apps for Work rules](Open-Product-Licence), so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share. This is called the [Open Product Licence](Open-Product-Licence).
+But if you want to create an eco-system around your product line, you need to think about the needs of the people and companies who make up that eco-system. They are not interested in your bottom-line. They are not interested in hacking your obscure, perhaps undocumented, data formats or communication protocols. Their bottom line (whether it is dollars or nerd-points) depends on having the best bang for their buck. If you make it hard, you can expect them to be in the eco-system for your competitors, not yours. 
+If you expect your eco-system to be your differentiator in the market place, you don't understand the dynamics of eco-systems.
+If you don't care about their bottom-line, you wont have an eco-system to not care about.
+
+Apps For Work is an eco-system for everyone. One in which players succeed by being good at what they do.
+
+The operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of ["copy left"](https://www.gnu.org/licenses/copyleft.en.html), exploited by Open Source licences to keep people playing by the rules, to keep people playing by the [Apps for Work rules](Open-Product-Licence), so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share. This is called the [Open Product Licence](Open-Product-Licence).
 
 
 
