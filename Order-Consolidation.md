@@ -34,12 +34,21 @@ Except that it didn't, but it looked like it did.
 
 It looked like the problem was in order consolidatioin. It looked like we had bungled the calculation of the number of totes we needed to store that were for incomplete orders. From which I deduce a few things:
 
-1. Any problem in the factory can be apparently solved by getting more totes.
-1. Whenever the factory operations staff are calling for more totes, they aren't solving the problem.
-1. The reason that "Order Consolidation is always done by Humans" is that humans don't have a hard limit on the number of totes that they can store. They can always find a nook or cranny to stuff another tote in. Whereas the automated system had a hard limit. It can store N totes; it can't handle N+1.
+1. Almost any problem in the factory can be apparently solved by getting more totes.
+1. Whenever the factory operations staff are calling for more totes, they usually aren't solving the problem.
+1. The reason that _"Order Consolidation is always done by Humans"_ is that humans don't have a hard limit on the number of totes that they can store. They can always find a nook or cranny to stuff another tote in. Whereas the automated system had a hard limit. It can store N totes; it can't handle N+1.
 1. The one problem that getting more totes does not solve, is actually finishing and shipping orders. MOre tote just let's increase the amount of unfinished orders. With an automated work dispatching system the system produce more and more incomplete orders for ever ... just like my emulator did when I gave it an infinite supply of totes.
 
+I have noticed a pattern of behavior of the factory operations staff: They look at problems. They study problems. They try to figure what is causing the problem.
 
+An example:
+Totes that were on the brain and supposed to be divert on to a rib, were either not being diverted or crashing into another tote and blocking the conveyor. The staff studied the divert device in detail. They looked for obstructions preventing the smooth flow of the totes. They found everything apparently operating as it should.
+
+I looked at the problem differently. There were two totes crashing into each other (and jamming the flow) because there were two totes close enough to crash into each other (Well Duh!). Being too close together would prevent the divert accurately sending the right tote down the rib. It can't see the difference between two totes.
+
+So I why why are the two totes too close together, or more usefully, what mechanism is supposed to keep them apart. So I look back in the process to find a problem that is causing the symptom. The staff's natural inclination is to intensely study the symptom.  The preceding process is the barcode reader, but it can't function on totes that are too close together. A closely following tote can hide in the laser-shadow of the tote in frint. There is a failure mode in conveyor systems called "Mule Training" where an unlimited number of totes can successively hide in the shadow of the one in front.
+So the bar code reader wasn't the cause of the problem, it was a victim of it. 
+So I move back in the process to find the mechanism that keeps the toes apart for the benefit if the barcode reader. This is a accumulator that is controlled by the PLC to release totes at no less that a certain fixed interval so that he reader can see each tote as a distinct bar-code.
 
 
 
