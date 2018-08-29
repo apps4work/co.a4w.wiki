@@ -27,7 +27,7 @@ But if you want to create an eco-system around your product line, you need to th
 If you expect your eco-system to be your differentiator in the market place, you don't understand the dynamics of eco-systems.
 If you don't care about their bottom-line, you wont have an eco-system to not care about.
 
-Apps For Work is an eco-system for everyone. One in which players succeed by being good at what they do.
+Apps For Work is an eco-system for everyone. One in which players succeed by being good at what they do. One of the reasons [we might succeed](Why-we-Might-Succeed) is that PAAT is a nobody. PAAT is not an established player. Apps For Work and the Part Interface aren't the property of somebody who is big who might be the competitor of somebody else.
 
 The operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of ["copy left"](https://www.gnu.org/licenses/copyleft.en.html), exploited by Open Source licences to keep people playing by the rules, to keep people playing by the [Apps for Work rules](Open-Product-Licence), so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share. This is called the [Open Product Licence](Open-Product-Licence).
 
