@@ -2,10 +2,10 @@
 
 
 ## Making Clothes for Programmers
-(shortening sentences - like tweeting - is dangerous: I mean "Here is information for programming about making clothes".
+(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+Making clothes for programmers is much the same as making clothes for normal people).
 
 Making clothes is the process of chopping up a sheet of class and then sewning get back together again.
-
 I once led a team of people who involved in making nuclear submarines. It's basically the same process: you cut up steel into pieces and then you weld them back together again.
 
 If you are a programmer reading this then you are going to be asking the most obvious question "Why would we do that?"
