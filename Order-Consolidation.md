@@ -1,20 +1,20 @@
 > fixme
 including ref back to [Order Completion controller](Order-Consolidation) in {here](OPM-Ingestion-Process)
 
-[Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineer told me, emphatically, that "Order Consolidation is always done by Humans".
+[Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
 
 I have a fairly deep education is physics, a slim education in law, and some in economics, but I can't find any law of physics, law, or economics that says "Order Consolidation must be done by Humans".
 
-But there is a law (or there should be) "Don't ignore the advice of people who have been doing something successfully for years and not got fired". .... at least until you have figured out what they are talking about.
+But there is a law (or there should be) "Don't ignore the advice of people who have been doing something successfully for years and not got fired". .... at least not until you have figured out what they are talking about.
 
 So, naturally, I ignored his advice. I twisted Kirby's arm to build a conveyor system capable of doing automated order consolidation.  
-I also built an emulator of the conveyor system so that I find out whether it worked. And I did find out. And it didn't work.
+I also built an emulator of the conveyor system so that I could find out whether it worked. And I did find out. And it didn't work.
 
 Unfortunately Kirby didn't wait for emulator before building the real thing. 
 (And, anyway, he wanted an emulator that would show CGI of the working system; 
 I wanted an emulator that would do math and prove something.)
 
-My emulator deadlocked some after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
+My emulator deadlocked soon after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
 
 ## Deadlocking
 A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in europe
@@ -32,7 +32,7 @@ My clever automated order consolidation deadlocked the factory.
 
 Except that it didn't, but it looked like it did.
 
-It looked like the problem was in order consolidatioin. It looked like we had bungled the calculation of the number of totes we needed to store that were for incomplete orders. From which I deduce a few things:
+It looked like the problem was in order consolidation. It looked like we had bungled the calculation of the number of totes we needed to store that were for incomplete orders. From which I deduce a few things:
 
 1. Almost any problem in the factory can be apparently solved by getting more totes.
 1. Whenever the factory operations staff are calling for more totes, they usually aren't solving the problem.
@@ -60,6 +60,18 @@ And like all problems the answer is completely obvious, once you have found it.
 
 > fixme sidebar. I once lost my wristwatch. I found it in the weeds by a gate, most likely having been knocked off by the lead-line of one of the handful of horses I regular lead through that gate. Of course my wife asks "Why didn't you look there first?"
 > end sidebar
+
+And the problem is that orders obey the rule of pipeline. "What goes in, comes out", or in this case, what does not go in does not come out. What was not coming out is "completed orders", and that was because completed orders weren't going in.
+
+Picture this, for example. We have a backlog of orders some of which contain garments in different colors (different fabrics), say Blue and Red. The cutting is most efficient in fabric utilization if it does lots of same fabric together. The cutter throughput is better if it avoids fabric changes (mounting a different roll of fabric takes time). Sewing machines throughput is better if we avoid thread changes.
+So all the factory throughput optimizations favor keeping doing blues and delaying reds until later. Even "promised dates" don't break the optimization if they are all the same.
+So the manufacturing part of factory works at maxmimum speed spitting out blue garments into order consolidation, who is getting drowned them while  hoping that some day someone will send a red garment so that it can finish an order.
+
+Therefore the factory planner (software!) has to somestime put aside some or all its optimization in favor of scheduling work simply to finish orders.
+
+The Order Consolation Controller monitors plans predict how many incomplete orders are "in play", and, when necessary alerts the plan, overriding all other considerations including human direction, in order to prevent Order Consolidation being overwhelmed and the factory deadlocking. 
+
+And so we actually ship orders.
 
 
 
