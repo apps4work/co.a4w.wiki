@@ -1,11 +1,11 @@
 > fixme
 including ref back to [Order Completion controller](Order-Consolidation) in {here](OPM-Ingestion-Process)
 
-[Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's told me, emphatically that "Order Consolidation is always done by Humans".
+[Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineer told me, emphatically, that "Order Consolidation is always done by Humans".
 
 I have a fairly deep education is physics, a slim education in law, and some in economics, but I can't find any law of physics, law, or economics that says "Order Consolidation must be done by Humans".
 
-But there is a law (or should be) "Don't ignore the advice of peple who have been doing something successfully for years and not got fired". .... at least until you have figured out what they are talking about.
+But there is a law (or there should be) "Don't ignore the advice of people who have been doing something successfully for years and not got fired". .... at least until you have figured out what they are talking about.
 
 So, naturally, I ignored his advice. I twisted Kirby's arm to build a conveyor system capable of doing automated order consolidation.  
 I also built an emulator of the conveyor system so that I find out whether it worked. And I did find out. And it didn't work.
@@ -14,7 +14,7 @@ Unfortunately Kirby didn't wait for emulator before building the real thing.
 (And, anyway, he wanted an emulator that would show CGI of the working system; 
 I wanted an emulator that would do math and prove something.)
 
-My emulator deadlocked some after I first ran it, which was just a few days before the real system deadlocked for exactly the same reason.
+My emulator deadlocked some after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
 
 ## Deadlocking
 A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in europe
@@ -42,13 +42,16 @@ It looked like the problem was in order consolidatioin. It looked like we had bu
 I have noticed a pattern of behavior of the factory operations staff: They look at problems. They study problems. They try to figure what is causing the problem.
 
 An example:
+> fixme sidebar the example
 Totes that were on the brain and supposed to be divert on to a rib, were either not being diverted or crashing into another tote and blocking the conveyor. The staff studied the divert device in detail. They looked for obstructions preventing the smooth flow of the totes. They found everything apparently operating as it should.
 
 I looked at the problem differently. There were two totes crashing into each other (and jamming the flow) because there were two totes close enough to crash into each other (Well Duh!). Being too close together would prevent the divert accurately sending the right tote down the rib. It can't see the difference between two totes.
 
 So I why why are the two totes too close together, or more usefully, what mechanism is supposed to keep them apart. So I look back in the process to find a problem that is causing the symptom. The staff's natural inclination is to intensely study the symptom.  The preceding process is the barcode reader, but it can't function on totes that are too close together. A closely following tote can hide in the laser-shadow of the tote in frint. There is a failure mode in conveyor systems called "Mule Training" where an unlimited number of totes can successively hide in the shadow of the one in front.
 So the bar code reader wasn't the cause of the problem, it was a victim of it. 
-So I move back in the process to find the mechanism that keeps the toes apart for the benefit if the barcode reader. This is a accumulator that is controlled by the PLC to release totes at no less that a certain fixed interval so that he reader can see each tote as a distinct bar-code.
+So I move back in the process to find the mechanism that keeps the toes apart for the benefit if the barcode reader. This is a accumulator that is controlled by the PLC to release totes at no less that a certain fixed interval so that the reader can see each tote as a distinct bar-code. It was letting two totes go together. So it was the problem? No, it was letting totes go because the waiting tote got hit by an incoming tote. The meant the accumaloter behing the wait point was not working correctly, which turned out to be because it had a stuck mechanical part that was not stopping the totes when it should.
+
+> fixme end side bar
 
 
 
