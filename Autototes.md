@@ -3,9 +3,11 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 
 1. They aren't scaled for the problem.
 
-2. They are noisy, heavy engineering, high energy consuming industrial dinosaurs. In particular they consume energy and produce noise and wear out themselves, even when they are not achieving anything useful. While it is physically possible to stop the conveyors, or sections of conveyors, when they have nothing to do, the act of starting requires klaxon warnings that will drive the humans in the factory nuts. They are huge in comparison to their payload, and the concern large amounts of floor space because they cant turn abruptly.
+2. They are noisy, heavy engineering, high energy consuming industrial dinosaurs. In particular they consume energy and produce noise and wear out themselves, even when they are not achieving anything useful. While it is physically possible to stop the conveyors, or sections of conveyors, when they have nothing to do, the act of starting requires klaxon warnings that will drive the humans in the factory nuts. They are huge in comparison to their payload, and the consume large amounts of floor space because they can't turn abruptly.
 
 3. Almost every point on them and every physical item (eg rollers, diverts) is single point failure for all or a substantial part of the factory.
+
+1. The technology they are built out off is archaic. The PLC is a computer that pretends to be a cascade of relays (eventually cascading to actual relays), designed primarily to make electrical engineers turned "relay programmers" feel comfortable. The PLC, as a computer, in measurements other than the number of real relays attached, the size of the box it lives in, and the price, approximately 1 million times smaller than the server that "serves" it. Whether or not using relays as an abstraction for programming is a good idea, "relay" programmers are dying off. It our case, [literally](Tribute-To-Michael).
 
 1. They are inflexible. A Conveyor goes from A to B; that nevers changes. A branch in the flow of work has to be pre-engineered by expensive diverts. 
 
