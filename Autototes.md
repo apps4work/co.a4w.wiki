@@ -3,7 +3,7 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 
 1. They aren't scaled for the problem.
 
-2. They are noisy, heavy engineering, high energy consuming industrial dinosaurs. In particular they consume energy and produce noise and wear out themselves, even when they are not achieving anything useful. While it is physically possible to stop the conveyors, or sections of conveyors, when they have nothing to do, the act of starting requires klaxon warnings that will drive the humans in the factory nuts. They are huge in comparison to their payload, and the consume large amounts of floor space because they can't turn abruptly.
+2. They are noisy, heavy engineering, high energy consuming industrial dinosaurs. In particular they consume energy and produce noise and wear out themselves, even when they are not achieving anything useful. While it is physically possible to stop the conveyors, or sections of conveyors, when they have nothing to do, the act of starting requires klaxon warnings that will drive the humans in the factory nuts. Conveyors and their supporting engineering are huge in comparison to their payload, and the consume large amounts of floor space because they can't turn abruptly.
 
 3. Almost every point on them and every physical item (eg rollers, diverts) is single point failure for all or a substantial part of the factory.
 
