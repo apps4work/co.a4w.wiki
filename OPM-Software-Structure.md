@@ -71,7 +71,8 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
 ***
-[Prev: Autototes](Autototes) \| OPM-Software-Structure \| [Next: Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  
-Referenced by  [Autototes](Autototes) | [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
+[Prev: Autototes](Autototes) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Autototes](Autototes) | [Contents](Contents) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
 

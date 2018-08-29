@@ -83,7 +83,8 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
+
 ***
-[Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Autototes \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
-Referenced by  [Contents](Contents) | [index](index) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
+[Prev: Conveyor-Problems](Conveyor-Problems) \| Autototes \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
+Referenced by  [Contents](Contents) | [Conveyor-Problems](Conveyor-Problems) | [index](index) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [OPM-Ingestion-Process](OPM-Ingestion-Process)  
 

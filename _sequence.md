@@ -59,8 +59,11 @@ Levels-of-Automation
 On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
+Conveyor-Problems
 Autototes
 OPM-Software-Structure
+OPM-Ingestion-Process
+Order-Consolidation
 
 Chapter-6-The-Part-Interface
 The-Part-Interface
@@ -87,7 +90,7 @@ ValueTypes
 Technical-Characteristics-of-ValueType-objects
 
 Chapter-7-Apps-For-Work
-An-A4W-file
+An-A4W-file 
 A4W-is-a-Portable-Object
 A4W-Technical-Structure
 Making-an-A4W-a-service

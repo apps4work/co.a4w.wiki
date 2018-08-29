@@ -43,7 +43,8 @@
 
 
 
+
 ***
-[Prev: OPM-Software-Structure](OPM-Software-Structure) \| Chapter-6-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
-Referenced by  [Contents](Contents) | [index](index) | [OPM-Software-Structure](OPM-Software-Structure)  
+[Prev: Order-Consolidation](Order-Consolidation) \| Chapter-6-The-Part-Interface \| [Next: The-Part-Interface](The-Part-Interface)  
+Referenced by  [Contents](Contents) | [index](index) | [Order-Consolidation](Order-Consolidation)  
 
