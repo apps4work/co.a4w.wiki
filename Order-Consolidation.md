@@ -74,7 +74,7 @@ So the manufacturing part of factory works at maxmimum speed spitting out blue g
 
 Therefore the factory planner (software!) has sometimes to put aside some or all its optimization in favor of scheduling work simply to finish orders.
 
-The Order Consolation Controller monitors plans predicting how many incomplete orders are "in play", and, when necessary alerts the plan, overriding all other considerations including human direction, in order to prevent Order Consolidation being overwhelmed and the factory deadlocking. 
+The [Order Consolation Controller in the OPM Ingestion Process](OPM-Ingestion-Process) monitors plans predicting how many incomplete orders are "in play", and, when necessary alerts the plan, overriding all other considerations including human direction, in order to prevent Order Consolidation being overwhelmed and the factory deadlocking. 
 
 And so we actually ship orders.
 
