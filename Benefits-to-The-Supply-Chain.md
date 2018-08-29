@@ -51,6 +51,7 @@ Like markets are supposed to work.
 May be we are all in the Information processing business.
 
 
+
 ***
 [Prev: How-To-Get-Paid](How-To-Get-Paid) \| Benefits-to-The-Supply-Chain \| [Next: Chapter-3-The-Project](Chapter-3-The-Project)  
 Referenced by  [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index)  

@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Wed Aug 29 14:27:54 EDT 2018. Do not edit it
+> This page is automatically built on Wed Aug 29 14:28:30 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 

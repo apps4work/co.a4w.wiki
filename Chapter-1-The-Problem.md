@@ -62,6 +62,7 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
+
 ***
 [Prev: Contents-Kirby](Contents-Kirby) \| Chapter-1-The-Problem \| [Next: Our-Small-Problem](Our-Small-Problem)  
 Referenced by  [Contents-Kirby](Contents-Kirby) | [Contents](Contents) | [index](index)  

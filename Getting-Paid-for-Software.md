@@ -201,6 +201,7 @@ Like a market is supposed to be.
 
 
 
+
 ***
 [Prev: Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) \| Getting-Paid-for-Software \| [Next: Economics-of-Software](Economics-of-Software)  
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  

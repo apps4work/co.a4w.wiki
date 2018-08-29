@@ -109,6 +109,7 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
+
 ***
 [Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| Canonicalization-of-Data \| [Next: Everything-is-a-NVH](Everything-is-a-NVH)  
 Referenced by  [Contents](Contents) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [index](index) | [The-Project](The-Project)  
