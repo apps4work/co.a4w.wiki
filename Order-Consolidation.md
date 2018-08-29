@@ -3,9 +3,9 @@ including ref back to [Order Completion controller](Order-Consolidation) in {her
 
 [Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's told me, emphatically that "Order Consolidation is always done by Humans".
 
-I have a fairly deep education is physics, as slim education in law, and some experience in economics, but I can't find any law of physics, law, or economics that says "Order Consolidation must be done by Humans".
+I have a fairly deep education is physics, a slim education in law, and some in economics, but I can't find any law of physics, law, or economics that says "Order Consolidation must be done by Humans".
 
-But there is a law (or should be) "Don't ignore the advice who have been doing something successfully for years and not got fired". .... at least until you have figured out what they are talking about.
+But there is a law (or should be) "Don't ignore the advice of peple who have been doing something successfully for years and not got fired". .... at least until you have figured out what they are talking about.
 
 So, naturally, I ignored his advice. I twisted Kirby's arm to build a conveyor system capable of doing automated order consolidation.  
 I also built an emulator of the conveyor system so that I find out whether it worked. And I did find out. And it didn't work.
