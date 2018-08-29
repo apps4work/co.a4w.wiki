@@ -43,6 +43,7 @@ I have noticed a pattern of behavior of the factory operations staff: They look 
 
 An example:
 > fixme sidebar the example
+
 Totes that were on the brain and supposed to be divert on to a rib, were either not being diverted or crashing into another tote and blocking the conveyor. The staff studied the divert device in detail. They looked for obstructions preventing the smooth flow of the totes. They found everything apparently operating as it should.
 
 I looked at the problem differently. There were two totes crashing into each other (and jamming the flow) because there were two totes close enough to crash into each other (Well Duh!). Being too close together would prevent the divert accurately sending the right tote down the rib. It can't see the difference between two totes.
@@ -52,6 +53,13 @@ So the bar code reader wasn't the cause of the problem, it was a victim of it.
 So I move back in the process to find the mechanism that keeps the toes apart for the benefit if the barcode reader. This is a accumulator that is controlled by the PLC to release totes at no less that a certain fixed interval so that the reader can see each tote as a distinct bar-code. It was letting two totes go together. So it was the problem? No, it was letting totes go because the waiting tote got hit by an incoming tote. The meant the accumaloter behing the wait point was not working correctly, which turned out to be because it had a stuck mechanical part that was not stopping the totes when it should.
 
 > fixme end side bar
+
+So instead of looking the failure in the Order Consolidation process, I looked back up the factory process to find what is giving order consolidation a hard time. 
+And I found the real problem.  
+And like all problems the answer is completely obvious, once you have found it.
+
+> fixme sidebar. I once lost my wristwatch. I found it in the weeds by a gate, most likely having been knocked off by the lead-line of one of the handful of horses I regular lead through that gate. Of course my wife asks "Why didn't you look there first?"
+> end sidebar
 
 
 
