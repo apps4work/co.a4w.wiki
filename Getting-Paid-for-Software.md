@@ -128,7 +128,14 @@ Note that Quicken keeps your data in a impenetrable private binary format with n
 ## A Proper market for Software
 It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, although I still haven't found the shelf of holes for sale in Home Depot.
 
-Typical software consumers aren't buying software; they are buying thing the software does. In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. 
+Kirby stands in a bookstore and admires the structure integrity of the binding of a book.
+
+Programming admire the elegance of the structure of a program (may be just how few characters it can be squashed into)
+
+But normal people buy drills for the holes they make, books for the words they contain, and software for what it does.
+
+
+In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. 
 That is the real measure of the value of the software. 
 A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
 
