@@ -3,9 +3,13 @@ _"Let's create an eco-system in which lots of programmers invest their time in m
 
 That is much easier said than done. 
 
-"We are open; we have an API; we have documented a file format". Good things to be and to say, but not the whole story.
+_"We are open; we have an API; we have documented a file format"._ 
 
-Open-source - a magnificently powerful movement than can reasonably take credit of much of that which is the Internet and the web. But tell me again, why software should be free? 
+Good things to be and to say, but not the whole story.
+
+Open-source - a magnificently powerful movement than can reasonably take credit of much of that which is the Internet and the web, and therefore seismic changes in the human experience. 
+But tell me again, why software should be free? 
+
 [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) famously differentiates between "free" as a in "free Speech" and "free" as in "free beer", and holds that open source is the former and not the latter. The reality is that it is both. Open source is free; the appropriation of value is just a different set of tricks. (Typically charging for services and support).
 
 Much  good software is open source. Much good software is written by programmers in their spare time, without the expectation of making money out of it, or written because their projects needed it and they made it available as Open Source because "why not?". 
