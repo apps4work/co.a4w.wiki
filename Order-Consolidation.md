@@ -1,5 +1,3 @@
-> fixme
-including ref back to [Order Completion controller](Order-Consolidation) in [here](OPM-Ingestion-Process)
 
 [Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
 
