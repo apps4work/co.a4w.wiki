@@ -12,6 +12,7 @@ Leaving-Money-on-the-Table
 
 The-Billion-Dollar-App
 Attractive-Math
+
 Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
@@ -28,9 +29,10 @@ On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
 The-Digital-Product
 eco-systems
+Open-Product-Licence
 Apps-For-Work
 How-To-Get-Paid
-Open-Product-Licence
+
 Benefits-to-The-Supply-Chain
 
 Chapter-3-The-Project
@@ -60,6 +62,7 @@ On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Conveyor-Problems
+Conveyor-Mistakes
 Autototes
 OPM-Software-Structure
 OPM-Ingestion-Process
@@ -107,6 +110,9 @@ Kirby-Questions-And-Answers
 Webinar-Questions
 
 Glossary
+
+Bill-Barnes
+Tribute-to-Michael
 
 History-of-the-name
 

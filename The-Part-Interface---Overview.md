@@ -106,6 +106,7 @@ are also permitted)
 
 
 
+
 ***
 [Prev: The-Part-Interface](The-Part-Interface) \| The-Part-Interface---Overview \| [Next: The-Part-Interface---Principles](The-Part-Interface---Principles)  
 Referenced by  [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface)  

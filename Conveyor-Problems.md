@@ -12,7 +12,8 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 
 The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Autototes)".
 
+
 ***
-[Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Conveyor-Problems \| [Next: Autototes](Autototes)  
+[Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Conveyor-Problems \| [Next: Conveyor-Mistakes](Conveyor-Mistakes)  
 Referenced by  [Autototes](Autototes) | [Contents](Contents) | [index](index) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
 

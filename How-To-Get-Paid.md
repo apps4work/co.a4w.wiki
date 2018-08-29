@@ -106,7 +106,8 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 ***
-[Prev: Apps-For-Work](Apps-For-Work) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
+[Prev: Apps-For-Work](Apps-For-Work) \| How-To-Get-Paid \| [Next: Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [The-Project](The-Project)  
 

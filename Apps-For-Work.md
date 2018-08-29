@@ -84,7 +84,8 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
 ***
-[Prev: eco-systems](eco-systems) \| Apps-For-Work \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [Economics-of-Software](Economics-of-Software) | [eco-systems](eco-systems) | [Home](Home) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram)  
+[Prev: Open-Product-Licence](Open-Product-Licence) \| Apps-For-Work \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
+Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [Economics-of-Software](Economics-of-Software) | [Home](Home) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram)  
 

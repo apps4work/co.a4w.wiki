@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Wed Aug 29 11:59:39 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Aug 29 14:27:52 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -8,6 +8,7 @@
 1. [Attractive-Math](Attractive-Math)
 1. [Autototes](Autototes)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
+1. [Bill-Barnes](Bill-Barnes)
 1. [Breaking-the-Chain](Breaking-the-Chain)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)
 1. [Changing-Style-Size](Changing-Style-Size)
@@ -23,6 +24,7 @@
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)
 1. [Converting-Measurements](Converting-Measurements)
+1. [Conveyor-Mistakes](Conveyor-Mistakes)
 1. [Conveyor-Problems](Conveyor-Problems)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)
 1. [Early-Adopters](Early-Adopters)
@@ -87,6 +89,7 @@
 1. [The-Project](The-Project)
 1. [The-RBT-System](The-RBT-System)
 1. [Traversing-a-Part](Traversing-a-Part)
+1. [Tribute-to-Michael](Tribute-to-Michael)
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [Use-Cases](Use-Cases)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)
