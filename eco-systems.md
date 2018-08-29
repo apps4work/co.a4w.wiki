@@ -5,7 +5,7 @@ That is much easier said than done.
 
 _"We are open; we have an API; we have documented a file format"._ 
 
-Good things to be and to say, but not the whole story.
+Good things to be, to do, and to say, but not the whole story.
 
 Open-source - a magnificently powerful movement than can reasonably take credit of much of that which is the Internet and the web, and therefore seismic changes in the human experience. 
 But tell me again, why software should be free? 
