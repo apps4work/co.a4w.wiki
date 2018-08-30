@@ -14,13 +14,13 @@
 
 
 
-1. Making Money
+[FAQs](FAQs-Making Money
 
 
 
 
 
-    1. **How are my company’s solutions monetized with A4Ws?**
+1. **How are my company’s solutions monetized with A4Ws?**
 Answer:  A4W’s are commercialized once a product is made and each “contributor” to that product is
 remunerated.
 
@@ -28,7 +28,7 @@ remunerated.
 
 
 
-    1. **Who determines how much my company gets paid?**
+1. **Who determines how much my company gets paid?**
 Answer:  You do. You set the price for your contribution, based on the business value you believe it provides;
 however, as in any market, the buyer decides whether to pay the price you ask or forgo the benefits you
 provide.
@@ -37,7 +37,7 @@ provide.
 
 
 
-    1. **Can people use my software without paying?**
+1. **Can people use my software without paying?**
 Answer:  Conceivably, however, they can’t make a product that your software helped specify unless they pay.
 The A4W framework is for software that adds value to the specification of a product. If a user of your
 software doesn’t result in a specification that any one wants to produce, then no payment is made.
@@ -46,7 +46,7 @@ software doesn’t result in a specification that any one wants to produce, then
 
 
 
-    1. **Why should I take the risk that my software might be used when I may not get paid?**
+1. **Why should I take the risk that my software might be used when I may not get paid?**
 Answer:  Why should a user take the risk of using your software when it may not produce anything of value?
 The A4W framework takes advantage of the fundamental cost dynamics of software: it costs essentially
 nothing to copy, distribute and execute, while creating a no-risk situation for the user, encouraging
@@ -57,7 +57,7 @@ However, it could add to services revenue if that’s an objective for your orga
 
 
 
-    1. **How secure is the A4W (TCP/IP, tokenization, etc.)?**
+1. **How secure is the A4W (TCP/IP, tokenization, etc.)?**
 Answer:  Security is an important topic, and there’s no silver bullet. The A4W is a file, and it contains
 programming, using network communications, and it references a secret that relates to making money.
 It is therefore a target, in the same way that all files, programming and secrets are a target, and can be
@@ -71,7 +71,7 @@ through your online bank.
 
 
 
-    1. **How does the A4W work if I want to buy 100,000 garments?**
+1. **How does the A4W work if I want to buy 100,000 garments?**
 Answer:  While we expect human nature and technical capabilities will drive us towards bespoke products that
 reflect human uniqueness, there will still be long-run manufacturing, and therefore the question is
 reasonable. We expect long-run manufacturers to participate in the A4W framework, to bid (using smart
@@ -82,7 +82,7 @@ favorable for those volumes.
 
 
 
-    1. **Is the A4W/PAAT Interface proprietary property (Patented or copyrighted).**
+1. **Is the A4W/PAAT Interface proprietary property (Patented or copyrighted).**
 Answer:  No, except that we use copyright to ensure that partners abide by the framework, in the same way
 the Open Software software does (copyleft). see [Open Product Licence](Open-Product-Licence)
 
@@ -90,7 +90,7 @@ the Open Software software does (copyleft). see [Open Product Licence](Open-Prod
 
 
 
-    1. **What are the foundational software languages necessitated to join the PAAT network and
+1. **What are the foundational software languages necessitated to join the PAAT network and
 integrate with an A4W?**
 Answer:  The [foundational technologies](Programming-System) we use are the Java Virtual Machine (JVM), for which the moist used programming language is Java, and the ability to execute a Java web application in a server (specifically a Web container such as
 Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
@@ -101,7 +101,7 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
 
 
-    1. **Is it basic or advanced Java?**
+1. **Is it basic or advanced Java?**
 Answer:  To get data into your Java program, or, from your programming into an A4W is fairly basic Java
 programming. [What you do with your data is the hard part](Priming-The-Pump), and may well be advanced programming but that entirely depends on how difficult your data is to get at.
 We cannot eliminate that difficulty, and you may or may not want to. See [Strategy](Strategy) and [The Incumbent Dilemma](The-Incumbent-Dilemma). 
@@ -112,13 +112,13 @@ spend their efforts on the important work - doing smart things with the data.
 
 
 
-1. Smart Programming
+[FAQs](FAQs-Smart Programming
 
 
 
 
 
-    1. **What does it mean to do ‘smart things’ with data?**
+1. **What does it mean to do ‘smart things’ with data?**
 Answer:  Any product starts as an idea. Before that idea can be turned into a product, the idea must be refined
 into precise specifications. That means the idea is captured as data, and then that data is added to or
 changed. The additions and changes may be directed by professionals applying their expertise, by
@@ -133,7 +133,7 @@ regulations, and so on.
 
 
 
-    1. **Does the programming have to be Java?**
+1. **Does the programming have to be Java?**
 Answer:  Yes and no. Some of it must be Java as Java is the way into and the way out of the A4W. And the A4W
 physically contains some programming (this must be Java as well).
 
@@ -141,21 +141,21 @@ physically contains some programming (this must be Java as well).
 
 
 
-    1. **How can I use non-Java languages?**
+1. **How can I use non-Java languages?**
 Answer:  It’s easy, all one must do is use Java's Native Interface (JNI) to connect other languages.
 
 
 
 
 
-    1. **Why Java?**
+1. **Why Java?**
 Answer:  We chose Java because it is the "portable language of the internet" and the A4W is portable. see [Why Java](Why-Java).
 
 
 
 
 
-    1. **What does "portable" mean?**
+1. **What does "portable" mean?**
 Answer:  The A4W can be treated as a file - stored, copied, attached to an email, etc. It can be used by the
 receiving system if it has some commonly available Java infrastructure. See [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 
@@ -166,7 +166,7 @@ Answer:  This means that the content can be viewed, and possibly edited, by a hu
 
 
 
-    1. **Can an A4W be used by a machine for reading or editing?**
+1. **Can an A4W be used by a machine for reading or editing?**
 Answer:  Yes, that's the whole point. As machines and factories become more and more automated this is going to become critically important.
 This will be a major factor in increasing accuracy and reducing time to market.
 
@@ -174,7 +174,7 @@ This will be a major factor in increasing accuracy and reducing time to market.
 
 
 
-    1. **What does my Java programming have to do?**
+1. **What does my Java programming have to do?**
 Answer:  To use data from an A4W your program must open the A4W `A4W.open( uri_of_stp );`, and read the
 content by reading the Parts Interface. To make your data available to other A4W users, your program
 must `implement co.a4w.api.Part`.
@@ -183,7 +183,7 @@ must `implement co.a4w.api.Part`.
 
 
 
-    1. **What's that stuff that looks `Like this`**
+1. **What's that stuff that looks `Like this`**
 Answer:  That is the exact Java you must write (plus the typical "housekeeping" Java that any
 Java programmer knows).
 
@@ -191,20 +191,20 @@ Java programmer knows).
 
 
 
-1. Technical Questions
+[FAQs](FAQs-Technical Questions
 
 
 
 
 
-    1. **What is the Parts Interface?**
+1. **What is the Parts Interface?**
 Answer:  The Parts Interface is a very generic API for reading an Object structure. It reads a [Name Value Hierarchy](Everything-is-a-NVH) by asking for the value of something by name, or asking the list of names that it can ask about.
 
 
 
 
 
-    1. **What is an Object?**
+1. **What is an Object?**
 Answer:  "Objects" are the basic unit of data and programming in most modern programming systems.
 Different systems use slightly different terminology, but it all comes down to much the same thing. The
 Object structure used by the Parts interface exactly matches the JSON data structure. An object consists
@@ -215,14 +215,14 @@ array of values, and each value can be a primitive or an Object.
 
 
 
-    1. **What is a primitive value?**
+1. **What is a primitive value?**
 Answer:  A primitive value is one of a String, Number, Boolean (True/false), or null (has no value).
 
 
 
 
 
-    1. **What is an Object value?**
+1. **What is an Object value?**
 Answer:  See answer to "What is an object" above; this is a recursive definition, so that objects can contain
 objects which contain objects, potentially to infinity, but until every property is a primitive.
 
@@ -230,7 +230,7 @@ objects which contain objects, potentially to infinity, but until every property
 
 
 
-    1. **What is a Part?**
+1. **What is a Part?**
 Answer:  A `Part` is what we call the Objects within the A4W, to distinguish them from Java Objects in general. A
 Part is an Object that implements the `Part interface`, and the Part interface defines the specific methods
 (subroutine calls or functions) that a program uses to ask a Part about what it contains.
@@ -239,7 +239,7 @@ Part is an Object that implements the `Part interface`, and the Part interface d
 
 
 
-    1. **What is the "whole" called that is made up of Parts**
+1. **What is the "whole" called that is made up of Parts**
 Answer:  This, too, is also called a Part. We do not need an additional word for it because there's nothing
 different about a "Part that is a whole" from any other Part. For example, "a Part that is a whole" may
 find itself as a Part of a bigger whole. For example, a Part that is a top (whole) and a Part that is a pair of
@@ -250,7 +250,7 @@ may get broken out and become a whole onto itself.
 
 
 
-    1. **If the Part Interface data structure matches JSON, why not just use JSON?**
+1. **If the Part Interface data structure matches JSON, why not just use JSON?**
 Answer:  This is because JSON isn't programming, it is just data. The goal is to have programs that do smart
 operations on data, so software must get the data into a program. If the data where in JSON, every
 receiving program must parse JSON into a programming object structure -- which is not a big deal -- and
@@ -262,7 +262,7 @@ programs that want and have a simple data value. See [JSON-and-the-Parts-Interfa
 
 
 
-    1. **Do you use JSON at all?**
+1. **Do you use JSON at all?**
 Answer:  Yes. Any implementation of the Parts Interface can be "serialized" into JSON. That means the current
 values of all objects (and objects inside, etc.) are constant values. This is useful for communications (e.g.
 between a webserver and a browser), but it loses the benefit of the programming being able to decide
@@ -272,7 +272,7 @@ values dynamically.
 
 
 
-    1. **What does a "Part" really represent?**
+1. **What does a "Part" really represent?**
 Answer:  What a “Part” represents is decided by the programming, and deeper levels of semantic definition.
 For example, a Part may represent a garment, and the Parts inside the garment may represent the
 pieces that make up the garment.
@@ -281,13 +281,13 @@ pieces that make up the garment.
 
 
 
-1. this subject
+[FAQs](FAQs-this subject
 
 
 
 
 
-    1. **What does "deeper level of semantic definition" mean?**
+1. **What does "deeper level of semantic definition" mean?**
 Answer:  Any given part has a set of named properties and each property has a value. The "deeper" level is a
 definition of what particular names and types of values are expected for any particular type of Part. For
 example, an expected 'name' might be 'color' and the expected value might be a RGB value like #ff
@@ -298,7 +298,7 @@ by 'color' and the value is interpreted as what a screen display means by RGB.
 
 
 
-    1. **Do you provide all the "deeper levels of semantic definition?**
+1. **Do you provide all the "deeper levels of semantic definition?**
 Answer:  “Deeper semantics,” could be articulated as an infinitely iterative Russian Stacking doll, and there are
 potentially an infinite number of interested parties. Rather than attempt to boil an infinite ocean we
 have broken the problem into a series of palatable steps:
@@ -323,7 +323,7 @@ that the questions “how does the converter get control,” “where does the c
 data to convert from,” & “where does the converter put the converted data,” all have a simple
 answer.
 
-    1. **Is there a typical level of effort that can be gauged or estimated to ‘integrate’ SW into the A4W system?**
+1. **Is there a typical level of effort that can be gauged or estimated to ‘integrate’ SW into the A4W system?**
 Answer:  There are two parts in the journey between your data and the A4W, and sizing the effort depends
 more on “where” “your data” is.
 Example: if “your data” is represented in an XML file. XML represents an object structure with named
@@ -340,7 +340,7 @@ interface from the Part Interface to your program object structure.
 
 
 
-    1. **Does an A4W have a User Interface?**
+1. **Does an A4W have a User Interface?**
 Answer:  The provision of UI’s for A4Ws is expected to be associated with programs that add-value to the
 A4W. Basic UIs are provided to get started. There are basic User Interfaces for users to produce A4Ws and
 to view, and possibly edit, an A4W. User Interfaces to produce an A4W are line commands that construct
@@ -356,7 +356,7 @@ create the GUIs for the user to see and explore the content.
 
 
 
-    1. **Does the A4W have standards, if so, who and how are they agreed upon and created?**
+1. **Does the A4W have standards, if so, who and how are they agreed upon and created?**
 Answer:  The A4W is built on many established standards - such as the ZIP file, Java programming, Open
 Packaging Conventions, the JAR and WAR conventions, etc., and uses and supports many data content
 standards - such as JSON, XML. Product specification information standards at the Parts interface are
@@ -366,7 +366,7 @@ established by agreement and practiced among stakeholders.
 
 
 
-    1. **How is the A4W accessed?**
+1. **How is the A4W accessed?**
 Answer:  The UIs provide human access to the content in an A4W. The major direction of the A4W is accessed by
 programs. A Java program can access an A4W by treating it as a JAR file (i.e. adding it to the classpath of
 the program). More typically, a Program would access A4Ws provided to it dynamically. For example, a
@@ -378,7 +378,7 @@ reads the content using the Parts interface.
 
 
 
-    1. **Where is the A4W hosted and who maintains it?**
+1. **Where is the A4W hosted and who maintains it?**
 Answer:  Each A4W is a file and can be kept wherever a file can be kept: on a disk drive, on a thumb drive, on a
 file server, attached to an email, etc. When it is being manipulated by a program it would typically be
 kept in a server running a Web servlet container. Note that a “server” doesn’t necessarily mean a big
@@ -389,7 +389,7 @@ may need more horsepower.
 
 
 
-    1. **What Web servlet containers are there?**
+1. **What Web servlet containers are there?**
 Answer:  (See Web Container - Wikipedia)
 Open source Web containers
 Apache Tomcat (formerly Jakarta Tomcat) is an open source web container available under the
@@ -422,7 +422,7 @@ IBM WebSphere Application Server.
 SAP NetWeaver.
 tc Server, from SpringSource Inc.
 
-    1. **Are there redundant solutions in the A4W (multiple providers of CAD, PLM, etc.)?**
+1. **Are there redundant solutions in the A4W (multiple providers of CAD, PLM, etc.)?**
 Answer:  Many competing solutions exist within the A4W framework and possibly within a single A4W. The goal
 of the A4W is to enable competing solutions to have the data available so that they can compete, and
 provide value, and get compensation in relation to the value provided.
@@ -431,20 +431,20 @@ provide value, and get compensation in relation to the value provided.
 
 
 
-1. this subject
+[FAQs](FAQs-this subject
 
 
 
 
 
-    1. **Is there a developer community for and to support A4Ws?**
+1. **Is there a developer community for and to support A4Ws?**
 Answer:  Yes, we have begun to build and support that community.
 
 
 
 
 
-    1. **What happens if somebody maliciously replaces my registration in an A4W with their own registration ID? Do I lose money?**
+1. **What happens if somebody maliciously replaces my registration in an A4W with their own registration ID? Do I lose money?**
 Answer:  No, he creates an A4W that cannot be manufactured. Your registration ID (and the A4W ID, together)
 identifies the secret that’s stored in the vault. It is the secret, not the ID, that is necessary to
 manufacture the A4W. If one replaces it with their own ID, and references their own valid secret, that
@@ -456,7 +456,7 @@ individual your competitor, not someone nefarious.
 
 
 
-    1. **How are my company’s solutions monetized with A4Ws?**
+1. **How are my company’s solutions monetized with A4Ws?**
 Answer:  A4W’s are commercialized once a product is made and consequently each ‘lending’ vendor that has
 contributed their specific data to this resultant process will be remunerated.
 
@@ -464,7 +464,7 @@ contributed their specific data to this resultant process will be remunerated.
 
 
 
-    1. **Who determines how much my company gets paid?**
+1. **Who determines how much my company gets paid?**
 Answer:  You do. You set the price for your contribution; but, as in any market, the buyer decides whether to
 pay the price you ask or forgo the benefit you provide.
 
@@ -472,7 +472,7 @@ pay the price you ask or forgo the benefit you provide.
 
 
 
-    1. **If a SW company releases bug fixes, new versions, etc. are there any repercussions with existing integrations into the A4W?**
+1. **If a SW company releases bug fixes, new versions, etc. are there any repercussions with existing integrations into the A4W?**
 Answer:  No. An A4W physically contains some data and programming, and it can reference other data and
 programming that is not physically in the A4W file. That which it physically contains (including any bugs)
 remains unchanged until some action, such as rebuilding with new classes, happens. (i.e. Applying a bug
@@ -487,7 +487,7 @@ things change is removed - one can't have it both ways).
 
 
 
-    1. **Are there “Versioning” issues w/A4W’s?**
+1. **Are there “Versioning” issues w/A4W’s?**
 Answer:  An A4W is a particular version of that A4W, and contains standard classes of a particular version. An
 A4W that is refined by a program can be considered a latest version of the A4W. Think of this like editing a
 file. You can edit the file and save it, or you can make a copy and edit it, you can edit it and save it with a
@@ -505,7 +505,7 @@ that makes the V1 A4W look like a V2 A4W.
 
 
 
-    1. **What industry consortiums, governing bodies, etc. support the A4W protocol?**
+1. **What industry consortiums, governing bodies, etc. support the A4W protocol?**
 Answer:  We are currently engaged with many of the leading technology providers in the industry and will be
 adding to this network and releasing partnership updates regularly.
 
@@ -513,7 +513,7 @@ adding to this network and releasing partnership updates regularly.
 
 
 
-    1. **What makes the A4W framework specific to a Garment?**
+1. **What makes the A4W framework specific to a Garment?**
 Answer:  Nothing, except for agreements on specific deeper semantics. For example, if the A4W contained the
 specification of a helicopter rotor blade, it needs additional semantics than for a cocktail dress, but the
 same A4W/Part Interface works for both.
@@ -522,7 +522,7 @@ same A4W/Part Interface works for both.
 
 
 
-    1. **The A4W seems more complicated than early “standards.” Why isn’t it just a file (like a DXF file or a ZIP file or a Word doc or an XML file or a JSON file or a HTML file)?**
+1. **The A4W seems more complicated than early “standards.” Why isn’t it just a file (like a DXF file or a ZIP file or a Word doc or an XML file or a JSON file or a HTML file)?**
 Answer:  Firstly, it is a file, but it is reasonable to say that it’s not “just a file.” The principle difference is that an
 A4W contains “programming.” That difference, and other differences, are because software engineers
 have learnt a lot about handling data in the decades since “standard files” first became commonplace.
@@ -557,13 +557,13 @@ something else, that you have, or somewhere on the Internet).
 
 
 
-1. this subject
+[FAQs](FAQs-this subject
 
 
 
 
 
-    1. **How does the A4W compare to the Web?**
+1. **How does the A4W compare to the Web?**
 Answer:  The WEB came about because of a relatively simple technical innovation, built upon a strong existing
 infrastructure. The infrastructure was “the internet” (which existed before “the Web,” and the
 innovation was the definition of “how to ask for information” i.e. the HTTP protocol”), and “how to
@@ -577,7 +577,7 @@ specification information” and “how to supply it.”
 
 
 
-    1. **Why is the A4W compensation program changing the world of Software?**
+1. **Why is the A4W compensation program changing the world of Software?**
 Answer:  Software delivers enormous value. Much of the value created in the last forty years is critically
 dependent on smart software to turn dumb machines into enormously useful devices. Software is a
 product like no other. It is created by a uniquely powerful intellectual process, but can be copied,
@@ -602,7 +602,7 @@ the payment for the software to the production of something.
 
 
 
-    1. **How is the price of a garment manufactured and an A4W determined?**
+1. **How is the price of a garment manufactured and an A4W determined?**
 Answer:  Software (e.g. a retail website) that is offering the garment for sale can query the PAAT Vault for the
 cost of a particular item. The retail site submits an A4W and gets back a costed A4W.
 
@@ -610,7 +610,7 @@ cost of a particular item. The retail site submits an A4W and gets back a costed
 
 
 
-    1. **What does the vault do to make a costed A4W?**
+1. **What does the vault do to make a costed A4W?**
 Answer:  The PAAT Vault determines the cost by examining the A4W that represents the garment to determine
 each of the contributors to it, and consults the registration information for each contributor to find the
 compensation rules set by that contributor. In a simple case, each compensation is a currency value and
@@ -622,7 +622,7 @@ computation).
 
 
 
-    1. **What about manufacturing costs?**
+1. **What about manufacturing costs?**
 Answer:  PAAT allows registration of manufacturing software and produces a manufacturing quote as output.
 That means the Smart Software that runs in the vault takes an A4W as input and produces a
 manufacturing quote as an output which it stores in the A4W.
@@ -631,7 +631,7 @@ manufacturing quote as an output which it stores in the A4W.
 
 
 
-    1. **What does a costed A4W contain?**
+1. **What does a costed A4W contain?**
 Answer:  In the simplest case, it is the original A4W and a price. In the general case, the costing may contain
 options, such as prices for several manufacturers, possibly with different prices for different delivery
 times, or different fabrics, etc. It also includes a breakdown of the costing of the design and
@@ -641,14 +641,14 @@ manufacturing costs.
 
 
 
-    1. **What information beyond the price, such as the breakdown of the costing of the design and manufacturing costs for?**
+1. **What information beyond the price, such as the breakdown of the costing of the design and manufacturing costs for?**
 Answer:  To enable a retail, vendor, merchandizer the ability to offer the purchase choices based on prices.
 
 
 
 
 
-    1. **Must the retail website disclose the breakdown?**
+1. **Must the retail website disclose the breakdown?**
 Answer:  No, the website can do anything it chooses, however, the customer doesn’t have to use that
 particular website.
 
@@ -656,20 +656,20 @@ particular website.
 
 
 
-    1. **What is the Return Policy for a garment manufactured from an A4W?**
+1. **What is the Return Policy for a garment manufactured from an A4W?**
 Answer:  The Return Policy is part of the T&C’s for the registered software.
 
 
 
 
 
-1. this subject
+[FAQs](FAQs-this subject
 
 
 
 
 
-    1. **Isn’t it quite complicated if different suppliers chose different T&Cs?**
+1. **Isn’t it quite complicated if different suppliers chose different T&Cs?**
 Answer:  It is reasonable for suppliers of certain functions to make different business decisions. For example, a
 supplier of software that promises to fit a dress to your avatar, might assume the risk of the
 manufacturing cost of the dress if it doesn’t fit because the calculated measurements were wrong,
@@ -684,7 +684,7 @@ supplier’s policies and/or mandates certain policies from their suppliers.
 
 
 
-    1. **Are you expecting every manufacturer to become a software company?**
+1. **Are you expecting every manufacturer to become a software company?**
 Answer:  No. No more than every account that uses a spreadsheet is “a software company.” Smart software
 companies will provide manufacturing costing and bidding software that can be configured to the
 parameters of a particular manufacturing unit.
@@ -693,7 +693,7 @@ parameters of a particular manufacturing unit.
 
 
 
-    1. **How does the A4W help a low-labor-cost low-tech manufacturer?**
+1. **How does the A4W help a low-labor-cost low-tech manufacturer?**
 Answer:  At the very least an A4W provides an organized way for a low-tech manufacturer to receive
 manufacturing specifications, with no more than a browser. An A4W can be uploaded to some other
 providers A4W and it immediately becomes available for viewing. We expect that there will be A4W
@@ -703,7 +703,7 @@ storage providers providing value added services catering to these types of manu
 
 
 
-    1. **What else is there, I still have questions, can I submit my additional inquiries somewhere?**
+1. **What else is there, I still have questions, can I submit my additional inquiries somewhere?**
 Answer:  Yes, please visit us at PAAT to submit additional questions, and feel free to share your thoughts and
 ideas while you’re there.
 
