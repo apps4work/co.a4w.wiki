@@ -97,6 +97,7 @@ It is the company buying you for an undisclosed price, and selling selling you t
 Facebook is a company worth hundreds of billions whose market value is built largely on its ability to sell the private property of the people dumb enough to entrust it to them. 
 It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. 
 Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
+![banks](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz219D5PsPwfkweC8kdL7A_1yJbA3EPTmcYzdTYmiaDZCpKWbAMw)
 
 Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
 
