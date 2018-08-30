@@ -69,7 +69,12 @@ While the gold and daughter are fiercely defended, or, imprisoned by the Seige, 
 
 So the Attacking King grabs them, and the Defending King fires his Defense Strategy Consultant. (The purpose of Consultants is to agree with the client until the client turns out to be wrong and then be fired because it was "his idea")
 
-## The best strategy
+## The Best strategy
+
+Even a casual observation of the history of humanity shows that wars are unproductive at best and almost always vastly destructive. 
+The Attacking King should realize that the vast majority of the wealth at stake is the wealth has yet to be created. 
+
+His best strategy is to get together with the Defending King, organize the country to do science, develop knowledge and technology, and set up free and fair markets so that the people can do what they do best - take care of their interests - in a way that generates more wealth for everybody - including the Kings.
 
 
 
