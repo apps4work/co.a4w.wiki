@@ -42,6 +42,8 @@ This means human decision-makers to distain facts especially when they are preci
 
 After the fact, when the results of their decision are in, they will studiously avoid studying data that measures the result against the target. (which has, of course, never been declared), and their use of data is limited to cherry picking results that show they were right.
 
+![executive use of numbers](http://www.anecdote.com/blogimages/dilbert_20strategic_20planning1_small.jpg)
+
 
 To give a specific example, (modelled closely on a real life instance), suppose human decision maker needed to predict the result of a coin toss. 
 
