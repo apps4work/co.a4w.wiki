@@ -15,6 +15,7 @@ I wanted an emulator that would do math and prove something.)
 My emulator deadlocked soon after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
 
 ## Deadlocking
+![deadlock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbimCwysYL20VFu2voqcN6L-iNk59-k-NnC0q6ZUmKprigY8lb)
 A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
 give precedence to cars that are already on the roundabout over those trying to enter. 
 
