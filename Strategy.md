@@ -14,7 +14,8 @@ Dilbert knows what a strategy is.
 A strategy is a decision **not** to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
 
-> fixme, side bar on what a brainstorm isn't. ref de Bono
+> fixme, side bar on what a brainstorm isn't. ref de Bono (the following isn't the best)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt)
 
 ## Strengths and Weakness
 "Strengths and Weakness" is the typical start of a strategy brainstorm, particularly when looking at then opposition.
