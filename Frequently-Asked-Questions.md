@@ -18,7 +18,7 @@ Answer:  STP = Smart Tech Pack. This is a term we used in the development of thi
 
 
     1. **What is an A4W?**
-Answer:  A4W is a [machine-readable (and machine-processable) file](An-A4W-file) that contains access to all information required for any component of a garment – all the way from design to retail.
+Answer:  A4W is a [machine-readable (and machine-processable) file](An-A4W-file) that contains access to all information required for any component of a garment – all the way from design to retail, and is executable on a Web Application Server.
 
 
 
@@ -33,16 +33,16 @@ It applies smart software to the manufacturing of products and is creating an op
 for such software.
 
     1. **Is an A4W the same as an App for my phone?**
-Answer: It is not identical but it is very very similar to a App for an Android phone, but it runs on a server like the ones you use at work.
+Answer: It is not identical but it is very very similar to a App for an Android phone, but it runs on a server like the computers you use at work.
 
     1. **Can an A4W run on a phone?**
-Answer: yes, but you probably wouldn't want to. More likely you would "see" the A4W as an icon on your phone's browser, where the real meat was running on a server. (or "in the cloud" as we say nowadays, or "on the mainframe" as we said when I was young. Welcome to an industry powered by rebuzzwording.). You may not realize that your phone is  far more powerful than what we called "the mainframe" and it runs substantially the same software as "a server" or "the cloud".
+Answer: yes, but you probably wouldn't want to. More likely you would "see" the A4W as an icon on your phone's browser, while the real meat was running on a server. (or "in the cloud" as we say nowadays, or "on the mainframe" as we said when I was young. Welcome to an industry powered by rebuzzwording.). You may not realize that your phone is  far more powerful than what we called "the mainframe" or it runs substantially the same software as "a server" or "the cloud".
 
 
 
     1. **Is the A4W similar to a repository or gateway where someone’s software input can be translated and utilized by another software company’s solution?**
 Answer:  An A4W is a repository in that it can hold the information, but it is also a gateway in that it knows how
-to retrieve any information it needs. Ideally, the data can be utilized, without translation, by another
+to retrieve any information it needs. That's why it is executable. Ideally, the data can be utilized, without translation, by another
 SW company’s solutions, but if translation is needed, the programming inside the A4W knows where to
 find and invoke a translator for such.
 
@@ -98,7 +98,7 @@ PAAT will permit manufacturing only upon payment).
 
 
 
-1. Money
+1. Making Money
 
 
 
@@ -187,7 +187,7 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
     1. **Is it basic or advanced Java?**
 Answer:  To get data into your Java program, or, from your programming into an A4W is fairly basic Java
-programming. [What you do with the data is the hard part](Priming-The-Pump), and may well be advanced programming but that entirely depends on how difficult your data is to get at.
+programming. [What you do with your data is the hard part](Priming-The-Pump), and may well be advanced programming but that entirely depends on how difficult your data is to get at.
 We cannot eliminate that difficulty, and you may or may not want to. See [Strategy](Strategy) and [The Incumbent Dilemma](The-Incumbent-Dilemma). 
 That's the point of the A4W: to eliminate getting and putting the data as a problem, and let programmers
 spend their efforts on the important work - doing smart things with the data.
@@ -233,7 +233,7 @@ Answer:  It’s easy, all one must do is use Java's Native Interface (JNI) to co
 
 
     1. **Why Java?**
-Answer:  We chose Java because it is the "portable language of the internet" and the A4W is portable.
+Answer:  We chose Java because it is the "portable language of the internet" and the A4W is portable. see [Why Java](Why-Java).
 
 
 
@@ -241,7 +241,8 @@ Answer:  We chose Java because it is the "portable language of the internet" and
 
     1. **What does "portable" mean?**
 Answer:  The A4W can be treated as a file - stored, copied, attached to an email, etc. It can be used by the
-receiving system if it has some commonly available Java infrastructure.
+receiving system if it has some commonly available Java infrastructure. See [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
+
 3.6 : What does "used by the receiving system" mean?**
 Answer:  This means that the content can be viewed, and possibly edited, by a human, and read by a program.
 
@@ -250,38 +251,38 @@ Answer:  This means that the content can be viewed, and possibly edited, by a hu
 
 
     1. **Can an A4W be used by a machine for reading or editing?**
-Answer:  Yes, as machines and factories become more and more automated this is going to become critically
-important. This will be a major factor in increasing accuracy and reducing time to market.
+Answer:  Yes, that's the whole point. As machines and factories become more and more automated this is going to become critically important.
+This will be a major factor in increasing accuracy and reducing time to market.
 
 
 
 
 
     1. **What does my Java programming have to do?**
-Answer:  To use data from an A4W your program must open the A4W [A4W.open( uri_of_stp );], and read the
+Answer:  To use data from an A4W your program must open the A4W `A4W.open( uri_of_stp );`, and read the
 content by reading the Parts Interface. To make your data available to other A4W users, your program
-must [implement com.smarttechpack.PartObject].
+must `implement co.a4w.api.Part`.
 
 
 
 
 
-    1. **What's that stuff in square brackets? [ Like this ]**
-Answer:  The content in the [ ] is the exact Java you must write (plus the typical "housekeeping" Java that any
+    1. **What's that stuff that looks `Like this`**
+Answer:  That is the exact Java you must write (plus the typical "housekeeping" Java that any
 Java programmer knows).
 
 
 
 
 
-1. this subject
+1. Technical Questions
 
 
 
 
 
     1. **What is the Parts Interface?**
-Answer:  The Parts Interface is a very generic API for reading an Object structure.
+Answer:  The Parts Interface is a very generic API for reading an Object structure. It reads a [Name Value Hierarchy](Everything-is-a-NVH) by asking for the value of something by name, or asking the list of names that it can ask about.
 
 
 
@@ -314,8 +315,8 @@ objects which contain objects, potentially to infinity, but until every property
 
 
     1. **What is a Part?**
-Answer:  A part is what we call the Objects with the A4W, to distinguish them from Java Objects in general. A
-Part is an Object that implements the Part interface, and the Part interface defines the specific methods
+Answer:  A `Part` is what we call the Objects within the A4W, to distinguish them from Java Objects in general. A
+Part is an Object that implements the `Part interface`, and the Part interface defines the specific methods
 (subroutine calls or functions) that a program uses to ask a Part about what it contains.
 
 
@@ -339,7 +340,7 @@ operations on data, so software must get the data into a program. If the data wh
 receiving program must parse JSON into a programming object structure -- which is not a big deal -- and
 every sending program would have to create JSON - which is also no big deal -- except that converting to
 JSON and converting back from JSON adds up to an unnecessary, and heavyweight detour between two
-programs that want and have a simple data value.
+programs that want and have a simple data value. See [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)
 
 
 
