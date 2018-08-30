@@ -1,4 +1,5 @@
 I am older than software. At least I am older than the word 'software', if not the concept.
+So I have the dubious benefit of having seen it all.
 
 It's a manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'Brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
