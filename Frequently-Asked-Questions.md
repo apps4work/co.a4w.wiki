@@ -14,7 +14,7 @@
 
 
 
-[FAQs](FAQs-Making Money
+[FAQs](FAQs-Making Money)
 
 
 
@@ -101,6 +101,9 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
 
 
+[FAQs](FAQs-Smart Programming)
+
+
 1. **Is it basic or advanced Java?**
 Answer:  To get data into your Java program, or, from your programming into an A4W is fairly basic Java
 programming. [What you do with your data is the hard part](Priming-The-Pump), and may well be advanced programming but that entirely depends on how difficult your data is to get at.
@@ -110,9 +113,6 @@ spend their efforts on the important work - doing smart things with the data.
 
 
 
-
-
-[FAQs](FAQs-Smart Programming
 
 
 
