@@ -76,7 +76,7 @@ So the Attacking King grabs them, and the Defending King fires his Defense Strat
 Even a casual observation of the history of humanity shows that wars are unproductive at best and almost always vastly destructive. 
 The Attacking King should realize that the vast majority of the wealth at stake is the wealth has yet to be created. 
 
-His best strategy is to get together with the Defending King, organize the country to do science, develop knowledge and technology, and set up free and fair markets so that the people can do what they do best - take care of their interests - in a way that generates more wealth for everybody - including the Kings.
+His best strategy is to get together with the Defending King, organize the country to do science, develop knowledge and technology, and set up free and fair markets, regulated to prevents its intrinsic self-destructive behavior, so that the people can do what they do best - take care of their own interests - in a way that generates more wealth for everybody - including the Kings.
 
 
 
