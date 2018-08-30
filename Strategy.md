@@ -9,7 +9,8 @@ In my career, I learnt three things about [strategy](http://dilbert.com/strip/20
 
 Dilbert knows what a strategy is.
 ![we dont do that](images/we-dont-do-that.jpg)
-> fixme insert that dilbert comic strip about strategy. (I cant find the whole strip of which this is the key frame)
+> fixme insert that dilbert comic strip about strategy. (I cant find the whole strip of which this is the key frame. This is better)
+![cups](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6)
 
 A strategy is a decision **not** to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
