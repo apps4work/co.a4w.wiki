@@ -64,6 +64,7 @@ All action planning should start with the one same question "What am I trying to
 If you dont know what you are trying to do it is extremely unlikely you will come up with the best way to do it.
 
 (Of course not knowing, or declaring, what you are trying to do is an excellent way of hiding, from yourself or others,  that fact that you don't know how to do it. See [Human decision making](Humans-in-Automation))
+![clear strategy](http://pix.makestrides.org/cartoons/Dilbert_Clear-Strategy.jpg)
 
 The Attacking King is probably trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
 While the gold and daughter are fiercely defended, or, imprisoned by the Seige, the bulk of the wealth is largely undefended, and up for grabs.
