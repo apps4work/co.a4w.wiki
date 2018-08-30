@@ -78,6 +78,7 @@ PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which
 
 
 
+
 ***
 [Prev: Function-Part-Piping](Function-Part-Piping) \| Function-Parts-and-Apps-For-Work \| [Next: Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  
 Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [Function-Part-Piping](Function-Part-Piping) | [index](index) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) | [The-Production-Process-diagram](The-Production-Process-diagram)  

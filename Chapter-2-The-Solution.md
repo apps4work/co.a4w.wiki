@@ -53,7 +53,8 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
+
 ***
-[Prev: Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) \| Chapter-2-The-Solution \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
+[Prev: Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
 Referenced by  [Contents](Contents) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  
 

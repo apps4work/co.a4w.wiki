@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Aug 29 14:28:28 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Aug 30 09:16:21 EDT 2018. Do not edit this page.
 1. [Home](Home)
 378 Home.md
 0
@@ -55,6 +55,9 @@
 1465 Misunderstanding-Book-Returns.md
 0
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)
+1. [Strategy](Strategy)
+1047 Strategy.md
+0
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
 1553 The-Production-Process-diagram.md
 0
@@ -164,7 +167,7 @@
 2099 OPM-Ingestion-Process.md
 0
 1. [Order-Consolidation](Order-Consolidation)
-1392 Order-Consolidation.md
+1386 Order-Consolidation.md
 0
 ## [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)
 1. [The-Part-Interface](The-Part-Interface)

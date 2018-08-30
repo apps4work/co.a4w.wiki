@@ -84,6 +84,7 @@ In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTy
 
 
 
+
 ***
 [Prev: Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) \| Types-and-Schemas \| [Next: ValueTypes](ValueTypes)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) | [The-Digital-Product](The-Digital-Product) | [ValueTypes](ValueTypes)  

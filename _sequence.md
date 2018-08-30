@@ -22,6 +22,7 @@ Lightning-Source-–-Ingram-Content
 Misunderstanding-Book-Returns
 
 Chapter-2-The-Solution
+Strategy
 The-Production-Process-diagram
 Introduction-To-The-On-Demand-Business
 The-On-Demand-Business

@@ -84,6 +84,7 @@ FIXME:
 
 
 
+
 ***
 [Prev: ValueTypes](ValueTypes) \| Technical-Characteristics-of-ValueType-objects \| [Next: Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)  
 Referenced by  [Contents](Contents) | [index](index) | [ValueTypes](ValueTypes)  
