@@ -49,7 +49,7 @@ So what should you do?
 
 You should attack the opposition's backside. 
 Specifically the "back side of their strengths".
-The Kings strength is the inpentrable walls. The back side of the inpentrable walls is that they are inpentable. You can get through them. Nor can anyone else. Including the people inside the Castle.
+The Kings strength is the impenetrable walls. The back side of the impenetrable walls is that they are impenetrable. You can get through them. Nor can anyone else. Including the people inside the Castle.
 
 And so the strategy that defeated the Castle technology was the siege. 
 The attacking King stopped attacking the walls, or the doors, but instead used them to imprison the defenders.
