@@ -1,6 +1,3 @@
- PDF To Markdown Converter
-Debug View
-Result View
 ABSTRACT: VALUE PROPOSITION
 More than 35 years ago Autodesk developed and introduced what was considered a ‘new’ file extension
 called DXF, it allowed their solution AutoCAD 1.0 to communicate with other CAD systems...the last
@@ -548,9 +545,7 @@ storage providers providing value added services catering to these types of manu
 A: Yes, please visit us at PAAT to submit additional questions, and feel free to share your thoughts and
 ideas while you’re there.
 
-TECHNICAL SCHEMATIC
-This is a offline tool, your data stays locally and is not send to any server!
-Feedback & Bug Reports
+
 
 
 ***
