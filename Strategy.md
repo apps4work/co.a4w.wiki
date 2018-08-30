@@ -8,8 +8,8 @@ In my career, I learnt three things about [strategy](http://dilbert.com/strip/20
 3. Any one with a fancy job title including the word "Strategy" is about to retire just as soon his stock options vest.
 
 Dilbert knows what a strategy is.
-
-> fixme insert that dilbert comic strip about strategy.
+![we dont do that](images/we-dont-do-that.jpg)
+> fixme insert that dilbert comic strip about strategy. (I cant find the whole strip of which this is the key frame)
 
 A strategy is a decision **not** to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
