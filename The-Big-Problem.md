@@ -10,6 +10,7 @@ The Big Problem - for the industry - is that this is an archaic approach to info
 
 The industry looks to the future and sees technology like BlockChain and IoT, yet have as little clue as to what they will do with them as most other industries. They wonder which technology will be the most disruptive. 
 And they so this navel gazing while the real answer is staring them in the face. 
+![blockchain](https://248qms3nhmvl15d4ne1i4pxl-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/dilbert-april20.gif)
 
 
 
