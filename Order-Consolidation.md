@@ -26,7 +26,7 @@ The core problem is that the totes aren't independent of each other. As far as B
 
 But totes are part of an order, and an order isn't complete until all of the parts are complete.
 
-The problem was Order Consolidation: accumulating all the totes that make up an order, before sending the whole order, and nothing but the order, to shipping.
+The problem was Order Consolidation: accumulating all the totes that make up an order, before sending the order, the whole order, and nothing but the order, to shipping.
 My clever automated order consolidation deadlocked the factory.
 
 Except that it didn't, but it looked like it did.
