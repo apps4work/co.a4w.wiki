@@ -1,5 +1,9 @@
 
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -85,7 +89,11 @@ funds. A company must also designate their associated price and T&Cs (so that PA
 to charge) and the partner must also register each STP and their associated secret (key) for that
 STP. This way PAAT will know which STP’s accrue payments for a software/partner provider (so that
 PAAT will permit manufacturing only upon payment).
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -179,7 +187,11 @@ Answer:  To get data into your Java program, or, from your programming into an S
 programming. What you do with the data is the hard part, and may well be advanced programming.
 That's the point of the STP: to eliminate getting and putting the data as a problem, and let programmers
 spend their efforts on the important work - doing smart things with the data.
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -253,7 +265,11 @@ must [implement com.smarttechpack.PartObject].
     1. **What's that stuff in square brackets? [ Like this ]**
 Answer:  The content in the [ ] is the exact Java you must write (plus the typical "housekeeping" Java that any
 Java programmer knows).
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -339,7 +355,11 @@ values dynamically.
 Answer:  What a “Part” represents is decided by the programming, and deeper levels of semantic definition.
 For example, a Part may represent a garment, and the Parts inside the garment may represent the
 pieces that make up the garment.
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -484,7 +504,11 @@ tc Server, from SpringSource Inc.
 Answer:  Many competing solutions exist within the STP framework and possibly within a single STP. The goal
 of the STP is to enable competing solutions to have the data available so that they can compete, and
 provide value, and get compensation in relation to the value provided.
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -609,7 +633,11 @@ and viewed as if it were files and folders by Windows Explorer (for example). An
 to do it. STP’s come with programming that knows how to look at what’s inside the STP and show
 people. The program is inside the STP (at least to the extent that there’s enough to connect to
 something else, that you have, or somewhere on the Internet).
-## Group
+
+
+
+
+
 1. this subject
 
 
@@ -712,7 +740,11 @@ particular website.
 
     1. **What is the Return Policy for a garment manufactured from an STP?**
 Answer:  The Return Policy is part of the T&C’s for the registered software.
-## Group
+
+
+
+
+
 1. this subject
 
 
