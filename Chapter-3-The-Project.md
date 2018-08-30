@@ -9,7 +9,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
  how it is not magic , and not trivial, and not just “what’s being done”
  hard but doable, established/reliable but not boring and old. ](Why-we-Might-Succeed)
 
-
+![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
 
 
 
