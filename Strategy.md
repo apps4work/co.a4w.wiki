@@ -1,4 +1,5 @@
-In my career, I learnt three things about straregy
+
+In my career, I learnt three things about [strategy](http://dilbert.com/strip/2016-12-22)
 
 1. Everybody wants to talk about strategy.
 
