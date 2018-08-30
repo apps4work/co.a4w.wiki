@@ -112,6 +112,7 @@
 
 
 
+
 ***
 [Prev: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) \| The-Garment-Industry \| [Next: Potential-Factory-Apps](Potential-Factory-Apps)  
 Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Contents](Contents) | [Home](Home) | [index](index)  

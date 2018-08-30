@@ -57,6 +57,7 @@ anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 
 
 
+
 ***
 [Prev: Frequently-Asked-Questions](Frequently-Asked-Questions) \| Kirby-Questions-And-Answers \| [Next: Webinar-Questions](Webinar-Questions)  
 Referenced by  [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Contents](Contents) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  

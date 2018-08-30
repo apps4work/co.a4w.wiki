@@ -552,6 +552,7 @@ TECHNICAL SCHEMATIC
 This is a offline tool, your data stays locally and is not send to any server!
 Feedback & Bug Reports
 
+
 ***
 [Prev: History-of-the-name](History-of-the-name) \| Frequently-Asked-Questions \| [Next: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  
 Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index)  
