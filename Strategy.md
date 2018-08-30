@@ -79,6 +79,9 @@ The Attacking King should realize that the vast majority of the wealth at stake 
 His best strategy is to get together with the Defending King, organize the country to do science, develop knowledge and technology, and set up free and fair markets, regulated to prevents its intrinsic self-destructive behavior, so that the people can do what they do best - take care of their own interests - in a way that generates more wealth for everybody - including the Kings.
 
 
+That's our strategy.
+
+
 
 
 ***
