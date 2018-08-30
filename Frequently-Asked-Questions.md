@@ -1,35 +1,12 @@
+> fixme - this is turning into an awful structure for information. Reader cant find the question let alone the answer.
 
 1. [Big Picture FAQs](FAQs-Big-Picture)
 
 1. [Making Money FAQs](FAQs-Making-Money)
 
-1. [FAQs](FAQs)
+1. [Smart Programming FAQs](FAQs-Smart-Programming)
 
-1. [FAQs](FAQs)
-
-1. [FAQs](FAQs)
-
-
-
-
-
-
-[Making Money FAQs](FAQs-Making-Money)
-
-
-
-
-
-
-
-
-
-[Smart Programming FAQs](FAQs-Smart-Programming)
-
-
-
-
-[Technical Questions FAQs](FAQs-Technical-Questions)
+1. [Technical Questions FAQs](FAQs-Technical-Questions)
 
 
 
