@@ -45,7 +45,7 @@ You might not like the flowchart paradigm for describing the sequence of operati
 
 These processes are "[Apps For Work](Apps-For-Work)". 
 
-The digital product specification is also an App For Work, although you may have a harder time conceiving of a "Shirt" as an App. Think of Google Drive or Waze. Are these Apps? yes. Are they a collection of Maps? Yes. Are they the directions from your Office the to Airport? Yes. Do they "contain" the directions from your office to the the airport? Well, sort of. They work it out from the maps they have; or may the get it from a server; or get more maps from the server; or they get help from a GPS satellite which they found from data they got from a server, which they found by asking another server. The important point is that _**you don't care**_. You ask it for directions; it gives you the answer. It's the app's problem to figure out the answer. The Shirt App for Work knows about a Shirt in the same way that Waze knows the directions from your office to the Airport. It invented it out of things that it was told and that it knows and things that it found out, with whatever help from whatever server that it needed. At this point, _**you don't care**_.
+The digital product specification is also an App For Work, although you may have a harder time conceiving of a "Shirt" as an App. See [Data Vs Function](Data-vs-Function) if that worries you.
 
 "Apps For Work" that need to talk to humans do so by having a browser interface. All Apps for Work need to be able to show a human what they contain, and so are able to show themselves on a browser. Some Apps for Work will allow humans to change what they contain. 
 
