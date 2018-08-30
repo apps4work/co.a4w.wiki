@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Aug 30 11:22:50 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Aug 30 15:09:05 EDT 2018. Do not edit this page.
 1. [Home](Home)
 398 Home.md
 0
@@ -59,7 +59,7 @@
 1089 Strategy.md
 0
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
-1563 The-Production-Process-diagram.md
+1393 The-Production-Process-diagram.md
 0
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 518 Introduction-To-The-On-Demand-Business.md
@@ -140,7 +140,7 @@
 1403 Humans-in-Automation.md
 0
 1. [Levels-of-Automation](Levels-of-Automation)
-417 Levels-of-Automation.md
+414 Levels-of-Automation.md
 0
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)
 256 On-Demand-Manufacturing-Factory.md
@@ -241,6 +241,9 @@
   10 .md
   10 total
 1
+1. [Data-vs-Function](Data-vs-Function)
+541 Data-vs-Function.md
+0
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1079 A4W-is-a-Portable-Object.md
 0
@@ -276,8 +279,20 @@
 1. [History-of-the-name](History-of-the-name)
 858 History-of-the-name.md
 0
+1. [Value-Proposition](Value-Proposition)
+658 Value-Proposition.md
+0
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
-6602 Frequently-Asked-Questions.md
+3795 Frequently-Asked-Questions.md
+0
+1. [FAQs-Making-Money](FAQs-Making-Money)
+578 FAQs-Making-Money.md
+0
+1. [FAQs-Smart-Programming](FAQs-Smart-Programming)
+547 FAQs-Smart-Programming.md
+0
+1. [FAQs-Technical-Questions](FAQs-Technical-Questions)
+592 FAQs-Technical-Questions.md
 0
 1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
 170 Kirby-Questions-And-Answers.md

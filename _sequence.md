@@ -96,6 +96,7 @@ Technical-Characteristics-of-ValueType-objects
 
 Chapter-7-Apps-For-Work
 An-A4W-file 
+Data-vs-Function
 A4W-is-a-Portable-Object
 A4W-Technical-Structure
 Making-an-A4W-a-service
@@ -122,6 +123,9 @@ Chapter-of-stuff-that-needs-to-find-a-place
 History-of-the-name
 Value-Proposition
 Frequently-Asked-Questions
+FAQs-Making-Money
+FAQs-Smart-Programming
+FAQs-Technical-Questions
 Kirby-Questions-And-Answers
 Webinar-Questions
 

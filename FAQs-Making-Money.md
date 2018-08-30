@@ -75,3 +75,8 @@ Tomcat), and the Internet (the connect between computers that invoke from one co
 that run on another). Implementations are likely to use other commonly known web oriented
 technologies - such as JavaScript, HTML etc., SQL and so on.
 
+
+***
+[Prev: Frequently-Asked-Questions](Frequently-Asked-Questions) \| FAQs-Making-Money \| [Next: FAQs-Smart-Programming](FAQs-Smart-Programming)  
+Referenced by  [Contents](Contents) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [Programming-System](Programming-System)  
+

@@ -444,7 +444,8 @@ ideas while you’re there.
 
 
 ***
-[Prev: History-of-the-name](History-of-the-name) \| Frequently-Asked-Questions \| [Next: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  
-Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index)  
 
+***
+[Prev: Value-Proposition](Value-Proposition) \| Frequently-Asked-Questions \| [Next: FAQs-Making-Money](FAQs-Making-Money)  
+Referenced by  [Contents](Contents) | [index](index) | [Value-Proposition](Value-Proposition)  
 

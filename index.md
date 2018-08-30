@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Thu Aug 30 11:22:50 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Aug 30 15:09:05 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -31,6 +31,7 @@
 1. [Conveyor-Mistakes](Conveyor-Mistakes)
 1. [Conveyor-Problems](Conveyor-Problems)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)
+1. [Data-vs-Function](Data-vs-Function)
 1. [Early-Adopters](Early-Adopters)
 1. [Economics-of-Software](Economics-of-Software)
 1. [eco-systems](eco-systems)
@@ -38,6 +39,9 @@
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)
 1. [Exception-Handling](Exception-Handling)
 1. [Extending-Parts](Extending-Parts)
+1. [FAQs-Making-Money](FAQs-Making-Money)
+1. [FAQs-Smart-Programming](FAQs-Smart-Programming)
+1. [FAQs-Technical-Questions](FAQs-Technical-Questions)
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
 1. [Function-Part-Piping](Function-Part-Piping)
 1. [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)
@@ -99,6 +103,7 @@
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [Use-Cases](Use-Cases)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)
+1. [Value-Proposition](Value-Proposition)
 1. [ValueTypes](ValueTypes)
 1. [VDY-3D-file-parsing](VDY-3D-file-parsing)
 1. [Webinar-Questions](Webinar-Questions)

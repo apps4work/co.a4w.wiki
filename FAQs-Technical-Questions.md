@@ -82,3 +82,8 @@ Answer:  What a “Part” represents is decided by the programming, and deeper 
 For example, a Part may represent a garment, and the Parts inside the garment may represent the
 pieces that make up the garment.
 
+
+***
+[Prev: FAQs-Smart-Programming](FAQs-Smart-Programming) \| FAQs-Technical-Questions \| [Next: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  
+Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
+

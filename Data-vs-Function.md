@@ -19,3 +19,7 @@ Think of Google Drive or Waze.
 * Do they "contain" the directions from your office to the the airport? Well, sort of. They work it out from the maps they have; or may the get it from a server; or get more maps from the server; or they get help from a GPS satellite which they found from data they got from a server, which they found by asking another server. 
 
 The important point is that _**you don't care**_. You ask it for directions; it gives you the answer. It's the app's problem to figure out the answer. The Shirt App for Work knows about a Shirt in the same way that Waze knows the directions from your office to the Airport. It invented it out of things that it was told and that it knows and things that it found out, with whatever help from whatever server that it needed. At this point, _**you don't care**_.
+***
+[Prev: An-A4W-file ](An-A4W-file ) \| Data-vs-Function \| [Next: A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  
+Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [index](index) | [The-Production-Process-diagram](The-Production-Process-diagram) | [Types-and-Schemas](Types-and-Schemas)  
+
