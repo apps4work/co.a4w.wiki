@@ -86,7 +86,10 @@ That's our strategy.
 ![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
 
 
-***https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg
+
+
+
+***
 [Prev: Chapter-2-The-Solution](Chapter-2-The-Solution) \| Strategy \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index)  
 

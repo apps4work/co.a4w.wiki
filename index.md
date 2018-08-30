@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Thu Aug 30 09:16:21 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Aug 30 11:20:46 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -20,7 +20,11 @@
 1. [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)
 1. [Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)
 1. [Chapter-8-Conclusion](Chapter-8-Conclusion)
+1. [Chapter-of-people](Chapter-of-people)
+1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
+1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
+1. [Construction-Information](Construction-Information)
 1. [Contents](Contents)
 1. [Contents-Kirby](Contents-Kirby)
 1. [Converting-Measurements](Converting-Measurements)
@@ -34,6 +38,7 @@
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)
 1. [Exception-Handling](Exception-Handling)
 1. [Extending-Parts](Extending-Parts)
+1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
 1. [Function-Part-Piping](Function-Part-Piping)
 1. [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)

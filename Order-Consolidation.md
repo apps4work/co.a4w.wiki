@@ -82,7 +82,10 @@ And so we actually ship orders.
 
 
 
+
+
+
 ***
-[Prev: OPM-Ingestion-Process](OPM-Ingestion-Process) \| Order-Consolidation \| [Next: Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  
+[Prev: OPM-Ingestion-Process](OPM-Ingestion-Process) \| Order-Consolidation \| [Next: Construction-Information](Construction-Information)  
 Referenced by  [Contents](Contents) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process)  
 

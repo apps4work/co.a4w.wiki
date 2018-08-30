@@ -55,6 +55,9 @@ fixme
 
 
 
+
+
+
 ***
 [Prev: eco-systems](eco-systems) \| Open-Product-Licence \| [Next: Apps-For-Work](Apps-For-Work)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [index](index)  

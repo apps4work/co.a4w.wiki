@@ -68,6 +68,7 @@ Autototes
 OPM-Software-Structure
 OPM-Ingestion-Process
 Order-Consolidation
+Construction-Information
 
 Chapter-6-The-Part-Interface
 The-Part-Interface
@@ -107,15 +108,23 @@ co-a4w-create-A4wCreator
 Chapter-8-Conclusion
 
 Appendix
-Kirby-Questions-And-Answers
-Webinar-Questions
+
+
 
 Glossary
 
+Chapter-of-people
 Bill-Barnes
 Tribute-to-Michael
 
+Chapter-of-stuff-that-needs-to-find-a-place
+
 History-of-the-name
+Frequently-Asked-Questions
+Kirby-Questions-And-Answers
+Webinar-Questions
+
+Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book
 
 implementation-notes
 Part-Diff

@@ -58,7 +58,10 @@
 
 
 
+
+
+
 ***
-[Prev: History-of-the-name](History-of-the-name) \| implementation-notes \| [Next: Part-Diff](Part-Diff)  
-Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
+[Prev: Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book) \| implementation-notes \| [Next: Part-Diff](Part-Diff)  
+Referenced by  [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book) | [Chapter-of-stuff-thats-likely-going-be-in-the-book](Chapter-of-stuff-thats-likely-going-be-in-the-book) | [Contents](Contents) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
 

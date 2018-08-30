@@ -192,7 +192,10 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
+
+
 ***
-[Prev: Webinar-Questions](Webinar-Questions) \| Glossary \| [Next: Bill-Barnes](Bill-Barnes)  
-Referenced by  [Contents](Contents) | [index](index) | [Webinar-Questions](Webinar-Questions)  
+[Prev: Appendix](Appendix) \| Glossary \| [Next: Chapter-of-people](Chapter-of-people)  
+Referenced by  [Appendix](Appendix) | [Chapter-Glossary](Chapter-Glossary) | [Contents](Contents) | [index](index)  
 

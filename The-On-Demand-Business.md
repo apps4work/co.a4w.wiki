@@ -167,6 +167,9 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
+
+
 ***
 [Prev: Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) \| The-On-Demand-Business \| [Next: On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Home](Home) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [The-Project](The-Project)  

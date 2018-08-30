@@ -1,6 +1,6 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Aug 30 09:16:21 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Aug 30 11:20:46 EDT 2018. Do not edit this page.
 1. [Home](Home)
-378 Home.md
+398 Home.md
 0
 1. [Contents](Contents)
 28 Contents.md
@@ -16,7 +16,7 @@
 1070 The-Picking-Problem.md
 0
 1. [The-Big-Problem](The-Big-Problem)
-717 The-Big-Problem.md
+718 The-Big-Problem.md
 0
 1. [Hardware-mindset](Hardware-mindset)
 656 Hardware-mindset.md
@@ -37,7 +37,7 @@
 315 Utilization-of-Programming-Talent.md
 0
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)
-2960 Getting-Paid-for-Software.md
+2994 Getting-Paid-for-Software.md
 0
 1. [Economics-of-Software](Economics-of-Software)
 830 Economics-of-Software.md
@@ -56,10 +56,10 @@
 0
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)
 1. [Strategy](Strategy)
-1047 Strategy.md
+1089 Strategy.md
 0
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
-1553 The-Production-Process-diagram.md
+1563 The-Production-Process-diagram.md
 0
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 518 Introduction-To-The-On-Demand-Business.md
@@ -137,7 +137,7 @@
 4 The-RBT-System.md
 0
 1. [Humans-in-Automation](Humans-in-Automation)
-1399 Humans-in-Automation.md
+1403 Humans-in-Automation.md
 0
 1. [Levels-of-Automation](Levels-of-Automation)
 417 Levels-of-Automation.md
@@ -167,7 +167,10 @@
 2099 OPM-Ingestion-Process.md
 0
 1. [Order-Consolidation](Order-Consolidation)
-1386 Order-Consolidation.md
+1389 Order-Consolidation.md
+0
+1. [Construction-Information](Construction-Information)
+1270 Construction-Information.md
 0
 ## [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)
 1. [The-Part-Interface](The-Part-Interface)
@@ -261,24 +264,28 @@
 0
 ## [Chapter-8-Conclusion](Chapter-8-Conclusion)
 ## [Appendix](Appendix)
-1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
-170 Kirby-Questions-And-Answers.md
-0
-1. [Webinar-Questions](Webinar-Questions)
-656 Webinar-Questions.md
-0
-1. [Glossary](Glossary)
-997 Glossary.md
-0
+## [Glossary](Glossary)
+## [Chapter-of-people](Chapter-of-people)
 1. [Bill-Barnes](Bill-Barnes)
 6 Bill-Barnes.md
 0
 1. [Tribute-to-Michael](Tribute-to-Michael)
 5 Tribute-to-Michael.md
 0
+## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [History-of-the-name](History-of-the-name)
 858 History-of-the-name.md
 0
+1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
+6602 Frequently-Asked-Questions.md
+0
+1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
+170 Kirby-Questions-And-Answers.md
+0
+1. [Webinar-Questions](Webinar-Questions)
+656 Webinar-Questions.md
+0
+## [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
 1. [implementation-notes](implementation-notes)
 14 implementation-notes.md
 0
@@ -301,5 +308,5 @@
 
 ***
 [Prev: Home](Home) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
-Referenced by  [Contents](Contents) | [Home](Home) | [index](index)  
+Referenced by  [Chapter-Glossary](Chapter-Glossary) | [Chapter-of-stuff-thats-likely-going-be-in-the-book](Chapter-of-stuff-thats-likely-going-be-in-the-book) | [Chapter-of-stuff-thats-needs-to-find-a-place](Chapter-of-stuff-thats-needs-to-find-a-place) | [Contents](Contents) | [Home](Home) | [index](index)  
 

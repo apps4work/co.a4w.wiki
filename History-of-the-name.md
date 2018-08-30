@@ -79,7 +79,10 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 
+
+
+
 ***
-[Prev: Tribute-to-Michael](Tribute-to-Michael) \| History-of-the-name \| [Next: implementation-notes](implementation-notes)  
-Referenced by  [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) | [Contents](Contents) | [index](index) | [Tribute-to-Michael](Tribute-to-Michael)  
+[Prev: Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) \| History-of-the-name \| [Next: Frequently-Asked-Questions](Frequently-Asked-Questions)  
+Referenced by  [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) | [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) | [Chapter-of-stuff-thats-needs-to-find-a-place](Chapter-of-stuff-thats-needs-to-find-a-place) | [Contents](Contents) | [index](index)  
 

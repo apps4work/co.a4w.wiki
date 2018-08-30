@@ -1,7 +1,10 @@
 > fixme. task assigned to Kirby.
 
 
+
+
+
 ***
-[Prev: Glossary](Glossary) \| Bill-Barnes \| [Next: Tribute-to-Michael](Tribute-to-Michael)  
-Referenced by  [Contents](Contents) | [Glossary](Glossary) | [index](index) | [Order-Consolidation](Order-Consolidation)  
+[Prev: Chapter-of-people](Chapter-of-people) \| Bill-Barnes \| [Next: Tribute-to-Michael](Tribute-to-Michael)  
+Referenced by  [Chapter-of-people](Chapter-of-people) | [Contents](Contents) | [index](index) | [Order-Consolidation](Order-Consolidation)  
 

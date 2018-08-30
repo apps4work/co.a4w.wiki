@@ -69,3 +69,8 @@ No matter whether the labor is cheap, and it has no need to be, the process of m
 Even if human hands are deemed to be better than robot hands at the construction of an individual seem those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
 
 So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): set of distinct machines optimizes to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
+
+***
+[Prev: Order-Consolidation](Order-Consolidation) \| Construction-Information \| [Next: Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  
+Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [index](index) | [Order-Consolidation](Order-Consolidation) | [We-Can-Do-Better](We-Can-Do-Better)  
+

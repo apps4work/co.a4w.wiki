@@ -86,6 +86,9 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+
+
+
 ***
 [Prev: The-Digital-Product](The-Digital-Product) \| eco-systems \| [Next: Open-Product-Licence](Open-Product-Licence)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [The-Digital-Product](The-Digital-Product)  

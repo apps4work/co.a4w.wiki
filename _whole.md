@@ -1,7 +1,9 @@
-Whole file automatically generated on Thu Aug 30 09:16:21 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Aug 30 11:20:46 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
 How Apps For Work revolutionize Product Development
+
+![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
 
 ## Start Here; Read This First
 > The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
@@ -15,6 +17,16 @@ and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- p
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
 Our initial focus is the [Garment Industry](The-Garment-Industry), and we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
+
+## The Style of This Book
+![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
+
+***
+![dave and kirby](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+
+
+
+
 
 
 
@@ -41,9 +53,9 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Aug 29 14:28:28 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Aug 30 11:11:04 EDT 2018. Do not edit this page.
 1. [Home](Home)
-378 Home.md
+398 Home.md
 0
 1. [Contents](Contents)
 28 Contents.md
@@ -59,7 +71,7 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 1070 The-Picking-Problem.md
 0
 1. [The-Big-Problem](The-Big-Problem)
-717 The-Big-Problem.md
+718 The-Big-Problem.md
 0
 1. [Hardware-mindset](Hardware-mindset)
 656 Hardware-mindset.md
@@ -80,7 +92,7 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 315 Utilization-of-Programming-Talent.md
 0
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)
-2960 Getting-Paid-for-Software.md
+2994 Getting-Paid-for-Software.md
 0
 1. [Economics-of-Software](Economics-of-Software)
 830 Economics-of-Software.md
@@ -98,8 +110,11 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 1465 Misunderstanding-Book-Returns.md
 0
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)
+1. [Strategy](Strategy)
+1089 Strategy.md
+0
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
-1553 The-Production-Process-diagram.md
+1563 The-Production-Process-diagram.md
 0
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 518 Introduction-To-The-On-Demand-Business.md
@@ -177,7 +192,7 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 4 The-RBT-System.md
 0
 1. [Humans-in-Automation](Humans-in-Automation)
-1399 Humans-in-Automation.md
+1403 Humans-in-Automation.md
 0
 1. [Levels-of-Automation](Levels-of-Automation)
 417 Levels-of-Automation.md
@@ -207,7 +222,10 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 2099 OPM-Ingestion-Process.md
 0
 1. [Order-Consolidation](Order-Consolidation)
-1392 Order-Consolidation.md
+1389 Order-Consolidation.md
+0
+1. [Construction-Information](Construction-Information)
+1270 Construction-Information.md
 0
 ## [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)
 1. [The-Part-Interface](The-Part-Interface)
@@ -301,24 +319,31 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 0
 ## [Chapter-8-Conclusion](Chapter-8-Conclusion)
 ## [Appendix](Appendix)
-1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
-170 Kirby-Questions-And-Answers.md
-0
-1. [Webinar-Questions](Webinar-Questions)
-656 Webinar-Questions.md
-0
+## [Chapter-Glossary](Chapter-Glossary)
 1. [Glossary](Glossary)
 997 Glossary.md
 0
+## [Chapter-of-people](Chapter-of-people)
 1. [Bill-Barnes](Bill-Barnes)
 6 Bill-Barnes.md
 0
 1. [Tribute-to-Michael](Tribute-to-Michael)
 5 Tribute-to-Michael.md
 0
+## [Chapter-of-stuff-thats-needs-to-find-a-place](Chapter-of-stuff-thats-needs-to-find-a-place)
 1. [History-of-the-name](History-of-the-name)
 858 History-of-the-name.md
 0
+1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
+6602 Frequently-Asked-Questions.md
+0
+1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
+170 Kirby-Questions-And-Answers.md
+0
+1. [Webinar-Questions](Webinar-Questions)
+656 Webinar-Questions.md
+0
+## [Chapter-of-stuff-thats-likely-going-be-in-the-book](Chapter-of-stuff-thats-likely-going-be-in-the-book)
 1. [implementation-notes](implementation-notes)
 14 implementation-notes.md
 0
@@ -420,6 +445,9 @@ b.	Online
 
 
 
+
+
+
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 # What the problem is – You care because you have this pain.
 
@@ -441,6 +469,9 @@ What people want: “what I want, how I want it, when I want it”
 * The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 * There a particular challenge facing established companies in the sector - 
 [The Incumbent Dilemma](The-Incumbent-Dilemma)
+
+
+
 
 
 
@@ -549,6 +580,9 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 
 
+
+
+
 # FILE:[The-Picking-Problem](The-Picking-Problem) 
 
 What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
@@ -602,6 +636,9 @@ We use a Marker once; it has to be created automatically, and to have the matchi
 
 
 
+
+
+
 # FILE:[The-Big-Problem](The-Big-Problem) 
 The Big Problem for us is the feature - and not necessarily a bug - of the Garment Industry that 
 
@@ -615,6 +652,7 @@ The Big Problem - for the industry - is that this is an archaic approach to info
 
 The industry looks to the future and sees technology like BlockChain and IoT, yet have as little clue as to what they will do with them as most other industries. They wonder which technology will be the most disruptive. 
 And they so this navel gazing while the real answer is staring them in the face. 
+![blockchain](https://248qms3nhmvl15d4ne1i4pxl-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/dilbert-april20.gif)
 
 
 
@@ -648,6 +686,9 @@ And that is largely a question about how software works.
 
 
 
+
+
+
 # FILE:[Hardware-mindset](Hardware-mindset) 
 
 The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many many pairs of scissors and the hands wielding them.
@@ -667,6 +708,9 @@ Throughout the product design and manufacturing process is it self-evident that 
 The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+
+
+
 
 
 
@@ -814,6 +858,9 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
+
+
 # FILE:[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
 The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going out of business even with that 100% markup.
@@ -842,6 +889,9 @@ For a moment, let's pretend that the cost of manufacturing a garment is actually
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
+
+
+
 
 
 
@@ -1007,6 +1057,9 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
+
+
 # FILE:[Attractive-Math](Attractive-Math) 
 FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
 
@@ -1021,6 +1074,9 @@ The most obvious mathematical characteristic we look for is
 aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
 
 This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
+
+
+
 
 
 
@@ -1138,12 +1194,18 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
+
+
+
 # FILE:[Getting-Paid-for-Software](Getting-Paid-for-Software) 
 I am older than software. At least I am older than the word 'software', if not the concept.
+So I have the dubious benefit of having seen it all.
 
 It's a manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'Brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
-fixme: add image of company market values
+fixme: add image of company market values (this isn't the best one, I want the bbule chart I sent kirby but I cant find it)
+
+![company values](https://i.redditmedia.com/1xy9tPLNlGsP9t1K90DpWUlqmW-qinNBpiaoVZ2wqZo.png?fit=crop&crop=faces%2Centropy&arh=2&w=960&s=2fc2f38d6b929c378a7f05f90ce2a87f)
 
 But creating value and appropriating value are two different issues.
 The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found get people to play for it.
@@ -1173,7 +1235,10 @@ Not the one time charge that this customer paid, but the current list price.
 Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. 
 And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
 
+![selling customers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ImjZdn_RecJ-9KNgZ6ZfNP0dTV-ogVloSFb0KlQsas5OeazJ)
+
 This was the entire strategy of Computer Associates. They bought up companies with locked-in customers and maintenance contracts, and screwed them.
+
 
 ... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
 
@@ -1238,6 +1303,7 @@ It is the company buying you for an undisclosed price, and selling selling you t
 Facebook is a company worth hundreds of billions whose market value is built largely on its ability to sell the private property of the people dumb enough to entrust it to them. 
 It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. 
 Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
+![banks](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz219D5PsPwfkweC8kdL7A_1yJbA3EPTmcYzdTYmiaDZCpKWbAMw)
 
 Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
 
@@ -1298,6 +1364,9 @@ No procurement officer risked his career. No Brand had to gamble on whether the 
 It was a straightforward bargain between the person who adds the value and the person who gets the benefit. 
 
 Like a market is supposed to be.
+
+
+
 
 
 
@@ -1434,6 +1503,9 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
+
+
 # FILE:[The-Incumbent-Dilemma](The-Incumbent-Dilemma) 
 > FIXME: add context. "Imagine you are an IBM salesman in the 1970's...
 
@@ -1476,6 +1548,9 @@ If you're an established provider of software in the Garment industry it is an o
 > fixme: add payload. 
 
 BUT ... that death spiral of delayed investment decision "works" only if the invest in the new technology does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
+
+
+
 
 
 
@@ -1536,6 +1611,9 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
+
+
 # FILE:[Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) 
 > Kirby's words. daves problem: where does it fit and what's the the 'so what?'
 
@@ -1552,6 +1630,9 @@ One challenge in converting the industry, much like it once was in the book busi
 The philosophy is one of “on the shelf” versus “on demand and direct to customer.” Both models could be considered successful, depending on how one measures. _dave: too vague. They ARE successful, and the measure is the correct one, not a matter of 'maybe' or 'chose the ,measure that works'_ The “sweet spot” is to determine how much inventory needs to be on the shelf to entice the purchase, and how much needs to be fulfilled on demand and direct to consumer to make the sale. This shits the focus to customer satisfaction, i.e. providing consumer with the garments they want in the sizes they need, making products both readily available and with the right fit. The primary difficulty is that we cannot measure sales that don’t happen, which makes it difficult to estimate market size and anticipate the “sweet spot.”
 
 In addition to the sales and fulfillment argument, the dramatic reduction of waste and the eco-friendly approach to reduced inventory and direct fulfillment should be explored.
+
+
+
 
 
 
@@ -1634,6 +1715,9 @@ Making it *cost* nothing, but *pricing* above nothing is a strategic blunder aki
 
 
 
+
+
+
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
@@ -1690,8 +1774,12 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
+
+
+
 # FILE:[Strategy](Strategy) 
-In my career, I learnt three things about straregy
+
+In my career, I learnt three things about [strategy](http://dilbert.com/strip/2016-12-22)
 
 1. Everybody wants to talk about strategy.
 
@@ -1700,13 +1788,15 @@ In my career, I learnt three things about straregy
 3. Any one with a fancy job title including the word "Strategy" is about to retire just as soon his stock options vest.
 
 Dilbert knows what a strategy is.
-
-> fixme insert that dilbert comic strip about strategy.
+![we dont do that](images/we-dont-do-that.jpg)
+> fixme insert that dilbert comic strip about strategy. (I cant find the whole strip of which this is the key frame. This is better)
+![cups](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6)
 
 A strategy is a decision **not** to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
 
-> fixme, side bar on what a brainstorm isn't. ref de Bono
+> fixme, side bar on what a brainstorm isn't. ref de Bono (the following isn't the best)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt)
 
 ## Strengths and Weakness
 "Strengths and Weakness" is the typical start of a strategy brainstorm, particularly when looking at then opposition.
@@ -1756,6 +1846,7 @@ All action planning should start with the one same question "What am I trying to
 If you dont know what you are trying to do it is extremely unlikely you will come up with the best way to do it.
 
 (Of course not knowing, or declaring, what you are trying to do is an excellent way of hiding, from yourself or others,  that fact that you don't know how to do it. See [Human decision making](Humans-in-Automation))
+![clear strategy](http://pix.makestrides.org/cartoons/Dilbert_Clear-Strategy.jpg)
 
 The Attacking King is probably trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
 While the gold and daughter are fiercely defended, or, imprisoned by the Seige, the bulk of the wealth is largely undefended, and up for grabs.
@@ -1767,11 +1858,19 @@ So the Attacking King grabs them, and the Defending King fires his Defense Strat
 Even a casual observation of the history of humanity shows that wars are unproductive at best and almost always vastly destructive. 
 The Attacking King should realize that the vast majority of the wealth at stake is the wealth has yet to be created. 
 
-His best strategy is to get together with the Defending King, organize the country to do science, develop knowledge and technology, and set up free and fair markets so that the people can do what they do best - take care of their interests - in a way that generates more wealth for everybody - including the Kings.
+His best strategy is to get together with the Defending King, organize the country to do science, develop knowledge and technology, and set up free and fair markets, regulated to prevents its intrinsic self-destructive behavior, so that the people can do what they do best - take care of their own interests - in a way that generates more wealth for everybody - including the Kings.
+
+
+That's our strategy.
+
+![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
+
 
 
 
 # FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
+> fixme. could use some pictures. may be a 'diagram'.
+
 Imagine a fully automated product design and manufacturing process.
 
 A human describes what they want, and  a series of robots and machines in a process orchestrated by computers turn the concept into a physical manifestation.
@@ -1883,6 +1982,9 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
+
+
 # FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
 > Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
 
@@ -1904,6 +2006,9 @@ Speed, and value – exactly what you wanted when you wanted it….and you paid 
 What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
 
 The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
+
+
+
 
 
 
@@ -2097,6 +2202,9 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
+
+
 # FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
 ### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
 
@@ -2136,6 +2244,9 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
+
+
+
 # FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
 ### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
 
@@ -2151,6 +2262,9 @@ and
 My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
 
 Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+
+
+
 
 
 
@@ -2221,6 +2335,9 @@ These things become possible because the `Part Interface` creates the fiction th
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
 
 It's not Rocket Science, It's Computer Science!
+
+
+
 
 
 
@@ -2364,8 +2481,14 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+
+
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 fixme
+
+
+
 
 
 
@@ -2450,6 +2573,9 @@ The intention of the Part interface is to eliminate the second case. It cannot, 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
 	
+
+
+
 
 
 
@@ -2621,6 +2747,9 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
+
+
 # FILE:[Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) 
 This book talks a lot about the benefit to the Brands, and the benefits and threats to establish tool vendors, and benefits to software nerds.
 
@@ -2676,6 +2805,9 @@ May be we are all in the Information processing business.
 
 
 
+
+
+
 # FILE:[Chapter-3-The-Project](Chapter-3-The-Project) 
 how to make the solution happen – how does it get done. Why we Might Succeed, what you should do
 
@@ -2687,6 +2819,9 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 * [what has happened before – revolutions, self interest, – like this - PC, Apps for phones, if they can make money they will come.
  how it is not magic , and not trivial, and not just “what’s being done”
  hard but doable, established/reliable but not boring and old. ](Why-we-Might-Succeed)
+
+![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
+
 
 
 
@@ -2766,6 +2901,9 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
+
+
+
 # FILE:[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
@@ -2786,6 +2924,9 @@ This make this happen, we need
 3. and a [way to get paid](How-To-Get-Paid).
 
 And we have to get some [data and programs to prime the pump](Priming-The-Pump).
+
+
+
 
 
 
@@ -2908,6 +3049,9 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
+
+
+
 # FILE:[Programming-System](Programming-System) 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
 
@@ -2928,6 +3072,9 @@ You'll note that there is a continuing strategy here of making problems into com
 6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
 
 7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
+
+
+
 
 
 
@@ -3064,11 +3211,17 @@ Our solution involves multiple steps:
 
 
 
+
+
+
 # FILE:[Why-Java](Why-Java) 
 
 > fixme.
 
 tl;dr; because [portability](A4W-is-a-Portable-Object) and "traffic cop" ref (example](OPM-Software-Structure)
+
+
+
 
 
 
@@ -3195,6 +3348,9 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
+
+
+
 # FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
 # Data Files, Programs, Classes, Objects 
 
@@ -3223,6 +3379,9 @@ In reality there's a lot more to being a Shirt than its color. More realisticall
 Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
 
 Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
+
+
+
 
 
 
@@ -3330,6 +3489,9 @@ Therefore the true ("should be") canonicalized form of data exchange between two
 
 ### Types
 NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
+
+
+
 
 
 
@@ -3503,10 +3665,16 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
+
+
 # FILE:[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
+
+
 
 
 
@@ -3662,6 +3830,9 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
+
+
 # FILE:[Potential-Factory-Apps](Potential-Factory-Apps) 
 Factory – 
 * Production Planning
@@ -3687,6 +3858,9 @@ Factory –
 	* Invoicing – outstanding, paid, etc.
 	* Inventories – ATS – Available to Sell
 * Augmented Reality (order of operations, sewing instructions) app, should we really be writing and creating this?
+
+
+
 
 
 
@@ -3758,10 +3932,16 @@ Industry –
 
 
 
+
+
+
 # FILE:[Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
+
+
 
 
 
@@ -3820,6 +4000,9 @@ Industry –
 
 
 
+
+
+
 # FILE:[Humans-in-Automation](Humans-in-Automation) 
 > fixme, orphan page
 
@@ -3865,6 +4048,8 @@ This means human decision-makers to distain facts especially when they are preci
 
 After the fact, when the results of their decision are in, they will studiously avoid studying data that measures the result against the target. (which has, of course, never been declared), and their use of data is limited to cherry picking results that show they were right.
 
+![executive use of numbers](http://www.anecdote.com/blogimages/dilbert_20strategic_20planning1_small.jpg)
+
 
 To give a specific example, (modelled closely on a real life instance), suppose human decision maker needed to predict the result of a coin toss. 
 
@@ -3905,6 +4090,9 @@ Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry.
 
 
 
+
+
+
 # FILE:[Levels-of-Automation](Levels-of-Automation) 
 The OPM factory is not completely automated.
 
@@ -3915,6 +4103,9 @@ The principle innovative automation is [The RBT System](The-RBT-System) which au
 2. Sewing. We deem that the quality of a seam produced by human seamstress outclasses the quality of seams produced without humans, and we expect this to be true for the foreseeable future (which isn't _necessary_ that long). We see that Quality Assurance will require a human for even longer.
 
 3. Packing and Shipping.  We order consolidation completely automatically. When an order of several garments arrives at the final packing and shipping station is is in a series of totes, that contain the order, the whole order, and nothing but that order, not matter how separated in time and space the constituent garments, or the parts of the garments, have been. However We look at leaders like Amazon and observe that while they automate materials movement, they use humans, not only to do order consolidation, but, like us, to pack and ship the end product. We don't know how to do that part with robots either!
+
+
+
 
 
 
@@ -3939,6 +4130,9 @@ On-Demand manufacturing is not 1-Off manufacturing; It is 100,000 "1-offs". It d
 
 fixme: so optimization is different
 fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
+
+
+
 
 
 
@@ -4035,6 +4229,9 @@ The advantages of a shared buffer are:
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+
+
+
 
 
 
@@ -4209,6 +4406,9 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
+
+
 # FILE:[Conveyor-Problems](Conveyor-Problems) 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
 
@@ -4223,6 +4423,9 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 1. They are inflexible. A Conveyor goes from A to B; that never changes. If there is a branch in the flow of work it was engineering in, at considerable expense. We made [some mistakes](Conveyor-Mistakes) in the design of the conveyors that are really hard to fix after the fact.
 
 The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Autototes)".
+
+
+
 
 
 
@@ -4241,6 +4444,9 @@ computability, and bill
 ## mistakes avoided
 Quality & Parts
 Shipping lanes
+
+
+
 
 # FILE:[Autototes](Autototes) 
 Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
@@ -4275,6 +4481,9 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
 
 1. A questionable design point is whether it can pick up and put down its payload without human intervention. This is largely a matter of price.  It is somewhat a matter of size. If the goals is to have a 100 totes sit in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention, then may be they dont need pick up /put down capabilities. 
+
+
+
 
 
 
@@ -4408,6 +4617,9 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
+
+
 # FILE:[OPM-Ingestion-Process](OPM-Ingestion-Process) 
 The purpose of the [OnPointManfacturing Factory](On-Demand-Manufacturing-Factory) is to manufacturer garments represented as a [Digital Product](The-Digital-Product), and more specifically the file format we call an [App-For-Work](Apps-For-Work).
 
@@ -4506,6 +4718,9 @@ It considers
 > fixme. more?
 
 
+
+
+
 # FILE:[Order-Consolidation](Order-Consolidation) 
 
 [Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
@@ -4524,6 +4739,7 @@ I wanted an emulator that would do math and prove something.)
 My emulator deadlocked soon after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
 
 ## Deadlocking
+![deadlock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbimCwysYL20VFu2voqcN6L-iNk59-k-NnC0q6ZUmKprigY8lb)
 A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
 give precedence to cars that are already on the roundabout over those trying to enter. 
 
@@ -4534,7 +4750,7 @@ The core problem is that the totes aren't independent of each other. As far as B
 
 But totes are part of an order, and an order isn't complete until all of the parts are complete.
 
-The problem was Order Consolidation: accumulating all the totes that make up an order, before sending the whole order, and nothing but the order, to shipping.
+The problem was Order Consolidation: accumulating all the totes that make up an order, before sending the order, the whole order, and nothing but the order, to shipping.
 My clever automated order consolidation deadlocked the factory.
 
 Except that it didn't, but it looked like it did.
@@ -4589,10 +4805,88 @@ And so we actually ship orders.
 
 
 
+
+
+
+# FILE:[Construction-Information](Construction-Information) 
+> fixme dictation garbling
+
+
+## Making Clothes for Programmers
+(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+Making clothes for programmers is much the same as making clothes for normal people).
+
+Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
+I once led a team of people who involved in making nuclear submarines. It's basically the same process: you cut up steel into pieces and then you weld them back together again.
+
+If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
+
+And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere". 
+So let's imagine that a woman is a naked sphere and our job, Mister programmer, is to put clothes on her.
+
+If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
+
+The problem is that the only material we have make to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman. On the other hand if you cut out a segment of the circle. (That's like cutting a slice of pizza out of a pizza for you technical people) and then join the pizza together along the cut lines, you have to bend the pizza into a cone in order to get the join to work.
+
+Your pizza, made into a cone, will fit the woman who is a sphere the better than your flat cloth. Not much better; it would fit better if she were cone shaped.
+
+If you cut your pizza with a wavy line and join the wavy lines together you can change exactly how the pizza fits the woman. 
+
+For example if you make the cuts so that they are convex to the piece of pizza that you're removed, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
+
+tl;dr; we we cut pieces of cloth and join them back together again because we can turn to the 2D cloth into 3D shapes that fit the target 3D shape. 
+
+So the skill of a technical dress designer is to figure out what 2D shapes will make the right 3D shape that the creative dress designer wants.
+
+An obvious question that a programmer would ask was how does the person who actually assembles the pieces know which pieces put yourself together. 
+
+The obvious answer is that the technical pattern designer tells her. Obvious yes. True no.
+
+In typical garment making someone that further down the line is going to have to figure out how the pieces go together, and mostly they figure it out because they "just know".
+
+_"That's a sleeve. It gets so into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
+
+This is all very well for people to do, but it's a bit hard for robots to do. It's also a bit hard for people to do if they are given patterns that aren't normal patterns. 
+
+Being a programmer I typically pick an example that illustrates the extreme of a problem. So I ask what if the garment is  a jacket for a dog. Apparently this offends people but I don't know why, as there is quite a healthy industry in making jackets for dogs. The problem with the jacket for dogs is how do you know which is the arm hole and which is the leg hole? 
+
+An example that offends people less is the project that we did for the Boston Symphony Orchestra. This was a set of fine-looking evening wear - long dresses and Tails. That's dresses for the women and Tails for the men, mostly.
+
+Except that the patterns designed by gaBi something (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
+
+The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
+
+No seamstress was capable of picking out the pieces of the BSO foxtrot uniform using "I just know".
+
+The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
+
+The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes (but see [20x20](20x20)), and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
+
+But there is no way that it be economic for a unit of one, to train a seamstress in the particular pattern of which she will only ever make one.
+
+Instead the On Demand Manufactory (did I just make a new word?) makes clothes by composing operations that seamstresses know how to do, have been trained how to do, and do remarkable well, into the construction of a garment that the seamstresses have never seen before, and likely will never see again.
+
+She won't even make one, she will make some part of a pattern along with other sewers in the factory making other parts of the pattern until the sum of the parts is the Garment. 
+
+Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translate the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
+
+Therefore it is essential to digitize the instructions for constructing the Garment out of the pieces.
+
+>fixme: ungarble this: 
+For the kids we've had the Colossus of the numerically controlled and it has been fed with visual patterns but the process Beyond cutting is just something done with cheap labor. 
+
+No matter whether the labor is cheap, and it has no need to be, the process of manufacturing on the end products has to be as automatically as the process of cutting them.
+
+Even if human hands are deemed to be better than robot hands at the construction of an individual seem those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
+
+So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): set of distinct machines optimizes to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
 # FILE:[Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
+
+
 
 
 
@@ -4648,6 +4942,9 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
+
+
 
 
 
@@ -4816,6 +5113,9 @@ are also permitted)
 
 
 
+
+
+
 # FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
@@ -4857,6 +5157,9 @@ For example, it may be expensive in elapsed time, computation resources or real 
 1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
 
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
+
+
 
 
 
@@ -5006,6 +5309,9 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
+
+
 # FILE:[Mutability-of-Parts](Mutability-of-Parts) 
 ## Can a Part be changed?
 
@@ -5078,6 +5384,9 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
+
+
 # FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
@@ -5088,6 +5397,9 @@ Recall that a Part is a connection from a name to a ValueType and Value, and it 
 Where a Part's value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.
 
 Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
+
+
+
 
 
 
@@ -5212,6 +5524,9 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
+
+
+
 # FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
@@ -5229,6 +5544,9 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 2. `.remove(partname)`  remove any existing property with the argument partname.
 
 2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
+
+
+
 
 
 
@@ -5459,6 +5777,9 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
+
+
+
 # FILE:[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
@@ -5563,6 +5884,9 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
+
+
+
 # FILE:[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 
 A `Part Wrapper` adds value to (ie. changes!) an existing `Part` and  presents the result as a `Part`. It does not actually change the Part - it just makes it appear to have changed. See [Changing a Part](The-Part-Interface---Changing-a-Part) to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.
@@ -5610,6 +5934,9 @@ Wrappers often need to change Part's that are deeper than the direct descendants
 
 For example, suppose the function of the Area wrapper it to add the Area value to any Part of a Part that has Height and Width properties.
 > May be that's what `Parts.wrappingIterable(wrapped_part, Part p -> new AreaWrapper(p));` does anyway?
+
+
+
 
 
 
@@ -5796,6 +6123,9 @@ Another example
 
 
 
+
+
+
 # FILE:[Exception-Handling](Exception-Handling) 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
 
@@ -5846,6 +6176,9 @@ A client might:
 ```
 
  
+
+
+
 
 
 
@@ -6022,6 +6355,9 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
+
+
 # FILE:[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
@@ -6038,6 +6374,9 @@ The `|` composes the two commands by making the output of the first command be t
 Writing the commands `find` and `wc` is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.
 
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
+
+
+
 
 
 
@@ -6119,6 +6458,9 @@ An App For Work is a specialized WAR containing a PartFunction as it's mainpart,
 The function would work equally well if its invocation is directly programmed, ` fp.apply(parts) ` by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that's what an A4W manager actually does.)
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
+
+
+
 
 
 
@@ -6304,6 +6646,9 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
+
+
 # FILE:[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
@@ -6411,6 +6756,9 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
+
+
 # FILE:[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
@@ -6443,6 +6791,9 @@ This is a relatively simple example, but the same technological approach works f
 The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
+
+
+
 
 
 
@@ -6604,6 +6955,9 @@ Valuetypes.
 
 
 
+
+
+
 # FILE:[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
@@ -6633,6 +6987,9 @@ Valuetypes.
 
 FIXME:
  (Which implies that a "receiving system" for a Part(STP) should have a ValueType class available (in its classpath) for each valueType that it needs to deserialize [if not  you are stuck with the /n/v/pair/hierachy of the values of that valueType] [unless you object-serialized the valueType object from the source system, which might also object-serialise the value].
+
+
+
 
 
 
@@ -6736,6 +7093,9 @@ This chapter is the detailed explanation of Apps For Work
 
 
 
+
+
+
 # FILE:[An-A4W-file](An-A4W-file) 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
@@ -6761,6 +7121,9 @@ The important things that humans do with an A4W are
 
 
 See [A4W file Technical Structure](A4W-Technical-Structure)
+
+
+
 
 
 
@@ -6906,12 +7269,18 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
+
+
 # FILE:[A4W-Technical-Structure](A4W-Technical-Structure) 
 * An A4W is a file - it can be manipulated using well known file operations such as copy, delete and attach to email
 * An A4W contains a collection of files, in a collection of folders, so it is actually a file in a well-known specialized format - a ZIP file. It can be created by "zipping" a folders, containing the appropriate files and folders.
 * (Fixme: the following is true but not yet useful. It depends on significant function derive from the JAR's Main program.) An A4W is "executable" meaning that it can be interpreted as a program by an appropriate programming system; specifically by a (Java Virtual Machine) JVM. To make this possible, the A4W is a specialized form of ZIP in a well-known format - a Java ARchive (JAR) file.
 * An A4W is "browsable"  specifically it can be deployed in a Web Application Server and browsed from a browser To make this possible, the A4W is a specialized form of JAR file in a well-known format - a Web ARchive (WAR) file.
 * An A4W is a "service" (fixme: better word?) - meaning that Server functions can be applied to it. This requires a Web Application Server that has been enabled for Part Servicing, and the A4W WAR file created so that it is a "service". see [Making an A4W a service](Making-an-A4W-a-service).
+
+
+
 
 
 
@@ -6987,6 +7356,9 @@ An A4W is a Part stored in a file, in a standard file format (WAR), than can be 
 3. Registering the A4W in the Server's A4W Registry  (which is available if the server is [A4W Aware](Making-a-Server-A4W-aware)) so that the Part is available to other Part's in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See [Technical details](Technical-details-for-A4W-registration)
 
 These behaviors are automatically added to a Part when an A4W is created by `CreateA4W`. These are default behavoirs but an A4W can provide its own implementation of them.
+
+
+
 
 
 
@@ -7191,6 +7563,9 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
+
+
 # FILE:[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
@@ -7333,6 +7708,9 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
+
+
 # FILE:[A4W-Managers](A4W-Managers) 
 
 
@@ -7348,6 +7726,9 @@ The way that the A4W Manager shows that choices of A4Ws and the way that it perm
 
 An A4W Manager is a specialized form of A4W Function.
 The implementation of an A4W Manager is an A4W that contains a Part that is a specialized Part Function. That is to say it is that function that this particular Part has that makes it special; there is nothing special about how it is made into an A4W or used as an A4W. [fixme. the exception is the first manager which has to be bootstrapped in the creation process.] Therefore an A4W manager might be acquired, installed and opened just like any other A4W. Since this typically involves using an A4W Manager, there is the "bootstrap" exception. The first A4W manager on a server must be installed without an A4W manager, so the Web Application Server's WAR deployment mechanism must be used. This gives the Server owner control of the system; for example by deploying an A4W Manager that does or does not permit the installation of 'user' A4W Managers.
+
+
+
 
 
 
@@ -7491,10 +7872,16 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
+
+
 # FILE:[Chapter-8-Conclusion](Chapter-8-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
+
+
 
 
 
@@ -7569,105 +7956,6 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) 
-
-### Your process is automated from order through shipping the completed garment. Tell us about that technology.
-[answer](Levels-of-Automation)
-
-
-  
-
-### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
-[answer](On-Demand-is-not-for-Everything)
-
-  
-  
-
-### For some people listening, I’m sure they’re thinking producing in the US has to be more expensive and therefore not something they can entertain. Can you tell us what they’re missing with that assumption?
-[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)
-
-
-
-
-### You are working with about 50 brands that you create and fulfill e-commerce orders for on-demand. Tell us about your factory setup, capabilities and capacity
-[answer](Chapter-5-The-OnPointManufacturing-Factory)
-
-  
-
-### Your business is ideal for online orders and consumers’ demand for instant gratification. Tell us how it works? 
-
-  
-
-### Your process is automated from order through shipping the completed garment. Tell us about that technology.
-
-answer [Levels-of-Automation](Levels-of-Automation)
-  
-
-### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
-anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
-
-  
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Webinar-Questions](Webinar-Questions) 
-Webinar Questions
-
-1. You are working with 50 brands, tell us about your factory set up capabilities. 
-	1. Thanks for including us!
-	1. We divide the apparel business into two models:
-		1. You are either making inventory to sit on a shelf
-		1. Or you are making it on demand for your customer
-	1. A lot of talk about micro factory/sample room—This is a serious high-volume business—Not a toy! We currently have 30 million SKU’s (and expect to be at 50 million by the end of the year) and when fully staffed—2 STD 6 Panel Dresses/ a minute! 
-	1. The biggest challenge is setting up a product—You have to be very accurate. Gerber 8.5/2 Samples/Order of Operations- Its easy, but it takes time.
-	1. Understanding that on demand starts with the designer and must go through to the customer is not just manufacturing—What will make this model even more competitive is when we can optimize from beginning to end. It is not particularly hard or complicated—we just have to think about it differently than we did 100 years ago. We basically compare what we did a zillion years ago—now it is time to rethink it and those that do will win.
-
-2. Your business is ideal for online orders and consumer’s demand for instant gratification?
-	1. Our business is ideal for online orders, but we also feel that as retail changes it also works perfectly—We believe the “store of the future” will be much more—you go to a store, pick your style, (feel it, touch it, maybe try on a sample size?), personalize it, order it, and it arrives the next day—exactly how you want it. That’s value that everybody wants. 
-
-3. Your process is automated from order through shipping. Tell us about the technology.
-	1. We have a saying, “if we touch it, we have lost money.” Everything has to be automated. So, our system; we developed in house. Here is how it works—it takes the order online—sends to the cutter—then there are 2 buckets, one with type of cloth and a second with the color of cloth. ($$$Accumulate orders until ready.) Is this in the right place? $$$ In the morning the cutter $$$$$$$$-- The Gerber Virtek Laser System shows on the table. Pull out 23 yards 8” of this type of material in this color. The Gerber 2500 (robotic arm) cuts all the $$premeasured$$ pieces. The laser system points out each piece (in reverse sewing order)—it is then put in a tote and on the conveyer (RBT) system (which was inspired by the Ford- In Line System). In line is the most efficient for a single product but takes weeks to change over. With our conveyer system we can (and do) change over every 1.5 seconds. Type of equipment needed: single needle (15), color of thread (white thread 8), type of operation (i.e. left sleeve, for Taylar Leigh dress)—4 sewers highly qualified sewer or that $$$. Which one will get through the fastest? (i.e. Sally only has 2 totes.)
-
-4. On Demand is not really about moving an entire production run out of Asia. How should we be thinking about it?
-	1. Either/and model meaning not one or other
-	1. Testing
-	1. Fill In 
-	1. Spikes in demand- new color
-
-5. For some people thinking “costs” in the US are more expensive. What are they missing with that assumption?	
-	1. Two answers: 
-		1. I would start by saying value—Focus on the value you can bring your customers by giving them what they want. I believe the industry leaves money on the table—Let them choose what they want, how they want it, in the color they want, etc. etc. 
-		1. Yes, costs are super important but it’s not fair to do them in isolation. Cost of manufacturing is just one. Transportation, duties, taxes, cost of $$$, warehouse, multiple handling, returns, mark downs, to say nothing of people’s time, minimum run lengths, and risk management. 
 
 
 
@@ -7880,12 +8168,24 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
+
+
+# FILE:[Chapter-of-people](Chapter-of-people) 
+
 # FILE:[Bill-Barnes](Bill-Barnes) 
 > fixme. task assigned to Kirby.
+
+
+
 
 # FILE:[Tribute-to-Michael](Tribute-to-Michael) 
 > fixme, assigned to Kirby.
 
+
+
+
+# FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
 # FILE:[History-of-the-name](History-of-the-name) 
 
 We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
@@ -7967,11 +8267,680 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 
+
+
+
+# FILE:[Frequently-Asked-Questions](Frequently-Asked-Questions) 
+ PDF To Markdown Converter
+Debug View
+Result View
+ABSTRACT: VALUE PROPOSITION
+More than 35 years ago Autodesk developed and introduced what was considered a ‘new’ file extension
+called DXF, it allowed their solution AutoCAD 1.0 to communicate with other CAD systems...the last
+update to this ‘solution’ was 11 years ago. Still, the FAF industries still rely on this archaic method to
+develop their products and it is this type of communication and feckless interoperability between
+technologies that is stifling the industry.
+
+PAAT aims to solve this massive issue and all the technology connectivity issues that plague this global
+industry. Similar to how the AppStore and Google Play solve problems and empower the smartphone
+user, and at large, our world – our model is open and agnostic, and doesn’t necessitate invention of any
+new cumbersome, enterprise technologies; this can all be realized through our SmartTechPack , .stp file
+format.
+
+Like the downloadable/instantly accessible software application market, we too, are allowing a piece of
+software to be put into a space with other software and to function seamlessly and completely, no 1x
+API only connections. We are taking this model and constructing an ecosystem for the fashion,
+footwear and apparel sector. Today, the myriad of different tools and emerging solutions of the future,
+and the benefits of efficiencies and profitably they promise, are severely stifled and in most cases,
+entirely negated by the gross amount of dysconnectivity in this global industry. From textile design, body
+scanning solutions, product development, production, fabric/color management, supply chain partners,
+logistics, e-Commerce and on. The industry has been crippled by importing/exporting routines, analog
+processes, essentially, non-interoperability. The PAAT network will create new efficiencies across the
+value chain, between disparate solution providers. Our call of inclusivity spans the likes of educational
+institutions, brands, retailers, technology providers, environmental and sustainability leaders and all else
+in the middle of, or, on the margins of this multi-trillion-dollar industry.
+
+Data is the new currency, the new speed and our era’s most valuable asset. The apparel industry and its
+technology constituents have the technology to connect the concept to commercialization chain TODAY;
+this could be done now. PAAT envisions leveraging data and organizing it into an all-encompassing
+‘name value type hierarchy’ (this is nothing new in the technology software arena, frankly, it’s been
+going on for decades). More technically, we have an open source utility (.STP) which is organizing
+schemas and sub schemas of different programs. Within this open ecosystem, smart software will
+receive a garment’s data and understand through ML (Machine Learning) and AI (Artificial Intelligence)
+what else is needed to complete the garment, or even ‘sell’ the garment, through a congruence and
+aggregation of all the technology solutions that brought this product to fruition. This will in turn quicken
+the production stream, speed development times, address the fit epidemic, drive greater sustainability,
+democratize software for the educational sector, digitize and automate this oftentimes antiquated
+industry – and more. The productivity gains these connections will foster will revolutionize the FAF
+industry.
+
+One of the aspects that makes our effort so compelling is that no ‘new’ software has to be invented.
+Imagine this industry no longer being hamstrung with the kludge, inefficient and incomplete data
+
+transfer protocol of the DXF-AAMA, ASTM conversion routine. Furthermore, think of every component
+and silo in the concept to commercialization chain, no longer being disconnected, but rather, seamlessly
+connected. The key to this is in the creation of a network effect, again a time honored concept. With
+data that is securely accessible to programmers and organizations, we can change this industry for the
+better and for all; the brands, retailers, technology companies, coalitions, students and all related.
+
+Join us in truly utilizing the existing tools, solutions, programs and technologies of today in leveraging
+the data that exists to create a more profitable, responsible, equitable and environmentally conscious
+FAF industry; it’s an agnostic and open network which rewards all participants; please gain further
+understanding of our mission and the .STP by reviewing our FAQ’s and Technical Schematic below.
+
+FREQUENTLY ASKED QUESTIONS
+1.1: What does STP stand for?
+A: STP = Smart Tech Pack.
+
+1.2: What is an STP?
+A: STP is a machine-readable (and machine-processable) file that contains access to all information
+required for any component of a garment – all the way from design to retail.
+
+1.3: Is the STP new and revolutionary software?
+A: No, it utilizes the existing tools of today and is simply the next evolution to the existing tech pack. It is
+straightforward applications that leverage well-known, and somewhat commonplace, computer
+technology. It applies smart software to the manufacturing of products and is creating an open market
+for such software.
+
+1.4: Is the STP similar to a repository or gateway where someone’s software input can be translated
+and utilized by another software company’s solution?
+A: An STP is a repository in that it can hold the information, but it is also a gateway in that it knows how
+to retrieve any information it needs. Ideally, the data can be utilized, without translation, by another
+SW company’s solutions, but if translation is needed, the programming inside the STP knows where to
+find and invoke a translator for such.
+
+1.5: What do we have to do to make our SW tools integrate and communicate with the STP?
+A: This is done utilizing Java programming.
+
+1.6: What types of organizations can use, consume and integrate to an STP?
+A: Organizations that can add value to any part of the ideation, product design, technical development,
+manufacturing, marketing and selling of apparel will see a financial benefit.
+
+1.7: Who would want to join the PAAT Partner Network?
+A: Any company that wants to generate additional revenue. For example, CAD/CAM companies, 3D
+virtualization & related content solution providers, fit & scanning technology enterprises, PLM, SCM,
+ERP, manufacturing orgs, mills, dye companies, etc. Also, independent technologists & app developers
+that can help drive new development and shopping efficiencies in this global market.
+
+1.8: Does it cost anything to join PAAT and the STP community?
+A: No, access is open and free to all who wish and can integrate and contribute to the STP community.
+
+1.9: How does one join PAAT and the STP community?
+A: An organization or programmer can freely download the project (the interfaces, and support
+software) from GitHub, and can contribute to the project on GitHub if they wish, and can use the
+interfaces and support software to create STP compliant “smart software” - without any formality or
+cost (one can always find out more at http://www.paatinternational.com.)) Any Smart Software developers
+that wish to participate in the PAAT compensation program (i.e. get paid per unit produced) need to
+register at http://www.paatinternational.com (free) so that PAAT knows where to allocate the appropriate
+funds. A company must also designate their associated price and T&Cs (so that PAAT knows how much
+to charge) and the partner must also register each STP and their associated secret (key) for that
+STP. This way PAAT will know which STP’s accrue payments for a software/partner provider (so that
+PAAT will permit manufacturing only upon payment).
+
+2.1: How are my company’s solutions monetized with STPs?
+A: STP’s are commercialized once a product is made and each “contributor” to that product is
+remunerated.
+
+2.2: Who determines how much my company gets paid?
+A: You do. You set the price for your contribution, based on the business value you believe it provides;
+however, as in any market, the buyer decides whether to pay the price you ask or forgo the benefits you
+provide.
+
+2.3: Can people use my software without paying?
+A: Conceivably, however, they can’t make a product that your software helped specify unless they pay.
+The STP framework is for software that adds value to the specification of a product. If a user of your
+software doesn’t result in a specification that any one wants to produce, then no payment is made.
+
+2.4: Why should I take the risk that my software might be used when I may not get paid?
+A: Why should a user take the risk of using your software when it may not produce anything of value?
+The STP framework takes advantage of the fundamental cost dynamics of software: it costs essentially
+nothing to copy, distribute and execute, while creating a no-risk situation for the user, encouraging
+users to try your software, guaranteeing for them no cost unless it does something they value.
+However, it could add to services revenue if that’s an objective for your organization.
+
+2.5: How secure is the STP (TCP/IP, tokenization, etc.)?
+A: Security is an important topic, and there’s no silver bullet. The STP is a file, and it contains
+programming, using network communications, and it references a secret that relates to making money.
+It is therefore a target, in the same way that all files, programming and secrets are a target, and can be
+defended against using the same ways. STP files, and the programming inside, can be “signed” so that
+the source can be authenticated (in the same way that device drivers or Smartphone Apps are signed),
+and secrets are protected in servers the same way that banks protect bank account information.
+
+Transmissions are protected cryptographically in the same way as using a browser to send money
+through your online bank.
+
+2.6: How does the STP work if I want to buy 100,000 garments?
+A: While we expect human nature and technical capabilities will drive us towards bespoke products that
+reflect human uniqueness, there will still be long-run manufacturing, and therefore the question is
+reasonable. We expect long-run manufacturers to participate in the STP framework, to bid (using smart
+software) on manufacturing for companies that require high volumes, and to provide T&C’s that are
+favorable for those volumes.
+
+2.7: Is the STP/PAAT Interface proprietary property (Patented or copyrighted).
+A: No, except that we use copyright to ensure that partners abide by the framework, in the same way
+the Open Software software does (copyleft).
+
+2.8: What are the foundational software languages necessitated to join the PAAT network and
+integrate with an STP?
+A: The foundational technologies we use are Java, the language, the ability to execute Java on a desktop
+(a JVM) and the ability to execute a Java web application in a server (specifically a Web container such as
+Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
+that run on another). Implementations are likely to use other commonly known web oriented
+technologies - such as JavaScript, HTML etc., SQL and so on.
+
+2.9: Is it basic or advanced Java?
+A: To get data into your Java program, or, from your programming into an STP is fairly basic Java
+programming. What you do with the data is the hard part, and may well be advanced programming.
+That's the point of the STP: to eliminate getting and putting the data as a problem, and let programmers
+spend their efforts on the important work - doing smart things with the data.
+
+3.1: What does it mean to do ‘smart things’ with data?
+A: Any product starts as an idea. Before that idea can be turned into a product, the idea must be refined
+into precise specifications. That means the idea is captured as data, and then that data is added to or
+changed. The additions and changes may be directed by professionals applying their expertise, by
+designers expressing flair, or by purchasers making choices, through the GUI of a tool. In that case, the
+“smart software” is the tool that helps the person perform the specified action(s). In other cases, the
+smart software will perform operations without human intervention. For example, it may take and add a
+photo realistic rendering of a product, or the instructions for manufacturing the product using a
+particular tool, or re-sizing the product to fit a person, or verify that the product conforms to safety
+regulations, and so on.
+
+3.2: Does the programming have to be Java?
+A: Yes and no. Some of it must be Java as Java is the way into and the way out of the STP. And the STP
+physically contains some programming (this must be Java as well).
+
+3.3: How can I use non-Java languages?
+A: It’s easy, all one must do is use Java's Native Interface (JNI) to connect other languages.
+
+3.4: Why Java?
+A: We chose Java because it is the "portable language of the internet" and the STP is portable.
+
+3.5: What does "portable" mean?
+A: The STP can be treated as a file - stored, copied, attached to an email, etc. It can be used by the
+receiving system if it has some commonly available Java infrastructure.
+
+3.6 : What does "used by the receiving system" mean?
+A: This means that the content can be viewed, and possibly edited, by a human, and read by a program.
+
+3.7: Can an STP be used by a machine for reading or editing?
+A: Yes, as machines and factories become more and more automated this is going to become critically
+important. This will be a major factor in increasing accuracy and reducing time to market.
+
+3.8: What does my Java programming have to do?
+A: To use data from an STP your program must open the STP [STP.open( uri_of_stp );], and read the
+content by reading the Parts Interface. To make your data available to other STP users, your program
+must [implement com.smarttechpack.PartObject].
+
+3.9: What's that stuff in square brackets? [ Like this ]
+A: The content in the [ ] is the exact Java you must write (plus the typical "housekeeping" Java that any
+Java programmer knows).
+
+4.1: What is the Parts Interface?
+A: The Parts Interface is a very generic API for reading an Object structure.
+
+4.2: What is an Object?
+A: "Objects" are the basic unit of data and programming in most modern programming systems.
+Different systems use slightly different terminology, but it all comes down to much the same thing. The
+Object structure used by the Parts interface exactly matches the JSON data structure. An object consists
+of a set of named properties, and each property has a value, and the value can be a single value or an
+array of values, and each value can be a primitive or an Object.
+
+4.3: What is a primitive value?
+A: A primitive value is one of a String, Number, Boolean (True/false), or null (has no value).
+
+4.4: What is an Object value?
+A: See answer to "What is an object" above; this is a recursive definition, so that objects can contain
+objects which contain objects, potentially to infinity, but until every property is a primitive.
+
+4.5: What is a Part?
+A: A part is what we call the Objects with the STP, to distinguish them from Java Objects in general. A
+Part is an Object that implements the Part interface, and the Part interface defines the specific methods
+(subroutine calls or functions) that a program uses to ask a Part about what it contains.
+
+4.6: What is the "whole" called that is made up of Parts
+A: This, too, is also called a Part. We do not need an additional word for it because there's nothing
+different about a "Part that is a whole" from any other Part. For example, "a Part that is a whole" may
+find itself as a Part of a bigger whole. For example, a Part that is a top (whole) and a Part that is a pair of
+pants (whole) may become two parts of a Pant-suit Part, a whole. And a Part that's just a Part of a whole
+may get broken out and become a whole onto itself.
+
+4.7: If the Part Interface data structure matches JSON, why not just use JSON?
+A: This is because JSON isn't programming, it is just data. The goal is to have programs that do smart
+operations on data, so software must get the data into a program. If the data where in JSON, every
+receiving program must parse JSON into a programming object structure -- which is not a big deal -- and
+every sending program would have to create JSON - which is also no big deal -- except that converting to
+JSON and converting back from JSON adds up to an unnecessary, and heavyweight detour between two
+programs that want and have a simple data value.
+
+4.8: Do you use JSON at all?
+A: Yes. Any implementation of the Parts Interface can be "serialized" into JSON. That means the current
+values of all objects (and objects inside, etc.) are constant values. This is useful for communications (e.g.
+between a webserver and a browser), but it loses the benefit of the programming being able to decide
+values dynamically.
+
+4.9: What does a "Part" really represent?
+A: What a “Part” represents is decided by the programming, and deeper levels of semantic definition.
+For example, a Part may represent a garment, and the Parts inside the garment may represent the
+pieces that make up the garment.
+
+5.1: What does "deeper level of semantic definition" mean?
+A: Any given part has a set of named properties and each property has a value. The "deeper" level is a
+definition of what particular names and types of values are expected for any particular type of Part. For
+example, an expected 'name' might be 'color' and the expected value might be a RGB value like #ff
+(which is the RGB for 'red'). The "semantics" are that the letters c-o-l-o-r represent what people mean
+by 'color' and the value is interpreted as what a screen display means by RGB.
+
+5.2: Do you provide all the "deeper levels of semantic definition?
+A: “Deeper semantics,” could be articulated as an infinitely iterative Russian Stacking doll, and there are
+potentially an infinite number of interested parties. Rather than attempt to boil an infinite ocean we
+have broken the problem into a series of palatable steps:
+
+First where is the “data.” Answer: in the STP
+How can my program read it? Answer: The Part Interface
+What does the data available on the Part Interface mean? This means various parts, which,
+at a minimum my program can see the name, and the value, and possibly understands what it
+means. In many cases names that it does not recognize refer to things it does not need to
+understand. For these, obeying the minimal rules of being a good-citizen-program (“Don't touch
+things you don’t understand”) will work to limit the complexity and support future extensions
+non-disruptively.
+For some particular operations, your software will necessarily have to understand the
+semantics of some part of the data. We intend to facilitate you and some other software
+providers, with the same interest set, coming to a consensus on how to represent those
+semantics as a Part for that interest. Or, maybe we have already done it, and you can use what
+the consensus determined. The consensus is represented as a Part schema. You are free to
+define your own Part schema, but you may be limiting interoperability if you do.
+If it turns out that we get more than one Part schema for an area of interest, a program must
+be written - essentially, a “wrapper” that converts one to the other. While this may not be a
+perfect solution, it is a pragmatic solution in an imperfect world. The critical role of the STP is
+that the questions “how does the converter get control,” “where does the converter get the
+data to convert from,” & “where does the converter put the converted data,” all have a simple
+answer.
+5.3: Is there a typical level of effort that can be gauged or estimated to ‘integrate’ SW into the STP
+system?
+A: There are two parts in the journey between your data and the STP, and sizing the effort depends
+more on “where” “your data” is.
+
+Example: if “your data” is represented in an XML file. XML represents an object structure with named
+parts and values, entirely analogous to the Parts Interface (and to JSON - this is not a
+coincidence)! Making your data be accessible over the Parts interface, is a matter of parsing your XML
+(Open Source XML parsers are readily available) and mapping the XML parser’s output to the Part
+interface. This was just a couple of days work for a programmer new to XML parsers and the Parts
+Interface. But now it has been done, and it available as Open Source, thus, reducing the effort for any
+other case where data is available as XML. If you accept data as XML, then you already have a parser
+that turns that data into a program object structure. It should be relatively straightforward for you to
+interface from the Part Interface to your program object structure.
+
+5.4: Does an STP have a User Interface?
+A: The provision of UI’s for STPs is expected to be associated with programs that add-value to the
+STP. Basic UIs are provided to get started. There are basic User Interfaces for users to produce STPs and
+to view, and possibly edit, an STP. User Interfaces to produce an STP are line commands that construct
+an STP file from commonly found files, such as a DXF file, and basic classes (Java programs) to handle the
+file. This is like the ZIP line command. Instead the ZIP line command could be used to construct an
+STP. User interfaces for consuming an STP are GUIs that allow the user the see and explore the content
+of the STP. The GUI is available as a desktop GUI (by executing the STP as a JAR file). A browser based
+GUI is available when the STP is deployed, as a WAR, into a servlet container such as Tomcat or
+Glassfish. The line command UI that creates STPs inserts default (or improved) classes and files to
+create the GUIs for the user to see and explore the content.
+
+5.5: Does the STP have standards, if so, who and how are they agreed upon and created?
+A: The STP is built on many established standards - such as the ZIP file, Java programming, Open
+Packaging Conventions, the JAR and WAR conventions, etc., and uses and supports many data content
+standards - such as JSON, XML. Product specification information standards at the Parts interface are
+established by agreement and practiced among stakeholders.
+
+5.6: How is the STP accessed?
+A: The UIs provide human access to the content in an STP. The major direction of the STP is accessed by
+programs. A Java program can access an STP by treating it as a JAR file (i.e. adding it to the classpath of
+the program). More typically, a Program would access STPs provided to it dynamically. For example, a
+server would be set up to receive STPs (to perform some value-added function on them). The
+programming that it has access to accesses the STP and “listens” for new STPs being deployed and then
+reads the content using the Parts interface.
+
+5.7: Where is the STP hosted and who maintains it?
+A: Each STP is a file and can be kept wherever a file can be kept: on a disk drive, on a thumb drive, on a
+file server, attached to an email, etc. When it is being manipulated by a program it would typically be
+kept in a server running a Web servlet container. Note that a “server” doesn’t necessarily mean a big
+computer. A $35 Raspberry PI happily runs Tomcat. But if the STP calls for Photo-realistic rendering you
+may need more horsepower.
+
+5.8: What Web servlet containers are there?
+A: (See Web Container - Wikipedia)
+
+Open source Web containers
+
+Apache Tomcat (formerly Jakarta Tomcat) is an open source web container available under the
+Apache Software License.
+o Apache Tomcat 6 and above are operable as general application container (prior
+versions were web containers only)
+Apache Geronimo is a full Java EE 6 implementation by Apache Software Foundation.
+Enhydra, from Lutris Technologies.
+GlassFish from Oracle (an Application Server, but includes a web container).
+JBoss Application Server (now WildFly) is a full Java EE implementation by Red Hat Inc., division
+JBoss.
+Jetty, from the Eclipse Foundation. Also supports SPDY and WebSocket protocols.
+Jaminid contains a higher abstraction than servlets.
+Payara is another Application Server, derived from Glassfish.
+Winstone supports specification v2.5 as of 0.9, has a focus on minimal configuration and the
+ability to strip the container down to only what you need.
+Tiny Java Web Server (TJWS) 2.5 [1], small footprint, modular design.
+Virgo from Eclipse Foundation provides modular, OSGi based web containers implemented using
+embedded Tomcat and Jetty. Virgo is available under the Eclipse Public License.
+Commercial Web containers
+
+iPlanet Web Server, from Oracle.
+JBoss Enterprise Application Platform from Red Hat Inc., division JBoss is subscription-
+based/open-source Java EE-based application server.
+JRun, from Adobe Systems (formerly developed by Allaire Corporation).
+WebLogic Application Server, from Oracle Corporation (formerly developed by BEA Systems).
+Orion Application Server, from Iron Flare.
+Resin Pro, from Caucho Technology.
+ServletExec, from New Atlanta Communications.
+IBM WebSphere Application Server.
+SAP NetWeaver.
+tc Server, from SpringSource Inc.
+5.9: Are there redundant solutions in the STP (multiple providers of CAD, PLM, etc.)?
+A: Many competing solutions exist within the STP framework and possibly within a single STP. The goal
+of the STP is to enable competing solutions to have the data available so that they can compete, and
+provide value, and get compensation in relation to the value provided.
+
+6.1: Is there a developer community for and to support STPs?
+A: Yes, we have begun to build and support that community.
+
+6.2: What happens if somebody maliciously replaces my registration in an STP with their own
+registration ID? Do I lose money?
+A: No, he creates an STP that cannot be manufactured. Your registration ID (and the STP ID, together)
+identifies the secret that’s stored in the vault. It is the secret, not the ID, that is necessary to
+manufacture the STP. If one replaces it with their own ID, and references their own valid secret, that
+means your value-add has been “out-bid” - the customer has decided that your value-add isn’t worth
+what you charge, and that individual has developed the STP in a different direction. This makes the
+individual your competitor, not someone nefarious.
+
+6.3: How are my company’s solutions monetized with STPs?
+A: STP’s are commercialized once a product is made and consequently each ‘lending’ vendor that has
+contributed their specific data to this resultant process will be remunerated.
+
+6.4: Who determines how much my company gets paid?
+A: You do. You set the price for your contribution; but, as in any market, the buyer decides whether to
+pay the price you ask or forgo the benefit you provide.
+
+6.5: If a SW company releases bug fixes, new versions, etc. are there any repercussions with existing
+integrations into the STP?
+A: No. An STP physically contains some data and programming, and it can reference other data and
+programming that is not physically in the STP file. That which it physically contains (including any bugs)
+remains unchanged until some action, such as rebuilding with new classes, happens. (i.e. Applying a bug
+fix). That which is not in the file, is in some server somewhere on the internet and changes when that
+server changes it. An integration can mean creating STPs that reference a particular server (by placing
+basic or custom classes in the STP). Those STPs depend on the server and the interface to the server
+remaining in existence. It is easy to write a program that can “save as an STP” to “final values” in an STP,
+so that the dependency on things that might change, is removed (and also the ability to change when
+things change is removed - one can't have it both ways).
+
+6.6: Are there “Versioning” issues w/STP’s?
+A: An STP is a particular version of that STP, and contains standard classes of a particular version. An
+STP that is refined by a program can be considered a latest version of the STP. Think of this like editing a
+file. You can edit the file and save it, or you can make a copy and edit it, you can edit it and save it with a
+new name (“save as”). All of these operations can be performed on an STP. (“Can be” because it’s up to
+the Editor program as to whether it offers these functions). The “standard classes” in the STP would
+have the current version of those standard classes that are available to the program that is doing the
+“save” or “save as.” Thus, it is possible to replace old versions of the standard classes, or with custom
+versions of them. When an STP is deployed at a server, the standard classes and the STP “concierge”
+classes in the server, recognize the version (and other attributes of the STP) and may choose to wrap the
+incoming STP to make it behave differently. For example, the Concierge classes may recognize a V1 STP
+being deployed on a server that expects only V2 STPs, and, therefore, wrap the V1 STP in a PartWrapper
+that makes the V1 STP look like a V2 STP.
+
+6.7: What industry consortiums, governing bodies, etc. support the STP protocol?
+A: We are currently engaged with many of the leading technology providers in the industry and will be
+adding to this network and releasing partnership updates regularly.
+
+6.8: What makes the STP framework specific to a Garment?
+A: Nothing, except for agreements on specific deeper semantics. For example, if the STP contained the
+specification of a helicopter rotor blade, it needs additional semantics than for a cocktail dress, but the
+same STP/Part Interface works for both.
+
+6.9: The STP seems more complicated than early “standards.” Why isn’t it just a file (like a DXF file or
+a ZIP file or a Word doc or an XML file or a JSON file or a HTML file)?
+A: Firstly, it is a file, but it is reasonable to say that it’s not “just a file.” The principle difference is that an
+STP contains “programming.” That difference, and other differences, are because software engineers
+have learnt a lot about handling data in the decades since “standard files” first became commonplace.
+“Files” used to be compact, often binary and therefore cryptic. This may have been shortsighted, but
+certainly fitted the cost of computing back in those days. The cost of storage, transmission, and
+processing is now, quite literally and without hyperbole, multiple millions of times cheaper than it was a
+generation ago. So back then information was packed as tightly as possible. Remember all that money
+we saved in the 1980’s by not storing the first two digits of the year, and then spent in the 1990’s
+preparing for Y2K? By consuming extra storage and processing - now virtually cost free - the data can be
+far more self-describing, which means programs can be more robust and accepting to changes.
+Programs can, for example, locate the information they want, without being confused by information
+that has changed since the programming was written. They can often harmlessly ignore information
+they don’t understand, and/or they can handle the information using its self-description. The ultimate
+flexibility and future proofing is “programming.” The data in the file comes with its own guardian.
+Instead of a program looking into the file to find the data value that it needs, it asks the guardian for the
+data value, and the guardian knows where it put it, and the requesting program doesn’t care. That
+guardian can be a simple standard guardian that looks into a “standard file” (that’s also in the STP), or a
+special one that looks into a “private file” or a Smart program that knows how to compute the data, or
+one that knows some server somewhere on the internet to get the answer from, or any other way of
+getting the answer in the future. Almost no one actually looks inside a file -- if they did an individual
+would see zeros and ones, because that’s all there is inside a computer. They look at it with a program,
+and they see what the program chooses to show as the presentation of the file. A ZIP file is actually
+quite a complicated file format, but as far as most people are concerned it is something that is made
+(from files and folders) by the “zip” program, that can be made back into files and folders by “unzip,”
+and viewed as if it were files and folders by Windows Explorer (for example). An STP can be made using
+“zip,” opened by “unzip,” viewed as files and folders by Windows Explorer, but that’s not the best way
+to do it. STP’s come with programming that knows how to look at what’s inside the STP and show
+people. The program is inside the STP (at least to the extent that there’s enough to connect to
+something else, that you have, or somewhere on the Internet).
+
+7.1: How does the STP compare to the Web?
+A: The WEB came about because of a relatively simple technical innovation, built upon a strong existing
+infrastructure. The infrastructure was “the internet” (which existed before “the Web,” and the
+innovation was the definition of “how to ask for information” i.e. the HTTP protocol”), and “how to
+supply information” (i.e. the HTML file format). These two definitions have had a noticeable effect on
+the way humans distribute and obtain information. The STP wants to do the equivalent, but not
+expressly for programs distributing and obtaining product specification information, but also for
+providing a programming interface (The Part Interface) that answers “how to ask for product
+specification information” and “how to supply it.”
+
+7.2: Why is the STP compensation program changing the world of Software?
+A: Software delivers enormous value. Much of the value created in the last forty years is critically
+dependent on smart software to turn dumb machines into enormously useful devices. Software is a
+product like no other. It is created by a uniquely powerful intellectual process, but can be copied,
+distributed, and used at essentially zero cost. It is the most extreme form a leveraging the human brain
+to date. Yet, never in the brief history of software has there been an economic model that rewards the
+creators of software in relation to the value delivered. The mechanisms by which the producers of
+software get paid are invariably some form of trick. The level of compensation is essentially dependent
+on how good the ‘trick’ is. The biggest payoffs come from monopoly rents from the likes of IBM and
+then Microsoft, by tying software prices to established monopolies. At best, the appropriation of
+payment for the software was at the expense of destroying the unique physical properties of software -
+dongles that prevented the copying, distribution and free execution of the software. The internet era
+brought those physical properties to the fore, but came up with no better compensation model than
+advertising revenue. And then there’s a slew of tricks like services, lock in-subscriptions, trialware, foist
+ware, all the way through to paying for software with involuntary disclosure of your confidential
+information, and potentially, identity theft. The Open Source Software movement did wonders for
+software development and the development of the Internet, but has, in practice, and in spite of the
+intentions of the instigators, set the price of software at zero. The STP compensation does that - to a
+reasonable approximation (and only for a software that adds value to the Making of Things) - by tying
+the payment for the software to the production of something.
+
+7.3: How is the price of a garment manufactured and an STP determined?
+A: Software (e.g. a retail website) that is offering the garment for sale can query the PAAT Vault for the
+cost of a particular item. The retail site submits an STP and gets back a costed STP.
+
+7.4: What does the vault do to make a costed STP?
+A: The PAAT Vault determines the cost by examining the STP that represents the garment to determine
+each of the contributors to it, and consults the registration information for each contributor to find the
+compensation rules set by that contributor. In a simple case, each compensation is a currency value and
+the PAAT vault adds them up to get the “design cost.” More complicated cases require more
+computation than just adding, but in principle, it’s the same (and computers are proficient at
+computation).
+
+7.5: What about manufacturing costs?
+A: PAAT allows registration of manufacturing software and produces a manufacturing quote as output.
+That means the Smart Software that runs in the vault takes an STP as input and produces a
+manufacturing quote as an output which it stores in the STP.
+
+7.6: What does a costed STP contain?
+A: In the simplest case, it is the original STP and a price. In the general case, the costing may contain
+options, such as prices for several manufacturers, possibly with different prices for different delivery
+times, or different fabrics, etc. It also includes a breakdown of the costing of the design and
+manufacturing costs.
+
+7.7: What information beyond the price, such as the breakdown of the costing of the design and
+manufacturing costs for?
+A: To enable a retail, vendor, merchandizer the ability to offer the purchase choices based on prices.
+
+7.8: Must the retail website disclose the breakdown?
+A: No, the website can do anything it chooses, however, the customer doesn’t have to use that
+particular website.
+
+7.9: What is the Return Policy for a garment manufactured from an STP?
+A: The Return Policy is part of the T&C’s for the registered software.
+
+8.1: Isn’t it quite complicated if different suppliers chose different T&Cs?
+A: It is reasonable for suppliers of certain functions to make different business decisions. For example, a
+supplier of software that promises to fit a dress to your avatar, might assume the risk of the
+manufacturing cost of the dress if it doesn’t fit because the calculated measurements were wrong,
+whereas the dress manufacturer might guarantee that the dress they manufactured measures to the
+dimensions that they were given. Additionally, markets self-organize, and will organize around the
+simplicity vs. the control that customers want. It is our intention to make a market, not to dictate a
+market. For example, a retail website chooses how much they expose and how much they add value by
+simplifying this process. For example, Amazon guarantees certain return policies regardless of their
+supplier’s policies and/or mandates certain policies from their suppliers.
+
+8.2: Are you expecting every manufacturer to become a software company?
+A: No. No more than every account that uses a spreadsheet is “a software company.” Smart software
+companies will provide manufacturing costing and bidding software that can be configured to the
+parameters of a particular manufacturing unit.
+
+8.3: How does the STP help a low-labor-cost low-tech manufacturer?
+A: At the very least an STP provides an organized way for a low-tech manufacturer to receive
+manufacturing specifications, with no more than a browser. An STP can be uploaded to some other
+providers STP and it immediately becomes available for viewing. We expect that there will be STP
+storage providers providing value added services catering to these types of manufacturers.
+
+8.4: What else is there, I still have questions, can I submit my additional inquiries somewhere?
+A: Yes, please visit us at PAAT to submit additional questions, and feel free to share your thoughts and
+ideas while you’re there.
+
+TECHNICAL SCHEMATIC
+This is a offline tool, your data stays locally and is not send to any server!
+Feedback & Bug Reports
+# FILE:[Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) 
+
+### Your process is automated from order through shipping the completed garment. Tell us about that technology.
+[answer](Levels-of-Automation)
+
+
+  
+
+### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
+[answer](On-Demand-is-not-for-Everything)
+
+  
+  
+
+### For some people listening, I’m sure they’re thinking producing in the US has to be more expensive and therefore not something they can entertain. Can you tell us what they’re missing with that assumption?
+[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)
+
+
+
+
+### You are working with about 50 brands that you create and fulfill e-commerce orders for on-demand. Tell us about your factory setup, capabilities and capacity
+[answer](Chapter-5-The-OnPointManufacturing-Factory)
+
+  
+
+### Your business is ideal for online orders and consumers’ demand for instant gratification. Tell us how it works? 
+
+  
+
+### Your process is automated from order through shipping the completed garment. Tell us about that technology.
+
+answer [Levels-of-Automation](Levels-of-Automation)
+  
+
+### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
+anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Webinar-Questions](Webinar-Questions) 
+Webinar Questions
+
+1. You are working with 50 brands, tell us about your factory set up capabilities. 
+	1. Thanks for including us!
+	1. We divide the apparel business into two models:
+		1. You are either making inventory to sit on a shelf
+		1. Or you are making it on demand for your customer
+	1. A lot of talk about micro factory/sample room—This is a serious high-volume business—Not a toy! We currently have 30 million SKU’s (and expect to be at 50 million by the end of the year) and when fully staffed—2 STD 6 Panel Dresses/ a minute! 
+	1. The biggest challenge is setting up a product—You have to be very accurate. Gerber 8.5/2 Samples/Order of Operations- Its easy, but it takes time.
+	1. Understanding that on demand starts with the designer and must go through to the customer is not just manufacturing—What will make this model even more competitive is when we can optimize from beginning to end. It is not particularly hard or complicated—we just have to think about it differently than we did 100 years ago. We basically compare what we did a zillion years ago—now it is time to rethink it and those that do will win.
+
+2. Your business is ideal for online orders and consumer’s demand for instant gratification?
+	1. Our business is ideal for online orders, but we also feel that as retail changes it also works perfectly—We believe the “store of the future” will be much more—you go to a store, pick your style, (feel it, touch it, maybe try on a sample size?), personalize it, order it, and it arrives the next day—exactly how you want it. That’s value that everybody wants. 
+
+3. Your process is automated from order through shipping. Tell us about the technology.
+	1. We have a saying, “if we touch it, we have lost money.” Everything has to be automated. So, our system; we developed in house. Here is how it works—it takes the order online—sends to the cutter—then there are 2 buckets, one with type of cloth and a second with the color of cloth. ($$$Accumulate orders until ready.) Is this in the right place? $$$ In the morning the cutter $$$$$$$$-- The Gerber Virtek Laser System shows on the table. Pull out 23 yards 8” of this type of material in this color. The Gerber 2500 (robotic arm) cuts all the $$premeasured$$ pieces. The laser system points out each piece (in reverse sewing order)—it is then put in a tote and on the conveyer (RBT) system (which was inspired by the Ford- In Line System). In line is the most efficient for a single product but takes weeks to change over. With our conveyer system we can (and do) change over every 1.5 seconds. Type of equipment needed: single needle (15), color of thread (white thread 8), type of operation (i.e. left sleeve, for Taylar Leigh dress)—4 sewers highly qualified sewer or that $$$. Which one will get through the fastest? (i.e. Sally only has 2 totes.)
+
+4. On Demand is not really about moving an entire production run out of Asia. How should we be thinking about it?
+	1. Either/and model meaning not one or other
+	1. Testing
+	1. Fill In 
+	1. Spikes in demand- new color
+
+5. For some people thinking “costs” in the US are more expensive. What are they missing with that assumption?	
+	1. Two answers: 
+		1. I would start by saying value—Focus on the value you can bring your customers by giving them what they want. I believe the industry leaves money on the table—Let them choose what they want, how they want it, in the color they want, etc. etc. 
+		1. Yes, costs are super important but it’s not fair to do them in isolation. Cost of manufacturing is just one. Transportation, duties, taxes, cost of $$$, warehouse, multiple handling, returns, mark downs, to say nothing of people’s time, minimum run lengths, and risk management. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book) 
 # FILE:[implementation-notes](implementation-notes) 
 ## Implementation Notes
 #### [Technical details for A4W registration](Technical-details-for-A4W-registration)
 #### [VDY-3D-file-parsing](VDY-3D-file-parsing)
 #### [Part Diff](Part-Diff)
+
+
+
 
 
 
@@ -8084,6 +9053,9 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
+
+
 # FILE:[Use-Cases](Use-Cases) 
 ## Use Cases
 We want the STP to be used by other programmers. Therefore it should be simple to use, at least for simple tasks.
@@ -8096,6 +9068,9 @@ For adding new use cases there is [a template in the repository](https://github.
 
  1. [Converting Measurements](Converting-Measurements)
  2. [Changing Style Size](Changing-Style-Size)
+
+
+
 
 
 
@@ -8279,6 +9254,9 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+
+
+
 # FILE:[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
@@ -8311,6 +9289,9 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 * `asIterable()` wraps each subpart individually before returning.
 
 ***
+
+
+
 
 
 
@@ -8408,6 +9389,9 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
+
+
 
 
 
