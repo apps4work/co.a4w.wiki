@@ -13,22 +13,23 @@
     1. **What does A4W stand for?**
 Answer:  A4W = Smart Tech Pack.
 
-    1. **What does A4W stand for?**
-Answer:  A4W = Smart Tech Pack.
+    1. **What does STP stand for?**
+Answer:  STP = Smart Tech Pack. This is a term we used in the development of this project. We changed it. If that interests you, See why [here](History-of-the-name).
 
 
     1. **What is an A4W?**
-Answer:  A4W is a machine-readable (and machine-processable) file that contains access to all information
-required for any component of a garment – all the way from design to retail.
+Answer:  A4W is a machine-readable (and machine-processable) [file](An-A4W-file) that contains access to all information required for any component of a garment – all the way from design to retail.
 
 
 
 
 
     1. **Is the A4W new and revolutionary software?**
-Answer:  No, it utilizes the existing tools of today and is simply the next evolution to the existing tech pack. It is
-straightforward applications that leverage well-known, and somewhat commonplace, computer
-technology. It applies smart software to the manufacturing of products and is creating an open market
+Answer:  No, it utilizes the existing tools of today and, from the Point-Of-View of the garment industry, is simply an evolution to the existing tech pack. 
+It is
+straightforward application of well-known, and somewhat commonplace, computer
+technology. 
+It applies smart software to the manufacturing of products and is creating an open market
 for such software.
 
 
@@ -46,7 +47,7 @@ find and invoke a translator for such.
 
 
     1. **What do we have to do to make our SW tools integrate and communicate with the A4W?**
-Answer:  This is done utilizing Java programming.
+Answer:  This is done utilizing Java programming, the [A4W structure](Chapter-7-Apps-For-Work) and [he Part Interface](Chapter-6-The-Part-Interface)
 
 
 
@@ -54,7 +55,7 @@ Answer:  This is done utilizing Java programming.
 
     1. **What types of organizations can use, consume and integrate to an A4W?**
 Answer:  Organizations that can add value to any part of the ideation, product design, technical development,
-manufacturing, marketing and selling of apparel will see a financial benefit.
+manufacturing, marketing and selling of apparel will see a financial benefit. See [Early Adopters](Early-Adopters).
 
 
 
