@@ -120,6 +120,7 @@ Tribute-to-Michael
 Chapter-of-stuff-that-needs-to-find-a-place
 
 History-of-the-name
+Value-Proposition
 Frequently-Asked-Questions
 Kirby-Questions-And-Answers
 Webinar-Questions
