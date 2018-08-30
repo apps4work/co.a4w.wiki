@@ -1,3 +1,5 @@
+> fixme. could use some pictures. may be a 'diagram'.
+
 Imagine a fully automated product design and manufacturing process.
 
 A human describes what they want, and  a series of robots and machines in a process orchestrated by computers turn the concept into a physical manifestation.
