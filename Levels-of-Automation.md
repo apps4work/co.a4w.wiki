@@ -9,7 +9,7 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 2. Sewing. The quality of a seam produced by human seamstress outclasses the quality of seams produced without humans, and we expect this to be true for the foreseeable future (which isn't _necessary_ that long). We see that Quality Assurance will require a human for even longer.
 
-3. Packing and Shipping.  We order consolidation completely automatically. When an order of several garments arrives at the final packing and shipping station is is in a series of totes, that contain the order, the whole order, and nothing but that order, not matter how separated in time and space the constituent garments, or the parts of the garments, have been. However We look at leaders like Amazon and observe that while they automate materials movement, they use humans, not only to do order consolidation, but, like us, to pack and ship the end product. We don't know how to do that part with robots either!
+3. Packing and Shipping.  We do [order consolidation](Order-Consolidation) completely automatically. When an order of several garments arrives at the final packing and shipping station is is in a series of totes, that contain the order, the whole order, and nothing but that order, not matter how separated in time and space the constituent garments, or the parts of the garments, have been. However We look at leaders like Amazon and observe that while they automate materials movement, they use humans, not only to do order consolidation, but, like us, to pack and ship the end product. We don't know how to do that part with robots either!
 
 
 
