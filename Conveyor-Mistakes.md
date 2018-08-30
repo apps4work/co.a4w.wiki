@@ -32,9 +32,18 @@ At best it is a very tedious job; at worst it as reliable as a human.
 So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. The first dead we built was Shipping. You shipped the product that was in tote; how could possibly care were the tote goes next? 
 Well, it goes back to the start - which is cutting, which Bill and Kirby has thoughtful designed so that it was physically close - but not physically close enough to run a conveyor between them, or at least one that Bill left worth spending Kirby's money on. A human can take batches of empty totes over to cutting.  
-That means the second dead end - actually dead-beginning - was cutting.
+That means the second dead end - actually dead-beginning - was cutting. Why would we ever want to send a tote to cutting, other than the stack of empty totes hand carried from shipping?
 
-2. Don't dynamic values into steel or concrete. I won this one.
+2. Don't set dynamic values into steel (or concrete). I won this one. This was  [Order Consolidation]
+(Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
+Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where tote went.
+Easy stuff.
+It could even get cute. Send a 2-tote order to the 3-tote shoot if the 2-tote is already in use.
+Any programmer will know that is not the hard part. The hard part is all the exceptions. What to do when actual order patterns don't match the fixed hardware. What do I do with the the first tote of a three tote order, if the only available shoot is the two-tote shoot.  
+Actually I could cute with that. 
+I could park the first 2 totes of the three tote order in the 2 tote shoot and then move to the 3-tote shoot when it became available, but getting into hairy algorithms before long (though it would be fun little project), BUT the shoots are dead-ends, so I can't move the totes out.
+It doesn't take too long to realize that the "shoots" should be joined together in a loop so that any the combination  of orders would fit, and long as total number of totes for all the orders, fitted on the loop. (which, of course, it didn't, but that's a [whole different problem](Order-Consolidation))
+
 
 > fixme
 deadends
