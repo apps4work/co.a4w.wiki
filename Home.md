@@ -19,6 +19,10 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 ## The Style of This Book
 ![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
 
+***
+![dave and kirby](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+
+
 
 
 
