@@ -10,22 +10,22 @@
 
 
 
-    1. **What does STP stand for?**
-Answer:  STP = Smart Tech Pack.
+    1. **What does A4W stand for?**
+Answer:  A4W = Smart Tech Pack.
+
+    1. **What does A4W stand for?**
+Answer:  A4W = Smart Tech Pack.
 
 
-
-
-
-    1. **What is an STP?**
-Answer:  STP is a machine-readable (and machine-processable) file that contains access to all information
+    1. **What is an A4W?**
+Answer:  A4W is a machine-readable (and machine-processable) file that contains access to all information
 required for any component of a garment – all the way from design to retail.
 
 
 
 
 
-    1. **Is the STP new and revolutionary software?**
+    1. **Is the A4W new and revolutionary software?**
 Answer:  No, it utilizes the existing tools of today and is simply the next evolution to the existing tech pack. It is
 straightforward applications that leverage well-known, and somewhat commonplace, computer
 technology. It applies smart software to the manufacturing of products and is creating an open market
@@ -35,25 +35,24 @@ for such software.
 
 
 
-    1. **Is the STP similar to a repository or gateway where someone’s software input can be translated
-and utilized by another software company’s solution?**
-Answer:  An STP is a repository in that it can hold the information, but it is also a gateway in that it knows how
+    1. **Is the A4W similar to a repository or gateway where someone’s software input can be translated and utilized by another software company’s solution?**
+Answer:  An A4W is a repository in that it can hold the information, but it is also a gateway in that it knows how
 to retrieve any information it needs. Ideally, the data can be utilized, without translation, by another
-SW company’s solutions, but if translation is needed, the programming inside the STP knows where to
+SW company’s solutions, but if translation is needed, the programming inside the A4W knows where to
 find and invoke a translator for such.
 
 
 
 
 
-    1. **What do we have to do to make our SW tools integrate and communicate with the STP?**
+    1. **What do we have to do to make our SW tools integrate and communicate with the A4W?**
 Answer:  This is done utilizing Java programming.
 
 
 
 
 
-    1. **What types of organizations can use, consume and integrate to an STP?**
+    1. **What types of organizations can use, consume and integrate to an A4W?**
 Answer:  Organizations that can add value to any part of the ideation, product design, technical development,
 manufacturing, marketing and selling of apparel will see a financial benefit.
 
@@ -71,23 +70,23 @@ that can help drive new development and shopping efficiencies in this global mar
 
 
 
-    1. **Does it cost anything to join PAAT and the STP community?**
-Answer:  No, access is open and free to all who wish and can integrate and contribute to the STP community.
+    1. **Does it cost anything to join PAAT and the A4W community?**
+Answer:  No, access is open and free to all who wish and can integrate and contribute to the A4W community.
 
 
 
 
 
-    1. **How does one join PAAT and the STP community?**
+    1. **How does one join PAAT and the A4W community?**
 Answer:  An organization or programmer can freely download the project (the interfaces, and support
 software) from GitHub, and can contribute to the project on GitHub if they wish, and can use the
-interfaces and support software to create STP compliant “smart software” - without any formality or
+interfaces and support software to create A4W compliant “smart software” - without any formality or
 cost (one can always find out more at http://www.paatinternational.com.)) Any Smart Software developers
 that wish to participate in the PAAT compensation program (i.e. get paid per unit produced) need to
 register at http://www.paatinternational.com (free) so that PAAT knows where to allocate the appropriate
 funds. A company must also designate their associated price and T&Cs (so that PAAT knows how much
-to charge) and the partner must also register each STP and their associated secret (key) for that
-STP. This way PAAT will know which STP’s accrue payments for a software/partner provider (so that
+to charge) and the partner must also register each A4W and their associated secret (key) for that
+A4W. This way PAAT will know which A4W’s accrue payments for a software/partner provider (so that
 PAAT will permit manufacturing only upon payment).
 
 
@@ -100,8 +99,8 @@ PAAT will permit manufacturing only upon payment).
 
 
 
-    1. **How are my company’s solutions monetized with STPs?**
-Answer:  STP’s are commercialized once a product is made and each “contributor” to that product is
+    1. **How are my company’s solutions monetized with A4Ws?**
+Answer:  A4W’s are commercialized once a product is made and each “contributor” to that product is
 remunerated.
 
 
@@ -119,7 +118,7 @@ provide.
 
     1. **Can people use my software without paying?**
 Answer:  Conceivably, however, they can’t make a product that your software helped specify unless they pay.
-The STP framework is for software that adds value to the specification of a product. If a user of your
+The A4W framework is for software that adds value to the specification of a product. If a user of your
 software doesn’t result in a specification that any one wants to produce, then no payment is made.
 
 
@@ -128,7 +127,7 @@ software doesn’t result in a specification that any one wants to produce, then
 
     1. **Why should I take the risk that my software might be used when I may not get paid?**
 Answer:  Why should a user take the risk of using your software when it may not produce anything of value?
-The STP framework takes advantage of the fundamental cost dynamics of software: it costs essentially
+The A4W framework takes advantage of the fundamental cost dynamics of software: it costs essentially
 nothing to copy, distribute and execute, while creating a no-risk situation for the user, encouraging
 users to try your software, guaranteeing for them no cost unless it does something they value.
 However, it could add to services revenue if that’s an objective for your organization.
@@ -137,11 +136,11 @@ However, it could add to services revenue if that’s an objective for your orga
 
 
 
-    1. **How secure is the STP (TCP/IP, tokenization, etc.)?**
-Answer:  Security is an important topic, and there’s no silver bullet. The STP is a file, and it contains
+    1. **How secure is the A4W (TCP/IP, tokenization, etc.)?**
+Answer:  Security is an important topic, and there’s no silver bullet. The A4W is a file, and it contains
 programming, using network communications, and it references a secret that relates to making money.
 It is therefore a target, in the same way that all files, programming and secrets are a target, and can be
-defended against using the same ways. STP files, and the programming inside, can be “signed” so that
+defended against using the same ways. A4W files, and the programming inside, can be “signed” so that
 the source can be authenticated (in the same way that device drivers or Smartphone Apps are signed),
 and secrets are protected in servers the same way that banks protect bank account information.
 Transmissions are protected cryptographically in the same way as using a browser to send money
@@ -151,10 +150,10 @@ through your online bank.
 
 
 
-    1. **How does the STP work if I want to buy 100,000 garments?**
+    1. **How does the A4W work if I want to buy 100,000 garments?**
 Answer:  While we expect human nature and technical capabilities will drive us towards bespoke products that
 reflect human uniqueness, there will still be long-run manufacturing, and therefore the question is
-reasonable. We expect long-run manufacturers to participate in the STP framework, to bid (using smart
+reasonable. We expect long-run manufacturers to participate in the A4W framework, to bid (using smart
 software) on manufacturing for companies that require high volumes, and to provide T&C’s that are
 favorable for those volumes.
 
@@ -162,7 +161,7 @@ favorable for those volumes.
 
 
 
-    1. **Is the STP/PAAT Interface proprietary property (Patented or copyrighted).**
+    1. **Is the A4W/PAAT Interface proprietary property (Patented or copyrighted).**
 Answer:  No, except that we use copyright to ensure that partners abide by the framework, in the same way
 the Open Software software does (copyleft).
 
@@ -171,7 +170,7 @@ the Open Software software does (copyleft).
 
 
     1. **What are the foundational software languages necessitated to join the PAAT network and
-integrate with an STP?**
+integrate with an A4W?**
 Answer:  The foundational technologies we use are Java, the language, the ability to execute Java on a desktop
 (a JVM) and the ability to execute a Java web application in a server (specifically a Web container such as
 Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
@@ -183,9 +182,9 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
 
     1. **Is it basic or advanced Java?**
-Answer:  To get data into your Java program, or, from your programming into an STP is fairly basic Java
+Answer:  To get data into your Java program, or, from your programming into an A4W is fairly basic Java
 programming. What you do with the data is the hard part, and may well be advanced programming.
-That's the point of the STP: to eliminate getting and putting the data as a problem, and let programmers
+That's the point of the A4W: to eliminate getting and putting the data as a problem, and let programmers
 spend their efforts on the important work - doing smart things with the data.
 
 
@@ -214,7 +213,7 @@ regulations, and so on.
 
 
     1. **Does the programming have to be Java?**
-Answer:  Yes and no. Some of it must be Java as Java is the way into and the way out of the STP. And the STP
+Answer:  Yes and no. Some of it must be Java as Java is the way into and the way out of the A4W. And the A4W
 physically contains some programming (this must be Java as well).
 
 
@@ -229,14 +228,14 @@ Answer:  It’s easy, all one must do is use Java's Native Interface (JNI) to co
 
 
     1. **Why Java?**
-Answer:  We chose Java because it is the "portable language of the internet" and the STP is portable.
+Answer:  We chose Java because it is the "portable language of the internet" and the A4W is portable.
 
 
 
 
 
     1. **What does "portable" mean?**
-Answer:  The STP can be treated as a file - stored, copied, attached to an email, etc. It can be used by the
+Answer:  The A4W can be treated as a file - stored, copied, attached to an email, etc. It can be used by the
 receiving system if it has some commonly available Java infrastructure.
 3.6 : What does "used by the receiving system" mean?**
 Answer:  This means that the content can be viewed, and possibly edited, by a human, and read by a program.
@@ -245,7 +244,7 @@ Answer:  This means that the content can be viewed, and possibly edited, by a hu
 
 
 
-    1. **Can an STP be used by a machine for reading or editing?**
+    1. **Can an A4W be used by a machine for reading or editing?**
 Answer:  Yes, as machines and factories become more and more automated this is going to become critically
 important. This will be a major factor in increasing accuracy and reducing time to market.
 
@@ -254,8 +253,8 @@ important. This will be a major factor in increasing accuracy and reducing time 
 
 
     1. **What does my Java programming have to do?**
-Answer:  To use data from an STP your program must open the STP [STP.open( uri_of_stp );], and read the
-content by reading the Parts Interface. To make your data available to other STP users, your program
+Answer:  To use data from an A4W your program must open the A4W [A4W.open( uri_of_stp );], and read the
+content by reading the Parts Interface. To make your data available to other A4W users, your program
 must [implement com.smarttechpack.PartObject].
 
 
@@ -310,7 +309,7 @@ objects which contain objects, potentially to infinity, but until every property
 
 
     1. **What is a Part?**
-Answer:  A part is what we call the Objects with the STP, to distinguish them from Java Objects in general. A
+Answer:  A part is what we call the Objects with the A4W, to distinguish them from Java Objects in general. A
 Part is an Object that implements the Part interface, and the Part interface defines the specific methods
 (subroutine calls or functions) that a program uses to ask a Part about what it contains.
 
@@ -381,7 +380,7 @@ by 'color' and the value is interpreted as what a screen display means by RGB.
 Answer:  “Deeper semantics,” could be articulated as an infinitely iterative Russian Stacking doll, and there are
 potentially an infinite number of interested parties. Rather than attempt to boil an infinite ocean we
 have broken the problem into a series of palatable steps:
-First where is the “data.” Answer: in the STP
+First where is the “data.” Answer: in the A4W
 How can my program read it? Answer: The Part Interface
 What does the data available on the Part Interface mean? This means various parts, which,
 at a minimum my program can see the name, and the value, and possibly understands what it
@@ -397,13 +396,13 @@ the consensus determined. The consensus is represented as a Part schema. You are
 define your own Part schema, but you may be limiting interoperability if you do.
 If it turns out that we get more than one Part schema for an area of interest, a program must
 be written - essentially, a “wrapper” that converts one to the other. While this may not be a
-perfect solution, it is a pragmatic solution in an imperfect world. The critical role of the STP is
+perfect solution, it is a pragmatic solution in an imperfect world. The critical role of the A4W is
 that the questions “how does the converter get control,” “where does the converter get the
 data to convert from,” & “where does the converter put the converted data,” all have a simple
 answer.
-    1. **Is there a typical level of effort that can be gauged or estimated to ‘integrate’ SW into the STP
-system?**
-Answer:  There are two parts in the journey between your data and the STP, and sizing the effort depends
+
+    1. **Is there a typical level of effort that can be gauged or estimated to ‘integrate’ SW into the A4W system?**
+Answer:  There are two parts in the journey between your data and the A4W, and sizing the effort depends
 more on “where” “your data” is.
 Example: if “your data” is represented in an XML file. XML represents an object structure with named
 parts and values, entirely analogous to the Parts Interface (and to JSON - this is not a
@@ -419,24 +418,24 @@ interface from the Part Interface to your program object structure.
 
 
 
-    1. **Does an STP have a User Interface?**
-Answer:  The provision of UI’s for STPs is expected to be associated with programs that add-value to the
-STP. Basic UIs are provided to get started. There are basic User Interfaces for users to produce STPs and
-to view, and possibly edit, an STP. User Interfaces to produce an STP are line commands that construct
-an STP file from commonly found files, such as a DXF file, and basic classes (Java programs) to handle the
+    1. **Does an A4W have a User Interface?**
+Answer:  The provision of UI’s for A4Ws is expected to be associated with programs that add-value to the
+A4W. Basic UIs are provided to get started. There are basic User Interfaces for users to produce A4Ws and
+to view, and possibly edit, an A4W. User Interfaces to produce an A4W are line commands that construct
+an A4W file from commonly found files, such as a DXF file, and basic classes (Java programs) to handle the
 file. This is like the ZIP line command. Instead the ZIP line command could be used to construct an
-STP. User interfaces for consuming an STP are GUIs that allow the user the see and explore the content
-of the STP. The GUI is available as a desktop GUI (by executing the STP as a JAR file). A browser based
-GUI is available when the STP is deployed, as a WAR, into a servlet container such as Tomcat or
-Glassfish. The line command UI that creates STPs inserts default (or improved) classes and files to
+A4W. User interfaces for consuming an A4W are GUIs that allow the user the see and explore the content
+of the A4W. The GUI is available as a desktop GUI (by executing the A4W as a JAR file). A browser based
+GUI is available when the A4W is deployed, as a WAR, into a servlet container such as Tomcat or
+Glassfish. The line command UI that creates A4Ws inserts default (or improved) classes and files to
 create the GUIs for the user to see and explore the content.
 
 
 
 
 
-    1. **Does the STP have standards, if so, who and how are they agreed upon and created?**
-Answer:  The STP is built on many established standards - such as the ZIP file, Java programming, Open
+    1. **Does the A4W have standards, if so, who and how are they agreed upon and created?**
+Answer:  The A4W is built on many established standards - such as the ZIP file, Java programming, Open
 Packaging Conventions, the JAR and WAR conventions, etc., and uses and supports many data content
 standards - such as JSON, XML. Product specification information standards at the Parts interface are
 established by agreement and practiced among stakeholders.
@@ -445,23 +444,23 @@ established by agreement and practiced among stakeholders.
 
 
 
-    1. **How is the STP accessed?**
-Answer:  The UIs provide human access to the content in an STP. The major direction of the STP is accessed by
-programs. A Java program can access an STP by treating it as a JAR file (i.e. adding it to the classpath of
-the program). More typically, a Program would access STPs provided to it dynamically. For example, a
-server would be set up to receive STPs (to perform some value-added function on them). The
-programming that it has access to accesses the STP and “listens” for new STPs being deployed and then
+    1. **How is the A4W accessed?**
+Answer:  The UIs provide human access to the content in an A4W. The major direction of the A4W is accessed by
+programs. A Java program can access an A4W by treating it as a JAR file (i.e. adding it to the classpath of
+the program). More typically, a Program would access A4Ws provided to it dynamically. For example, a
+server would be set up to receive A4Ws (to perform some value-added function on them). The
+programming that it has access to accesses the A4W and “listens” for new A4Ws being deployed and then
 reads the content using the Parts interface.
 
 
 
 
 
-    1. **Where is the STP hosted and who maintains it?**
-Answer:  Each STP is a file and can be kept wherever a file can be kept: on a disk drive, on a thumb drive, on a
+    1. **Where is the A4W hosted and who maintains it?**
+Answer:  Each A4W is a file and can be kept wherever a file can be kept: on a disk drive, on a thumb drive, on a
 file server, attached to an email, etc. When it is being manipulated by a program it would typically be
 kept in a server running a Web servlet container. Note that a “server” doesn’t necessarily mean a big
-computer. A $35 Raspberry PI happily runs Tomcat. But if the STP calls for Photo-realistic rendering you
+computer. A $35 Raspberry PI happily runs Tomcat. But if the A4W calls for Photo-realistic rendering you
 may need more horsepower.
 
 
@@ -500,9 +499,10 @@ ServletExec, from New Atlanta Communications.
 IBM WebSphere Application Server.
 SAP NetWeaver.
 tc Server, from SpringSource Inc.
-    1. **Are there redundant solutions in the STP (multiple providers of CAD, PLM, etc.)?**
-Answer:  Many competing solutions exist within the STP framework and possibly within a single STP. The goal
-of the STP is to enable competing solutions to have the data available so that they can compete, and
+
+    1. **Are there redundant solutions in the A4W (multiple providers of CAD, PLM, etc.)?**
+Answer:  Many competing solutions exist within the A4W framework and possibly within a single A4W. The goal
+of the A4W is to enable competing solutions to have the data available so that they can compete, and
 provide value, and get compensation in relation to the value provided.
 
 
@@ -515,28 +515,27 @@ provide value, and get compensation in relation to the value provided.
 
 
 
-    1. **Is there a developer community for and to support STPs?**
+    1. **Is there a developer community for and to support A4Ws?**
 Answer:  Yes, we have begun to build and support that community.
 
 
 
 
 
-    1. **What happens if somebody maliciously replaces my registration in an STP with their own
-registration ID? Do I lose money?**
-Answer:  No, he creates an STP that cannot be manufactured. Your registration ID (and the STP ID, together)
+    1. **What happens if somebody maliciously replaces my registration in an A4W with their own registration ID? Do I lose money?**
+Answer:  No, he creates an A4W that cannot be manufactured. Your registration ID (and the A4W ID, together)
 identifies the secret that’s stored in the vault. It is the secret, not the ID, that is necessary to
-manufacture the STP. If one replaces it with their own ID, and references their own valid secret, that
+manufacture the A4W. If one replaces it with their own ID, and references their own valid secret, that
 means your value-add has been “out-bid” - the customer has decided that your value-add isn’t worth
-what you charge, and that individual has developed the STP in a different direction. This makes the
+what you charge, and that individual has developed the A4W in a different direction. This makes the
 individual your competitor, not someone nefarious.
 
 
 
 
 
-    1. **How are my company’s solutions monetized with STPs?**
-Answer:  STP’s are commercialized once a product is made and consequently each ‘lending’ vendor that has
+    1. **How are my company’s solutions monetized with A4Ws?**
+Answer:  A4W’s are commercialized once a product is made and consequently each ‘lending’ vendor that has
 contributed their specific data to this resultant process will be remunerated.
 
 
@@ -551,15 +550,14 @@ pay the price you ask or forgo the benefit you provide.
 
 
 
-    1. **If a SW company releases bug fixes, new versions, etc. are there any repercussions with existing
-integrations into the STP?**
-Answer:  No. An STP physically contains some data and programming, and it can reference other data and
-programming that is not physically in the STP file. That which it physically contains (including any bugs)
+    1. **If a SW company releases bug fixes, new versions, etc. are there any repercussions with existing integrations into the A4W?**
+Answer:  No. An A4W physically contains some data and programming, and it can reference other data and
+programming that is not physically in the A4W file. That which it physically contains (including any bugs)
 remains unchanged until some action, such as rebuilding with new classes, happens. (i.e. Applying a bug
 fix). That which is not in the file, is in some server somewhere on the internet and changes when that
-server changes it. An integration can mean creating STPs that reference a particular server (by placing
-basic or custom classes in the STP). Those STPs depend on the server and the interface to the server
-remaining in existence. It is easy to write a program that can “save as an STP” to “final values” in an STP,
+server changes it. An integration can mean creating A4Ws that reference a particular server (by placing
+basic or custom classes in the A4W). Those A4Ws depend on the server and the interface to the server
+remaining in existence. It is easy to write a program that can “save as an A4W” to “final values” in an A4W,
 so that the dependency on things that might change, is removed (and also the ability to change when
 things change is removed - one can't have it both ways).
 
@@ -567,25 +565,25 @@ things change is removed - one can't have it both ways).
 
 
 
-    1. **Are there “Versioning” issues w/STP’s?**
-Answer:  An STP is a particular version of that STP, and contains standard classes of a particular version. An
-STP that is refined by a program can be considered a latest version of the STP. Think of this like editing a
+    1. **Are there “Versioning” issues w/A4W’s?**
+Answer:  An A4W is a particular version of that A4W, and contains standard classes of a particular version. An
+A4W that is refined by a program can be considered a latest version of the A4W. Think of this like editing a
 file. You can edit the file and save it, or you can make a copy and edit it, you can edit it and save it with a
-new name (“save as”). All of these operations can be performed on an STP. (“Can be” because it’s up to
-the Editor program as to whether it offers these functions). The “standard classes” in the STP would
+new name (“save as”). All of these operations can be performed on an A4W. (“Can be” because it’s up to
+the Editor program as to whether it offers these functions). The “standard classes” in the A4W would
 have the current version of those standard classes that are available to the program that is doing the
 “save” or “save as.” Thus, it is possible to replace old versions of the standard classes, or with custom
-versions of them. When an STP is deployed at a server, the standard classes and the STP “concierge”
-classes in the server, recognize the version (and other attributes of the STP) and may choose to wrap the
-incoming STP to make it behave differently. For example, the Concierge classes may recognize a V1 STP
-being deployed on a server that expects only V2 STPs, and, therefore, wrap the V1 STP in a PartWrapper
-that makes the V1 STP look like a V2 STP.
+versions of them. When an A4W is deployed at a server, the standard classes and the A4W “concierge”
+classes in the server, recognize the version (and other attributes of the A4W) and may choose to wrap the
+incoming A4W to make it behave differently. For example, the Concierge classes may recognize a V1 A4W
+being deployed on a server that expects only V2 A4Ws, and, therefore, wrap the V1 A4W in a PartWrapper
+that makes the V1 A4W look like a V2 A4W.
 
 
 
 
 
-    1. **What industry consortiums, governing bodies, etc. support the STP protocol?**
+    1. **What industry consortiums, governing bodies, etc. support the A4W protocol?**
 Answer:  We are currently engaged with many of the leading technology providers in the industry and will be
 adding to this network and releasing partnership updates regularly.
 
@@ -593,19 +591,18 @@ adding to this network and releasing partnership updates regularly.
 
 
 
-    1. **What makes the STP framework specific to a Garment?**
-Answer:  Nothing, except for agreements on specific deeper semantics. For example, if the STP contained the
+    1. **What makes the A4W framework specific to a Garment?**
+Answer:  Nothing, except for agreements on specific deeper semantics. For example, if the A4W contained the
 specification of a helicopter rotor blade, it needs additional semantics than for a cocktail dress, but the
-same STP/Part Interface works for both.
+same A4W/Part Interface works for both.
 
 
 
 
 
-    1. **The STP seems more complicated than early “standards.” Why isn’t it just a file (like a DXF file or
-a ZIP file or a Word doc or an XML file or a JSON file or a HTML file)?**
+    1. **The A4W seems more complicated than early “standards.” Why isn’t it just a file (like a DXF file or a ZIP file or a Word doc or an XML file or a JSON file or a HTML file)?**
 Answer:  Firstly, it is a file, but it is reasonable to say that it’s not “just a file.” The principle difference is that an
-STP contains “programming.” That difference, and other differences, are because software engineers
+A4W contains “programming.” That difference, and other differences, are because software engineers
 have learnt a lot about handling data in the decades since “standard files” first became commonplace.
 “Files” used to be compact, often binary and therefore cryptic. This may have been shortsighted, but
 certainly fitted the cost of computing back in those days. The cost of storage, transmission, and
@@ -620,7 +617,7 @@ they don’t understand, and/or they can handle the information using its self-d
 flexibility and future proofing is “programming.” The data in the file comes with its own guardian.
 Instead of a program looking into the file to find the data value that it needs, it asks the guardian for the
 data value, and the guardian knows where it put it, and the requesting program doesn’t care. That
-guardian can be a simple standard guardian that looks into a “standard file” (that’s also in the STP), or a
+guardian can be a simple standard guardian that looks into a “standard file” (that’s also in the A4W), or a
 special one that looks into a “private file” or a Smart program that knows how to compute the data, or
 one that knows some server somewhere on the internet to get the answer from, or any other way of
 getting the answer in the future. Almost no one actually looks inside a file -- if they did an individual
@@ -628,10 +625,10 @@ would see zeros and ones, because that’s all there is inside a computer. They 
 and they see what the program chooses to show as the presentation of the file. A ZIP file is actually
 quite a complicated file format, but as far as most people are concerned it is something that is made
 (from files and folders) by the “zip” program, that can be made back into files and folders by “unzip,”
-and viewed as if it were files and folders by Windows Explorer (for example). An STP can be made using
+and viewed as if it were files and folders by Windows Explorer (for example). An A4W can be made using
 “zip,” opened by “unzip,” viewed as files and folders by Windows Explorer, but that’s not the best way
-to do it. STP’s come with programming that knows how to look at what’s inside the STP and show
-people. The program is inside the STP (at least to the extent that there’s enough to connect to
+to do it. A4W’s come with programming that knows how to look at what’s inside the A4W and show
+people. The program is inside the A4W (at least to the extent that there’s enough to connect to
 something else, that you have, or somewhere on the Internet).
 
 
@@ -644,12 +641,12 @@ something else, that you have, or somewhere on the Internet).
 
 
 
-    1. **How does the STP compare to the Web?**
+    1. **How does the A4W compare to the Web?**
 Answer:  The WEB came about because of a relatively simple technical innovation, built upon a strong existing
 infrastructure. The infrastructure was “the internet” (which existed before “the Web,” and the
 innovation was the definition of “how to ask for information” i.e. the HTTP protocol”), and “how to
 supply information” (i.e. the HTML file format). These two definitions have had a noticeable effect on
-the way humans distribute and obtain information. The STP wants to do the equivalent, but not
+the way humans distribute and obtain information. The A4W wants to do the equivalent, but not
 expressly for programs distributing and obtaining product specification information, but also for
 providing a programming interface (The Part Interface) that answers “how to ask for product
 specification information” and “how to supply it.”
@@ -658,7 +655,7 @@ specification information” and “how to supply it.”
 
 
 
-    1. **Why is the STP compensation program changing the world of Software?**
+    1. **Why is the A4W compensation program changing the world of Software?**
 Answer:  Software delivers enormous value. Much of the value created in the last forty years is critically
 dependent on smart software to turn dumb machines into enormously useful devices. Software is a
 product like no other. It is created by a uniquely powerful intellectual process, but can be copied,
@@ -675,7 +672,7 @@ advertising revenue. And then there’s a slew of tricks like services, lock in-
 ware, all the way through to paying for software with involuntary disclosure of your confidential
 information, and potentially, identity theft. The Open Source Software movement did wonders for
 software development and the development of the Internet, but has, in practice, and in spite of the
-intentions of the instigators, set the price of software at zero. The STP compensation does that - to a
+intentions of the instigators, set the price of software at zero. The A4W compensation does that - to a
 reasonable approximation (and only for a software that adds value to the Making of Things) - by tying
 the payment for the software to the production of something.
 
@@ -683,16 +680,16 @@ the payment for the software to the production of something.
 
 
 
-    1. **How is the price of a garment manufactured and an STP determined?**
+    1. **How is the price of a garment manufactured and an A4W determined?**
 Answer:  Software (e.g. a retail website) that is offering the garment for sale can query the PAAT Vault for the
-cost of a particular item. The retail site submits an STP and gets back a costed STP.
+cost of a particular item. The retail site submits an A4W and gets back a costed A4W.
 
 
 
 
 
-    1. **What does the vault do to make a costed STP?**
-Answer:  The PAAT Vault determines the cost by examining the STP that represents the garment to determine
+    1. **What does the vault do to make a costed A4W?**
+Answer:  The PAAT Vault determines the cost by examining the A4W that represents the garment to determine
 each of the contributors to it, and consults the registration information for each contributor to find the
 compensation rules set by that contributor. In a simple case, each compensation is a currency value and
 the PAAT vault adds them up to get the “design cost.” More complicated cases require more
@@ -705,15 +702,15 @@ computation).
 
     1. **What about manufacturing costs?**
 Answer:  PAAT allows registration of manufacturing software and produces a manufacturing quote as output.
-That means the Smart Software that runs in the vault takes an STP as input and produces a
-manufacturing quote as an output which it stores in the STP.
+That means the Smart Software that runs in the vault takes an A4W as input and produces a
+manufacturing quote as an output which it stores in the A4W.
 
 
 
 
 
-    1. **What does a costed STP contain?**
-Answer:  In the simplest case, it is the original STP and a price. In the general case, the costing may contain
+    1. **What does a costed A4W contain?**
+Answer:  In the simplest case, it is the original A4W and a price. In the general case, the costing may contain
 options, such as prices for several manufacturers, possibly with different prices for different delivery
 times, or different fabrics, etc. It also includes a breakdown of the costing of the design and
 manufacturing costs.
@@ -722,8 +719,7 @@ manufacturing costs.
 
 
 
-    1. **What information beyond the price, such as the breakdown of the costing of the design and
-manufacturing costs for?**
+    1. **What information beyond the price, such as the breakdown of the costing of the design and manufacturing costs for?**
 Answer:  To enable a retail, vendor, merchandizer the ability to offer the purchase choices based on prices.
 
 
@@ -738,7 +734,7 @@ particular website.
 
 
 
-    1. **What is the Return Policy for a garment manufactured from an STP?**
+    1. **What is the Return Policy for a garment manufactured from an A4W?**
 Answer:  The Return Policy is part of the T&C’s for the registered software.
 
 
@@ -775,10 +771,10 @@ parameters of a particular manufacturing unit.
 
 
 
-    1. **How does the STP help a low-labor-cost low-tech manufacturer?**
-Answer:  At the very least an STP provides an organized way for a low-tech manufacturer to receive
-manufacturing specifications, with no more than a browser. An STP can be uploaded to some other
-providers STP and it immediately becomes available for viewing. We expect that there will be STP
+    1. **How does the A4W help a low-labor-cost low-tech manufacturer?**
+Answer:  At the very least an A4W provides an organized way for a low-tech manufacturer to receive
+manufacturing specifications, with no more than a browser. An A4W can be uploaded to some other
+providers A4W and it immediately becomes available for viewing. We expect that there will be A4W
 storage providers providing value added services catering to these types of manufacturers.
 
 
