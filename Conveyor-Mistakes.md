@@ -1,4 +1,6 @@
-If you don't know how to do something better the second time, you weren't paying attention the first.
+_If you don't know how to do something better the second time, you weren't paying attention the first time._
+
+***
 
 When you make decisions about a conveyor system, you decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
 That's the number one reason why [Autototes](Autototes) is a better solution than conveyors.
