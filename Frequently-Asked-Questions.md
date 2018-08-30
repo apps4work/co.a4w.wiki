@@ -4,7 +4,7 @@
 
 
 
-1. this subject
+1. Apps For Work make it as easy for you to solve your problems on work computers as it is to solve problems on your phone.
 
 
 
@@ -14,7 +14,7 @@
 Answer:  A4W = Apps For Work.
 
     1. **What does STP stand for?**
-Answer:  STP = Smart Tech Pack. This is a term we used in the development of this project. We changed it. If that interests you, See why [here](History-of-the-name).
+Answer:  STP = Smart Tech Pack. This is a term we used in the development of this project. We changed it. If that interests you, See why [here](History-of-the-name), but the short answer is that people get "I have an App for that".
 
 
     1. **What is an A4W?**
@@ -32,7 +32,11 @@ technology.
 It applies smart software to the manufacturing of products and is creating an open market
 for such software.
 
+    1. **Is an A4W the same as an App for my phone?**
+Answer: It is not identical but it is very very similar to a App for an Android phone, but it runs on a server like the ones you use at work.
 
+    1. **Can an A4W run on a phone?**
+Answer: yes, but you probably wouldn't want to. More likely you would "see" the A4W as an icon on your phone's browser, where the real meat was running on a server. (or "in the cloud" as we say nowadays, or "on the mainframe" as we said when I was young. Welcome to an industry powered by rebuzzwording.). You may not realize that your phone is  far more powerful than what we called "the mainframe" and it runs substantially the same software as "a server" or "the cloud".
 
 
 
