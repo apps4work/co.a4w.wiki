@@ -27,6 +27,8 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 
+
+
 ***
 [Prev: Humans-in-Automation](Humans-in-Automation) \| Levels-of-Automation \| [Next: On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
 Referenced by  [Contents](Contents) | [Humans-in-Automation](Humans-in-Automation) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [The-Picking-Problem](The-Picking-Problem) | [The-RBT-System](The-RBT-System)  

@@ -51,6 +51,8 @@ Join us in truly utilizing the existing tools, solutions, programs and technolog
 the data that exists to create a more profitable, responsible, equitable and environmentally conscious
 FAF industry; it’s an agnostic and open network which rewards all participants; please gain further
 understanding of our mission and the .STP by reviewing our FAQ’s and Technical Schematic below.
+
+
 ***
 [Prev: History-of-the-name](History-of-the-name) \| Value-Proposition \| [Next: Frequently-Asked-Questions](Frequently-Asked-Questions)  
 Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index)  

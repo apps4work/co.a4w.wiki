@@ -445,6 +445,8 @@ ideas while you’re there.
 
 ***
 
+
+
 ***
 [Prev: Value-Proposition](Value-Proposition) \| Frequently-Asked-Questions \| [Next: FAQs-Making-Money](FAQs-Making-Money)  
 Referenced by  [Contents](Contents) | [index](index) | [Value-Proposition](Value-Proposition)  
