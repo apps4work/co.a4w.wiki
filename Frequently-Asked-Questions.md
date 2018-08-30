@@ -11,7 +11,7 @@
 
 
     1. **What does A4W stand for?**
-Answer:  A4W = Smart Tech Pack.
+Answer:  A4W = Apps For Work.
 
     1. **What does STP stand for?**
 Answer:  STP = Smart Tech Pack. This is a term we used in the development of this project. We changed it. If that interests you, See why [here](History-of-the-name).
