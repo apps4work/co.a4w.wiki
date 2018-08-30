@@ -18,14 +18,14 @@ Answer:  STP = Smart Tech Pack. This is a term we used in the development of thi
 
 
     1. **What is an A4W?**
-Answer:  A4W is a machine-readable (and machine-processable) [file](An-A4W-file) that contains access to all information required for any component of a garment – all the way from design to retail.
+Answer:  A4W is a [machine-readable (and machine-processable) file](An-A4W-file) that contains access to all information required for any component of a garment – all the way from design to retail.
 
 
 
 
 
     1. **Is the A4W new and revolutionary software?**
-Answer:  No, it utilizes the existing tools of today and, from the Point-Of-View of the garment industry, is simply an evolution to the existing tech pack. 
+Answer:  No, it utilizes the [existing tools of today](Programming-System) and, from the Point-Of-View of the garment industry, is simply an evolution to the existing tech pack. 
 It is
 straightforward application of well-known, and somewhat commonplace, computer
 technology. 
@@ -47,7 +47,7 @@ find and invoke a translator for such.
 
 
     1. **What do we have to do to make our SW tools integrate and communicate with the A4W?**
-Answer:  This is done utilizing Java programming, the [A4W structure](Chapter-7-Apps-For-Work) and [he Part Interface](Chapter-6-The-Part-Interface)
+Answer:  This is done utilizing Java programming, the [A4W structure](Chapter-7-Apps-For-Work) and [the Part Interface](Chapter-6-The-Part-Interface), and [A4W Managers](A4W-Managers)
 
 
 
@@ -94,7 +94,7 @@ PAAT will permit manufacturing only upon payment).
 
 
 
-1. this subject
+1. Money
 
 
 
@@ -164,7 +164,7 @@ favorable for those volumes.
 
     1. **Is the A4W/PAAT Interface proprietary property (Patented or copyrighted).**
 Answer:  No, except that we use copyright to ensure that partners abide by the framework, in the same way
-the Open Software software does (copyleft).
+the Open Software software does (copyleft). see [Open Product Licence](Open-Product-Licence)
 
 
 
@@ -172,8 +172,7 @@ the Open Software software does (copyleft).
 
     1. **What are the foundational software languages necessitated to join the PAAT network and
 integrate with an A4W?**
-Answer:  The foundational technologies we use are Java, the language, the ability to execute Java on a desktop
-(a JVM) and the ability to execute a Java web application in a server (specifically a Web container such as
+Answer:  The [foundational technologies](Programming-System) we use are the Java Virtual Machine (JVM), for which the moist used programming language is Java, and the ability to execute a Java web application in a server (specifically a Web container such as
 Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
 that run on another). Implementations are likely to use other commonly known web oriented
 technologies - such as JavaScript, HTML etc., SQL and so on.
@@ -184,7 +183,8 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
     1. **Is it basic or advanced Java?**
 Answer:  To get data into your Java program, or, from your programming into an A4W is fairly basic Java
-programming. What you do with the data is the hard part, and may well be advanced programming.
+programming. [What you do with the data is the hard part](Priming-The-Pump), and may well be advanced programming but that entirely depends on how difficult your data is to get at.
+We cannot eliminate that difficulty, and you may or may not want to. See [Strategy](Strategy) and [The Incumbent Dilemma](The-Incumbent-Dilemma). 
 That's the point of the A4W: to eliminate getting and putting the data as a problem, and let programmers
 spend their efforts on the important work - doing smart things with the data.
 
@@ -192,7 +192,7 @@ spend their efforts on the important work - doing smart things with the data.
 
 
 
-1. this subject
+1. Smart Programming
 
 
 
