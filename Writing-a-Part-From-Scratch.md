@@ -1,23 +1,4 @@
-Skip to content
- 
-Search or jump to…
-
-Pull requests
-Issues
-Marketplace
-Explore
- @davepullin Sign out
-1
-1 0 apps4work/co.a4w
- Code  Issues 0  Pull requests 0  Projects 0  Wiki  Insights
-Editing Writing a Part From Scratch
- 
-Writing a Part From Scratch
- 
-    
-Edit mode:  
-
-(fixme: outdent the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
+> fixme: the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
 
 ## PartFromStructure
 
