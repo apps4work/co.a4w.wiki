@@ -46,6 +46,23 @@ That's how real life works.
 
 > fixme end side bar
 
+And so we can bootstrap "Construction Information" into all garments.
+
+**Attention Programmers who wish to make a buck:**
+There's one more trick.
+
+The construction information isn't that complicated.
+Much of it can be deduced by simple algorithms.
+Most of the human work done in providing the construction information to the 3D software is mindnumbingly obvious.
+
+Most - but not all. 
+
+But given that we have 3D software package that accepts Parts with construction information and that draws the garment using that information, you could write an algorithm that calculates the construction information, feeds it to the 3D program, allows the human to see it, see that the algorithm got it 95% right, and she can fix the other 5%. 
+YOu dont have to write a GUI - just the algorithms and you would have have dozen programs you would work with, and hundreds of thousands of 2D patterns to feed on.
+
+And when you have done that, you have leg up on writing the [billion dollar app]()
+
+
 
 
 
