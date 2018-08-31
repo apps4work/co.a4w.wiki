@@ -5,7 +5,7 @@ _If you don't know how to do something better the second time, you weren't payin
 When you make decisions about a conveyor system, you decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
 That's the number one reason why [Autototes](Autototes) is a better solution than conveyors.
 
-But the nature of the mistakes we made and those the we just avoided making is useful for the future.
+But the nature of the mistakes we made and those the we just avoided making is educational for the future.
 
 Some mistakes were obvious to me from the start, but I could not summon evidence at the time to justify extra expense to fix them. 
 In many cases, it was my programmer intuition that told me it was a mistake, but I didn't know enough about the future to prove that it would be worth fixing.
