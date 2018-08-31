@@ -26,5 +26,5 @@ The design of house gets turned into "where that nails and 2x4s go", not the oth
 An analogy for programmers: it is like you writing ones and zeroes and having a compiler turn it into Java. 
 Yes I know we have programs that can do that (why wouldn't we? - we are nerds), but that's not how we do programming.
 
-A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it]().
+A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
 
