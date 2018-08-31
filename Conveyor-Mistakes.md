@@ -45,10 +45,10 @@ In the event of a predictable emergency, which is almost but not quite, an oxymo
 The non-oxymoron part for this is that an emergency tote has to go through many operations, so while it can't be predicted for the first operation, it can be predicted for subsequent ones, and so by the time it gets to the fifth operation after the emergency, the fifth queue can be drained.
 I liken this to a modern cities where emergency response vehicles do not blast through red traffic lights. 
 Instead the City's "Server" changes the traffic lights in favor of the emergency response vehicles before they get there. They only have deal with the unpredictable behavior of humans. Oh for Driverless cars. 
-(There's going to be very beautiful You-Tube videos showing the entire car population of a city clearing a path for an Ambulance going at 100mph. Also some very nasty videos of a human driving a car into a driveless car only zone and causing deaths like a jumbo jet crashing). 
+(There's going to be very beautiful You-Tube videos showing the entire car population of a city clearing a path for a Driverless Ambulance going at 100mph. Also some very nasty videos of a human driving a car into a driverless-car-only zone and causing deaths like a jumbo jet crashing). 
 But I digress, that has nothing to do with the factory and the interactions between humans, machines and The Server.
-The irony of the "drain the queues" process is that, if the messaging to the full queue works as Kirby predicted, 
-is that when we are trying to get a tote through the system as fast as possible
+The irony of the "drain the queues" process is that, if the messaging of the full queue works as Kirby predicted, 
+when we are trying to get a tote through the system as fast as possible
 it will be telling everyone to go slower.
 
 2. Don't set dynamic values into concrete (or steel). I won this one. This was  [Order Consolidation]
@@ -72,17 +72,11 @@ But it turns out The Useless Connection is used all the time, and is invaluable 
 
 
 > fixme
-deadends
-
 store
 meet
-
-useless connection
-computability, and bill
-
 ## mistakes avoided
 Quality & Parts
-Shipping lanes
+
 
 
 
