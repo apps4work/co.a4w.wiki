@@ -1,3 +1,5 @@
+> fixme confused/duplicated STP/A4w versions. (may be this page is obsolete?)
+
 An A4W is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "A4W Aware", the deployed A4W is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "A4W Aware" each A4W that is deployed on the WAS is capable of discovering other A4Ws deployed on the same WAS.
 
 This anables suitable A4Ws to provide services (to humans and programs) that involve multiple A4Ws. 
