@@ -40,7 +40,7 @@ Well, it goes back to the start - which is cutting, which Bill and Kirby had tho
 
    3. Dead ends numbered 3 to 35 were the ribs. Totes for a operator and a machine to work, fall into a "rib" which is a gravity fed shoot that holds five totes. Kirby's purpose for this was sewer motivation. Seeing a stack of work ahead of her would motive her to work faster. I have some issues with that to do with pipeline rules and human communications, but the problem
 
-2. Don't set dynamic values into steel (or concrete). I won this one. This was  [Order Consolidation]
+2. Don't set dynamic values into concrete (or steel). I won this one. This was  [Order Consolidation]
 (Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
 Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where tote went.
 Easy stuff.
@@ -50,12 +50,14 @@ Actually I could cute with that.
 I could park the first 2 totes of the three tote order in the 2 tote shoot and then move to the 3-tote shoot when it became available, but getting into hairy algorithms before long (though it would be fun little project), BUT the shoots are dead-ends, so I can't move the totes out.
 It doesn't take too long to realize that the "shoots" should be joined together in a loop so that any the combination  of orders would fit, and long as total number of totes for all the orders, fitted on the loop. (which, of course, it didn't, but that's a [whole different problem](Order-Consolidation))
 
-1. The next one was  a notorious draw. Kirby's new design for order consolidation was a loop - we call it the "packing loop", and it was fed from the Brain (or "sewing loop") when tote was carrying a garment ready to be shipped. 
+1. The next one was a notorious draw. Kirby's new design for order consolidation was a loop - we call it the "packing loop", and it was fed from the Brain (or "sewing loop") when tote was carrying a garment ready to be shipped. 
 And you know what question troublemaker-pullin is asked, and the answer. Q; "How do I get a tote from the Packing Loop to the Sewing Loop. A: why would you want to do that? "I dont know."
 However I dont know anything about the conveyor hardware or its costs, but I can count. So I counted the number and types of the conveyors units -- all the things that cost money -- and realized that they could be rearranged, without using any more of them, into a pattern where I could send a tote from the packing loop to the sewing loop. So I figured if it didn't use more units, or different units, it wouldn't cost any more, so I didn't need a reason to do it. Kirby and Bill gave in, but then I messed up the communication. 
 My solution required that the packing loop and the sewing loop to turn in opposite directions  - was just two intersecting loops one running clockwise and the other running anti-clockwise. But I didn't tell Bill. And he built it, once Kirby authorized it, but had use additional units of conveyors - quite expensive ones - to create a return connection from the packing loop to the sewing loop.
 I, therefore, am right blamed for that extra expenditure, and the connection is now notoriously known as **The Useless Connection.** 
-But it turns out The Useless Connection is used all the time, and is invaluable asset to the software in solving problems.  
+But it turns out The Useless Connection is used all the time, and is invaluable asset to the software in solving problems the limited capabilities of the conveyor hardware.  
+
+1. We avoided running into a deadend with Parts and Quality. As orginally concieved totes would travel through the obvious work flow from the cutter passed parts . fixme
 
 
 > fixme
