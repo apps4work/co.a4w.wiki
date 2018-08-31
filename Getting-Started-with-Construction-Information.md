@@ -60,7 +60,7 @@ Most - but not all.
 But given that we have 3D software package that accepts Parts with construction information and that draws the garment using that information, you could write an algorithm that calculates the construction information, feeds it to the 3D program, allows the human to see it, see that the algorithm got it 95% right, and she can fix the other 5%. 
 YOu dont have to write a GUI - just the algorithms and you would have have dozen programs you would work with, and hundreds of thousands of 2D patterns to feed on.
 
-And when you have done that, you have leg up on writing the [billion dollar app]()
+And when you have done that, you have leg up on writing the [billion dollar app](The-Billion-Dollar-App).
 
 
 
