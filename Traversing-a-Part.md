@@ -4,17 +4,17 @@ It is essential to the purpose of the `Part` interface that there is a well defi
 Here is code to "deal with" any and all Parts.
 
 ```
-    void dealWith(Part part) {
-        if(part.isIterable()) {
-            if(part.isPrimitive() && is_smart_primitive_I_recognize(part.valueType()))
-                dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());
-            else
-                for(Part p:part.parts()) {
-                    dealWith(p);  // recurse 
-                }
-        } else
-            dealWithPrimitive(part.valueType(), part.getValue());
-    }
+void dealWith(Part part) {
+if(part.isIterable()) {
+    if(part.isPrimitive() && is_smart_primitive_I_recognize(part.valueType()))
+        dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());
+    else
+        for(Part p:part.parts()) {
+            dealWith(p);  // recurse 
+        }
+} else
+    dealWithPrimitive(part.valueType(), part.getValue());
+}
 ```
 where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to decide if you want to handle a Part in its native form, and ` dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());` is *your* method to handle it. 
 
