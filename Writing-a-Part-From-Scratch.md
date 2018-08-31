@@ -1,3 +1,22 @@
+Skip to content
+ 
+Search or jump to…
+
+Pull requests
+Issues
+Marketplace
+Explore
+ @davepullin Sign out
+1
+1 0 apps4work/co.a4w
+ Code  Issues 0  Pull requests 0  Projects 0  Wiki  Insights
+Editing Writing a Part From Scratch
+ 
+Writing a Part From Scratch
+ 
+    
+Edit mode:  
+
 (fixme: outdent the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
 
 ## PartFromStructure
@@ -10,26 +29,26 @@ This example creates a Part with name "my_address" that whose value is an object
 import PartFromStructure.object;
 ...
 
-        Part addressPart = new PartFromStructure("my_address").from(
-                
-                                object("street_address", "123 My St.",
-                                        "city", "MyTown",
-                                        "state", "AL",
-                                        "priority", 1
-                                )
-                     
-        );
+Part addressPart = new PartFromStructure("my_address").from(
+        
+                        object("street_address", "123 My St.",
+                                "city", "MyTown",
+                                "state", "AL",
+                                "priority", 1
+                        )
+             
+);
 ```
 The values can be any Java expression.
 ```
-        Part birthday = new PartFromStructure("birthday").from(
-                
-                                object("day", 11,
-                                        "month", "September",
-                                        "year", "2001"
-                                )
-                     
-        );
+Part birthday = new PartFromStructure("birthday").from(
+        
+                        object("day", 11,
+                                "month", "September",
+                                "year", "2001"
+                        )
+             
+);
 ```
 You can create arrays using `array()`. 
 You can include a `Part` in a object by using a name of `null` (see 'birthday', below). 
@@ -37,46 +56,46 @@ You can include a `Part` n an array (see 'addressPart', below)
 ```
 import PartFromStructure.array;
 ...
-        Part personPart = new PartFromStructure("person").from(
-                object(
-                        "full_name","John Smith",
-                        "male", true,
-                        "favorite_numbers", array(42,911),
-                        "favorite_things", array(42, "Hitchhiker's guide to the Galaxy"),
-                        null , birthday,
-                        "addresses", array(addressPart, object("street","321 Work Place","city","Workton"))
-   
-                )
-        );
+Part personPart = new PartFromStructure("person").from(
+        object(
+                "full_name","John Smith",
+                "male", true,
+                "favorite_numbers", array(42,911),
+                "favorite_things", array(42, "Hitchhiker's guide to the Galaxy"),
+                null , birthday,
+                "addresses", array(addressPart, object("street","321 Work Place","city","Workton"))
+
+        )
+);
 ```
 Here's a complex example
 ```
-        Part part1 = new PartFromStructure("it").from(
+Part part1 = new PartFromStructure("it").from(
+        object("type", "object",
+                "properties",
+                object("first_name", "dave\npullin",
+                        "numbers", array("1", 2, 42, 3.14159, object("this", "is that"))),
+                "last_name", object("type", "string"),
+                "birthday", object("type", "string", "format", "date-time","comment","he said \"great\""),
+                "empty", object(),
+                "zero", array(),
+                "nullvalued",null,
+                "trueValued",true,
+                "falseValued",false,
+                "bignumber",12345678876543210l,
+                "bigfloat",12345678876543210.1234,
+                
+                "address",
                 object("type", "object",
                         "properties",
-                        object("first_name", "dave\npullin",
-                                "numbers", array("1", 2, 42, 3.14159, object("this", "is that"))),
-                        "last_name", object("type", "string"),
-                        "birthday", object("type", "string", "format", "date-time","comment","he said \"great\""),
-                        "empty", object(),
-                        "zero", array(),
-                        "nullvalued",null,
-                        "trueValued",true,
-                        "falseValued",false,
-                        "bignumber",12345678876543210l,
-                        "bigfloat",12345678876543210.1234,
-                        
-                        "address",
-                        object("type", "object",
-                                "properties",
-                                object("street_address", object("type", "string"),
-                                        "city", object("type", "string"),
-                                        "state", object("type", "string"),
-                                        null, new ValuePart("country", "USA") // long winded way of saying "country", "USA"
-                                )
+                        object("street_address", object("type", "string"),
+                                "city", object("type", "string"),
+                                "state", object("type", "string"),
+                                null, new ValuePart("country", "USA") // long winded way of saying "country", "USA"
                         )
                 )
-        );
+        )
+);
 ```
 ...
 
@@ -186,3 +205,20 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 [Prev: Writing-a-Mutable-Part](Writing-a-Mutable-Part) \| Writing-a-Part-From-Scratch \| [Next: Writing-a-Part](Writing-a-Part)  
 Referenced by  [Contents](Contents) | [index](index) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part](Writing-a-Part)  
 
+
+Edit message
+
+Write a small message here explaining this change. (Optional)
+© 2018 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Help
+Contact GitHub
+Pricing
+API
+Training
+Blog
+About
+Press h to open a hovercard with more details.
