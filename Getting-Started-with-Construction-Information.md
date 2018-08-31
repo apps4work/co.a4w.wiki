@@ -38,7 +38,8 @@ When a designer creates a brand new design from scratch (ie, in real life, never
 
 > fixme side bar
 
-Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch". He showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the waistline he liked and belt.
+Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
+She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the waistline he liked and a belt.
 So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
 and created Kirby's Lab Coat, "from Scratch". 
 That's how real life works.
