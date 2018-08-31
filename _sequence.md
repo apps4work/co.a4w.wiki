@@ -21,6 +21,8 @@ Evolution-of-the-Book-Industry
 Lightning-Source-–-Ingram-Content
 Misunderstanding-Book-Returns
 
+IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way
+
 Chapter-2-The-Solution
 Strategy
 The-Production-Process-diagram
@@ -33,6 +35,9 @@ eco-systems
 Open-Product-Licence
 Apps-For-Work
 How-To-Get-Paid
+How-to-write-Software-To-Design-Clothes-in-3D
+How-to-fix-the-Construction-Information-Problem
+Getting-Started-with-Construction-Information
 
 Benefits-to-The-Supply-Chain
 
@@ -123,6 +128,7 @@ Chapter-of-stuff-that-needs-to-find-a-place
 History-of-the-name
 Value-Proposition
 Frequently-Asked-Questions
+FAQs-Big-Picture
 FAQs-Making-Money
 FAQs-Smart-Programming
 FAQs-Technical-Questions

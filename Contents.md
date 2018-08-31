@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 31 15:22:56 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 31 15:31:46 EDT 2018. Do not edit this page.
 1. [Home](Home)
 408 Home.md
 0
@@ -54,6 +54,9 @@
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
 1465 Misunderstanding-Book-Returns.md
 0
+1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
+480 IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way.md
+0
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)
 1. [Strategy](Strategy)
 1089 Strategy.md
@@ -87,6 +90,15 @@
 0
 1. [How-To-Get-Paid](How-To-Get-Paid)
 1196 How-To-Get-Paid.md
+0
+1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
+649 How-to-write-Software-To-Design-Clothes-in-3D.md
+0
+1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)
+752 How-to-fix-the-Construction-Information-Problem.md
+0
+1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)
+740 Getting-Started-with-Construction-Information.md
 0
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
 731 Benefits-to-The-Supply-Chain.md
@@ -285,6 +297,9 @@
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
 3795 Frequently-Asked-Questions.md
 0
+1. [FAQs-Big-Picture](FAQs-Big-Picture)
+750 FAQs-Big-Picture.md
+0
 1. [FAQs-Making-Money](FAQs-Making-Money)
 578 FAQs-Making-Money.md
 0
@@ -323,5 +338,5 @@
 
 ***
 [Prev: Home](Home) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
-Referenced by  [Chapter-Glossary](Chapter-Glossary) | [Chapter-of-stuff-thats-likely-going-be-in-the-book](Chapter-of-stuff-thats-likely-going-be-in-the-book) | [Chapter-of-stuff-thats-needs-to-find-a-place](Chapter-of-stuff-thats-needs-to-find-a-place) | [Contents](Contents) | [Home](Home) | [index](index)  
+Referenced by  [Contents](Contents) | [Home](Home) | [index](index)  
 

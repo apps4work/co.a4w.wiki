@@ -28,3 +28,8 @@ Yes I know we have programs that can do that (why wouldn't we? - we are nerds), 
 
 A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
 
+
+***
+[Prev: Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) \| IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
+Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  
+

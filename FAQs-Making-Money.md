@@ -79,7 +79,8 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
 
 
+
 ***
-[Prev: Frequently-Asked-Questions](Frequently-Asked-Questions) \| FAQs-Making-Money \| [Next: FAQs-Smart-Programming](FAQs-Smart-Programming)  
-Referenced by  [Contents](Contents) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [Programming-System](Programming-System)  
+[Prev: FAQs-Big-Picture](FAQs-Big-Picture) \| FAQs-Making-Money \| [Next: FAQs-Smart-Programming](FAQs-Smart-Programming)  
+Referenced by  [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [Programming-System](Programming-System)  
 

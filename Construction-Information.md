@@ -75,6 +75,7 @@ So our fundamental vision of the automated Factory is not the science fiction bl
 
 
 
+
 ***
 [Prev: Order-Consolidation](Order-Consolidation) \| Construction-Information \| [Next: Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  
 Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [Order-Consolidation](Order-Consolidation) | [We-Can-Do-Better](We-Can-Do-Better)  
