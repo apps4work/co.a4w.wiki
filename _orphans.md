@@ -1,5 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Thu Aug 30 15:13:04 EDT 2018. Do not edit it
+> This page is automatically built on Fri Aug 31 15:22:58 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -14,6 +14,10 @@
 1. [Chapter-of-stuff-thats-needs-to-find-a-place](Chapter-of-stuff-thats-needs-to-find-a-place)
 1. [FAQs-Big-Picture](FAQs-Big-Picture)
 1. [_Footer](_Footer)
+1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)
+1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)
+1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
+1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
 1. [index](index)
 1. [_orphans](_orphans)
 1. [Pleas-for-more-totes](Pleas-for-more-totes)

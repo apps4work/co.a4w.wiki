@@ -53,6 +53,7 @@ FAF industry; it’s an agnostic and open network which rewards all participants
 understanding of our mission and the .STP by reviewing our FAQ’s and Technical Schematic below.
 
 
+
 ***
 [Prev: History-of-the-name](History-of-the-name) \| Value-Proposition \| [Next: Frequently-Asked-Questions](Frequently-Asked-Questions)  
 Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index)  
