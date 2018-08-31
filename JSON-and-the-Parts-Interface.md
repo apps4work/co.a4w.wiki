@@ -27,48 +27,48 @@ Note that the uses of such names preserves the JSON as being valid. Syntactic ch
 
 "_name": the name of outer part, as distinct from from the inner part. For example
 ```
-            shirt{
-               collar:{"_name":"collar","name":"button-down collar"}
-                 }
+shirt{
+collar:{"_name":"collar","name":"button-down collar"}
+ }
 ```
 However, in creating the JSON equivalent of a Part, `"_name":"collar",` **is not** generated, because it is redundant, because the inner name and the outer name are the same. The PartFromJson will recreate the inner name equal to the outer name, in the absence of of a "_name" inside the object.
 
 "_valueType": information, such as a class name, that enables the object to be reconstructed.
 ```
-            sleeve{
-               points:[{"_valueType":"java.geom.Point2D","x":1234,"y":5678 }, ...]
-                 }
+sleeve{
+points:[{"_valueType":"java.geom.Point2D","x":1234,"y":5678 }, ...]
+ }
 ```
 In the example above, the Part leaves sufficient information for the point to be reconstructed as a Point2D, but also the x/y value pairs so it could be processed as a natural(raw?ordinary?) Part. This implies the Point2DPart constructor uses the x,y values.
 
 In the following case a more complex object is leaving information that will pass thru JSON/deJSON but can only be intelligently dealt with if the com.clever_collars.Collar `class` is available.
 ```
-            shirt{
-               collar:{"_valueType":"com.clever_collars.Collar","_value":{_some object_} }
-                 }
+shirt{
+collar:{"_valueType":"com.clever_collars.Collar","_value":{_some object_} }
+ }
 ```
 The following example _could_ be generated, but isn't because the information is conveyed by JSON's syntax. The condensed version is generated instead.
 ```
-            shirt{
-               display_name:{"_valueType":"java.lang.String","_value":"A button down shirt" } /* not necessary*/
-                 }
+shirt{
+display_name:{"_valueType":"java.lang.String","_value":"A button down shirt" } /* not necessary*/
+ }
 ```
 ```
-            shirt{
-               display_name:{"A button down shirt" } /* "condensed" */
-                 }
+shirt{
+display_name:{"A button down shirt" } /* "condensed" */
+ }
 ```
 Another example
 ```
-            shirt{
-               icon:{"_valueType":"java.awt.Img"
-                     ,"width":400
-                     ,"height":600
-                     ,"units":"px"
-                     ,"type":"png"
-                     ,binary:"123bcef23bdg4..."
-                   } 
-              }
+shirt{
+icon:{"_valueType":"java.awt.Img"
+     ,"width":400
+     ,"height":600
+     ,"units":"px"
+     ,"type":"png"
+     ,binary:"123bcef23bdg4..."
+   } 
+}
                   
 ```
 
@@ -139,4 +139,3 @@ Another example
 ***
 [Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| JSON-and-the-Parts-Interface \| [Next: Exception-Handling](Exception-Handling)  
 Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [FAQs-Technical-Questions](FAQs-Technical-Questions) | [index](index) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
-
