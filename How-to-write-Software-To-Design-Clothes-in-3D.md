@@ -34,7 +34,7 @@ And it cheats. It only rerenders the pixels you can see, or may just the pixels 
 
 So, dear Programmer Reader, go do that for a dress, or rather a garment, or rather any `Part` that has 2D  pieces and Construction Information.
 
-Which get us to [How to fix the Construction Information Problem]().
+Which get us to [How to fix the Construction Information Problem](How-to-fix-the-Construction-Information-Problem).
 
 
 
