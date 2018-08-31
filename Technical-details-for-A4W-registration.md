@@ -1,3 +1,5 @@
+> fixme. isnt this the a4w version of [Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
+
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
 
