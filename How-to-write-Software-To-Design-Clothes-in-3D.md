@@ -1,8 +1,8 @@
 
 
 The state of the art for designing in 3D is
-1. Design in 2D
-2. Add the [Construction Information](Construction-Information) - that some one "just knows", because the 3D software doesn't "just know"
+1. Design it in 2D
+2. Add the [Construction Information](Construction-Information) - that some one "just knows", because the 3D software doesn't "just know". It has to be added by humans.
 3. Draw it in 3D
 4. Throw the construction information away and have someone in manufacturing who "just knows" recreate it.
 
