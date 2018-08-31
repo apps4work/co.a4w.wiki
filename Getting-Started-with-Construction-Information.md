@@ -18,4 +18,5 @@ Small and simple egg for a PC is 256 bytes called the "Boot Sector",
 that hardware is built to read, and then execute, without being told too. 
 Actually that's not true any more, the Hardware contains a rather complicate egg, called BIOS, that goes through it own bootstrap process, and then reads whichever "boot sector" is wants, often not the one you wanted it to.
 
+## Bootstrapping the Construction Information
 
