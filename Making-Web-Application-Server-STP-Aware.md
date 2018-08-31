@@ -1,16 +1,16 @@
-An STP is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "STP Aware", the deployed STP is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "STP Aware" each STP that is deployed on the WAS is capable of discovering other STPs deployed on the same WAS.
+An A4W is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "A4W Aware", the deployed A4W is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "A4W Aware" each A4W that is deployed on the WAS is capable of discovering other A4Ws deployed on the same WAS.
 
-This anables suitable STPs to provide services (to humans and programs) that involve multiple STPs. 
+This anables suitable A4Ws to provide services (to humans and programs) that involve multiple A4Ws. 
 
-### Making a WAS "STP Aware"
+### Making a WAS "A4W Aware"
 
-1. The WAS must have the com.smarttechpack.jar in its shared library. This enables STPs (that are web applications) to have common class definition for the Part interface.
+1. The WAS must have the com.smarttechpack.jar in its shared library. This enables A4Ws (that are web applications) to have common class definition for the Part interface.
 
-2. The WAS must have the [stp registry jar currently called] registry.jar in its shared library. The enables STPs to share a common instance of the registry so that registered STPs can be mutually found. The registry is implemented as a `ConcurrentHashMap` for simplicity's sake and can be build as a jar  and dropped in the `lib/` directory of a Tomcat instance. It depends on the API library and the `Registry` class implements the `RegistryInterface` interface.
+2. The WAS must have the [A4W registry jar currently called] registry.jar in its shared library. The enables A4Ws to share a common instance of the registry so that registered A4Ws can be mutually found. The registry is implemented as a `ConcurrentHashMap` for simplicity's sake and can be build as a jar  and dropped in the `lib/` directory of a Tomcat instance. It depends on the API library and the `Registry` class implements the `RegistryInterface` interface.
 
-### Making STPs "serviceable"
+### Making A4Ws "serviceable"
 
-STPs that are created by STPCreator contain
+A4Ws that are created by STPCreator contain
 
 1. A `META-INF/context.xml` file that look like this:
 ```
@@ -22,27 +22,27 @@ The important part of this is `delegate="true"` which means "use class in the sh
 
 Note: it is possible to put the context information in other places. (for example to reference the WAR file so that it is deployed at WS startup. If this is done the `delegate="true"` must be specified there.
 
-2. A servlet startup listener that discovers (by reflection) the WAS's shared registry and (if it finds it, because it is an STP WAS) it registers the the STP's context.
+2. A servlet startup listener that discovers (by reflection) the WAS's shared registry and (if it finds it, because it is an A4W WAS) it registers the the A4W's context.
 
 
 ***
 
 [fixme: editor needed here]
 
-This directory contains code demonstrates how to access a shared library file in both a strongly-typed and optional manner. This means that STPs can use the `RegistryInterface` interface to communicate with the component registry rather than using reflection themselves. This could be generalized to use any interface we need (including `Part`).
+This directory contains code demonstrates how to access a shared library file in both a strongly-typed and optional manner. This means that A4Ws can use the `RegistryInterface` interface to communicate with the component registry rather than using reflection themselves. This could be generalized to use any interface we need (including `Part`).
 
 The mechanism includes several components: [Fixme: _the following is specific to the Tomcat WAS_].
 
 # API Library
-This library is a required dependency for all STPs and includes the `RegistryLookup` class for retrieving the shared registry (along with logic to handle when the registry is not present), the `RegistryInterface` interface for interacting with the STP registry, and would also include any other common interfaces/components (like `Part`). In this particular example, the `Registry` class implements `RegistryInterface`. The `RegistryInterface` can be used to attempt to resolve the `Registry` class, if present. If it exists, the `Object` returned from the reflective method invocation is cast to a `RegistryInterface` and the STP can interact with it in a strongly-typed manner. If it doesn't exist, `null` is returned and the calling STP should handle that accordingly. 
+This library is a required dependency for all A4Ws and includes the `RegistryLookup` class for retrieving the shared registry (along with logic to handle when the registry is not present), the `RegistryInterface` interface for interacting with the A4W registry, and would also include any other common interfaces/components (like `Part`). In this particular example, the `Registry` class implements `RegistryInterface`. The `RegistryInterface` can be used to attempt to resolve the `Registry` class, if present. If it exists, the `Object` returned from the reflective method invocation is cast to a `RegistryInterface` and the A4W can interact with it in a strongly-typed manner. If it doesn't exist, `null` is returned and the calling A4W should handle that accordingly. 
 
 
 
 # Registry
 
 
-# Example STP
-The example STP depends on the API library and uses the `META-INF/context.xml` file to specify that the default app loader (`org.apache.catalina.loader.WebappLoader`) should delegate to parent class loaders before attempting to load a class. This is standard for normal Java apps, but the opposite of how Tomcat class loaders typically work. This means that if a class is present in *both* the `lib/` directory of the Tomcat server and in the `lib/` directory of the webapp, the version in the Tomcat `lib/` directory will be used.
+# Example A4W
+The example A4W depends on the API library and uses the `META-INF/context.xml` file to specify that the default app loader (`org.apache.catalina.loader.WebappLoader`) should delegate to parent class loaders before attempting to load a class. This is standard for normal Java apps, but the opposite of how Tomcat class loaders typically work. This means that if a class is present in *both* the `lib/` directory of the Tomcat server and in the `lib/` directory of the webapp, the version in the Tomcat `lib/` directory will be used.
 
 
 
@@ -157,6 +157,6 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 ***
-[Prev: Making-an-A4W-a-service](Making-an-A4W-a-service) \| Making-Web-Application-Server-STP-Aware \| [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
+[Prev: Making-an-A4W-a-service](Making-an-A4W-a-service) \| Making-Web-Application-Server-A4W-Aware \| [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
 Referenced by  [Contents](Contents) | [index](index) | [Making-an-A4W-a-service](Making-an-A4W-a-service)  
 
