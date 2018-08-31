@@ -14,4 +14,8 @@ Examples the bytes it might read and the ones and zeros that tell it what, such 
 But how do we get the egg into the chicken?
 The answer is you use a small, simple, egg and you stuff it in by hand.
 
-Small and simple egg for a PC is 256 bytes called the "Boot Sector", that hardware is built to read, and then execute, 
+Small and simple egg for a PC is 256 bytes called the "Boot Sector", 
+that hardware is built to read, and then execute, without being told too. 
+Actually that's not true any more, the Hardware contains a rather complicate egg, called BIOS, that goes through it own bootstrap process, and then reads whichever "boot sector" is wants, often not the one you wanted it to.
+
+
