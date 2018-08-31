@@ -35,7 +35,10 @@ So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. 
    1. The first dead we built was Shipping. You shipped the product that was in tote; how could you possibly care were the tote goes next? 
 Well, it goes back to the start - which is cutting, which Bill and Kirby had thoughtful designed so that they were physically close - but not physically close enough to run a conveyor between them, or at least one that Bill felt worth spending Kirby's money on. A human can take batches of empty totes over to cutting.  
+
    2. That means the second dead end - actually dead-beginning - was cutting. Why would we ever want to send a tote to cutting, other than the stack of empty totes hand carried from shipping?
+
+   3. Dead ends numbered 3 to 35 were the ribs. Totes for a operator and a machine to work, fall into a "rib" which is a gravity fed shoot that holds five totes. Kirby's purpose for this was sewer motivation. Seeing a stack of work ahead of her would motive her to work faster. I have some issues with that to do with pipeline rules and human communications, but the problem
 
 2. Don't set dynamic values into steel (or concrete). I won this one. This was  [Order Consolidation]
 (Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
