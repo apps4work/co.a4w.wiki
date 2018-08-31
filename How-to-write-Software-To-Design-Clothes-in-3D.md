@@ -31,8 +31,15 @@ The reason we can do it is that actions of the user do not move pixels. Actually
 It does not change the pixels and try to figure what that move implies to the document. It changes the document and then rerenders it to find how the change to the document changes the pixels.
 
 And it cheats. It only rerenders the pixels you can see, or may just the pixels you are focused on. And if all else fails, it changes what it renders to be something that it can render fast enough. People are easily fooled. 
+It can catch up on the rest of the rendering while the human is looking at something else.
 
-So, dear Programmer Reader, go do that for a dress, or rather a garment, or rather any `Part` that has 2D  pieces and Construction Information.
+You might ask "how does the programming know that the changes made to the 2D version of the dress are the changes that the user intended?"
+The answer is: it doesn't.
+
+The analogous question is how does the programming know that the users movement of the mouse (the thing in her hand) moves (with great precision) the thing on the screen the amount she intended. It doesn't. It just moves it a bit. It is not the amount she intended then she move it against, or faster, or in a difference direction. All of the precision is in the hand-eye coordination. The mouse hardware isn't very precise at all. 
+What really helps though is predictability, which comes down repeatability. The same action gets the same result. Similar actions get similar results.
+
+So, dear Programmer Reader, go do that for a dress, or rather a garment, or rather any `Part` that has 2D  pieces and Construction Information. Make your Billion dollars.
 
 Which get us to [How to fix the Construction Information Problem](How-to-fix-the-Construction-Information-Problem).
 
