@@ -1,8 +1,8 @@
 > fixme prev and next broken on this file!! 
 
-[prev is supposed to](Chapter-7-Apps-For-Work)
+[prev is supposed to][Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)
 
-[next is supposed to be](Data-vs-Function)
+[next is supposed to be][Data-vs-Function](Data-vs-Function)
 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
