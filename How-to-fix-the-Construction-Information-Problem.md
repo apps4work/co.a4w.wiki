@@ -17,7 +17,7 @@ Trivial example. How to write a function F(n) to calculate N factorial.
 
 > end side bar
 
-For those who think this a joke, it isn't. In math is it "proof by induction", but in real life it's a useful thinking technical for some problems. Imagine a world in which your problem is solved, and ask what it looks like. Some of the thing you see in that world are the things you have to make true to solve your problem.
+For those who think this a joke, it isn't. In math is it "proof by induction", but in real life it's a useful thinking technique for some problems. Imagine a world in which your problem is solved, and ask what it looks like. Some of the thing you see in that world are the things you have to make true to solve your problem.
 
 
 
@@ -32,8 +32,17 @@ You might ask how did it get there. The answer is: we assumed we solved that pro
 
 The harder cases are where the construction information has to changed. This would be when the designer decides to make non-sizing change to the design.
 
-* suppose she wants to make a slit, or a dart, or a gather. Probably by picking an icon and dragging to the place she wants it on the dress. So the program adds the construction information for the slit, dart or gather into the construction information for the dress, because the slit, dart or gather came with construction information.
+* Suppose she wants to make a slit, or a dart, or a gather. Probably by picking an icon and dragging to the place she wants it on the dress. So the program adds the construction information for the slit, dart or gather into the construction information for the dress, because the slit, dart or gather came with construction information.
 
-* suppose she wants to add a collar, or a belt, or a jacket. Not by adding individual pieces, but by picking them out of a library. They come with construction information too.
+* Suppose she wants to add a collar, or a belt, or a jacket. Not by adding individual pieces, but by picking them out of a library. They come with construction information too.
 
-* suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The design pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result.
+* Suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The design pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result.
+
+
+My assertion here is that given the construction information for garment is in the garment specification (in the `Part`), smart editing software should not have any great difficulty maintaining that the "invariant" that construction information is in the in the `Part`.
+
+So now the edge cases. Starting and Stopping.
+
+Stopping isn't a problem. When the dress looks the way the designed wants it to look, and On Demand Factory will make the dress that looks like that. It has, by assumption, all the information it needs.
+
+The problem is starting. How do we get the egg into the chicken?
