@@ -12,15 +12,15 @@ In many cases, it was my programmer intuition that told me it was a mistake, but
 
 [Bill Barnes](Bill-Barnes) and I completely agreed on one thing that caused us to completely disagree on the conclusion.
 
-Bill loyally served his client (Kirby). He does not solve problems - spend the client's money - on problems that the client doesn't have.
+Bill loyally served his client (Kirby). Bill does not solve problems - spend the client's money on problems - that the client doesn't have.
 
 I felt exactly the same way.
 
 The difference was the Bill solved problems using hardware - expensive hardware - and would not spend Kirb's money on hardware to solve a problem that didn't exist.
 
-I solve problems using software. To me, hardware is a set of capabilities that I will compose into a solution for some problem that needs to be solved. What I look for in hardware is what mathematicians call "completeness".
+I solve problems using software. To me, hardware is a set of capabilities that I will compose into a solution for some problem that needs to be solved. What I look for in hardware is what like what mathematicians call "completeness".
 
-Imagine, for example, you were purchasing a four-function calculator to solve arithmetic problems. This calculator could do everything that ordinary calculator can do except that it could not multiply 42325 by 6354343; just those specific numbers. You tell the salesperson it is defective. He says it is not important unless you can him when exactly you will need to multiply 42325 by 6354343. Which of course you can't, but you would not buy the calculator.
+Imagine, for example, you were purchasing a four-function calculator to solve arithmetic problems. This calculator could do everything that ordinary calculator can do except that it could not multiply 42325 by 635; just those specific numbers. You tell the salesperson it is defective. He says it is not important unless you can tell him when exactly you will need to multiply 42325 by 635. Which of course you can't, but you would not buy the calculator. Is is not complete.
 
 When I looked at the conveyor system I thought the purpose was to allow the software to move a tote from any place to any other place.
 
