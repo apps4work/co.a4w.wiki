@@ -1,6 +1,6 @@
 > fixme
 
-Having solved the Construction Information problem we are let with "how to get started".
+Having solved the Construction Information problem we are left with "how to get started".
 
 Porgrammers will recognize this a as the bootstrap.
 
