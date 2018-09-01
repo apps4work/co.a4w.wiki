@@ -64,7 +64,6 @@ it will be telling everyone to go slower.
         * The problem was that the server knew that it missed the RIB - possibly not where it went or why - but since it knows that it didn't go to get the operation done, it will send it again. Then another human intervention is required.
         * This missed opportunity was that underneath to conveyor delivery work to the workstations is the "return" that takes the tote with the operation completed back to the brain to be dispatch for the next operation. 
         * So right under the end of the dead end, was a "Dead Beginning". A mechanism that would drop the tote from the dead end on to the dead beginning would open up many new opportunities for solving problems.
-
     * Avoiding dead ends allows the Server to operate the factory less cautiously using a general strategy of "I will send it to where I probably will need it, but it is doesn't turn out right, I'll try something else". 
 This completely reverses the optimization characteristics. 
     * When the server makes decisions that are irreversible, it optimization is primary on keeping percent of errors as small as possible; avoiding regret.
@@ -92,20 +91,17 @@ My solution required that the packing loop and the sewing loop to turn in opposi
 I, therefore, am right blamed for that extra expenditure, and the connection is now notoriously known as **The Useless Connection.** 
 But it turns out The Useless Connection is used all the time, and is invaluable asset to the software in solving problems the limited capabilities of the conveyor hardware.  
 
-1. We avoided running into a deadend with Parts and Quality. As orginally concieved totes would travel through the obvious work flow from the cutter passed parts . fixme
-
-As originally envisaged conveyors would take totes from cutting, and pause at "Parts" to pick up buttons and things and then go to the RBT system to cycle through the appropriate operations. When done it would go passed "Quality Assurance, and then "Packing" and then "Shipping".
+1. We avoided running into a deadend with Parts and Quality. As originally envisaged conveyors would take totes from cutting, and pause at "Parts" to pick up buttons and things and then go to the RBT system to cycle through the appropriate operations. When done it would go passed "Quality Assurance, and then "Packing" and then "Shipping".
 
 > Confusion warning: "Parts" is an operation in the manufacturing process where buttons, zips, labels, etc are place into the tote for later sewing into the product. It has nothing to do with the [Part Interface](The-Part-Tnterface).
 
 I persuaded Kirby that "Parts", "Quality" and "Packing" should each be considered as "just another sewing operation" from a topology point of view.
-
 And so "Parts", "Quality" and "Packing" are workstations on a backbone and can be routed to or from anywhere in the RBT system. 
 
 In the first day of operation Quality Assurance rejected a seam. 
 Somewhat shocking that no one what prepared for that possibility.
 So therefore a tote needed to be routed back from "Quality" at the end of the line to the seamstress to fix the seam.
-Unfortunate if QA decided the piece was badly cut (typically the fabric had a manufacturing defect), the tote with the good pieces could not be routed back to cutting to collect a replace for the bad piece.
+Unfortunately if QA decided the piece was badly cut (typically the fabric had a manufacturing defect), the tote with the good pieces could not be routed back to cutting to collect a replace for the bad piece.
 
 
 And, coincidentally, on the first day of the operation, Kirby invented the product which has two different fabrics in. The workflow we had set up wasn't designed to handle products made out of two different Fabrics. Even the highest quality cutter can't handle making pieces of two different fabrics out of the same roll of fabric. 
@@ -113,6 +109,14 @@ And, coincidentally, on the first day of the operation, Kirby invented the produ
 But we had hemmed ourselves in with the limitations in the tote workflow. I could not send a tote back to cutting to collect the second  fabric. I could not join the contents of one tote to the contents of another. 
     * I could, as it happens cut one Fabric, and send it to "Parts" and then have "Parts" put that fabric into another tote. this worked okay because the second fabric was for pockets and so we have to activate pocket as a part like we create buttons.
 
+1. Storage. To me the conveyor system is a computer that I program to execute operations. As computer it is woefully short of storage - for totes, that is. The Server has very limited capacity to send a tote somewhere just to get rid of it for a while. This manifests itself as a limited ability optimize flow through the manufacturer. Too frequently the Server encounters work on totes, not because they are right ones to work on, but because it has to get them out of the way. 
+There are good reasons for the limitation: mainly cost. Conveyor space cost capitals and operating it consumes expense. 
+This one of the reason why the dead ends at the end of the ribs are a lost opportunity. If joined to the returns, the server could send totes on round trip, just to get them out of the way. The conveyors and already paid for and operating.
+
+1. Merging the contents of two totes. The single most obvious operation that is missing from the set of "tote-operations" the server needs is the ability tip the contents of one tote into another, under control of the Server. 
+    * for example, this solves the "re-cut a piece" problem and multiple fabrics per garment. 
+    * It overcomes the limitation that a non-empty toe cant be sent to cutting. Cutting the extra pieces and then the server routes the tote to extra pieces to be tipped into tote with the rest of the garment.
+    * it elevates the Order Consolidation issue, because a single tote can physical hold all of the garments in almost all orders. So the server could accumulate all the garments in a order and send one tote to shipping, instead of a line of totes. This means that the avaiable storage capacity is used more efficiently and the thet O
 > fixme
 store
 meet
