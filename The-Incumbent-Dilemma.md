@@ -2,13 +2,11 @@
 
 > FIXME: dictation garbling !
 
-Imagine you're an IBM salesman in the 1970s. You you are very close to your one and only customer a bank you have an office next to him in his headquarters and an entire floor of dedicated systems engineers in his daycare center. Your job is as much to represent your one customers interest to the company as it is to sell the company's products to the customer. 
+Imagine you're an IBM salesman in the 1970s. You are very close to your one and only customer, a bank. You have an office  in his headquarters and an entire floor of dedicated systems engineers in his data center. Your job is as much to represent your customers needs to the company as it is to sell the company's products to the customer. 
 
-And you know what the customers ineeds are. He wants a bigger one.
+And you know what the customers needs are. He wants a bigger one. The bank is making money hand-over-fist replacing green eye shades with computers. They could make so much more money if they had a bigger computer. 
 
-the bank is making money hand-over-fist replacing green eye shades with computers. They could make so much more money if they had a bigger computer. 
-
-Your job is to explain to the customer why IBM is investing research and development money in a new product line of smaller computers. Less powerful more expensive per unit less profitable for the company and a smaller bonus for the salesman.
+Your job is to explain to the customer why IBM is investing research and development money in a new product line of smaller computers. Less powerful, more expensive per unit, less profitable for the company and a smaller bonus for the salesman.
 
 You avoid that conversation.
 
@@ -18,15 +16,15 @@ In reality there isn't anywhere near as much power as it appears, particularly w
 
 The advantage the incumbent has is a predictable Revenue stream. Plenty of income to spend. The problem is that that income is spoken for. It is already allocated either to serve investors or to serve customers. 
 
-If the market has seen an opportunity to extract extraordinary profit then it has priced into the company's value dividends reaped from that profit. If the company doesn't pay them it has at best some difficult conversations with its shareholders.
+If the market has seen an opportunity to extract extraordinary profit then it has priced into the company's value dividends reaped from that profit. If the company doesn't pay them it has, at best, some difficult conversations with its shareholders.
 
-Customers have expectations also. They expect the company to make investments in better products to suit their needs. If a company does not it has at best a difficult conversation with his customers.
+Customers have expectations also. They expect the company to make investments in better products to suit their needs. If a company does not, it has at best a difficult conversation with his customers.
 
-Given Wall Streets very short-term attitude and high discounting of future income, an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections. Recall, for example, how AT&T maintain high prices for long distance services while new incoming competition sucked their customers away with much lower prices. AT&T only tried to win back their customers (by matching the competitors, and possibly bribing the customer), only after the customer defected. The income from gouging the customers who hadn't noticed that uncompetitive prices exceeded bribes to win back, or the value of the loss of, the customers who did.
+Given Wall Streets very short-term attitude and high discounting of future income, an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections. Recall, for example, how AT&T maintain high prices for long distance services while incoming competition sucked their customers away with much lower prices. AT&T only tried to win back their customers (by matching the competitors prices, and bribing the customer), only after the customer defected. The income from gouging the customers who hadn't noticed AT&Ts uncompetitive prices exceeded bribes to win back the customers who did and the value of the loss of customers who didn't take the bribe.
 
-Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging opprtunity to serve a somewhat different customer set. 
+Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging opportunity to serve a somewhat different customer set. 
 
-The likely net revenue from the emerging opportunity is going to be negative for some time and rise slowly. The  value of that net revenue discounted for time and risk can easily be much less than the net present value of the revenue from the established customers even allowing for defections. This is particularly true if a high time and or risk discounting rate is applied. As the  scarred old women of Wall Street do.
+The likely net revenue from the emerging opportunity is going to be negative for some time and rise slowly. The  value of that net revenue discounted for time and risk can easily be much less than the net present value of the revenue from the established customers even allowing for defections. This is particularly true if a high time and or risk discounting rate is applied. As the scarred old women of Wall Street do.
 
 It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
 
