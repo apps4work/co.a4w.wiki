@@ -64,11 +64,15 @@ it will be telling everyone to go slower.
         * The problem was that the server knew that it missed the RIB - possibly not where it went or why - but since it knows that it didn't go to get the operation done, it will send it again. Then another human intervention is required.
         * This missed opportunity was that underneath to conveyor delivery work to the workstations is the "return" that takes the tote with the operation completed back to the brain to be dispatch for the next operation. 
         * So right under the end of the dead end, was a "Dead Beginning". A mechanism that would drop the tote from the dead end on to the dead beginning would open up many new opportunities for solving problems.
-    * Avoiding dead ends allows the Server to operate the factory less cautiously usual a general of "I will send it to where I probably will need it, but it is doesn't turn out, I'll try something else". 
-This completely reverses the optimization characteristics. When the server makes decisions that are irreversible, it optimization is primary on keeping percent of errors as small as possible; avoiding regret.
-If it can recover from any decisions that they turn out to be wrong, then it's optimization is based on getting the right 80-20 rules has that is it right as often as it can be.
+
+    * Avoiding dead ends allows the Server to operate the factory less cautiously using a general strategy of "I will send it to where I probably will need it, but it is doesn't turn out right, I'll try something else". 
+This completely reverses the optimization characteristics. 
+    * When the server makes decisions that are irreversible, it optimization is primary on keeping percent of errors as small as possible; avoiding regret.
+    * If it can recover from any decisions that they turn out to be wrong, then it's optimization is based on getting the right 80-20 rules has that is it right as often as it can be.
     * For example, the Server will not send another tote to a rib unless if is a sure as possible the the rib will have space for it. That includes calculating whether there is a tote ahead of this one, some where on the journey to the same rib, that will take the last available space.
-And because the PLC cant see whether the rib is full until it becomes full, the server has to be pessimistic in all its assumption. How long does it have to wait before it can guarantee that the  "rib full" signal is not going to be raised? Even though we might know that 95% of the time is wont happen, the server is primiarily focused on avoiding the 5% where it will. Without the dead end, it can send the next tote without waiting at all, because it is the 5% case tote will come back and can be sent gain.
+And because the PLC cant see whether the rib is full until it becomes full, the server has to be pessimistic in all its assumption. 
+How long does it have to wait before it can guarantee that the  "rib full" signal is not going to be raised? 
+Even though we might know that 95% of the time is wont happen, the server is primarily focused on avoiding the 5% where it will. Without the dead end, it can send the next tote without waiting at all, because in the 5% case tote will come back and can be sent gain.
 
 2. Don't set dynamic values into concrete (or steel). I won this one. This was  [Order Consolidation]
 (Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
