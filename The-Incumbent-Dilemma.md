@@ -10,7 +10,10 @@ Your job is to explain to the customer why IBM is investing research and develop
 
 You avoid that conversation.
 
-A company with an established customer base is an incumbent in a market position. Would-be new entrants to that market are typically jealous of the power wielded by the incumbent. 
+***
+
+
+A company with an established customer base is an incumbent in a market position. Would-be entrants to that market are typically jealous of the power wielded by the incumbent. 
 
 In reality there isn't anywhere near as much power as it appears, particularly when there is a significant change in that market. 
 
@@ -44,9 +47,13 @@ If you are a customer developing garments or retailing garments or manufacturing
 
 If you're an established provider of software in the Garment industry it is an opportunity but also a threat.
 
-> fixme: add payload. 
 
-BUT ... that death spiral of delayed investment decision "works" only if the invest in the new opportunity does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
+***
+ 
+
+BUT ... that death spiral of delayed investment decision "works" only if the investment in the new opportunity does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is enables a established player to add value to their existing customer base and to their existing products. 
+
+An existing data store can be made available to new algorithms, and existing programs can add value to data produced by those algorithms, and the static, manual, interactions in the existing workflow can for into flexible automated workflows,  by implementing a [Part Interface](The-Part-Interface) as the adapter between the existing and the new, as well as between existing and other existing data and software.
 
 
 
