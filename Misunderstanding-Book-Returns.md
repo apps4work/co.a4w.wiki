@@ -50,8 +50,15 @@ Of course, _making it_ **cost** nothing to make a title available "On Demand" wa
 Making it *cost* nothing, but *pricing* above nothing is a strategic blunder akin to Google charging for Web Searches.
 
 
+***
+Homework: how does this relate to the Garment Industry?
+* Is the cost of manufacturing the garment actually the factor that should dominate the industries thinking?
+* Isn't it closer to "free"?
+* Do we fill any shelf we can with product that has a chance of selling? 
 
-> fixme : so what?
+* We don't pulp our returns, we pulp our margins.
+
+
 
 
 
