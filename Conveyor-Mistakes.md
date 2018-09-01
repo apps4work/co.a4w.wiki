@@ -2,7 +2,7 @@ _If you don't know how to do something better the second time, you weren't payin
 
 ***
 
-When you make decisions about a conveyor system, you decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
+When you make decisions about a conveyor system, your decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
 That's the number one reason why [Autototes](Autototes) is a better solution than conveyors.
 
 But the nature of the mistakes we made and those the we just avoided making is educational for the future.
@@ -77,6 +77,36 @@ meet
 ## mistakes avoided
 Quality & Parts
 
+
+***
+
+My overall conclusion from this experience is that the workflow that we truly believe is right, is not. 
+Actually the words "I truly believe in" should always be seen as a red flag. "Believe" means I don't "know" - usually because have facts or evidence, and so I truly believe means "I truly dont have any facts or evidence".
+
+But the problem is less with devout belief, and more with the absence of questions. I never asked "when would we need to send a non-empty tote to cutting?". I never ask, in 2000 on visit to NYC, "Should we visit the World Trade Center _while they are still there_?" because of "will they would be there next year?" occurred to exactly nobody. 
+We more shocked answers to questions we didn't ask than by questions we asked but got the answer wrong.
+
+Of course one could divide design a factory with a fixed workflow without the unnecessary expense and complexity of RBT and its computerized control system, but that wasn't our goal I'll go was to create an on-demand at manufacturing facility and On Demand is all about variation and product. 
+
+To assume that we knew the workflow in advance was unwise.
+
+Much of the established garment industry is obsessed with work flow.  they truly believe that there is one way to do it it's the way they do it it's the only way to do it and it'll always be done that way. 
+
+When's that belief is translated into a data flow system and into software supporting that data flow a day to flow that is hard coded to the one and only workflow it makes it near impossible to innovate in the system. New smart software will change the workflow it will require information about the product at times and places where that information is not today available. 
+
+The a4w system and the concept of apart addresses that problem. 
+
+The part is the software equivalent of the tote. The part is where any of the operations can find information about the product that's being developed and the part is where they put the information about the product that's being developed so that the next operation that needs it knows where to find it. this is just like the way that the operator is in the machines in the manufacturing facility know that everything about the product they're making is in the tote and when they've done something to it or added something to it they put it in the tote.
+
+To add an operation in the manufacturing facility is simply to Route the totes to the workstation where the machine and operator performs that operation. 
+
+To perform an operation on a part the parts is handed to the algorithm for it to perform the operation and it returns apart with the added or enhanced products.
+
+I'll Skillz optimization in the factory depends on having operators or machines dedicated and efficient at a particular operation. That reduces development expense the training cost of an operator the design of a machine.
+
+Applications for work are software functions that perform a limited job they're good at doing one thing.
+
+that reduces the development cost it simplifies the software it broadens their ability it's dramatically increases the return on investment.
 
 
 
