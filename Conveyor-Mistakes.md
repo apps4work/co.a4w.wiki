@@ -96,23 +96,27 @@ But it turns out The Useless Connection is used all the time, and is invaluable 
 
 As originally envisaged conveyors would take totes from cutting, and pause at "Parts" to pick up buttons and things and then go to the RBT system to cycle through the appropriate operations. When done it would go passed "Quality Assurance, and then "Packing" and then "Shipping".
 
-I persuaded Kirby that "Parts", "Quality" and "Packing" should be considered as "just another sewing operation" from a topology point of view.
+> Confusion warning: "Parts" is an operation in the manufacturing process where buttons, zips, labels, etc are place into the tote for later sewing into the product. It has nothing to do with the [Part Interface](The-Part-Tnterface).
 
-And so "Parts", "Quality" and "Packing" are workstations on a backbone and can be routed anywhere in the RBT system. 
+I persuaded Kirby that "Parts", "Quality" and "Packing" should each be considered as "just another sewing operation" from a topology point of view.
 
-In the first day of operation Quality Assurance rejected a seam. And therefore a tote needed to be routed back from "Quality" at the end of the line to the seamstress to fix the seam.
+And so "Parts", "Quality" and "Packing" are workstations on a backbone and can be routed to or from anywhere in the RBT system. 
+
+In the first day of operation Quality Assurance rejected a seam. 
+Somewhat shocking that no one what prepared for that possibility.
+So therefore a tote needed to be routed back from "Quality" at the end of the line to the seamstress to fix the seam.
+Unfortunate if QA decided the piece was badly cut (typically the fabric had a manufacturing defect), the tote with the good pieces could not be routed back to cutting to collect a replace for the bad piece.
 
 
+And, coincidentally, on the first day of the operation, Kirby invented the product which has two different fabrics in. The workflow we had set up wasn't designed to handle products made out of two different Fabrics. Even the highest quality cutter can't handle making pieces of two different fabrics out of the same roll of fabric. 
 
-And coincidentally on the first day of the operation party invented the product which has two different Fabrics in. The workflow we had set up wasn't designed to handle products made out of two different Fabrics. Even the highest quality cutter can't handle making pieces of two different Fabrics out of the same roll of fabric. 
-
-But we had hemmed ourselves in with the invitations in the tote workflow. I could not send a tote back to cutting to collect II fabric. I could not join the contents of one tote to the contents of another. I could as it happens cut one Fabric and send it to parts and then have parts put that fabric into another tote. this worked okay because the second fabric was for pockets and so we have to activate pocket as a part like we create buttons.
+But we had hemmed ourselves in with the limitations in the tote workflow. I could not send a tote back to cutting to collect the second  fabric. I could not join the contents of one tote to the contents of another. 
+    * I could, as it happens cut one Fabric, and send it to "Parts" and then have "Parts" put that fabric into another tote. this worked okay because the second fabric was for pockets and so we have to activate pocket as a part like we create buttons.
 
 > fixme
 store
 meet
-## mistakes avoided
-Quality & Parts
+
 
 
 ***
