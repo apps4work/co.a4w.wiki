@@ -28,6 +28,8 @@ The likely net revenue from the emerging opportunity is going to be negative for
 
 It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
 
+> fixme add sketch graphs of NPV over time
+
 And every year the net present value of the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
 
 There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future opportunity. That would appeared to be the point at which the accountant flips the decision.
