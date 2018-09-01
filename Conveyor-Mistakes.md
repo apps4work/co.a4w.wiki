@@ -58,6 +58,8 @@ The irony of the "drain the queues" process is that, if the messaging of the ful
 when we are trying to get a tote through the system as fast as possible
 it will be telling everyone to go slower.
 
+    3. Dead-ends 36 to 39 were not so much a mistakes as a lost opportunity. The backbones delivering totes to he sewer's ribs continued to a dead end after the last rib. This would be where a tote would end if it did not turn down any ribs, which would only happen something went wrong. In general the system has multiple levels of failsafe. The server will not send a tote if the ribs was already full, the PLC will not send a tote down a rib if the was full, nor send it down the backbone if the destination rib was full. But timi
+
 2. Don't set dynamic values into concrete (or steel). I won this one. This was  [Order Consolidation]
 (Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
 Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where tote went.
