@@ -14,21 +14,21 @@ Customers have expectations also. They expect the company to make investments in
 
 Given Wall Streets very short-term attitude and high discounting of future income, an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections. Recall, for example, how AT&T maintain high prices for long distance services while new incoming competition sucked their customers away with much lower prices. AT&T only tried to win back their customers (by matching the competitors, and possibly bribing the customer), only after the customer defected. The income from gouging the customers who hadn't noticed that uncompetitive prices exceeded bribes to win back, or the value of the loss of, the customers who did.
 
-Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging technology to serve a somewhat different customer set. 
+Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging opprtunity to serve a somewhat different customer set. 
 
-The likely net revenue from the emerging technology is going to be negative for some time and rise slowly. The net present value of that net revenue can easily be much less than the net present value of the revenue from the established customers even allowing for defections. this is particularly true if a high time and or risk discounting rate is applied.
+The likely net revenue from the emerging opportunity is going to be negative for some time and rise slowly. The  value of that net revenue discounted for time and risk can easily be much less than the net present value of the revenue from the established customers even allowing for defections. This is particularly true if a high time and or risk discounting rate is applied. As the  scarred old women of Wall Street do.
 
 It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
 
-And every year the net present value Bob the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
+And every year the net present value of the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
 
-There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future technology. That would appeared to be the point at which the accountant flips the decision.
+There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future opportunity. That would appeared to be the point at which the accountant flips the decision.
 
-But it's not. The rising curve of Net Present Value of the future technology is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to curve C which is just starting off at that point. It doesn't crossover curve A until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new technology path, and so on.
+But it's not. The rising curve of Net Present Value of the future opportunity is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to curve C which is just starting off at that point. It doesn't crossover curve A until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new opportunity path, and so on.
 
 The point at which the company would decide to change moves out forever, until the company and its established customer base is no more.
 
-Rip IBM Kodak Etc. This is the same conclusion, although represented in economics, as [that guy had in the innovators dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
+RIP IBM Kodak Etc. This is the same conclusion, although represented in economics, as in [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
 
 If you're a customer that is part of the established customer base all such a company you have to wonder when you should take the leap. 
 
@@ -38,7 +38,7 @@ If you're an established provider of software in the Garment industry it is an o
 
 > fixme: add payload. 
 
-BUT ... that death spiral of delayed investment decision "works" only if the invest in the new technology does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
+BUT ... that death spiral of delayed investment decision "works" only if the invest in the new opportunity does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
 
 
 
