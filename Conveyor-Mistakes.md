@@ -144,6 +144,8 @@ Much of the established garment industry is obsessed with work flow.  they truly
 
 When's that belief is translated into a data flow system and into software supporting that data flow a day to flow that is hard coded to the one and only workflow it makes it near impossible to innovate in the system. New smart software will change the workflow it will require information about the product at times and places where that information is not today available. 
 
+> fixme dictation garbling
+
 The a4w system and the concept of apart addresses that problem. 
 
 The part is the software equivalent of the tote. The part is where any of the operations can find information about the product that's being developed and the part is where they put the information about the product that's being developed so that the next operation that needs it knows where to find it. this is just like the way that the operator is in the machines in the manufacturing facility know that everything about the product they're making is in the tote and when they've done something to it or added something to it they put it in the tote.
