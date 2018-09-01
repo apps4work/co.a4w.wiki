@@ -75,14 +75,15 @@ How long does it have to wait before it can guarantee that the  "rib full" signa
 Even though we might know that 95% of the time is wont happen, the server is primarily focused on avoiding the 5% where it will. Without the dead end, it can send the next tote without waiting at all, because in the 5% case tote will come back and can be sent gain.
 
 2. Don't set dynamic values into concrete (or steel). I won this one. This was  [Order Consolidation]
-(Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
-Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where tote went.
+(Order-Consolidation). 
+After I bullied Kirby into agreeing to automated order consolidation, he wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
+Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where first tote went.
 Easy stuff.
-It could even get cute. Send a 2-tote order to the 3-tote shoot if the 2-tote is already in use.
+    * It could even get cute. Send a 2-tote order to the 3-tote shoot if the 2-tote is already in use.
 Any programmer will know that is not the hard part. The hard part is all the exceptions. What to do when actual order patterns don't match the fixed hardware. What do I do with the the first tote of a three tote order, if the only available shoot is the two-tote shoot.  
-Actually I could cute with that. 
+    * Actually I could cute with that. 
 I could park the first 2 totes of the three tote order in the 2 tote shoot and then move to the 3-tote shoot when it became available, but getting into hairy algorithms before long (though it would be fun little project), BUT the shoots are dead-ends, so I can't move the totes out.
-It doesn't take too long to realize that the "shoots" should be joined together in a loop so that any the combination  of orders would fit, and long as total number of totes for all the orders, fitted on the loop. (which, of course, it didn't, but that's a [whole different problem](Order-Consolidation))
+    * It doesn't take too long to realize that the "shoots" should be joined together in a loop so that any the combination  of orders would fit, and long as total number of totes for all the orders, fitted on the loop. (which, of course, it didn't, but that's a [whole different problem](Order-Consolidation))
 
 1. The next one was a notorious draw. Kirby's new design for order consolidation was a loop - we call it the "packing loop", and it was fed from the Brain (or "sewing loop") when tote was carrying a garment ready to be shipped. 
 And you know what question troublemaker-pullin is asked, and the answer. Q; "How do I get a tote from the Packing Loop to the Sewing Loop. A: why would you want to do that? "I dont know."
