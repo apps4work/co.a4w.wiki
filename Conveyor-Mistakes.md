@@ -77,6 +77,19 @@ But it turns out The Useless Connection is used all the time, and is invaluable 
 
 1. We avoided running into a deadend with Parts and Quality. As orginally concieved totes would travel through the obvious work flow from the cutter passed parts . fixme
 
+As originally envisaged conveyors would take totes from cutting, and pause at "Parts" to pick up buttons and things and then go to the RBT system to cycle through the appropriate operations. When done it would go passed "Quality Assurance, and then "Packing" and then "Shipping".
+
+I persuaded Kirby that "Parts", "Quality" and "Packing" should be considered as "just another sewing operation" from a topology point of view.
+
+And so "Parts", "Quality" and "Packing" are workstations on a backbone and can be routed anywhere in the RBT system. 
+
+In the first day of operation Quality Assurance rejected a seam. And therefore a tote needed to be routed back from "Quality" at the end of the line to the seamstress to fix the seam.
+
+
+
+And coincidentally on the first day of the operation party invented the product which has two different Fabrics in. The workflow we had set up wasn't designed to handle products made out of two different Fabrics. Even the highest quality cutter can't handle making pieces of two different Fabrics out of the same roll of fabric. 
+
+But we had hemmed ourselves in with the invitations in the tote workflow. I could not send a tote back to cutting to collect II fabric. I could not join the contents of one tote to the contents of another. I could as it happens cut one Fabric and send it to parts and then have parts put that fabric into another tote. this worked okay because the second fabric was for pockets and so we have to activate pocket as a part like we create buttons.
 
 > fixme
 store
