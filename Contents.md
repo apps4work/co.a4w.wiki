@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Sep  1 13:33:16 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Sep  1 14:16:02 EDT 2018. Do not edit this page.
 1. [Home](Home)
 495 Home.md
 0
@@ -148,14 +148,14 @@
 387 Potential-Industry-Apps.md
 0
 ## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)
+1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)
+256 On-Demand-Manufacturing-Factory.md
+0
 1. [The-RBT-System](The-RBT-System)
 4 The-RBT-System.md
 0
 1. [Levels-of-Automation](Levels-of-Automation)
 414 Levels-of-Automation.md
-0
-1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)
-256 On-Demand-Manufacturing-Factory.md
 0
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)
 1013 On-Demand-Pipeline-Buffers.md
@@ -173,7 +173,7 @@
 3757 Conveyor-Mistakes.md
 0
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)
-4 Ideal-Conveyor-Based-On-Demand-Factory.md
+516 Ideal-Conveyor-Based-On-Demand-Factory.md
 0
 1. [Autototes](Autototes)
 712 Autototes.md

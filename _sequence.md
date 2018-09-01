@@ -62,10 +62,11 @@ Potential-Industry-Apps
 
 
 Chapter-5-The-OnPointManufacturing-Factory
+On-Demand-Manufacturing-Factory
 The-RBT-System
 
 Levels-of-Automation
-On-Demand-Manufacturing-Factory
+
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
 Humans-in-Automation

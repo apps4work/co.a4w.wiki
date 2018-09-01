@@ -67,6 +67,7 @@ Making it *cost* nothing, but *pricing* above nothing is a strategic blunder aki
 
 
 
+
 ***
 [Prev: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) \| Misunderstanding-Book-Returns \| [Next: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  
 Referenced by  [Contents](Contents) | [index](index) | [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  

@@ -28,7 +28,8 @@ It includes at least one operation that has no operator: the one that receives t
 The physical topology might not have to be the same as the logical topology - the spider legs might be bent, or non-uniformly spaced, to accommodate big equipment, such as cutter, or squeeze in sewing machines or meet OSHA requirements. 
 One could even that could more than one spider body, with one leg shared, so that work can be more widely shared, or more efficently partitioned.
 
+
 ***
 [Prev: Conveyor-Mistakes](Conveyor-Mistakes) \| Ideal-Conveyor-Based-On-Demand-Factory \| [Next: Autototes](Autototes)  
-Referenced by  [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [index](index)  
+Referenced by  [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [index](index)  
 
