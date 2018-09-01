@@ -51,7 +51,7 @@ Making it *cost* nothing, but *pricing* above nothing is a strategic blunder aki
 
 
 
-
+> fixme : so what?
 
 
 
