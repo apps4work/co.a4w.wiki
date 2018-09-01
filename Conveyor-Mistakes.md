@@ -30,6 +30,13 @@ My answer was invariably that I don't know.
 
 As it turned out, there was always a reason. Some special case, or some problem we never knew existed required a tote to go A to B. Of course there was always the solution of having a human pick the tote up at A and put it down at B, but that's not what you want for an automated factory. 
 At best it is a very tedious job; at worst it as reliable as a human.
+And it causes "creeping manualization".
+
+> fixme sidebar
+
+"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require the entire process to be manually.
+
+> fixme end sidebar
 
 So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. 
