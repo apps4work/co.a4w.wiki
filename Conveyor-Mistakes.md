@@ -116,20 +116,25 @@ This one of the reason why the dead ends at the end of the ribs are a lost oppor
 1. Merging the contents of two totes. The single most obvious operation that is missing from the set of "tote-operations" the server needs is the ability tip the contents of one tote into another, under control of the Server. 
     * for example, this solves the "re-cut a piece" problem and multiple fabrics per garment. 
     * It overcomes the limitation that a non-empty toe cant be sent to cutting. Cutting the extra pieces and then the server routes the tote to extra pieces to be tipped into tote with the rest of the garment.
-    * it elevates the Order Consolidation issue, because a single tote can physical hold all of the garments in almost all orders. So the server could accumulate all the garments in a order and send one tote to shipping, instead of a line of totes. This means that the avaiable storage capacity is used more efficiently and the thet O
-> fixme
-store
-meet
+    * It ameliorates the Order Consolidation problem, because a single tote can physical hold all of the garments in almost all orders. So the server could accumulate all the garments in a order and send one tote to shipping, instead of a line of totes. This means that the avaiable storage capacity is used more efficiently and the that ORder Consolidation controller has to step in less frequently, and therefore override all other optimizations less frequently.
 
+But merging totes also depends on gettting the emptied tote back cutting for reuse, and we can't that automatically.
 
+My general observation about the design is that by looking at it from the hardware point-of-view - where the hardware is considered the solution the problem, and hardware cost is the number one optimization parameter, you cut the software's ability to solve problems. And the effect of multiple cuts is that you hem the software to pint that it can do almost nothing about problems.
+
+This may have made economic sense thirty years ago. 
+It does not make sense today, and definitely not for an On Demand Manufacturing Factory.
+This is why I highlight [Hardware Mindset](Hardware-Mindset) in the Garment Industry.
+
+It is entirely analogous to the problem of garment industry software. 
 
 ***
 
 My overall conclusion from this experience is that the workflow that we truly believe is right, is not. 
 Actually the words "I truly believe in" should always be seen as a red flag. "Believe" means I don't "know" - usually because have facts or evidence, and so I truly believe means "I truly dont have any facts or evidence".
 
-But the problem is less with devout belief, and more with the absence of questions. I never asked "when would we need to send a non-empty tote to cutting?". I never ask, in 2000 on visit to NYC, "Should we visit the World Trade Center _while they are still there_?" because of "will they would be there next year?" occurred to exactly nobody. 
-We more shocked answers to questions we didn't ask than by questions we asked but got the answer wrong.
+But the problem is less with devout belief, and more with the absence of questions. I never asked "when would we need to send a non-empty tote to cutting?". I never asked, in 2000 on visit to NYC, "Should we visit the World Trade Center Towers _while they are still there_?" because of "will they would be there next year?" occurred to exactly nobody. 
+We Humans more shocked answers to questions we didn't ask than by questions we asked but got the answer wrong.
 
 Of course one could divide design a factory with a fixed workflow without the unnecessary expense and complexity of RBT and its computerized control system, but that wasn't our goal I'll go was to create an on-demand at manufacturing facility and On Demand is all about variation and product. 
 
