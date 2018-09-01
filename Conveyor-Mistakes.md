@@ -12,7 +12,7 @@ In many cases, it was my programmer intuition that told me it was a mistake, but
 
 [Bill Barnes](Bill-Barnes) and I completely agreed on one thing that caused us to completely disagree on the conclusion.
 
-Bill loyally served his client (Kirby). Bill does not solve problems - spend the client's money on problems - that the client doesn't have.
+Bill loyally served his client (Kirby). Bill solves problems for his client. He does not spend the client's money on problems that the client doesn't have.
 
 I felt exactly the same way.
 
