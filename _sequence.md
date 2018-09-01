@@ -36,6 +36,7 @@ Open-Product-Licence
 Apps-For-Work
 How-To-Get-Paid
 How-to-write-Software-To-Design-Clothes-in-3D
+Construction-Information
 How-to-fix-the-Construction-Information-Problem
 Getting-Started-with-Construction-Information
 
@@ -62,18 +63,20 @@ Potential-Industry-Apps
 
 Chapter-5-The-OnPointManufacturing-Factory
 The-RBT-System
-Humans-in-Automation
+
 Levels-of-Automation
 On-Demand-Manufacturing-Factory
 On-Demand-Pipeline-Buffers
 On--Demand-Pipeline-Math
+Humans-in-Automation
 Conveyor-Problems
 Conveyor-Mistakes
+Ideal-Conveyor-Based-On-Demand-Factory
 Autototes
 OPM-Software-Structure
 OPM-Ingestion-Process
 Order-Consolidation
-Construction-Information
+
 
 Chapter-6-The-Part-Interface
 The-Part-Interface
@@ -122,6 +125,7 @@ Glossary
 Chapter-of-people
 Bill-Barnes
 Tribute-to-Michael
+Nicole-Woodis
 
 Chapter-of-stuff-that-needs-to-find-a-place
 

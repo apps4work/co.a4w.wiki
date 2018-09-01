@@ -1,7 +1,9 @@
-Whole file automatically generated on Fri Aug 31 15:31:45 EDT 2018. Do not edit it
+Whole file automatically generated on Sat Sep  1 13:33:16 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
-How Apps For Work revolutionize Product Development
+_How Apps For Work revolutionize Physical Product Development_
+
+***
 
 ![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
 
@@ -18,7 +20,12 @@ And
 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
-Our initial focus is the [Garment Industry](The-Garment-Industry), and we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
+Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
+
+In particular, the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-6-The-Part-Interface) and [Apps For Work](Chapter-7-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
+or [general purpose](The-Project), 
+into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 ## The Style of This Book
 ![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
@@ -60,8 +67,9 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 
 
 
+
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 31 15:22:56 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 31 15:31:46 EDT 2018. Do not edit this page.
 1. [Home](Home)
 408 Home.md
 0
@@ -117,6 +125,9 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
 1465 Misunderstanding-Book-Returns.md
 0
+1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
+480 IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way.md
+0
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)
 1. [Strategy](Strategy)
 1089 Strategy.md
@@ -150,6 +161,15 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 0
 1. [How-To-Get-Paid](How-To-Get-Paid)
 1196 How-To-Get-Paid.md
+0
+1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
+649 How-to-write-Software-To-Design-Clothes-in-3D.md
+0
+1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)
+752 How-to-fix-the-Construction-Information-Problem.md
+0
+1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)
+740 Getting-Started-with-Construction-Information.md
 0
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
 731 Benefits-to-The-Supply-Chain.md
@@ -348,6 +368,9 @@ Our initial focus is the [Garment Industry](The-Garment-Industry), and we have g
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
 3795 Frequently-Asked-Questions.md
 0
+1. [FAQs-Big-Picture](FAQs-Big-Picture)
+750 FAQs-Big-Picture.md
+0
 1. [FAQs-Making-Money](FAQs-Making-Money)
 578 FAQs-Making-Money.md
 0
@@ -474,6 +497,7 @@ b.	Online
 
 
 
+
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 # What the problem is – You care because you have this pain.
 
@@ -549,6 +573,7 @@ What people want: “what I want, how I want it, when I want it”
 
 
 
+
 # FILE:[Our-Small-Problem](Our-Small-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a [big problem for us](The-Big-Problem). 
 
@@ -556,17 +581,20 @@ Kirby and I had been working together for ages, so when he decided to turn his l
 
 Prior to this, I had written Kirby's website that accepted customer orders, organized them and delivered to the production ladies as a list of work orders. Each work order contained a list of which patterns the cutter (a person with scissors and a stack of cardboard patterns) should cut from a particular color of cloth, and checklist of the operations that sewers had to do to construct each garment in the work order.
 
+So I had automated customer-order through to entry of the production system, but from then on it was humans following instructions.
+
 Now we had a fancy top-of-the-line high speed numerically controlled cutter (and the guy with scissors was out of a job, we thought). And a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to tell give the cutter the instructions as what to cut, like I have for the person with the scissors, and the instructions for the laser to drive the picking. Of course the numerically controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the Cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
 
 And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - needs to know where to send totes.
 
-So my job was simply to join the parts together, all but the RBT system being bought from the same vendor.
+So my job was simply to join the parts together. All but the RBT system being bought from the same vendor, the leading integrated Automation company..
 
 That was the small problem. It should have been a weekend job; may be week.
 
 It turned out to be a big problem. It took thousands of hours of programming to make it work. 
 
-And it took several years of swearing at the vendor. I could not fathom why the top vendor manufacturing automation in the industry had neither products nor expertise to support our manufacturing automation. Why they didn't understand the needs of their customers or the business they were in.
+And it took several years of swearing at the vendor. 
+I could not fathom why the top vendor manufacturing automation in the industry had neither products nor expertise to support our manufacturing automation. Why they didn't understand the needs of their customers or the business they were in.
 
 It turned out that they did.
 
@@ -574,15 +602,15 @@ They understood the needs of their customers and the business they were in, and 
 
 But it turned out that we weren't in **that** business.
 
-From the very outset we were in the the On Demand Business. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted.
+From the very outset we were in the the **On Demand Business**. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted, when they wanted it, after they had purchased it.
 
-I use quotes around "SKUs" because there term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs" the majority of which had never been made, but not a single item in stock. 
+I use quotes around "SKUs" because there term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs", the majority of which had never been made, but not a single item in stock. 
 
-While the steps you go through to make a garment are the same in the On Demand Garment Manufacturing are the same as in the Long Run Manufacturing, and the same in 1-Off garment manufacturing, the carnality is very different, which means the automation needs are very different.
+While the steps you go through to make a garment are the same in the On Demand Garment Manufacturing are the same as in the Long Run Manufacturing, and the same in 1-Off garment manufacturing, the _carnality_ is very different, which means the automation needs are very different.
 
 I'm not talking about the obvious carnality differences  with 1-Off manufacturing.
 My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. 
-There $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
+There are $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
 There's a recent fashion trend to put Numerically Control Cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesman, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
 
 We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments. We are talking about a serious high-volume on-demand business, not a toy or a hobby.
@@ -590,6 +618,7 @@ We are talking about the difference between manufacturing 100,000 copies of the 
 So  when I was shocked to find that getting the numerical instructions into the cutter required a unique human action, and was not simply programs talking to programs, I didn't recognize that it our business that unique human action needed to be performed 100,000 times, but in the long run business, perhaps only once. That's the huge carnality difference.
 
 I'm pretty thick, so it took me even longer to understand 'cardinality' caused the [Picking Problem](The-Picking-Problem).
+
 
 
 
@@ -683,6 +712,7 @@ We use a Marker once; it has to be created automatically, and to have the matchi
 
 
 
+
 # FILE:[The-Big-Problem](The-Big-Problem) 
 The Big Problem for us is the feature - and not necessarily a bug - of the Garment Industry that 
 
@@ -739,6 +769,7 @@ And that is largely a question about how software works.
 
 
 
+
 # FILE:[Hardware-mindset](Hardware-mindset) 
 
 The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many many pairs of scissors and the hands wielding them.
@@ -758,6 +789,7 @@ Throughout the product design and manufacturing process is it self-evident that 
 The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+
 
 
 
@@ -923,6 +955,7 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
 # FILE:[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
 The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going out of business even with that 100% markup.
@@ -951,6 +984,7 @@ For a moment, let's pretend that the cost of manufacturing a garment is actually
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
+
 
 
 
@@ -1134,6 +1168,7 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
 # FILE:[Attractive-Math](Attractive-Math) 
 FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
 
@@ -1206,6 +1241,7 @@ This is clearly true not only of faces but bodies. Including the fact that "attr
 
 
 
+
 # FILE:[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 
 The world has more programming talent than it is usefully deploying.
@@ -1217,6 +1253,7 @@ A programmer can figure out that a certain pattern of small movements in stock p
 Malware is often an incredible feat of programming, but how is that a useful deployment of programming talent?
 
 Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard, and have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for Software to be made to help the physical product industries, how better off would consumers be, how much better would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it?
+
 
 
 
@@ -1504,6 +1541,7 @@ Like a market is supposed to be.
 
 
 
+
 # FILE:[Economics-of-Software](Economics-of-Software) 
 fixme: editing, context, refs
 
@@ -1604,38 +1642,49 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
 # FILE:[The-Incumbent-Dilemma](The-Incumbent-Dilemma) 
-> FIXME: add context. "Imagine you are an IBM salesman in the 1970's...
 
-> FIXME: dictation garbling !
+Imagine you're an IBM salesman in the 1970s. You are very close to your one and only customer, a bank. You have an office  in his headquarters and an entire floor of dedicated systems engineers in his data center. Your job is as much to represent your customers needs to the company as it is to sell the company's products to the customer. 
 
-A company with an established customer base is an incumbent in a market position. Would-be new entrants to that market are typically jealous of the power wielded by the incumbent. 
+And you know what the customers needs are. He wants a bigger one. The bank is making money hand-over-fist replacing green eye shades with computers. They could make so much more money if they had a bigger computer. 
+
+Your job is to explain to the customer why IBM is investing research and development money - fueled by the massive profits made from the bank - in a new product line of smaller computers. Less powerful, more expensive per unit, less profitable for the company and a smaller bonus for the salesman.
+
+You avoid that conversation.
+
+***
+
+
+A company with an established customer base is an incumbent in a market position. Would-be entrants to that market are typically jealous of the power wielded by the incumbent. 
 
 In reality there isn't anywhere near as much power as it appears, particularly when there is a significant change in that market. 
 
 The advantage the incumbent has is a predictable Revenue stream. Plenty of income to spend. The problem is that that income is spoken for. It is already allocated either to serve investors or to serve customers. 
 
-If the market has seen an opportunity to extract extraordinary profit then it has priced into the company's value dividends reaped from that profit. If the company doesn't pay them it has at best some difficult conversations with its shareholders.
+If the market has seen an opportunity to extract extraordinary profit then it has priced into the company's value dividends reaped from that profit. If the company doesn't pay them it has, at best, some difficult conversations with its shareholders.
 
-Customers have expectations also. They expect the company to make investments in better products to suit their needs. If a company does not it has at best a difficult conversation with his customers.
+Customers have expectations also. They expect the company to make investments in better products to suit their needs. If a company does not, it has at best a difficult conversation with his customers.
 
-Given Wall Streets very short-term attitude and high discounting of future income, an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections. Recall, for example, how AT&T maintain high prices for long distance services while new incoming competition sucked their customers away with much lower prices. AT&T only tried to win back their customers (by matching the competitors, and possibly bribing the customer), only after the customer defected. The income from gouging the customers who hadn't noticed that uncompetitive prices exceeded bribes to win back, or the value of the loss of, the customers who did.
+Given Wall Streets very short-term attitude and high discounting of future income, an incumbent company is forced to some degree or another to take advantage of the established customer base in a way that will tend to cause defections. Recall, for example, how AT&T maintain high prices for long distance services while incoming competition sucked their customers away with much lower prices. AT&T only tried to win back their customers (by matching the competitors prices, and bribing the customer), only after the customer defected. The income from gouging the customers who hadn't noticed AT&Ts uncompetitive prices exceeded bribes to win back the customers who did and the value of the loss of customers who didn't take the bribe.
 
-Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging technology to serve a somewhat different customer set. 
+Consider the dilemma facing such a company when it has to choose the level of the reward it delivers to its shareholders and the acceptable level of defections, when the alternative is investing in emerging opportunity to serve a somewhat different customer set. 
 
-The likely net revenue from the emerging technology is going to be negative for some time and rise slowly. The net present value of that net revenue can easily be much less than the net present value of the revenue from the established customers even allowing for defections. this is particularly true if a high time and or risk discounting rate is applied.
+The likely net revenue from the emerging opportunity is going to be negative for some time and rise slowly. The  value of that net revenue discounted for time and risk can easily be much less than the net present value of the revenue from the established customers even allowing for defections. This is particularly true if a high time and or risk discounting rate is applied. As the scarred old women of Wall Street do.
 
 It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
 
-And every year the net present value Bob the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
+> fixme add sketch graphs of NPV over time
 
-There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future technology. That would appeared to be the point at which the accountant flips the decision.
+And every year the net present value of the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
 
-But it's not. The rising curve of Net Present Value of the future technology is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to curve C which is just starting off at that point. It doesn't crossover curve A until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new technology path, and so on.
+There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future opportunity. That would appeared to be the point at which the accountant flips the decision.
+
+But it's not. The rising curve of Net Present Value of the future opportunity is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to curve C which is just starting off at that point. It doesn't crossover curve A until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new opportunity path, and so on.
 
 The point at which the company would decide to change moves out forever, until the company and its established customer base is no more.
 
-Rip IBM Kodak Etc. This is the same conclusion, although represented in economics, as [that guy had in the innovators dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
+RIP IBM Kodak Etc. This is the same conclusion, although represented in economics, as in [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
 
 If you're a customer that is part of the established customer base all such a company you have to wonder when you should take the leap. 
 
@@ -1643,9 +1692,14 @@ If you are a customer developing garments or retailing garments or manufacturing
 
 If you're an established provider of software in the Garment industry it is an opportunity but also a threat.
 
-> fixme: add payload. 
 
-BUT ... that death spiral of delayed investment decision "works" only if the invest in the new technology does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is intended to enable a established player to add value to their existing customer base and to their existing products. An existing data store can be made available to new algorithms by implementing a Part Interface as described [here](where?) ... and so on FIXME
+***
+ 
+
+BUT ... that death spiral of delayed investment decision "works" only if the investment in the new opportunity does not benefit the existing customer base. The structure of Apps For Works and the Part Interface is enables a established player to add value to their existing customer base and to their existing products. 
+
+An existing data store can be made available to new algorithms, and existing programs can add value to data produced by those algorithms, and the static, manual, interactions in the existing workflow can for into flexible automated workflows,  by implementing a [Part Interface](The-Part-Interface) as the adapter between the existing and the new, as well as between existing and other existing data and software.
+
 
 
 
@@ -1724,6 +1778,7 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
 # FILE:[Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) 
 > Kirby's words. daves problem: where does it fit and what's the the 'so what?'
 
@@ -1740,6 +1795,7 @@ One challenge in converting the industry, much like it once was in the book busi
 The philosophy is one of “on the shelf” versus “on demand and direct to customer.” Both models could be considered successful, depending on how one measures. _dave: too vague. They ARE successful, and the measure is the correct one, not a matter of 'maybe' or 'chose the ,measure that works'_ The “sweet spot” is to determine how much inventory needs to be on the shelf to entice the purchase, and how much needs to be fulfilled on demand and direct to consumer to make the sale. This shits the focus to customer satisfaction, i.e. providing consumer with the garments they want in the sizes they need, making products both readily available and with the right fit. The primary difficulty is that we cannot measure sales that don’t happen, which makes it difficult to estimate market size and anticipate the “sweet spot.”
 
 In addition to the sales and fulfillment argument, the dramatic reduction of waste and the eco-friendly approach to reduced inventory and direct fulfillment should be explored.
+
 
 
 
@@ -1840,6 +1896,7 @@ Making it *cost* nothing, but *pricing* above nothing is a strategic blunder aki
 
 
 
+
 # FILE:[IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) 
 > fixme
 
@@ -1871,6 +1928,7 @@ Yes I know we have programs that can do that (why wouldn't we? - we are nerds), 
 
 A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
 
+
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
@@ -1884,6 +1942,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 * [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
 * [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
 Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
+
 
 
 
@@ -2033,6 +2092,7 @@ That's our strategy.
 
 
 
+
 # FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
 > fixme. could use some pictures. may be a 'diagram'.
 
@@ -2156,6 +2216,7 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
 # FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
 > Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
 
@@ -2177,6 +2238,7 @@ Speed, and value – exactly what you wanted when you wanted it….and you paid 
 What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
 
 The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
+
 
 
 
@@ -2388,6 +2450,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
 # FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
 ### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
 
@@ -2436,6 +2499,7 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
+
 # FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
 ### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
 
@@ -2451,6 +2515,7 @@ and
 My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
 
 Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+
 
 
 
@@ -2530,6 +2595,7 @@ These things become possible because the `Part Interface` creates the fiction th
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
 
 It's not Rocket Science, It's Computer Science!
+
 
 
 
@@ -2691,8 +2757,10 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
+
 
 
 
@@ -2786,6 +2854,7 @@ The intention of the Part interface is to eliminate the second case. It cannot, 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
 	
+
 
 
 
@@ -2975,6 +3044,7 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 # FILE:[How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) 
 
 
@@ -3032,6 +3102,86 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 
 
+
+# FILE:[Construction-Information](Construction-Information) 
+> fixme dictation garbling
+
+
+## Making Clothes for Programmers
+(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+Making clothes for programmers is much the same as making clothes for normal people).
+
+Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
+I once led a team of people who involved in making nuclear submarines. It's basically the same process: you cut up steel into pieces and then you weld them back together again.
+
+If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
+
+And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere". 
+So let's imagine that a woman is a naked sphere and our job, Mister programmer, is to put clothes on her.
+
+If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
+
+The problem is that the only material we have make to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman. On the other hand if you cut out a segment of the circle. (That's like cutting a slice of pizza out of a pizza for you technical people) and then join the pizza together along the cut lines, you have to bend the pizza into a cone in order to get the join to work.
+
+Your pizza, made into a cone, will fit the woman who is a sphere the better than your flat cloth. Not much better; it would fit better if she were cone shaped.
+
+If you cut your pizza with a wavy line and join the wavy lines together you can change exactly how the pizza fits the woman. 
+
+For example if you make the cuts so that they are convex to the piece of pizza that you're removed, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
+
+tl;dr; we we cut pieces of cloth and join them back together again because we can turn to the 2D cloth into 3D shapes that fit the target 3D shape. 
+
+So the skill of a technical dress designer is to figure out what 2D shapes will make the right 3D shape that the creative dress designer wants.
+
+An obvious question that a programmer would ask was how does the person who actually assembles the pieces know which pieces put yourself together. 
+
+The obvious answer is that the technical pattern designer tells her. Obvious yes. True no.
+
+In typical garment making someone that further down the line is going to have to figure out how the pieces go together, and mostly they figure it out because they "just know".
+
+_"That's a sleeve. It gets so into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
+
+This is all very well for people to do, but it's a bit hard for robots to do. It's also a bit hard for people to do if they are given patterns that aren't normal patterns. 
+
+Being a programmer I typically pick an example that illustrates the extreme of a problem. So I ask what if the garment is  a jacket for a dog. Apparently this offends people but I don't know why, as there is quite a healthy industry in making jackets for dogs. The problem with the jacket for dogs is how do you know which is the arm hole and which is the leg hole? 
+
+An example that offends people less is the project that we did for the Boston Symphony Orchestra. This was a set of fine-looking evening wear - long dresses and Tails. That's dresses for the women and Tails for the men, mostly.
+
+Except that the patterns designed by gaBi something (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
+
+The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
+
+No seamstress was capable of picking out the pieces of the BSO foxtrot uniform using "I just know".
+
+The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
+
+The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes (but see [20x20](20x20)), and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
+
+But there is no way that it be economic for a unit of one, to train a seamstress in the particular pattern of which she will only ever make one.
+
+Instead the On Demand Manufactory (did I just make a new word?) makes clothes by composing operations that seamstresses know how to do, have been trained how to do, and do remarkable well, into the construction of a garment that the seamstresses have never seen before, and likely will never see again.
+
+She won't even make one, she will make some part of a pattern along with other sewers in the factory making other parts of the pattern until the sum of the parts is the Garment. 
+
+Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translate the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
+
+Therefore it is essential to digitize the instructions for constructing the Garment out of the pieces.
+
+>fixme: ungarble this: 
+For the kids we've had the Colossus of the numerically controlled and it has been fed with visual patterns but the process Beyond cutting is just something done with cheap labor. 
+
+No matter whether the labor is cheap, and it has no need to be, the process of manufacturing on the end products has to be as automatically as the process of cutting them.
+
+Even if human hands are deemed to be better than robot hands at the construction of an individual seem those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
+
+So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): set of distinct machines optimizes to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
+
+
+
+
+
+
+
 # FILE:[How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) 
 > fixme
 
@@ -3080,40 +3230,42 @@ So now the edge cases. Starting and Stopping.
 
 Stopping isn't a problem. When the dress looks the way the designed wants it to look, and On Demand Factory will make the dress that looks like that. It has, by assumption, all the information it needs.
 
-The problem is starting. [How do we get the egg into the chicken?](Getting-Started-with-Construction-Information)# FILE:[Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) 
+The problem is starting. [How do we get the egg into the chicken?](Getting-Started-with-Construction-Information)
+# FILE:[Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) 
 > fixme
 
-Having solved the Construction Information problem we are let with "how to get started".
+Having solved the Construction Information problem we are left with "how to get started".
 
-Porgrammers will recognize this a as the bootstrap.
+Programmers will recognize this as the bootstrap problem.
 
-Non-programmers may wonder why programmers are obsessed with boots. What do you "reboot" a computer. When you boot it in the first place? 
+Non-programmers may wonder why programmers are obsessed with boots. What do you "reboot" a computer. When did you boot it in the first place? 
 
-The "boot" is a shortening of "bootstrap", and that comes from the expressing "picking oneself up with your bootstraps". Raising yourself into the air by pulling on your feet. Is does not work. It can't be done.
+The "boot" is a shortening of "bootstrap", and that comes from the expression "picking oneself up with your bootstraps". 
+Raising yourself into the air by pulling on your feet. Is does not work. It can't be done.
 
 That's the bootstrap problem. Computers read zero and ones to tell it what to do, such read some bytes from a disk.
-Examples the bytes it might read and the ones and zeros that tell it what, such some bytes from disk.
+Examples the bytes it might read and the ones and zeros that tell it what to do, such read some bytes from disk.
 
 But how do we get the egg into the chicken?
 The answer is you use a small, simple, egg and you stuff it in by hand.
 
 Small and simple egg for a PC is 256 bytes called the "Boot Sector", 
 that hardware is built to read, and then execute, without being told too. 
-Actually that's not true any more, the Hardware contains a rather complicate egg, called BIOS, that goes through it own bootstrap process, and then reads whichever "boot sector" is wants, sometimes not the one you wanted it to.
+Actually that's not true any more, the Hardware contains a rather complicated egg, called BIOS, that goes through its own bootstrap process, and then reads whichever "boot sector" it wants, sometimes not the one you wanted.
 
 ## Bootstrapping the Construction Information
 
-1. Imagine a simple dress, perhaps the mother of all dresses, meaning the one from which all varieties of dress can be derived, or perhaps there are a few types dresses that are different enough to not be derived one from another.
+1. Imagine a simple dress, perhaps the mother of all dresses, meaning the one from which all varieties of dress can be derived, or perhaps there are a few types of dresses that are different enough so that one cannot not be derived from another.
 
 2. A human, who "just knows" spends time telling  3D drawing software (such as Human Solution's Vidya, Gerber 3D, Browzwear, Morgana Technica's 3Dress, and others) the construction information for that mother of all dresses, or each of the few types of dress. 
 
-3. All 3D software packages have a way to do this, because it is an essential part of getting the information necessary to draw the 2D patterns in 3D, and it is not the 2D patterns.
+3. All 3D software packages have a way to do this, because it is an essential part of getting the information necessary to draw the 2D patterns in 3D, and it is not in the 2D patterns.
 
 4. Instead of loosing that information, or keeping it in an inaccessible datastore, that information is stored in the `Part` in a canonical form, in an agreed schema, so that it is now available to any software the needs it.
 
 Now we have the egg in the chicken, at least for a few chicken.
 
-We also have software (the extension to Human Solution's Vidya, Gerber 3D, Browzwear, Morgana Technica's 3Dress, and others) that create this information.
+We also have software (the extension to Human Solution's Vidya, Gerber 3D, Browzwear, Morgana Technica's 3Dress, and others) that creates this information.
 
 A designer who uses one of those programs will, whether it is her goal or not, create more garments with Construction Information.
 
@@ -3144,6 +3296,7 @@ But given that we have 3D software package that accepts Parts with construction 
 YOu dont have to write a GUI - just the algorithms and you would have have dozen programs you would work with, and hundreds of thousands of 2D patterns to feed on.
 
 And when you have done that, you have leg up on writing the [billion dollar app](The-Billion-Dollar-App).
+
 
 
 
@@ -3213,6 +3366,7 @@ May be we are all in the Information processing business.
 
 
 
+
 # FILE:[Chapter-3-The-Project](Chapter-3-The-Project) 
 how to make the solution happen – how does it get done. Why we Might Succeed, what you should do
 
@@ -3226,6 +3380,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
  hard but doable, established/reliable but not boring and old. ](Why-we-Might-Succeed)
 
 ![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
+
 
 
 
@@ -3321,6 +3476,7 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
+
 # FILE:[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
@@ -3341,6 +3497,7 @@ This make this happen, we need
 3. and a [way to get paid](How-To-Get-Paid).
 
 And we have to get some [data and programs to prime the pump](Priming-The-Pump).
+
 
 
 
@@ -3481,6 +3638,7 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
+
 # FILE:[Programming-System](Programming-System) 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
 
@@ -3501,6 +3659,7 @@ You'll note that there is a continuing strategy here of making problems into com
 6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
 
 7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
+
 
 
 
@@ -3655,11 +3814,13 @@ Our solution involves multiple steps:
 
 
 
+
 # FILE:[Why-Java](Why-Java) 
 
 > fixme.
 
 tl;dr; because [portability](A4W-is-a-Portable-Object) and "traffic cop" ref (example](OPM-Software-Structure)
+
 
 
 
@@ -3804,6 +3965,7 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
+
 # FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
 # Data Files, Programs, Classes, Objects 
 
@@ -3832,6 +3994,7 @@ In reality there's a lot more to being a Shirt than its color. More realisticall
 Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
 
 Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
+
 
 
 
@@ -3948,6 +4111,7 @@ Therefore the true ("should be") canonicalized form of data exchange between two
 
 ### Types
 NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
+
 
 
 
@@ -4139,10 +4303,12 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 # FILE:[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -4316,6 +4482,7 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 # FILE:[Potential-Factory-Apps](Potential-Factory-Apps) 
 Factory – 
 * Production Planning
@@ -4341,6 +4508,7 @@ Factory –
 	* Invoicing – outstanding, paid, etc.
 	* Inventories – ATS – Available to Sell
 * Augmented Reality (order of operations, sewing instructions) app, should we really be writing and creating this?
+
 
 
 
@@ -4430,10 +4598,12 @@ Industry –
 
 
 
+
 # FILE:[Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -4510,101 +4680,6 @@ Industry –
 
 
 
-# FILE:[Humans-in-Automation](Humans-in-Automation) 
-> fixme, orphan page
-
-> To err is human. To really screw things up requires a computer.
-
-Anyone engaged in automation needs to understand the role of humans.
-
-## Humans in the Factory
-The great thing about having humans involved is that when things go wrong they will be doing their level best to get the work done anyway.
-
-The other thing you need to understand is that when things are going right they will do their level best to get the work done anyway, possibly in spite of how the system is designed to work.
-
-In some cases this means they're doing their level best to screw it up.
-
-It's not their fault. It's not their job to understand the automation technology. An example: the PLC sends totes on a conveyor belt and diverts it at branches in the conveyor  at places known as Diverts. The PLC's definitive knowledge of what tote is where is rather limited. It only knows for certain where at tote is where there are automatic barcode readers.
-
-At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but which tote it is. Since conveyors work fairly predictably so the PLC determines which tote broke the beam knowing the speed of the conveyor and the order and time that it sent the tote. 
-
-So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it next hits the next bean either it wont know what tote it is or it will believe that is a different tote and may send it to the wrong place. 
-
-My dog learn tthat she could have the house door openned for her if she jumped up at the window next to my desk.
-She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed this act would the dog god open the door when she got there. Of course this was really due to the time it took me to get from my desk to the door. But the ritual dance was a fixed part of her behavior. 
-
-If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through to otherside. She had learned that it hurts to push yourself through an other places, but not at those places. 
-
-Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
-
-## Decision-making humans.
-Humans who are used to making decisions for other humans do not like having computers make those decisions. 
-
-It's important to understand how humans make decisions. 
-
-> He shot an arrow into the air where it lands he does not care 
-
-... But he will declare that wherever it lands was the target he was aiming for.
-
-The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
-
-Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their gut makes good decisions. They know that because their gut tells them. 
-> fixme : replace 'gut' sentences with quotes from Stephen Colbert a the White Correspondents dinner saying the same thing. + link to youtube video
-
-This means human decision-makers to distain facts especially when they are precise and in the form of data. They are not interested in rule or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells them.
-
-After the fact, when the results of their decision are in, they will studiously avoid studying data that measures the result against the target. (which has, of course, never been declared), and their use of data is limited to cherry picking results that show they were right.
-
-![executive use of numbers](http://www.anecdote.com/blogimages/dilbert_20strategic_20planning1_small.jpg)
-
-
-To give a specific example, (modelled closely on a real life instance), suppose human decision maker needed to predict the result of a coin toss. 
-
-They make predictions 10 predictions, and get 6 right. Obviously they are good at this, and can report the 6 right cases as proof of their perfection, and don't report the other 4 cases.  
-
-They will be insulted at the suggestion that a business decision is never as a random as a coin toss, nor can algorithms know their business better than they do.  People who used to be stock brokers knew that too.
-
-
-In studying the volume of sales of titles for very low volume titles, one might observe a certain title that sold one copy every month for the last 12 months. Someone would argue therefore that you could have safely predicted the sales of that volume after the third month. And therefore we could have safely printed 9 copies after the third months and have them sell over the next 9 months. 
-
-> fixme sidebar
-> In analysis the sales of books right down to the level a particular title selling (or not) in a particular store on a particular day, you get to an event frequency that is so small it could be neglected - treated a zero - in most other circumstances. I came across a model that did neglect it. It didn't work very well for the book industry.
-
-They would not look at the number of titles that sold one copy for each N months and then didn't. I observed (using actual statistics) that there was absolutely no predictive value in historical sales for low volume titles. I showed (using "equations") that the most effective treatment of the sales of low volume titles was _as if_ they were random events. Of course the idea that an important event - the most important event - in your business should be treated as if you knew nothing about it and should be treated like a coin toss in an anathema. It is insulting. It is also correct.
-
-Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry. It is an exact number that requires an infinite number of digits to be expressed precisely. It is known to millions of digits, and all the digits are knowable. They never change.  However if you didn't have the computing power to compute and you had to guess the trillionth digit, your best strategy is to randomly guess any digit from 0 to 9.  More interestingly, if you had to chance to gamble on getting right, you should accept any odds better than 9 to 1. That would be the correct business strategy. You would treat the answer as a random number even though is absolutely fixed and knowable. However the equivalent situation to a business person is not acceptable.
-
-## How Automation Software Engineers should deal with humans
-### Humans in the factory
-1. If possible, avoid having them
-1. If necessary to have them, treat them like Robots. Give them clear instructions on what they should do and monitor compliance. Given them good tools to do what they need to do, above recognize that if they don't do what you need need them to do **it's your fault** not theirs.
-
-## Human decision Makers
-1. See above, if possible.
-2. Give them what they think they want.
-     1. Show them all the data, optimized by the software
-     2. Allow them to change all the decisions.
-     3. Show them the results.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # FILE:[Levels-of-Automation](Levels-of-Automation) 
 
@@ -4639,6 +4714,7 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 
+
 # FILE:[On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
 The idea of an On-demand Manufacturing Factory is that takes in digital Specifications of product that needs to be manufactured and the factory manufactures it. It is clearly an job for automation but it is not necessarily automated or completely automated (see [Levels of Automation](Levels-of-Automation)) , but the absolute requirement is that it be possible to automate everything which means that specifications must be computer processable and provide directly or indirectly (i.e. by inclusion or reference) everything that needed to make the product.
 
@@ -4652,6 +4728,7 @@ On-Demand manufacturing is not 1-Off manufacturing; It is 100,000 "1-offs". It d
 
 fixme: so optimization is different
 fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
+
 
 
 
@@ -4757,6 +4834,7 @@ The advantages of a shared buffer are:
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+
 
 
 
@@ -4949,6 +5027,104 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
+# FILE:[Humans-in-Automation](Humans-in-Automation) 
+> fixme, orphan page
+
+> To err is human. To really screw things up requires a computer.
+
+Anyone engaged in automation needs to understand the role of humans.
+
+## Humans in the Factory
+The great thing about having humans involved is that when things go wrong they will be doing their level best to get the work done anyway.
+
+The other thing you need to understand is that when things are going right they will do their level best to get the work done anyway, possibly in spite of how the system is designed to work.
+
+In some cases this means they're doing their level best to screw it up.
+
+It's not their fault. It's not their job to understand the automation technology. An example: the PLC sends totes on a conveyor belt and diverts it at branches in the conveyor  at places known as Diverts. The PLC's definitive knowledge of what tote is where is rather limited. It only knows for certain where at tote is where there are automatic barcode readers.
+
+At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but which tote it is. Since conveyors work fairly predictably so the PLC determines which tote broke the beam knowing the speed of the conveyor and the order and time that it sent the tote. 
+
+So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it next hits the next bean either it wont know what tote it is or it will believe that is a different tote and may send it to the wrong place. 
+
+My dog learn tthat she could have the house door openned for her if she jumped up at the window next to my desk.
+She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed this act would the dog god open the door when she got there. Of course this was really due to the time it took me to get from my desk to the door. But the ritual dance was a fixed part of her behavior. 
+
+If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through to otherside. She had learned that it hurts to push yourself through an other places, but not at those places. 
+
+Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
+
+## Decision-making humans.
+Humans who are used to making decisions for other humans do not like having computers make those decisions. 
+
+It's important to understand how humans make decisions. 
+
+> He shot an arrow into the air where it lands he does not care 
+
+... But he will declare that wherever it lands was the target he was aiming for.
+
+The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
+
+Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their gut makes good decisions. They know that because their gut tells them. 
+> fixme : replace 'gut' sentences with quotes from Stephen Colbert a the White Correspondents dinner saying the same thing. + link to youtube video
+
+This means human decision-makers to distain facts especially when they are precise and in the form of data. They are not interested in rule or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells them.
+
+After the fact, when the results of their decision are in, they will studiously avoid studying data that measures the result against the target. (which has, of course, never been declared), and their use of data is limited to cherry picking results that show they were right.
+
+![executive use of numbers](http://www.anecdote.com/blogimages/dilbert_20strategic_20planning1_small.jpg)
+
+
+To give a specific example, (modelled closely on a real life instance), suppose human decision maker needed to predict the result of a coin toss. 
+
+They make predictions 10 predictions, and get 6 right. Obviously they are good at this, and can report the 6 right cases as proof of their perfection, and don't report the other 4 cases.  
+
+They will be insulted at the suggestion that a business decision is never as a random as a coin toss, nor can algorithms know their business better than they do.  People who used to be stock brokers knew that too.
+
+
+In studying the volume of sales of titles for very low volume titles, one might observe a certain title that sold one copy every month for the last 12 months. Someone would argue therefore that you could have safely predicted the sales of that volume after the third month. And therefore we could have safely printed 9 copies after the third months and have them sell over the next 9 months. 
+
+> fixme sidebar
+> In analysis the sales of books right down to the level a particular title selling (or not) in a particular store on a particular day, you get to an event frequency that is so small it could be neglected - treated a zero - in most other circumstances. I came across a model that did neglect it. It didn't work very well for the book industry.
+
+They would not look at the number of titles that sold one copy for each N months and then didn't. I observed (using actual statistics) that there was absolutely no predictive value in historical sales for low volume titles. I showed (using "equations") that the most effective treatment of the sales of low volume titles was _as if_ they were random events. Of course the idea that an important event - the most important event - in your business should be treated as if you knew nothing about it and should be treated like a coin toss in an anathema. It is insulting. It is also correct.
+
+Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry. It is an exact number that requires an infinite number of digits to be expressed precisely. It is known to millions of digits, and all the digits are knowable. They never change.  However if you didn't have the computing power to compute and you had to guess the trillionth digit, your best strategy is to randomly guess any digit from 0 to 9.  More interestingly, if you had to chance to gamble on getting right, you should accept any odds better than 9 to 1. That would be the correct business strategy. You would treat the answer as a random number even though is absolutely fixed and knowable. However the equivalent situation to a business person is not acceptable.
+
+## How Automation Software Engineers should deal with humans
+### Humans in the factory
+1. If possible, avoid having them
+1. If necessary to have them, treat them like Robots. Give them clear instructions on what they should do and monitor compliance. Given them good tools to do what they need to do, above recognize that if they don't do what you need need them to do **it's your fault** not theirs.
+
+## Human decision Makers
+1. See above, if possible.
+2. Give them what they think they want.
+     1. Show them all the data, optimized by the software
+     2. Allow them to change all the decisions.
+     3. Show them the results.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Conveyor-Problems](Conveyor-Problems) 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
 
@@ -4975,12 +5151,13 @@ The obvious implementation is  WIP (a tote and it's contents) carried by an Auto
 
 
 
+
 # FILE:[Conveyor-Mistakes](Conveyor-Mistakes) 
 _If you don't know how to do something better the second time, you weren't paying attention the first time._
 
 ***
 
-When you make decisions about a conveyor system, you decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
+When you make decisions about a conveyor system, your decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
 That's the number one reason why [Autototes](Autototes) is a better solution than conveyors.
 
 But the nature of the mistakes we made and those the we just avoided making is educational for the future.
@@ -4990,7 +5167,7 @@ In many cases, it was my programmer intuition that told me it was a mistake, but
 
 [Bill Barnes](Bill-Barnes) and I completely agreed on one thing that caused us to completely disagree on the conclusion.
 
-Bill loyally served his client (Kirby). Bill does not solve problems - spend the client's money on problems - that the client doesn't have.
+Bill loyally served his client (Kirby). Bill solves problems for his client. He does not spend the client's money on problems that the client doesn't have.
 
 I felt exactly the same way.
 
@@ -5008,6 +5185,13 @@ My answer was invariably that I don't know.
 
 As it turned out, there was always a reason. Some special case, or some problem we never knew existed required a tote to go A to B. Of course there was always the solution of having a human pick the tote up at A and put it down at B, but that's not what you want for an automated factory. 
 At best it is a very tedious job; at worst it as reliable as a human.
+And it causes "creeping manualization".
+
+> fixme sidebar
+
+"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require the entire process to be manually.
+
+> fixme end sidebar
 
 So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. 
@@ -5029,15 +5213,31 @@ The irony of the "drain the queues" process is that, if the messaging of the ful
 when we are trying to get a tote through the system as fast as possible
 it will be telling everyone to go slower.
 
+    3. Dead-ends 36 to 39 were not so much a mistakes as a lost opportunity. The backbones delivering totes to he sewer's ribs continued to a dead end after the last rib. This would be where a tote would end if it did not turn down any ribs, which would only happen something went wrong. 
+        * The system has multiple levels of failsafe. The server will not send a tote if the ribs was already full, the PLC will not send a tote down a rib if the was full, nor send it down the backbone if the destination rib was full. But timing can introduce error. And of course so can humans. 
+        * The rare occurrences of tote ending up at the dead end would be fixed by a human, who would definite do the right thing, or not. Typically they take the tote to where it was going, to "help out".
+        * The problem was that the server knew that it missed the RIB - possibly not where it went or why - but since it knows that it didn't go to get the operation done, it will send it again. Then another human intervention is required.
+        * This missed opportunity was that underneath to conveyor delivery work to the workstations is the "return" that takes the tote with the operation completed back to the brain to be dispatch for the next operation. 
+        * So right under the end of the dead end, was a "Dead Beginning". A mechanism that would drop the tote from the dead end on to the dead beginning would open up many new opportunities for solving problems.
+    * Avoiding dead ends allows the Server to operate the factory less cautiously using a general strategy of "I will send it to where I probably will need it, but it is doesn't turn out right, I'll try something else". 
+This completely reverses the optimization characteristics. 
+    * When the server makes decisions that are irreversible, it optimization is primary on keeping percent of errors as small as possible; avoiding regret.
+    * If it can recover from any decisions that they turn out to be wrong, then it's optimization is based on getting the right 80-20 rules has that is it right as often as it can be.
+    * For example, the Server will not send another tote to a rib unless if is a sure as possible the the rib will have space for it. That includes calculating whether there is a tote ahead of this one, some where on the journey to the same rib, that will take the last available space.
+And because the PLC cant see whether the rib is full until it becomes full, the server has to be pessimistic in all its assumption. 
+How long does it have to wait before it can guarantee that the  "rib full" signal is not going to be raised? 
+Even though we might know that 95% of the time is wont happen, the server is primarily focused on avoiding the 5% where it will. Without the dead end, it can send the next tote without waiting at all, because in the 5% case tote will come back and can be sent gain.
+
 2. Don't set dynamic values into concrete (or steel). I won this one. This was  [Order Consolidation]
-(Order-Consolidation). Kirby wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
-Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where tote went.
+(Order-Consolidation). 
+After I bullied Kirby into agreeing to automated order consolidation, he wanted the automation to send the totes to one of several shoots, each of which would hold (as a dead end) a number of totes that made up an order. He wanted some statistics run of on the average size of orders, typical size of orders. 1 piece (1 tote), 2 totes, etc.. 
+Of course the automation could route the 1-tote into the 1-tote shoot, and the first tote of the 2-tote order into 2 tote shoot, and when the matching second tote was ready, route to the where first tote went.
 Easy stuff.
-It could even get cute. Send a 2-tote order to the 3-tote shoot if the 2-tote is already in use.
+    * It could even get cute. Send a 2-tote order to the 3-tote shoot if the 2-tote is already in use.
 Any programmer will know that is not the hard part. The hard part is all the exceptions. What to do when actual order patterns don't match the fixed hardware. What do I do with the the first tote of a three tote order, if the only available shoot is the two-tote shoot.  
-Actually I could cute with that. 
+    * Actually I could cute with that. 
 I could park the first 2 totes of the three tote order in the 2 tote shoot and then move to the 3-tote shoot when it became available, but getting into hairy algorithms before long (though it would be fun little project), BUT the shoots are dead-ends, so I can't move the totes out.
-It doesn't take too long to realize that the "shoots" should be joined together in a loop so that any the combination  of orders would fit, and long as total number of totes for all the orders, fitted on the loop. (which, of course, it didn't, but that's a [whole different problem](Order-Consolidation))
+    * It doesn't take too long to realize that the "shoots" should be joined together in a loop so that any the combination  of orders would fit, and long as total number of totes for all the orders, fitted on the loop. (which, of course, it didn't, but that's a [whole different problem](Order-Consolidation))
 
 1. The next one was a notorious draw. Kirby's new design for order consolidation was a loop - we call it the "packing loop", and it was fed from the Brain (or "sewing loop") when tote was carrying a garment ready to be shipped. 
 And you know what question troublemaker-pullin is asked, and the answer. Q; "How do I get a tote from the Packing Loop to the Sewing Loop. A: why would you want to do that? "I dont know."
@@ -5046,26 +5246,91 @@ My solution required that the packing loop and the sewing loop to turn in opposi
 I, therefore, am right blamed for that extra expenditure, and the connection is now notoriously known as **The Useless Connection.** 
 But it turns out The Useless Connection is used all the time, and is invaluable asset to the software in solving problems the limited capabilities of the conveyor hardware.  
 
-1. We avoided running into a deadend with Parts and Quality. As orginally concieved totes would travel through the obvious work flow from the cutter passed parts . fixme
+1. We avoided running into a deadend with Parts and Quality. As originally envisaged conveyors would take totes from cutting, and pause at "Parts" to pick up buttons and things and then go to the RBT system to cycle through the appropriate operations. When done it would go passed "Quality Assurance, and then "Packing" and then "Shipping".
+
+> Confusion warning: "Parts" is an operation in the manufacturing process where buttons, zips, labels, etc are place into the tote for later sewing into the product. It has nothing to do with the [Part Interface](The-Part-Tnterface).
+
+I persuaded Kirby that "Parts", "Quality" and "Packing" should each be considered as "just another sewing operation" from a topology point of view.
+And so "Parts", "Quality" and "Packing" are workstations on a backbone and can be routed to or from anywhere in the RBT system. 
+
+In the first day of operation Quality Assurance rejected a seam. 
+Somewhat shocking that no one what prepared for that possibility.
+So therefore a tote needed to be routed back from "Quality" at the end of the line to the seamstress to fix the seam.
+Unfortunately if QA decided the piece was badly cut (typically the fabric had a manufacturing defect), the tote with the good pieces could not be routed back to cutting to collect a replace for the bad piece.
 
 
+And, coincidentally, on the first day of the operation, Kirby invented the product which has two different fabrics in. The workflow we had set up wasn't designed to handle products made out of two different Fabrics. Even the highest quality cutter can't handle making pieces of two different fabrics out of the same roll of fabric. 
+
+But we had hemmed ourselves in with the limitations in the tote workflow. I could not send a tote back to cutting to collect the second  fabric. I could not join the contents of one tote to the contents of another. 
+    * I could, as it happens cut one Fabric, and send it to "Parts" and then have "Parts" put that fabric into another tote. this worked okay because the second fabric was for pockets and so we have to activate pocket as a part like we create buttons.
+
+1. Storage. To me the conveyor system is a computer that I program to execute operations. As computer it is woefully short of storage - for totes, that is. The Server has very limited capacity to send a tote somewhere just to get rid of it for a while. This manifests itself as a limited ability optimize flow through the manufacturer. Too frequently the Server encounters work on totes, not because they are right ones to work on, but because it has to get them out of the way. 
+There are good reasons for the limitation: mainly cost. Conveyor space cost capitals and operating it consumes expense. 
+This one of the reason why the dead ends at the end of the ribs are a lost opportunity. If joined to the returns, the server could send totes on round trip, just to get them out of the way. The conveyors and already paid for and operating.
+
+1. Merging the contents of two totes. The single most obvious operation that is missing from the set of "tote-operations" the server needs is the ability tip the contents of one tote into another, under control of the Server. 
+    * for example, this solves the "re-cut a piece" problem and multiple fabrics per garment. 
+    * It overcomes the limitation that a non-empty toe cant be sent to cutting. Cutting the extra pieces and then the server routes the tote to extra pieces to be tipped into tote with the rest of the garment.
+    * It ameliorates the Order Consolidation problem, because a single tote can physical hold all of the garments in almost all orders. So the server could accumulate all the garments in a order and send one tote to shipping, instead of a line of totes. This means that the avaiable storage capacity is used more efficiently and the that ORder Consolidation controller has to step in less frequently, and therefore override all other optimizations less frequently.
+
+But merging totes also depends on gettting the emptied tote back cutting for reuse, and we can't that automatically.
+
+My general observation about the design is that by looking at it from the hardware point-of-view - where the hardware is considered the solution the problem, and hardware cost is the number one optimization parameter, you cut the software's ability to solve problems. And the effect of multiple cuts is that you hem the software to pint that it can do almost nothing about problems.
+
+This may have made economic sense thirty years ago. 
+It does not make sense today, and definitely not for an On Demand Manufacturing Factory.
+This is why I highlight [Hardware Mindset](Hardware-Mindset) in the Garment Industry.
+
+Just for fun, I designed the [Ideal Conveyor Based On Demand Factory](Ideal-Conveyor-Based-On-Demand-Factory) using the lessons learnt from the first one. (Even though [Autototes](Autototes) are obviously  a better solution.)
+
+It is entirely analogous to the problem of garment industry software. 
+
+***
+
+My overall conclusion from this experience is that the workflow that we truly believe is right, is not. 
+Actually the words "I truly believe in" should always be seen as a red flag. "Believe" means I don't "know" - usually because have facts or evidence, and so I truly believe means "I truly dont have any facts or evidence".
+
+But the problem is less with devout belief, and more with the absence of questions. I never asked "when would we need to send a non-empty tote to cutting?". I never asked, in 2000 on visit to NYC, "Should we visit the World Trade Center Towers _while they are still there_?" because of "will they would be there next year?" occurred to exactly nobody. 
+We Humans more shocked answers to questions we didn't ask than by questions we asked but got the answer wrong.
+
+Of course one could divide design a factory with a fixed workflow without the unnecessary expense and complexity of RBT and its computerized control system, but that wasn't our goal I'll go was to create an on-demand at manufacturing facility and On Demand is all about variation and product. 
+
+To assume that we knew the workflow in advance was unwise.
+
+Much of the established garment industry is obsessed with work flow.  they truly believe that there is one way to do it it's the way they do it it's the only way to do it and it'll always be done that way. 
+
+When's that belief is translated into a data flow system and into software supporting that data flow a day to flow that is hard coded to the one and only workflow it makes it near impossible to innovate in the system. New smart software will change the workflow it will require information about the product at times and places where that information is not today available. 
+
+> fixme dictation garbling
+
+The a4w system and the concept of apart addresses that problem. 
+
+The part is the software equivalent of the tote. The part is where any of the operations can find information about the product that's being developed and the part is where they put the information about the product that's being developed so that the next operation that needs it knows where to find it. this is just like the way that the operator is in the machines in the manufacturing facility know that everything about the product they're making is in the tote and when they've done something to it or added something to it they put it in the tote.
+
+To add an operation in the manufacturing facility is simply to Route the totes to the workstation where the machine and operator performs that operation. 
+
+To perform an operation on a part the parts is handed to the algorithm for it to perform the operation and it returns apart with the added or enhanced products.
+
+I'll Skillz optimization in the factory depends on having operators or machines dedicated and efficient at a particular operation. That reduces development expense the training cost of an operator the design of a machine.
+
+Applications for work are software functions that perform a limited job they're good at doing one thing.
+
+that reduces the development cost it simplifies the software it broadens their ability it's dramatically increases the return on investment.
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) 
 > fixme
-store
-meet
-## mistakes avoided
-Quality & Parts
 
-
-
-
-
-
-
-
-
-
-
-# FILE:[Autototes](Autototes) 
+spider diagram# FILE:[Autototes](Autototes) 
 Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
 
 The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defeined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
@@ -5098,6 +5363,7 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
 
 1. A questionable design point is whether it can pick up and put down its payload without human intervention. This is largely a matter of price.  It is somewhat a matter of size. If the goals is to have a 100 totes sit in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention, then may be they dont need pick up /put down capabilities. 
+
 
 
 
@@ -5249,6 +5515,7 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
 # FILE:[OPM-Ingestion-Process](OPM-Ingestion-Process) 
 The purpose of the [OnPointManfacturing Factory](On-Demand-Manufacturing-Factory) is to manufacturer garments represented as a [Digital Product](The-Digital-Product), and more specifically the file format we call an [App-For-Work](Apps-For-Work).
 
@@ -5356,6 +5623,7 @@ It considers
 
 
 
+
 # FILE:[Order-Consolidation](Order-Consolidation) 
 
 [Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
@@ -5449,88 +5717,12 @@ And so we actually ship orders.
 
 
 
-# FILE:[Construction-Information](Construction-Information) 
-> fixme dictation garbling
-
-
-## Making Clothes for Programmers
-(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
-Making clothes for programmers is much the same as making clothes for normal people).
-
-Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
-I once led a team of people who involved in making nuclear submarines. It's basically the same process: you cut up steel into pieces and then you weld them back together again.
-
-If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
-
-And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere". 
-So let's imagine that a woman is a naked sphere and our job, Mister programmer, is to put clothes on her.
-
-If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
-
-The problem is that the only material we have make to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman. On the other hand if you cut out a segment of the circle. (That's like cutting a slice of pizza out of a pizza for you technical people) and then join the pizza together along the cut lines, you have to bend the pizza into a cone in order to get the join to work.
-
-Your pizza, made into a cone, will fit the woman who is a sphere the better than your flat cloth. Not much better; it would fit better if she were cone shaped.
-
-If you cut your pizza with a wavy line and join the wavy lines together you can change exactly how the pizza fits the woman. 
-
-For example if you make the cuts so that they are convex to the piece of pizza that you're removed, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
-
-tl;dr; we we cut pieces of cloth and join them back together again because we can turn to the 2D cloth into 3D shapes that fit the target 3D shape. 
-
-So the skill of a technical dress designer is to figure out what 2D shapes will make the right 3D shape that the creative dress designer wants.
-
-An obvious question that a programmer would ask was how does the person who actually assembles the pieces know which pieces put yourself together. 
-
-The obvious answer is that the technical pattern designer tells her. Obvious yes. True no.
-
-In typical garment making someone that further down the line is going to have to figure out how the pieces go together, and mostly they figure it out because they "just know".
-
-_"That's a sleeve. It gets so into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
-
-This is all very well for people to do, but it's a bit hard for robots to do. It's also a bit hard for people to do if they are given patterns that aren't normal patterns. 
-
-Being a programmer I typically pick an example that illustrates the extreme of a problem. So I ask what if the garment is  a jacket for a dog. Apparently this offends people but I don't know why, as there is quite a healthy industry in making jackets for dogs. The problem with the jacket for dogs is how do you know which is the arm hole and which is the leg hole? 
-
-An example that offends people less is the project that we did for the Boston Symphony Orchestra. This was a set of fine-looking evening wear - long dresses and Tails. That's dresses for the women and Tails for the men, mostly.
-
-Except that the patterns designed by gaBi something (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
-
-The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
-
-No seamstress was capable of picking out the pieces of the BSO foxtrot uniform using "I just know".
-
-The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
-
-The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes (but see [20x20](20x20)), and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
-
-But there is no way that it be economic for a unit of one, to train a seamstress in the particular pattern of which she will only ever make one.
-
-Instead the On Demand Manufactory (did I just make a new word?) makes clothes by composing operations that seamstresses know how to do, have been trained how to do, and do remarkable well, into the construction of a garment that the seamstresses have never seen before, and likely will never see again.
-
-She won't even make one, she will make some part of a pattern along with other sewers in the factory making other parts of the pattern until the sum of the parts is the Garment. 
-
-Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translate the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
-
-Therefore it is essential to digitize the instructions for constructing the Garment out of the pieces.
-
->fixme: ungarble this: 
-For the kids we've had the Colossus of the numerically controlled and it has been fed with visual patterns but the process Beyond cutting is just something done with cheap labor. 
-
-No matter whether the labor is cheap, and it has no need to be, the process of manufacturing on the end products has to be as automatically as the process of cutting them.
-
-Even if human hands are deemed to be better than robot hands at the construction of an individual seem those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
-
-So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): set of distinct machines optimizes to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
-
-
-
-
-
 
 # FILE:[Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -5595,6 +5787,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -5781,6 +5974,7 @@ are also permitted)
 
 
 
+
 # FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
@@ -5891,6 +6085,7 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
 # FILE:[Traversing-a-Part](Traversing-a-Part) 
 It is essential to the purpose of the `Part` interface that there is a well defined, singular, way for a program to process all of the content of as `Part` without any necessary dependence on knowledge of what the `Part` might contain.
 
@@ -5898,17 +6093,17 @@ It is essential to the purpose of the `Part` interface that there is a well defi
 Here is code to "deal with" any and all Parts.
 
 ```
-    void dealWith(Part part) {
-        if(part.isIterable()) {
-            if(part.isPrimitive() && is_smart_primitive_I_recognize(part.valueType()))
-                dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());
-            else
-                for(Part p:part.parts()) {
-                    dealWith(p);  // recurse 
-                }
-        } else
-            dealWithPrimitive(part.valueType(), part.getValue());
-    }
+void dealWith(Part part) {
+if(part.isIterable()) {
+    if(part.isPrimitive() && is_smart_primitive_I_recognize(part.valueType()))
+        dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());
+    else
+        for(Part p:part.parts()) {
+            dealWith(p);  // recurse 
+        }
+} else
+    dealWithPrimitive(part.valueType(), part.getValue());
+}
 ```
 where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to decide if you want to handle a Part in its native form, and ` dealWithSmartPrimitiveMyWay(part.valueType(),part.getValue());` is *your* method to handle it. 
 
@@ -5925,6 +6120,7 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 ```
 
 [The signatures for your methods are your choices. These suggested arguments are the ones you most like need to pay attention to.]
+
 
 
 
@@ -6070,6 +6266,7 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
 # FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
@@ -6080,6 +6277,7 @@ Recall that a Part is a connection from a name to a ValueType and Value, and it 
 Where a Part's value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.
 
 Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
+
 
 
 
@@ -6157,6 +6355,7 @@ If you are a provider of data _that can be changed_ then you should support the 
 * see [ValueTypes](ValueTypes)
 
 ![Part Interface](images/PartInterface.png)
+
 
 
 
@@ -6303,8 +6502,9 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
+
 # FILE:[Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) 
-(fixme: outdent the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
+> fixme: the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
 
 ## PartFromStructure
 
@@ -6316,26 +6516,26 @@ This example creates a Part with name "my_address" that whose value is an object
 import PartFromStructure.object;
 ...
 
-        Part addressPart = new PartFromStructure("my_address").from(
-                
-                                object("street_address", "123 My St.",
-                                        "city", "MyTown",
-                                        "state", "AL",
-                                        "priority", 1
-                                )
-                     
-        );
+Part addressPart = new PartFromStructure("my_address").from(
+        
+                        object("street_address", "123 My St.",
+                                "city", "MyTown",
+                                "state", "AL",
+                                "priority", 1
+                        )
+             
+);
 ```
 The values can be any Java expression.
 ```
-        Part birthday = new PartFromStructure("birthday").from(
-                
-                                object("day", 11,
-                                        "month", "September",
-                                        "year", "2001"
-                                )
-                     
-        );
+Part birthday = new PartFromStructure("birthday").from(
+        
+                        object("day", 11,
+                                "month", "September",
+                                "year", "2001"
+                        )
+             
+);
 ```
 You can create arrays using `array()`. 
 You can include a `Part` in a object by using a name of `null` (see 'birthday', below). 
@@ -6343,46 +6543,46 @@ You can include a `Part` n an array (see 'addressPart', below)
 ```
 import PartFromStructure.array;
 ...
-        Part personPart = new PartFromStructure("person").from(
-                object(
-                        "full_name","John Smith",
-                        "male", true,
-                        "favorite_numbers", array(42,911),
-                        "favorite_things", array(42, "Hitchhiker's guide to the Galaxy"),
-                        null , birthday,
-                        "addresses", array(addressPart, object("street","321 Work Place","city","Workton"))
-   
-                )
-        );
+Part personPart = new PartFromStructure("person").from(
+        object(
+                "full_name","John Smith",
+                "male", true,
+                "favorite_numbers", array(42,911),
+                "favorite_things", array(42, "Hitchhiker's guide to the Galaxy"),
+                null , birthday,
+                "addresses", array(addressPart, object("street","321 Work Place","city","Workton"))
+
+        )
+);
 ```
 Here's a complex example
 ```
-        Part part1 = new PartFromStructure("it").from(
+Part part1 = new PartFromStructure("it").from(
+        object("type", "object",
+                "properties",
+                object("first_name", "dave\npullin",
+                        "numbers", array("1", 2, 42, 3.14159, object("this", "is that"))),
+                "last_name", object("type", "string"),
+                "birthday", object("type", "string", "format", "date-time","comment","he said \"great\""),
+                "empty", object(),
+                "zero", array(),
+                "nullvalued",null,
+                "trueValued",true,
+                "falseValued",false,
+                "bignumber",12345678876543210l,
+                "bigfloat",12345678876543210.1234,
+                
+                "address",
                 object("type", "object",
                         "properties",
-                        object("first_name", "dave\npullin",
-                                "numbers", array("1", 2, 42, 3.14159, object("this", "is that"))),
-                        "last_name", object("type", "string"),
-                        "birthday", object("type", "string", "format", "date-time","comment","he said \"great\""),
-                        "empty", object(),
-                        "zero", array(),
-                        "nullvalued",null,
-                        "trueValued",true,
-                        "falseValued",false,
-                        "bignumber",12345678876543210l,
-                        "bigfloat",12345678876543210.1234,
-                        
-                        "address",
-                        object("type", "object",
-                                "properties",
-                                object("street_address", object("type", "string"),
-                                        "city", object("type", "string"),
-                                        "state", object("type", "string"),
-                                        null, new ValuePart("country", "USA") // long winded way of saying "country", "USA"
-                                )
+                        object("street_address", object("type", "string"),
+                                "city", object("type", "string"),
+                                "state", object("type", "string"),
+                                null, new ValuePart("country", "USA") // long winded way of saying "country", "USA"
                         )
                 )
-        );
+        )
+);
 ```
 ...
 
@@ -6487,7 +6687,28 @@ And if you wrote `Part PersonPart = JSON.parse(json_string);` where `String json
 
 
 
-# FILE:[Writing-a-Part](Writing-a-Part) 
+
+***
+[Prev: Writing-a-Mutable-Part](Writing-a-Mutable-Part) \| Writing-a-Part-From-Scratch \| [Next: Writing-a-Part](Writing-a-Part)  
+Referenced by  [Contents](Contents) | [index](index) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part](Writing-a-Part)  
+
+
+Edit message
+
+Write a small message here explaining this change. (Optional)
+© 2018 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Help
+Contact GitHub
+Pricing
+API
+Training
+Blog
+About
+Press h to open a hovercard with more details.# FILE:[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
 
@@ -6536,6 +6757,7 @@ These are not mutually exclusive. Many Parts might do many of these.
 The most generic form is a Part that is created from zero or more existing parts, possibly adding value to them, possibly at the direction of a human.
 
 see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
+
 
 
 
@@ -6713,6 +6935,7 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
+
 # FILE:[JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) 
 The Parts Interface is intended to have a close relationship to [JSON](http://www.json.org/).
 
@@ -6743,48 +6966,48 @@ Note that the uses of such names preserves the JSON as being valid. Syntactic ch
 
 "_name": the name of outer part, as distinct from from the inner part. For example
 ```
-            shirt{
-               collar:{"_name":"collar","name":"button-down collar"}
-                 }
+shirt{
+collar:{"_name":"collar","name":"button-down collar"}
+ }
 ```
 However, in creating the JSON equivalent of a Part, `"_name":"collar",` **is not** generated, because it is redundant, because the inner name and the outer name are the same. The PartFromJson will recreate the inner name equal to the outer name, in the absence of of a "_name" inside the object.
 
 "_valueType": information, such as a class name, that enables the object to be reconstructed.
 ```
-            sleeve{
-               points:[{"_valueType":"java.geom.Point2D","x":1234,"y":5678 }, ...]
-                 }
+sleeve{
+points:[{"_valueType":"java.geom.Point2D","x":1234,"y":5678 }, ...]
+ }
 ```
 In the example above, the Part leaves sufficient information for the point to be reconstructed as a Point2D, but also the x/y value pairs so it could be processed as a natural(raw?ordinary?) Part. This implies the Point2DPart constructor uses the x,y values.
 
 In the following case a more complex object is leaving information that will pass thru JSON/deJSON but can only be intelligently dealt with if the com.clever_collars.Collar `class` is available.
 ```
-            shirt{
-               collar:{"_valueType":"com.clever_collars.Collar","_value":{_some object_} }
-                 }
+shirt{
+collar:{"_valueType":"com.clever_collars.Collar","_value":{_some object_} }
+ }
 ```
 The following example _could_ be generated, but isn't because the information is conveyed by JSON's syntax. The condensed version is generated instead.
 ```
-            shirt{
-               display_name:{"_valueType":"java.lang.String","_value":"A button down shirt" } /* not necessary*/
-                 }
+shirt{
+display_name:{"_valueType":"java.lang.String","_value":"A button down shirt" } /* not necessary*/
+ }
 ```
 ```
-            shirt{
-               display_name:{"A button down shirt" } /* "condensed" */
-                 }
+shirt{
+display_name:{"A button down shirt" } /* "condensed" */
+ }
 ```
 Another example
 ```
-            shirt{
-               icon:{"_valueType":"java.awt.Img"
-                     ,"width":400
-                     ,"height":600
-                     ,"units":"px"
-                     ,"type":"png"
-                     ,binary:"123bcef23bdg4..."
-                   } 
-              }
+shirt{
+icon:{"_valueType":"java.awt.Img"
+     ,"width":400
+     ,"height":600
+     ,"units":"px"
+     ,"type":"png"
+     ,binary:"123bcef23bdg4..."
+   } 
+}
                   
 ```
 
@@ -6901,6 +7124,7 @@ A client might:
 ```
 
  
+
 
 
 
@@ -7095,6 +7319,7 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
 # FILE:[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
@@ -7111,6 +7336,7 @@ The `|` composes the two commands by making the output of the first command be t
 Writing the commands `find` and `wc` is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.
 
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
+
 
 
 
@@ -7201,6 +7427,7 @@ An App For Work is a specialized WAR containing a PartFunction as it's mainpart,
 The function would work equally well if its invocation is directly programmed, ` fp.apply(parts) ` by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that's what an A4W manager actually does.)
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
+
 
 
 
@@ -7404,6 +7631,7 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
 # FILE:[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
@@ -7520,6 +7748,7 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
 # FILE:[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
@@ -7552,6 +7781,7 @@ This is a relatively simple example, but the same technological approach works f
 The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
+
 
 
 
@@ -7731,6 +7961,7 @@ Valuetypes.
 
 
 
+
 # FILE:[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
@@ -7760,6 +7991,7 @@ Valuetypes.
 
 FIXME:
  (Which implies that a "receiving system" for a Part(STP) should have a ValueType class available (in its classpath) for each valueType that it needs to deserialize [if not  you are stuck with the /n/v/pair/hierachy of the values of that valueType] [unless you object-serialized the valueType object from the source system, which might also object-serialise the value].
+
 
 
 
@@ -7881,7 +8113,14 @@ This chapter is the detailed explanation of Apps For Work
 
 
 
+
 # FILE:[An-A4W-file](An-A4W-file) 
+> fixme prev and next broken on this file!! 
+
+[prev is supposed to][Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)
+
+[next is supposed to be][Data-vs-Function](Data-vs-Function)
+
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs using the [Part Interface](The-Part-Interface).
@@ -7970,6 +8209,7 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 # FILE:[Data-vs-Function](Data-vs-Function) 
 For normal people the Computer Science concept of an `Object` is hard to conceptualize, and throws up questions like "Why is called a Object? Can't you be more specific?", and is it "Data" (like a "Shirt") or a Program (like "CutWorks").
 
@@ -7992,6 +8232,7 @@ Think of Google Drive or Waze.
 * Do they "contain" the directions from your office to the the airport? Well, sort of. They work it out from the maps they have; or may the get it from a server; or get more maps from the server; or they get help from a GPS satellite which they found from data they got from a server, which they found by asking another server. 
 
 The important point is that _**you don't care**_. You ask it for directions; it gives you the answer. It's the app's problem to figure out the answer. The Shirt App for Work knows about a Shirt in the same way that Waze knows the directions from your office to the Airport. It invented it out of things that it was told and that it knows and things that it found out, with whatever help from whatever server that it needed. At this point, _**you don't care**_.
+
 
 
 
@@ -8094,12 +8335,14 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
 # FILE:[A4W-Technical-Structure](A4W-Technical-Structure) 
 * An A4W is a file - it can be manipulated using well known file operations such as copy, delete and attach to email
 * An A4W contains a collection of files, in a collection of folders, so it is actually a file in a well-known specialized format - a ZIP file. It can be created by "zipping" a folders, containing the appropriate files and folders.
 * (Fixme: the following is true but not yet useful. It depends on significant function derive from the JAR's Main program.) An A4W is "executable" meaning that it can be interpreted as a program by an appropriate programming system; specifically by a (Java Virtual Machine) JVM. To make this possible, the A4W is a specialized form of ZIP in a well-known format - a Java ARchive (JAR) file.
 * An A4W is "browsable"  specifically it can be deployed in a Web Application Server and browsed from a browser To make this possible, the A4W is a specialized form of JAR file in a well-known format - a Web ARchive (WAR) file.
 * An A4W is a "service" (fixme: better word?) - meaning that Server functions can be applied to it. This requires a Web Application Server that has been enabled for Part Servicing, and the A4W WAR file created so that it is a "service". see [Making an A4W a service](Making-an-A4W-a-service).
+
 
 
 
@@ -8248,20 +8491,23 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
+
 # FILE:[Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) 
-An STP is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "STP Aware", the deployed STP is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "STP Aware" each STP that is deployed on the WAS is capable of discovering other STPs deployed on the same WAS.
+> fixme confused/duplicated STP/A4w versions. (may be this page is obsolete?)
 
-This anables suitable STPs to provide services (to humans and programs) that involve multiple STPs. 
+An A4W is a WAR file and can therefore be loaded into ("deployed") on a Web Application Server (WAS). If the WAS is not "A4W Aware", the deployed A4W is just a WebApp and can be invoked via its web interface only. If the Web Application Server is "A4W Aware" each A4W that is deployed on the WAS is capable of discovering other A4Ws deployed on the same WAS.
 
-### Making a WAS "STP Aware"
+This anables suitable A4Ws to provide services (to humans and programs) that involve multiple A4Ws. 
 
-1. The WAS must have the com.smarttechpack.jar in its shared library. This enables STPs (that are web applications) to have common class definition for the Part interface.
+### Making a WAS "A4W Aware"
 
-2. The WAS must have the [stp registry jar currently called] registry.jar in its shared library. The enables STPs to share a common instance of the registry so that registered STPs can be mutually found. The registry is implemented as a `ConcurrentHashMap` for simplicity's sake and can be build as a jar  and dropped in the `lib/` directory of a Tomcat instance. It depends on the API library and the `Registry` class implements the `RegistryInterface` interface.
+1. The WAS must have the com.smarttechpack.jar in its shared library. This enables A4Ws (that are web applications) to have common class definition for the Part interface.
 
-### Making STPs "serviceable"
+2. The WAS must have the [A4W registry jar currently called] registry.jar in its shared library. The enables A4Ws to share a common instance of the registry so that registered A4Ws can be mutually found. The registry is implemented as a `ConcurrentHashMap` for simplicity's sake and can be build as a jar  and dropped in the `lib/` directory of a Tomcat instance. It depends on the API library and the `Registry` class implements the `RegistryInterface` interface.
 
-STPs that are created by STPCreator contain
+### Making A4Ws "serviceable"
+
+A4Ws that are created by STPCreator contain
 
 1. A `META-INF/context.xml` file that look like this:
 ```
@@ -8273,27 +8519,27 @@ The important part of this is `delegate="true"` which means "use class in the sh
 
 Note: it is possible to put the context information in other places. (for example to reference the WAR file so that it is deployed at WS startup. If this is done the `delegate="true"` must be specified there.
 
-2. A servlet startup listener that discovers (by reflection) the WAS's shared registry and (if it finds it, because it is an STP WAS) it registers the the STP's context.
+2. A servlet startup listener that discovers (by reflection) the WAS's shared registry and (if it finds it, because it is an A4W WAS) it registers the the A4W's context.
 
 
 ***
 
 [fixme: editor needed here]
 
-This directory contains code demonstrates how to access a shared library file in both a strongly-typed and optional manner. This means that STPs can use the `RegistryInterface` interface to communicate with the component registry rather than using reflection themselves. This could be generalized to use any interface we need (including `Part`).
+This directory contains code demonstrates how to access a shared library file in both a strongly-typed and optional manner. This means that A4Ws can use the `RegistryInterface` interface to communicate with the component registry rather than using reflection themselves. This could be generalized to use any interface we need (including `Part`).
 
 The mechanism includes several components: [Fixme: _the following is specific to the Tomcat WAS_].
 
 # API Library
-This library is a required dependency for all STPs and includes the `RegistryLookup` class for retrieving the shared registry (along with logic to handle when the registry is not present), the `RegistryInterface` interface for interacting with the STP registry, and would also include any other common interfaces/components (like `Part`). In this particular example, the `Registry` class implements `RegistryInterface`. The `RegistryInterface` can be used to attempt to resolve the `Registry` class, if present. If it exists, the `Object` returned from the reflective method invocation is cast to a `RegistryInterface` and the STP can interact with it in a strongly-typed manner. If it doesn't exist, `null` is returned and the calling STP should handle that accordingly. 
+This library is a required dependency for all A4Ws and includes the `RegistryLookup` class for retrieving the shared registry (along with logic to handle when the registry is not present), the `RegistryInterface` interface for interacting with the A4W registry, and would also include any other common interfaces/components (like `Part`). In this particular example, the `Registry` class implements `RegistryInterface`. The `RegistryInterface` can be used to attempt to resolve the `Registry` class, if present. If it exists, the `Object` returned from the reflective method invocation is cast to a `RegistryInterface` and the A4W can interact with it in a strongly-typed manner. If it doesn't exist, `null` is returned and the calling A4W should handle that accordingly. 
 
 
 
 # Registry
 
 
-# Example STP
-The example STP depends on the API library and uses the `META-INF/context.xml` file to specify that the default app loader (`org.apache.catalina.loader.WebappLoader`) should delegate to parent class loaders before attempting to load a class. This is standard for normal Java apps, but the opposite of how Tomcat class loaders typically work. This means that if a class is present in *both* the `lib/` directory of the Tomcat server and in the `lib/` directory of the webapp, the version in the Tomcat `lib/` directory will be used.
+# Example A4W
+The example A4W depends on the API library and uses the `META-INF/context.xml` file to specify that the default app loader (`org.apache.catalina.loader.WebappLoader`) should delegate to parent class loaders before attempting to load a class. This is standard for normal Java apps, but the opposite of how Tomcat class loaders typically work. This means that if a class is present in *both* the `lib/` directory of the Tomcat server and in the `lib/` directory of the webapp, the version in the Tomcat `lib/` directory will be used.
 
 
 
@@ -8406,7 +8652,10 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
+> fixme. isnt this the a4w version of [Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
+
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
 
@@ -8557,6 +8806,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[A4W-Managers](A4W-Managers) 
 
 
@@ -8572,6 +8822,7 @@ The way that the A4W Manager shows that choices of A4Ws and the way that it perm
 
 An A4W Manager is a specialized form of A4W Function.
 The implementation of an A4W Manager is an A4W that contains a Part that is a specialized Part Function. That is to say it is that function that this particular Part has that makes it special; there is nothing special about how it is made into an A4W or used as an A4W. [fixme. the exception is the first manager which has to be bootstrapped in the creation process.] Therefore an A4W manager might be acquired, installed and opened just like any other A4W. Since this typically involves using an A4W Manager, there is the "bootstrap" exception. The first A4W manager on a server must be installed without an A4W manager, so the Web Application Server's WAR deployment mechanism must be used. This gives the Server owner control of the system; for example by deploying an A4W Manager that does or does not permit the installation of 'user' A4W Managers.
+
 
 
 
@@ -8733,6 +8984,7 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 # FILE:[Chapter-8-Conclusion](Chapter-8-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
@@ -8787,10 +9039,12 @@ Concluding Arguments – which are …? Call to action?
 
 
 
+
 # FILE:[Appendix](Appendix) 
 Appendix
 
 this also includes stuff that probably wont be in the book, and stuff which has not found its place yet.
+
 
 
 
@@ -9047,7 +9301,9 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Chapter-of-people](Chapter-of-people) 
+
 
 
 
@@ -9057,6 +9313,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 # FILE:[Bill-Barnes](Bill-Barnes) 
 > fixme. task assigned to Kirby.
+
 
 
 
@@ -9079,8 +9336,11 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-# FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
+
+# FILE:[Nicole-Woodis](Nicole-Woodis) 
+> fixme# FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
 > fixme
+
 
 
 
@@ -9109,6 +9369,7 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 
 Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
 > you can have "Apps For Work for your work computers as easily as you can have Apps for your phone."
+
 
 
 
@@ -9231,6 +9492,7 @@ Join us in truly utilizing the existing tools, solutions, programs and technolog
 the data that exists to create a more profitable, responsible, equitable and environmentally conscious
 FAF industry; it’s an agnostic and open network which rewards all participants; please gain further
 understanding of our mission and the .STP by reviewing our FAQ’s and Technical Schematic below.
+
 
 
 
@@ -9685,6 +9947,7 @@ ideas while you’re there.
 
 
 
+
 # FILE:[FAQs-Big-Picture](FAQs-Big-Picture) 
 Apps For Work make it as easy for you to solve your problems on work computers as it is to solve problems on your phone.
 
@@ -9778,6 +10041,7 @@ PAAT will permit manufacturing only upon payment).
 
 
 
+
 # FILE:[FAQs-Making-Money](FAQs-Making-Money) 
 1. **How are my company’s solutions monetized with A4Ws?**
 Answer:  A4W’s are commercialized once a product is made and each “contributor” to that product is
@@ -9855,6 +10119,7 @@ Answer:  The [foundational technologies](Programming-System) we use are the Java
 Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
 that run on another). Implementations are likely to use other commonly known web oriented
 technologies - such as JavaScript, HTML etc., SQL and so on.
+
 
 
 
@@ -9950,6 +10215,7 @@ Java programmer knows).
 
 
 
+
 # FILE:[FAQs-Technical-Questions](FAQs-Technical-Questions) 
 
 
@@ -10039,6 +10305,7 @@ pieces that make up the garment.
 
 
 
+
 # FILE:[Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) 
 
 ### Your process is automated from order through shipping the completed garment. Tell us about that technology.
@@ -10078,6 +10345,7 @@ anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 
   
   
+
 
 
 
@@ -10159,8 +10427,10 @@ Webinar Questions
 
 
 
+
 # FILE:[Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book) 
 > fixme
+
 
 
 
@@ -10172,6 +10442,7 @@ Webinar Questions
 #### [Technical details for A4W registration](Technical-details-for-A4W-registration)
 #### [VDY-3D-file-parsing](VDY-3D-file-parsing)
 #### [Part Diff](Part-Diff)
+
 
 
 
@@ -10302,6 +10573,7 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
 # FILE:[Use-Cases](Use-Cases) 
 ## Use Cases
 We want the STP to be used by other programmers. Therefore it should be simple to use, at least for simple tasks.
@@ -10314,6 +10586,7 @@ For adding new use cases there is [a template in the repository](https://github.
 
  1. [Converting Measurements](Converting-Measurements)
  2. [Changing Style Size](Changing-Style-Size)
+
 
 
 
@@ -10515,6 +10788,7 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+
 # FILE:[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
@@ -10547,6 +10821,7 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 * `asIterable()` wraps each subpart individually before returning.
 
 ***
+
 
 
 
@@ -10653,6 +10928,7 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
 
 
 

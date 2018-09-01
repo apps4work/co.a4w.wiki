@@ -58,6 +58,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 ***
 [Prev: Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) \| Chapter-3-The-Project \| [Next: Early-Adopters](Early-Adopters)  
 Referenced by  [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) | [Contents](Contents) | [index](index)  

@@ -46,7 +46,8 @@ So now the edge cases. Starting and Stopping.
 Stopping isn't a problem. When the dress looks the way the designed wants it to look, and On Demand Factory will make the dress that looks like that. It has, by assumption, all the information it needs.
 
 The problem is starting. [How do we get the egg into the chicken?](Getting-Started-with-Construction-Information)
+
 ***
-[Prev: How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) \| How-to-fix-the-Construction-Information-Problem \| [Next: Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  
-Referenced by  [Contents](Contents) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index)  
+[Prev: Construction-Information](Construction-Information) \| How-to-fix-the-Construction-Information-Problem \| [Next: Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  
+Referenced by  [Construction-Information](Construction-Information) | [Contents](Contents) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index)  
 

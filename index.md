@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Fri Aug 31 15:31:46 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Sat Sep  1 13:33:16 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -56,6 +56,7 @@
 1. [How-To-Get-Paid](How-To-Get-Paid)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
 1. [Humans-in-Automation](Humans-in-Automation)
+1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
 1. [implementation-notes](implementation-notes)
 1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)
@@ -69,6 +70,7 @@
 1. [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
 1. [Mutability-of-Parts](Mutability-of-Parts)
+1. [Nicole-Woodis](Nicole-Woodis)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)

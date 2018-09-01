@@ -118,6 +118,7 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 ***
 [Prev: Apps-For-Work](Apps-For-Work) \| How-To-Get-Paid \| [Next: How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [The-Project](The-Project)  

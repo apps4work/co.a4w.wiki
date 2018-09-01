@@ -1,6 +1,6 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Aug 31 15:31:46 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Sep  1 13:33:16 EDT 2018. Do not edit this page.
 1. [Home](Home)
-408 Home.md
+495 Home.md
 0
 1. [Contents](Contents)
 28 Contents.md
@@ -10,7 +10,7 @@
 0
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)
 1. [Our-Small-Problem](Our-Small-Problem)
-734 Our-Small-Problem.md
+770 Our-Small-Problem.md
 0
 1. [The-Picking-Problem](The-Picking-Problem)
 1070 The-Picking-Problem.md
@@ -43,7 +43,7 @@
 830 Economics-of-Software.md
 0
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
-817 The-Incumbent-Dilemma.md
+1014 The-Incumbent-Dilemma.md
 0
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)
 919 Evolution-of-the-Book-Industry.md
@@ -94,11 +94,14 @@
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
 649 How-to-write-Software-To-Design-Clothes-in-3D.md
 0
+1. [Construction-Information](Construction-Information)
+1270 Construction-Information.md
+0
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)
 752 How-to-fix-the-Construction-Information-Problem.md
 0
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)
-740 Getting-Started-with-Construction-Information.md
+746 Getting-Started-with-Construction-Information.md
 0
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
 731 Benefits-to-The-Supply-Chain.md
@@ -148,9 +151,6 @@
 1. [The-RBT-System](The-RBT-System)
 4 The-RBT-System.md
 0
-1. [Humans-in-Automation](Humans-in-Automation)
-1403 Humans-in-Automation.md
-0
 1. [Levels-of-Automation](Levels-of-Automation)
 414 Levels-of-Automation.md
 0
@@ -163,11 +163,17 @@
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)
 1168 On--Demand-Pipeline-Math.md
 0
+1. [Humans-in-Automation](Humans-in-Automation)
+1403 Humans-in-Automation.md
+0
 1. [Conveyor-Problems](Conveyor-Problems)
 400 Conveyor-Problems.md
 0
 1. [Conveyor-Mistakes](Conveyor-Mistakes)
-1789 Conveyor-Mistakes.md
+3757 Conveyor-Mistakes.md
+0
+1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)
+4 Ideal-Conveyor-Based-On-Demand-Factory.md
 0
 1. [Autototes](Autototes)
 712 Autototes.md
@@ -180,9 +186,6 @@
 0
 1. [Order-Consolidation](Order-Consolidation)
 1389 Order-Consolidation.md
-0
-1. [Construction-Information](Construction-Information)
-1270 Construction-Information.md
 0
 ## [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)
 1. [The-Part-Interface](The-Part-Interface)
@@ -210,7 +213,7 @@
 153 Writing-a-Mutable-Part.md
 0
 1. [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)
-387 Writing-a-Part-From-Scratch.md
+440 Writing-a-Part-From-Scratch.md
 0
 1. [Writing-a-Part](Writing-a-Part)
 603 Writing-a-Part.md
@@ -266,10 +269,10 @@
 223 Making-an-A4W-a-service.md
 0
 1. [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
-970 Making-Web-Application-Server-STP-Aware.md
+981 Making-Web-Application-Server-STP-Aware.md
 0
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)
-805 Technical-details-for-A4W-registration.md
+815 Technical-details-for-A4W-registration.md
 0
 1. [A4W-Managers](A4W-Managers)
 317 A4W-Managers.md
@@ -286,6 +289,9 @@
 0
 1. [Tribute-to-Michael](Tribute-to-Michael)
 5 Tribute-to-Michael.md
+0
+1. [Nicole-Woodis](Nicole-Woodis)
+2 Nicole-Woodis.md
 0
 ## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [History-of-the-name](History-of-the-name)
@@ -338,5 +344,5 @@
 
 ***
 [Prev: Home](Home) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
-Referenced by  [Contents](Contents) | [Home](Home) | [index](index)  
+Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
 

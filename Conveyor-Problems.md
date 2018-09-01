@@ -24,7 +24,8 @@ The obvious implementation is  WIP (a tote and it's contents) carried by an Auto
 
 
 
+
 ***
-[Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Conveyor-Problems \| [Next: Conveyor-Mistakes](Conveyor-Mistakes)  
-Referenced by  [Autototes](Autototes) | [Contents](Contents) | [index](index) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
+[Prev: Humans-in-Automation](Humans-in-Automation) \| Conveyor-Problems \| [Next: Conveyor-Mistakes](Conveyor-Mistakes)  
+Referenced by  [Autototes](Autototes) | [Contents](Contents) | [Humans-in-Automation](Humans-in-Automation) | [index](index)  
 

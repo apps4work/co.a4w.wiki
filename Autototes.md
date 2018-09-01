@@ -96,7 +96,8 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 
 
+
 ***
-[Prev: Conveyor-Mistakes](Conveyor-Mistakes) \| Autototes \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
-Referenced by  [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [index](index) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [OPM-Ingestion-Process](OPM-Ingestion-Process)  
+[Prev: Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) \| Autototes \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
+Referenced by  [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [OPM-Ingestion-Process](OPM-Ingestion-Process)  
 
