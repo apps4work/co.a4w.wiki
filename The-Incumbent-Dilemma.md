@@ -1,6 +1,16 @@
-> FIXME: add context. "Imagine you are an IBM salesman in the 1970's...
+
 
 > FIXME: dictation garbling !
+
+Imagine you're an IBM salesman in the 1970s. You you are very close to your one and only customer a bank you have an office next to him in his headquarters and an entire floor of dedicated systems engineers in his daycare center. Your job is as much to represent your one customers interest to the company as it is to sell the company's products to the customer. 
+
+And you know what the customers ineeds are. He wants a bigger one.
+
+the bank is making money hand-over-fist replacing green eye shades with computers. They could make so much more money if they had a bigger computer. 
+
+Your job is to explain to the customer why IBM is investing research and development money in a new product line of smaller computers. Less powerful more expensive per unit less profitable for the company and a smaller bonus for the salesman.
+
+You avoid that conversation.
 
 A company with an established customer base is an incumbent in a market position. Would-be new entrants to that market are typically jealous of the power wielded by the incumbent. 
 
