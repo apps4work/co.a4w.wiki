@@ -8,13 +8,14 @@ The center (the body of the spider) would Brain V2.
 The legs would be the backbones like the existing factory, with totes flow out on the top and back on returns underneath, with, of course, and automatic drop at the end, not a dead end.
 
 The function of Brain V2 is to pick a returning tote and put it on to an outgoing tote. 
-I envisage a "train turn-table" come "Elevator". 
+I envisage a "Turntable" come "Elevator". A kind of Lazy Susan with muscle: an "Athletic Susan"?
 Incoming totes would held at the end of the return, with others accumulating behind it.
-When the Brain pointed its turntable/elevator at that return, that tote would be released on to the table, which would rotate and rise to point the tote at a particular out-going conveyor, on to which the tote would flow.
+When the Brain pointed its turntable/elevator at that return, that tote would be released on to the turntable, which would rotate and rise to point the tote at a particular out-going conveyor, on to which the tote would flow.
 
 The brains storage's capacity in the incoming returns. It the brain wanted a tote which was not a tote at the front of a return, it could take the tote and send down any spider leg, just to get it out of the way, and then repeat until it gets to the tote it wants.
 
-I would replace the barcode/readers with RFID chips and readers, or equivalent technology, which is cheap per tote, and much cheaper per reader. I would have readers much more liberally distributed, and particularly anywhere the a human could touch the tote.
+I would replace the barcode/readers with RFID chips and readers, or equivalent technology, which is cheap per tote, and much cheaper than the barcode reader per reader. 
+I would have readers much more liberally distributed, and particularly anywhere the a human could touch the tote.
 
 Ideally ribs would hold just one tote, and some relative inexpensive technology might available to "push off" passing tote into the machine/operators rib. Where there is an operator, it possible that the "inexpensive push off technology" is the human.
 
