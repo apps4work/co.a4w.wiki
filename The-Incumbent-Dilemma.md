@@ -77,6 +77,7 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
+
 ***
 [Prev: Economics-of-Software](Economics-of-Software) \| The-Incumbent-Dilemma \| [Next: Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index)  

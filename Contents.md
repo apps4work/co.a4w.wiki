@@ -1,12 +1,6 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Sep  1 14:16:02 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Sep  2 08:09:16 EDT 2018. Do not edit this page.
 1. [Home](Home)
-495 Home.md
-0
-1. [Contents](Contents)
-28 Contents.md
-0
-1. [Contents-Kirby](Contents-Kirby)
-230 Contents-Kirby.md
+697 Home.md
 0
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)
 1. [Our-Small-Problem](Our-Small-Problem)
@@ -52,7 +46,7 @@
 723 Lightning-Source-–-Ingram-Content.md
 0
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
-1465 Misunderstanding-Book-Returns.md
+1524 Misunderstanding-Book-Returns.md
 0
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
 480 IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way.md
@@ -282,6 +276,15 @@
 0
 ## [Chapter-8-Conclusion](Chapter-8-Conclusion)
 ## [Appendix](Appendix)
+1. [Contents](Contents)
+490 Contents.md
+0
+1. [Contents-Kirby](Contents-Kirby)
+230 Contents-Kirby.md
+0
+1. [index](index)
+266 index.md
+0
 ## [Glossary](Glossary)
 ## [Chapter-of-people](Chapter-of-people)
 1. [Bill-Barnes](Bill-Barnes)
@@ -343,6 +346,6 @@
 
 
 ***
-[Prev: Home](Home) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
-Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
+[Prev: Appendix](Appendix) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  
+Referenced by  [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) | [A4W-Managers](A4W-Managers) | [A4W-Technical-Structure](A4W-Technical-Structure) | [Appendix](Appendix) | [Apps-For-Work](Apps-For-Work) | [Attractive-Math](Attractive-Math) | [Autototes](Autototes) | [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) | [Breaking-the-Chain](Breaking-the-Chain) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface) | [Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work) | [Chapter-8-Conclusion](Chapter-8-Conclusion) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Construction-Information](Construction-Information) | [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [Data-vs-Function](Data-vs-Function) | [Early-Adopters](Early-Adopters) | [Economics-of-Software](Economics-of-Software) | [eco-systems](eco-systems) | [Everything-is-a-NVH](Everything-is-a-NVH) | [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) | [Exception-Handling](Exception-Handling) | [Extending-Parts](Extending-Parts) | [Function-Part-Piping](Function-Part-Piping) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) | [Hardware-mindset](Hardware-mindset) | [Home](Home) | [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) | [How-To-Get-Paid](How-To-Get-Paid) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [Humans-in-Automation](Humans-in-Automation) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Levels-of-Automation](Levels-of-Automation) | [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [Mutability-of-Parts](Mutability-of-Parts) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [Open-Product-Licence](Open-Product-Licence) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [OPM-Software-Structure](OPM-Software-Structure) | [Order-Consolidation](Order-Consolidation) | [Our-Small-Problem](Our-Small-Problem) | [Potential-Factory-Apps](Potential-Factory-Apps) | [Potential-Industry-Apps](Potential-Industry-Apps) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) | [Strategy](Strategy) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Big-Problem](The-Big-Problem) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Garment-Industry](The-Garment-Industry) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Picking-Problem](The-Picking-Problem) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) | [The-RBT-System](The-RBT-System) | [Traversing-a-Part](Traversing-a-Part) | [Types-and-Schemas](Types-and-Schemas) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) | [ValueTypes](ValueTypes) | [We-Can-Do-Better](We-Can-Do-Better) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) | [Writing-a-Part](Writing-a-Part) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
 

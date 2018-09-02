@@ -203,7 +203,8 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 ***
-[Prev: Appendix](Appendix) \| Glossary \| [Next: Chapter-of-people](Chapter-of-people)  
-Referenced by  [Appendix](Appendix) | [Contents](Contents) | [index](index)  
+[Prev: index](index) \| Glossary \| [Next: Chapter-of-people](Chapter-of-people)  
+Referenced by  [Contents](Contents) | [index](index)  
 

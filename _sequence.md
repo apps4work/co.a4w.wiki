@@ -1,6 +1,5 @@
 Home
-Contents
-Contents-Kirby
+
 
 Chapter-1-The-Problem
 Our-Small-Problem
@@ -118,8 +117,9 @@ co-a4w-create-A4wCreator
 Chapter-8-Conclusion
 
 Appendix
-
-
+Contents
+Contents-Kirby
+index
 
 Glossary
 

@@ -48,6 +48,7 @@ Stopping isn't a problem. When the dress looks the way the designed wants it to 
 The problem is starting. [How do we get the egg into the chicken?](Getting-Started-with-Construction-Information)
 
 
+
 ***
 [Prev: Construction-Information](Construction-Information) \| How-to-fix-the-Construction-Information-Problem \| [Next: Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  
 Referenced by  [Construction-Information](Construction-Information) | [Contents](Contents) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index)  

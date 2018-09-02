@@ -90,7 +90,8 @@ b.	Online
 
 
 
+
 ***
-[Prev: Contents](Contents) \| Contents-Kirby \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
+[Prev: Contents](Contents) \| Contents-Kirby \| [Next: index](index)  
 Referenced by  [Contents](Contents) | [index](index)  
 

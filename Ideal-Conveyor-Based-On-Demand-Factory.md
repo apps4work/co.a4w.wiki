@@ -29,6 +29,7 @@ The physical topology might not have to be the same as the logical topology - th
 One could even that could more than one spider body, with one leg shared, so that work can be more widely shared, or more efficently partitioned.
 
 
+
 ***
 [Prev: Conveyor-Mistakes](Conveyor-Mistakes) \| Ideal-Conveyor-Based-On-Demand-Factory \| [Next: Autototes](Autototes)  
 Referenced by  [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [index](index)  
