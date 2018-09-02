@@ -13,7 +13,9 @@ This is an On Demand Business book so we intend to deliver What you want, How yo
 
 You can read the book from beginning to the end following to prev/next links a the bottom of the page on the online, wipe the page on your e-read, or use a manual page turner for the dead tree addition.
 
-Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. It is at [http://apps4work.info](http://apps4work.info). FIXME MAKE SURE THAT THE URL ADDRESS IS CORRECT IN THE BOOK!! If you get the wikipedia-problem, come back and read it in the sequence we hope makes most sense. You can see that [here](Contents), or [here is the a la carte menu](index).
+Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. 
+It is at [http://apps4work.info](https://github.com/apps4work/co.a4w/wiki). FIXME MAKE SURE THAT THE PRINTED URL ADDRESS IS CORRECT IN THE BOOK AND WORKS !! 
+If you get the wikipedia-problem, come back and read it in the sequence we hope makes most sense. You can see that [here](Contents), or [here is the a la carte menu](index).
 
 ### The Problem
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
