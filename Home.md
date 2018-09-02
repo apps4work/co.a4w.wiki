@@ -8,6 +8,14 @@ _How Apps For Work revolutionize Physical Product Development_
 ## Start Here; Read This First
 > The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
+## How do you take your book?
+This is an On Demand Business book so we intend to deliver What you want, How you Want it, When you want it?
+
+You can read the book from beginning to the end following to prev/next links a the bottom of the page on the online, wipe the page on your e-read, or use a manual page turner for the dead tree addition.
+
+Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. It is at [http://a4w.info](http://a4w.info). FIXME MAKE SURE THAT THE URL ADDRESS IS CORRECT IN THE BOOK!!
+
+### The Problem
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
@@ -16,7 +24,13 @@ and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- p
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, but its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
+### The Solution
+
+Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, 
+
+### The Project
+The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
+
 
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
