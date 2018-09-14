@@ -30,6 +30,7 @@ Or that essentially no invention is required. It has all been done. It is [estab
 
 **You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
 
+
 ***
 [Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| Network-Effect \| [Next: Early-Adopters](Early-Adopters)  
 Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [index](index)  

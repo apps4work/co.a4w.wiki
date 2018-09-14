@@ -41,6 +41,7 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 
+
 ***
 [Prev: The-RBT-System](The-RBT-System) \| Levels-of-Automation \| [Next: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  
 Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [The-Picking-Problem](The-Picking-Problem) | [The-RBT-System](The-RBT-System)  

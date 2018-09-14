@@ -126,6 +126,7 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
+
 ***
 [Prev: Value-in-the-Supply-Chain](Value-in-the-Supply-Chain) \| The-Billion-Dollar-App \| [Next: Attractive-Math](Attractive-Math)  
 Referenced by  [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) | [Home](Home) | [index](index) | [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  

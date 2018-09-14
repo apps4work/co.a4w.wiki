@@ -82,7 +82,7 @@ OPM-Ingestion-Process
 Order-Consolidation
 
 
-Chapter-6-The-Part-Interface
+Chapter-x-The-Part-Interface
 The-Part-Interface
 The-Part-Interface---Overview
 The-Part-Interface---Principles
@@ -106,7 +106,7 @@ Types-and-Schemas
 ValueTypes
 Technical-Characteristics-of-ValueType-objects
 
-Chapter-7-Apps-For-Work
+Chapter-x-Apps-For-Work
 An-A4W-file 
 Data-vs-Function
 A4W-is-a-Portable-Object
@@ -118,7 +118,7 @@ A4W-Managers
 co-a4w-create-A4wCreator
 
 
-Chapter-8-Conclusion
+Chapter-x-Conclusion
 
 Appendix
 Contents

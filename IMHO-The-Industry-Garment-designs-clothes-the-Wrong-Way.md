@@ -39,6 +39,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
+
 ***
 [Prev: Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) \| IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
 Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  

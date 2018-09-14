@@ -101,7 +101,8 @@ PAAT will permit manufacturing only upon payment).
 
 
 
+
 ***
 [Prev: Frequently-Asked-Questions](Frequently-Asked-Questions) \| FAQs-Big-Picture \| [Next: FAQs-Making-Money](FAQs-Making-Money)  
-Referenced by  [A4W-Managers](A4W-Managers) | [An-A4W-file](An-A4W-file) | [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface) | [Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [History-of-the-name](History-of-the-name) | [index](index) | [Programming-System](Programming-System)  
+Referenced by  [A4W-Managers](A4W-Managers) | [An-A4W-file](An-A4W-file) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [History-of-the-name](History-of-the-name) | [index](index) | [Programming-System](Programming-System)  
 
