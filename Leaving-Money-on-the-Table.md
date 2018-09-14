@@ -26,6 +26,7 @@ You have to design the product, and the development and manufacturing process,  
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
+And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain)
 
 
 
