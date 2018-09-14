@@ -20,6 +20,7 @@ Robots can produce the same product over and over again, but they don't have to.
 
 This is well-worn evolutionary path. A website is a technological replacement for a Company Brochure, or for a TV station. And that's how they started. The early websites were "brochureware". An online version of the company's brochure, or sales brochure. The web server had to do no more than read a HTML file for it's disks an send it to each browser instance that asked for it.
 But it didn't _have to_ deliver the same content for each user, and today almost no website does so. The content delivered is customized for each use - may be a completely different experience for each user, or may be just a cookie to facilitate selling the users private information to he highest bidder.
+
 ***
 [Prev: Economics-of-Software](Economics-of-Software) \| Economics-of-Robots \| [Next: The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
 Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index)  

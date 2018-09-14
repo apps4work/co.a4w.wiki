@@ -30,6 +30,7 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 
 
 
+
 ***
 [Prev: An-A4W-file ](An-A4W-file ) \| Data-vs-Function \| [Next: A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  
 Referenced by  [An-A4W-file](An-A4W-file) | [Contents](Contents) | [index](index) | [The-Production-Process-diagram](The-Production-Process-diagram) | [Types-and-Schemas](Types-and-Schemas)  

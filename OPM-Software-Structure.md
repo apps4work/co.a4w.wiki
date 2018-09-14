@@ -91,6 +91,7 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
 ***
 [Prev: Autototes](Autototes) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Autototes](Autototes) | [Contents](Contents) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  

@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Sep 14 10:55:49 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Sep 14 14:19:20 EDT 2018. Do not edit this page.
 1. [Home](Home)  (776 words 1 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (205 words 1 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (770 words 0 FIXME)
@@ -8,13 +8,13 @@
 1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (707 words 0 FIXME)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
-1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (744 words 1 FIXME)
+1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (748 words 1 FIXME)
 1. [Attractive-Math](Attractive-Math)  (177 words 1 FIXME)
-1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (315 words 0 FIXME)
+1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2994 words 1 FIXME)
-1. [Economics-of-Software](Economics-of-Software)  (830 words 1 FIXME)
+1. [Economics-of-Software](Economics-of-Software)  (837 words 1 FIXME)
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
-1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1078 words 1 FIXME)
+1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1070 words 0 FIXME)
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1524 words 2 FIXME)

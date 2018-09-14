@@ -13,6 +13,7 @@ Each step in the supply chain is guarded by someone who primary question will be
 
 In this information world, we can do better. In the On-Demand Business we can connect the supplier directly with the consumer, taking out the risk, leaving the supplier and the consumer to strike a deal on the value vs cost.
 
+
 ***
 [Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) \| Value-in-the-Supply-Chain \| [Next: The-Billion-Dollar-App](The-Billion-Dollar-App)  
 Referenced by  [Contents](Contents) | [index](index) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
