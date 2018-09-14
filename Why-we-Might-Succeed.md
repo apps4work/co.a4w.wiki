@@ -3,7 +3,7 @@
 
 A few have succeeded. Why is this one more like those that succeeded than those that failed?
 
-Is what we propose technologically daunting or boringly old-hat? Is it magic pipe-dream or trivial and worthless?
+Is what we propose technologically daunting or boringly old-hat? Is it a magic pipe-dream or trivial and worthless?
 
 The [technological solution](Programming-System) we are proposing is very demanding. Or it would be, if it did not already exist.
 
