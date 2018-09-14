@@ -14,7 +14,7 @@ It involved a series of consecutive process, in we called a "Water Fall", someth
 1. * System Test
 1. * Release
 
-For example "Build" was performed by the Built Group, who worked for the Build Manager, and the process took perhaps a week in the schedule.
+For example "Build" was performed by the Build Group, led by the Build Manager, and the process took perhaps a week in the schedule.
 
 Today a programmer can open his Integrate Development Environment (IDE), create a new project, give it a name, choose a type, perhaps make a few choices, click the "Run" button, and he has a fully working product. It may not do much; it may only say "Hello World", but all the paraphernalia for getting the product built happened automatically. And the word in Nerdville is that if it takes more than 15 seconds, you should get a new employer. (And the employer should know that if it takes more than 15 seconds, your programmer is now on Reddit or LinkedIn.). 
 
