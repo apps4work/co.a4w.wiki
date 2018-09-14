@@ -1,7 +1,7 @@
 
 The programming language is an "implementation decision"? No!
 
-Well, technically yes, because there are many languages that complied to JVM bytecodes, and our requirement is that programs run on the JVM.
+Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM.
 So there is an implementation decision to choice among those languages, but the practical reality is that Java is the chosen language for Apps For Work, and it is not an implementation decision.
 
 The reason for this is that the problem is to get programs to talk to programs, because it is programs that produce data, it is programs consume data, and it  is programs that add-value to data. 
