@@ -1,2 +1,13 @@
-Humans are 3D objects.
-> fixme
+Humans are 3D objects. I assume there is no argument. 
+The whole point of the garment industry is to create the 3D objects out of 2D objects, that somewhat cover up a 3D human object, with the appearance being one of the key success criteria.
+
+Cars and Houses are 3D objects. The design of Cars and Houses using the their 3D representation is old hat. It has been done for decades.
+
+The design of garments using their 3D representation is considered leading edge in the garment industry. Why?
+
+It's not for the want of trying. There many companies offering software and websites that do it. One could question they permit "design in 3D" or just "view in 3D". There is more hype than reality about "customization".
+
+But that is not that problem. 
+
+
+
