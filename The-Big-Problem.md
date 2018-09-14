@@ -37,7 +37,7 @@ But how big a bet to do you want to place on it not being anything at all?
 I am absolutely certain that algorithms are going to working on product data to produce products that are better. 
 The question in doubt is whether it is going to be **your** data. Whether the data that you have, or that can be produced by your software, can be the input to the algorithms, and whether the results produced by the algorithms can be consumed by your software and used by your processes, and whether your processes are open to the execution of algorithms. For you, it is a question of whether you can carry forward the established position you have and the value you bring to your customers, before they abandon you.
 
-And that is largely a question about how software works.
+And that is largely a question about [how software works](How-Software-Works).
 
 
 
