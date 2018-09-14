@@ -19,7 +19,7 @@ Or you can follow the links [page references] so that you can quickly get to the
 It is at [http://apps4work.info](https://github.com/apps4work/co.a4w/wiki). FIXME MAKE SURE THAT THE PRINTED URL ADDRESS IS CORRECT IN THE BOOK AND WORKS !! 
 If you get the wikipedia-problem, come back and read it in the sequence we hope makes most sense. You can see that [here](Contents), or [here is the a la carte menu](index).
 
-### The Problem
+### [The Problem](Chapter-1-The-Problem)
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
@@ -28,14 +28,14 @@ and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- p
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-### The Solution
+### [The Solution](Chapter-2-The-Solution)
 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, 
 
-### The Project
+### [The Project](Chapter-3-The-Project)
 The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
-### The Garment Industry
+### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
 ### Technical Details
