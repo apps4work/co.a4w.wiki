@@ -14,7 +14,7 @@ In a world that has hundreds of thousands of clothes patterns
 
 > fixme LINK TO/FROM CSS McCalls Simplicity?????
 
-, they are starving for input because they aren't accessible - and they don't contain enough information (but they [can](How-to-fix-the-Construction-Information-Problem)).
+, they are starving for input because those patterns aren't accessible - and they don't contain enough information (but they [can](How-to-fix-the-Construction-Information-Problem)).
 And what's the point of personalizing a garment design in a world that has only long run manufacturing, and no On Demand Manufacturing?
 
 
