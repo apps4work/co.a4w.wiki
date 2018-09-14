@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Sep 14 17:08:15 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Sep 14 17:15:13 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
 _How Apps For Work revolutionize Physical Product Development_
@@ -102,6 +102,7 @@ into open physical product development where the generality of the Part Interfac
 
 
 
+
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 # What the problem is – You care because you have this pain.
 
@@ -123,6 +124,7 @@ What people want: “what I want, how I want it, when I want it”
 * The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 * There a particular challenge facing established companies in the sector - 
 [The Incumbent Dilemma](The-Incumbent-Dilemma)
+
 
 
 
@@ -274,6 +276,7 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 
 
+
 # FILE:[The-Picking-Problem](The-Picking-Problem) 
 
 What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
@@ -312,6 +315,7 @@ By that wasn't the big problem. That was when I learnt that "Documented DXF Stan
 Why is that a cardinality problem? Why don't other users of cutters with laser pickers have the same problem? Because there markers are used over and over again, thousands of time, manufacturing the same parts (typically not cloth parts) and so they can afford to create -- by hand if necessary -- a unique file to drive the laser.
 
 We use a Marker once; it has to be created automatically, and to have the matching laser control file created automatically, and the cutter and laser files furnish correctly and in sync to the devices. We do this every few minutes. Long Run manufacturers that use the Laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
+
 
 
 
@@ -414,6 +418,7 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 
+
 # FILE:[How-Software-Works](How-Software-Works) 
 The great innovation that spurred the computer industry what's the invention of the computer.
 
@@ -482,6 +487,7 @@ The On Demand Business - where the consumer will be much more closely connected 
 
 
 
+
 # FILE:[Hardware-mindset](Hardware-mindset) 
 ![](https://i.redditmedia.com/Mzh_x4rsmkno7AQikAVguzosm7LgKQply0BDTfL17Nw.jpg?fit=crop&crop=faces%2Centropy&arh=2&w=960&s=301a378550de4982ab8cf17eac821ba7)
 
@@ -502,6 +508,7 @@ Throughout the product design and manufacturing process is it self-evident that 
 The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+
 
 
 
@@ -614,6 +621,7 @@ We need an Integrated **Dress/Design** Environment in which the paraphenalia of 
 We need human time to be consumed adding value to the product specification, and the associated elapsed time to be a choice we make in exchange for the value we get, not the unavoidable delay while we crank the wheels of an archaic process.
 
 And just like the Programmer's IDE, the Integrated **Dress/Design** Environment isn't, and can't, one monolithic program; it must be a set of programs working together, open to new function, and advancing with the needs of its users.
+
 
 
 
@@ -806,6 +814,7 @@ And by 'industry' I don't mean just the Brands, I mean the [entire supply chain]
 
 
 
+
 # FILE:[Value-in-the-Supply-Chain](Value-in-the-Supply-Chain) 
 I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
 
@@ -821,6 +830,7 @@ I feel for him because the process of getting his value to be appreciated by, an
 Each step in the supply chain is guarded by someone who primary question will be "is it cheaper?". By someone whose connection to the customer's valuation of the benefit is only slightly less remote that the supplier, and who, honestly and reasonably, doesn't know, and will most likely not take the risk.
 
 In this information world, we can do better. In the On-Demand Business we can connect the supplier directly with the consumer, taking out the risk, leaving the supplier and the consumer to strike a deal on the value vs cost.
+
 
 
 
@@ -875,6 +885,7 @@ If you are not going to be Johnny-come-lately and you aren't going to bet your b
 If you are going to be the Software Engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
 
 These two needs are the motivation for [Apps For Work](Apps-For-Work).
+
 
 
 
@@ -1037,6 +1048,7 @@ This is clearly true not only of faces but bodies. Including the fact that "attr
 
 
 
+
 # FILE:[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 
 The world has more programming talent than is being usefully deployed.
@@ -1049,6 +1061,7 @@ _That's where the big money is for programmers, but how is that a useful deploym
 Malware is often an incredible feat of programming, but how is that a useful deployment of programming talent?
 
 Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard, and have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for Software to be made to help the physical product industries, how better off would consumers be, how much better would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it?
+
 
 
 
@@ -1358,6 +1371,7 @@ Like a market is supposed to be.
 
 
 
+
 # FILE:[Economics-of-Software](Economics-of-Software) 
 fixme: editing, context, refs. (is the Amazon reference relevant?)
 
@@ -1469,6 +1483,7 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
 # FILE:[Economics-of-Robots](Economics-of-Robots) 
 
 
@@ -1492,6 +1507,7 @@ Robots can produce the same product over and over again, but they don't have to.
 
 This is well-worn evolutionary path. A website is a technological replacement for a Company Brochure, or for a TV station. And that's how they started. The early websites were "brochureware". An online version of the company's brochure, or sales brochure. The web server had to do no more than read a HTML file for it's disks an send it to each browser instance that asked for it.
 But it didn't _have to_ deliver the same content for each user, and today almost no website does so. The content delivered is customized for each use - may be a completely different experience for each user, or may be just a cookie to facilitate selling the users private information to he highest bidder.
+
 
 
 
@@ -1583,218 +1599,6 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
-# FILE:[Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) 
-> FIXME these are Kirby's words. My (Dave) problems with this: (a) where does it fit in the flow of the book (b) where's the "so what's"? ie. how so we use these facts to make points about what we are doing 
-
-# Evolution of the book industry
-
-My involvement in the on-demand sector started in the book industry, it wasn’t called that in those days, it was called just in time JIT a name used in the automotive business.  We had an old family company that printed books in long runs, the “on the shelf “ model.  And in those days it went from shelf to shelf to shelf – as many as 5 times the books were packed up and moved to the next set of shelves. Once printed they shipped to the publishers warehouse,  from there they could go to the distributors warehouse, from there they could go to the wholesalers Warehouse, the DC warehouse and finally to the stores shelves for a customer to come into the retail store and buy.   The number of times a book is touched is quite appalling. Not only is the waste horrendous, the cost to the environment was staggering.  At one point 55% of all softcover books were being brought back ( yes, back through all those steps!) and destroyed – and 35% of all hardcovers were being brought back and destroyed.  What a horrible mess, and when you hear the reasons why it was such an unavoidable and tragic waste.
-
-And worse the publishers had no idea how many were out in the supply chain and how many were heading home,  the inefficiency was mind blowing and no one seemed to care.
-To achieve an early version of “on-demand” one customer allowed us to print all or part of the order ( a 1.2 million copy order each year) as long as we have one tractor trailer load ready at all times so that we could deliver within hours of them demanding a shipment.  We knew very early on that more and more the publishers would want their books delivered faster. The problem was that everything was stacked against short runs, from equipment, the paper mills, training, the “that’s the way we have always done it” mind set – it was a staggering hurdle to clear.
-We knew we had to start somewhere but there was no road map so we started in the two areas we enjoyed the most – computers and manufacturing equipment.
-
-We realized very quickly that by focusing on a single format would enable us to streamline many parts of the manufacturing process. We chose the size 6” x 9” size format ( Tom Clancy / John Grisham type authors size) because we thought it was one of the most common sizes and we could get two other common sizes out of the same size of paper size and all you had to do was change one piece of equipment. to accommodate those two sizes    (6 1/8 X 9 ¼   and  5½  X 8 ½ and in the startup phase you need as much business as you can possibly got get. 
-
-> (dave) so this is a link to the (as yet undocumented) 20x20 principle?
-
-We then focused on driving equipment through the use of computers and automating set-up.  Painful first steps and a very rudimentary beginning.
-
- The concept worked beautifully the books were being delivered in some cases in 24 hours.  At our opening we  bused in a group of publishers from Boston - took pictures of their arrival and an initial part of the tour,  and after lunch we handed them a hard cover, cloth bound book with those pictures bound inside -it was a neat trick and got a lot of attention.  (keep in mind that the rest of the book had been preprinted and was ready to be bound - just waiting for that one 32 page signature of photographs from earlier in the day. 
-
-In the end we made a blundering mistake by not telling the world about our capabilities until after we had open we hearing. We had kept this magnificent plant shrouded in secrecy right up until the moment it opened.  This fantastic new tool was not easy to sell.  We had to teach the publishers how to use it and take full advantage of its capabilities. Keep in mind that at that time publishers had almost no visibility into the supply chain of where the books were going and what books for coming back.  Visability was zero – worse then any Canadian blizzard.  It was a crazy complicated and very inefficient system and a lot of it remains even today.   But it was also the start of something – ColdLogic and a friendship that has spanned almost 20 years, and the start  See the introduction of Dr. Dave Pullin and IBM.
-
-> big point here shouldn't be me, it should be the "100% utiliation 6 week backlog" vs "on Demand"
-
-Unfortunately it takes months and months for the publishers print cycle to test and approve the use of a new plant,  and the burn rate was too much to sustain and eventually we had to sell out.  The exciting part was that we proved that we can deliver books much faster than before.  
-
-We learned so much in those days, but it is a drop in the bucket to what we know today, and I am not sure we have even begun to scratch the surface. 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) 
-> Kirby's words. daves problem: where does it fit and what's the the 'so what?'
-
-# Lightning Source – Ingram Content
-
-Well we were experimenting with using old Technology to drive print runs to be shorter and shorter there was a upstart Group in Nashville Tennessee headed up by John Ingram. I have the opportunity to go down and witness the start up which coincidentally was being started in the singer sewing machine cafeteria on the day that I was there there were 17 highly paid IBM executives _(dave: not plausible unless 'executive' means anyone in a suit which means any IBMer at a customer location)_ running a printer the produce two books an hour four in the two hours that I was there. I had to met I was a little baffled as the breakeven seem to be an impossible goal. John assured me it would work someday.  A few months later John called and offered me a position the opportunity to run Lightning Source  (LSI) I took the position because of John’s confidence.  Upon reflection it was crazy – the company had lost a ton of money and I didn’t know the capability of the staff.  Little did I know I would be just a small part in a band of misfits – the most brilliant misfits I know!  I really had no idea that we could build LSI into the largest Book manufacturer in the world. When I arrived I found already in place, thanks to Ed Marino, an unbelievable management team.   We really were a rag tag Group of misfits that somehow gelled together to form a fantastic team…and I loved every day of my time at LSI.  
-
-*Rumour has it* _(dave: we cant say that. We have to assert that it is true or not say it or say something we can say)_ that LSI currently has the ability to ingest over two million files per day. In the garment industry file ingestion takes at least two weeks per file. We need to get that down to one to two seconds, and with no human involvement. 
-
-All aspects of the on-demand sector need to be sharing the same goal, working at the same pace. _Dave:why? it's not obvious why this is true, so give a reason_ The six major software companies in the sector work in silos. _dave: you flipped from books to garments__ Their respective software platforms cannot communicate with each other. For example, one may use the collar bone as the base measurement, while another uses the top of the spine. Likewise, the design group doesn’t communicate with the pattern group, causing confusion, manufacturing mistakes, and delays. But when the company is producing one product every two months, the delays are inconsequential. The goal is for the software companies to coordinate so that their products are compatible, which will reduce the time to production while also reducing the necessary touch points.
-
-One challenge in converting the industry, much like it once was in the book business, is the cost versus value argument. The industry is structured to focus on cost, particularly in corporate financials and employee compensation. But this ignores the value and over all cost savings when an initially higher unit cost is absorbed as part of inventory consolidation, reducing time to market, and immediately available inventory fulfillment. 
-
-The philosophy is one of “on the shelf” versus “on demand and direct to customer.” Both models could be considered successful, depending on how one measures. _dave: too vague. They ARE successful, and the measure is the correct one, not a matter of 'maybe' or 'chose the ,measure that works'_ The “sweet spot” is to determine how much inventory needs to be on the shelf to entice the purchase, and how much needs to be fulfilled on demand and direct to consumer to make the sale. This shits the focus to customer satisfaction, i.e. providing consumer with the garments they want in the sizes they need, making products both readily available and with the right fit. The primary difficulty is that we cannot measure sales that don’t happen, which makes it difficult to estimate market size and anticipate the “sweet spot.”
-
-In addition to the sales and fulfillment argument, the dramatic reduction of waste and the eco-friendly approach to reduced inventory and direct fulfillment should be explored.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) 
- Printing a copy of a book and then pulping it, it an obvious waste of money and resources. Others things being equal, it should be avoided.
-
-"Book Returns" run at the order of 50% of the copies printed. If this could be avoided, other things being equal, there is a substantial savings in money and resources.
-
-These two statements are not the same, and the clue is in "other things being equal". You can work the difference by understanding all the mechanics of the book industry supply chain, but there is another way to understand what is going on.
-
-Firstly it dangerous to assume that people don't know what they are doing.  Well-established long-term surviving publishers run at returns of the order of 50%. They know that they are doing. Doing it is obviously not a fatal flaw in their industry. Otherwise they'd be dead. But they may no know why they are doing, because evolution doesn't give out browney points for knowing _why_, but only for _doing_ what enables you to survive. 
-
-Secondly, let's look at the industry in a different way. Ask "What if it were free?".  Suppose that the cost of manufacturing an additional copy of a book was zero. How many copies would a rational publisher produce. The answer is infinity and his return rate would be asymptotically close to 100%. Infinity is hard to deal with. So suppose that the cost was just above zero; at least enough so it was worth having procurement look at the grand total. They wouldn't order infinity, but they'd have to ask "when is enough". What would be the criteria to stop making copies even though the cost is negligible.
-
-> fixme sidebar
-***
-> "What if it were free?" is an example of a thinking technique, from the general set called "Outlier Analysis". If you want to understand the effect of changing some parameter, plug in an extreme value and see you can figure what would happen, and then back off the extreme value and see if what you observe the extreme effect existing, probably less extremely, with the less extreme parameter.  If is very useful in Physics. consider the vexing question: if you holding a heavy object while sitting in a boat on a lake, and you throw the weight overboard, does the level of the water in the lake go up or down or stay the same. You can do all the Archimedes stuff, or you can ask what would happen if the heavy object was a Black Hole. In about 2000, the question "what if it were free?" to contact your customer (forecasting email taking over from snail-mail). The typical executiove response to thquestion was to argue about whether email is actually free (it isn't; $2/million emails isn't free; snail-mail costs about $2/piece), but the correct response would have to predict Phishing attacks.
-***
-> fixme: end sidebar
-
-When do you stop making copies of your "Lost Cat" poster? When there is no where else to post them. When do you stop making more copies of your book, when there is no where to put them that has any chance of being sold. When the cost is tiny, but not zero, you put them everywhere you can where the probability of sale covers the tiny cost of the copy.
-
-Publishers are behaving rationally in response to the economics of book manufacturing were the cost of manufacturing a copy is a small fraction of the retail price. The 50% return rate is a reflection of the number of places that exist that have a probably of a sell that justifies the (small) cost of placing a copy in there. 
-The reason published appear to largely unconcerned about return rates, is that they actual don't care about return rates.
-
-Of course [On Demand Manufacturing](On Demand Manufacturing) turns this upside down.
-
-One of the problems of getting publishers to behave rationally (in their own interests) for On Demand books was their lack of understanding of why they have 50% returns, and, in particular, the management structure in place that reflects that reason.  Of course they have someone who is motivated to avoid spending $infinity on copies of the book, but who is generally motivated to provide a large number of copies at least cost, without much concern about returns. That person looks at On Demand Manufacturing and rightfully scoffs at it. It is so absurdly expensive compared to "one more copy" in long run manufacturing,  he is not even going to talk about.
-
-The second problem is the guy that __should__ be talking about it: the executives concerned with sales. They were concerned with the sales of the next Harry Potter or Stephen King or John Grisham. They are looking at sales of millions of copies of one title. Why should they be interested in the sales of title that might amount to a dozen copies in a year?
-
-Publishers are skilled at selecting, publishing and promoting Best Sellers. Why would they spend their time  on a title may sell a dozen copies in a year.
-
-And why should they listen to a data-nerd who says that they should treat the sales of books as random numbers?
-
-While publishers may be great at publishing and promoting a Best Seller, the available evidence suggests that they are appalling at selecting Best Sellers. A single anecdote is sufficient to disprove the hypothesis that publishers can predict book sales: John Grisham was turned down by 28 publishers before one agree to publish his. Many best seller authors have similar stories. A huge proportion of published books turn out to be sales dudes.
-
-It is likely (through not yet provable) that the best mechanism for a publisher to select which books (of unpublished authors) to publish would be random selection. Which is insulting to those whose job it is to select them. Even though it is true.
-
-For titles whose most recent  print-run is now exhausted and the sales rate is small, it is **provable** that the best strategy is to treat sales as random numbers. That is insulting too.
-
-And a dumb pricing mistake made that harder.
-
-Suppose I offered you the change to play a game. You guess a number between 2 and 12, and I roll a pair of dice, and if the total matches your number, I will pay you $1. That's the whole game. You can play the game as many times as you want. What's your strategy? Do you need to work out the probably of guess the number right, in order to decide on your strategy? Do you need a strategy for choosing the "guessed" number? No. You just play the game as many times as you can. Sometimes you win $1; sometimes you don't win $1. There's no downside. You play the game a million times, you get some fraction of a million dollars. 
-
-But if I charged you to play the game, if I charged you different amounts for the number you choose, or paid out different amounts depending on the number that came up, or if I offered you many different patterns of charging, now you have a decision to make. Not only to you have to decide which choices are best, you also have to decide whether it is worth playing the game at all. Even if you could work out that it might be cash positive, you have have to guess whether its worth figuring it out. You have bigger fish to fry.
-
-So the tactical pricing mistake was to make it a decision. To price it so that it might not be profitable, or so that it would profit only if the publisher "chose" the right titles. Of course it flattered the publisher to imply that he could make that choice, ignoring the reality that he could not. It insulted the publisher by implying that his extensive industry knowledge was no more valuable than random number generator, even though that was true.
-
-"what if it were free?" - if cost nothing to make a title available "On Demand", you should roll the dice as many times as you can. It is not a decision. Sometime you will win and sometimes you will not win, but you will never lose.
-
-Of course, _making it_ **cost** nothing to make a title available "On Demand" was a considerable effort but really piggy backed on the movement of all books into digital format, perhaps spurred by e-books, but also a necessary part of modernizing the book industry. Making it cost nothing means making all the work be done by computers and not people. ("If we touch it, we lose").
-
-Making it *cost* nothing, but *pricing* above nothing is a strategic blunder akin to Google charging for Web Searches.
-
-
-***
-Homework: how does this relate to the Garment Industry?
-* Is the cost of manufacturing the garment actually the factor that should dominate the industries thinking?
-* Isn't it closer to "free"?
-* Do we fill any shelf we can with product that has a chance of selling? 
-
-* We don't pulp our returns, we pulp our margins.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # FILE:[IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) 
 > fixme
@@ -1838,6 +1642,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
+
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
@@ -1851,6 +1656,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 * [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
 * [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
 Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
+
 
 
 
@@ -2022,6 +1828,7 @@ That's our strategy.
 
 
 
+
 # FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
 > fixme. could use some pictures. may be a 'diagram'.
 
@@ -2081,6 +1888,7 @@ Apps for Work that make Apps For Work into different Apps for Work use the "[Fun
 "Apps For Work" are things human's manipulate, in the same that humans manipulate files or emails or MicroSD cards. A MicroSD card is actually mostly plastic and copper connections. The "meat" of a MicroSD is a silicon chip that is almost too small to see, and far too small for human fingers to manipulate or connect. Nor would normal humans know what to with it, beyond plugging it into something that knows what to do with it.
 
 The "meat" of an "App for Work" is called a "Part" which is a JVM programming Object that programmers makes and know what to do with. A "Part" can have the "plastic and connections" added to it to make it into an "App For Work". This can be done automatically using the default "plastic and connections", which take care of the housekeeping for a default display of the part and registering the Parts existence.  Except for Programmers who want to provide custom "plastic and connections", programming concentrate on the "meat": the Part.
+
 
 
 
@@ -2221,6 +2029,7 @@ The on-demand sector is complicated and the further it reaches out from manufact
 
 
 
+
 # FILE:[The-On-Demand-Business](The-On-Demand-Business) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
@@ -2247,7 +2056,7 @@ Movies are expensive things to make. That they can be experience by moviegoers a
 
 The initial use of that technology was to serve the same thing to everyone. Nowadays a web server never serves the same thing twice. Even if the only difference is a cookie there to help it spy on you, every web page is different. And we have compute  games which are essentially movies made up on the spot for individual circumstances.
 
-In the book industry, Kirby at Lightning Source set up the ability to print books using what are essentially glorified PC printers. Printers that print each letter (actually each dot of each letter) of each word of each page individually Under Computer control.  The natural inclination of everyone involved was to emulate printing presses. I recall how proudly  an LSI employee told me that they now had a six weeks back log - showing how successful they were at generating business. I saw that as a problem. They were going for the printing press business. The problem with that is that they are a really expensive printing press. The company had invested a ton of money in these giant PC printers and wanted a return on its investment. It gets the best return they thought by maximizing the utilization. They could not afford to have this expensive equipment standing Idle. So they set out to find customers for their printing. Printing almost anything was better than having their printers standing Idle. And so they regarded as an achievement that they had sold sufficient to keep them busy for the next 6 weeks giving them 6 weeks to find more customers.
+In the book industry, Kirby at Lightning Source set up [the ability to print books](Chapter-x-On-Demand-in-the-Book-Industry) using what are essentially glorified PC printers. Printers that print each letter (actually each dot of each letter) of each word of each page individually Under Computer control.  The natural inclination of everyone involved was to emulate printing presses. I recall how proudly  an LSI employee told me that they now had a six weeks back log - showing how successful they were at generating business. I saw that as a problem. They were going for the printing press business. The problem with that is that they are a really expensive printing press. The company had invested a ton of money in these giant PC printers and wanted a return on its investment. It gets the best return they thought by maximizing the utilization. They could not afford to have this expensive equipment standing Idle. So they set out to find customers for their printing. Printing almost anything was better than having their printers standing Idle. And so they regarded as an achievement that they had sold sufficient to keep them busy for the next 6 weeks giving them 6 weeks to find more customers.
 
 In handling the Big Data LSI the most common question I was asked was which books should they print speculatively for stock in the event that they had no customers to print for. This was not only the most common question, it was also the most stupid question. It showed a complete lack of the understanding  of the core value of their technology.
 
@@ -2410,6 +2219,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
 # FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
 ### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
 
@@ -2469,6 +2279,7 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
+
 # FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
 ### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
 
@@ -2484,6 +2295,7 @@ and
 My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
 
 Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+
 
 
 
@@ -2574,6 +2386,7 @@ These things become possible because the `Part Interface` creates the fiction th
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
 
 It's not Rocket Science, It's Computer Science!
+
 
 
 
@@ -2757,8 +2570,10 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
+
 
 
 
@@ -2863,6 +2678,7 @@ The intention of the Part interface is to eliminate the second case. It cannot, 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
 	
+
 
 
 
@@ -3078,6 +2894,7 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 # FILE:[How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) 
 
 
@@ -3132,6 +2949,7 @@ What really helps though is predictability, which comes down repeatability. The 
 So, dear Programmer Reader, go do that for a dress, or rather a garment, or rather any `Part` that has 2D  pieces and Construction Information. Make your Billion dollars.
 
 Which get us to [How to fix the Construction Information Problem](How-to-fix-the-Construction-Information-Problem).
+
 
 
 
@@ -3235,6 +3053,7 @@ So our fundamental vision of the automated Factory is not the science fiction bl
 
 
 
+
 # FILE:[How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) 
 > fixme
 
@@ -3284,6 +3103,7 @@ So now the edge cases. Starting and Stopping.
 Stopping isn't a problem. When the dress looks the way the designed wants it to look, and On Demand Factory will make the dress that looks like that. It has, by assumption, all the information it needs.
 
 The problem is starting. [How do we get the egg into the chicken?](Getting-Started-with-Construction-Information)
+
 
 
 
@@ -3375,6 +3195,7 @@ And when you have done that, you have leg up on writing the [billion dollar app]
 
 
 
+
 # FILE:[Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) 
 This book talks a lot about the benefit to the Brands, and the benefits and threats to establish tool vendors, and benefits to software nerds.
 
@@ -3427,6 +3248,7 @@ So that that person can decide if the benefit is worth the extra you want to cha
 Like markets are supposed to work.
 
 May be we are all in the Information processing business.
+
 
 
 
@@ -3521,6 +3343,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 # FILE:[Network-Effect](Network-Effect) 
 The be all and end all of this project is the Network Effect.
 
@@ -3553,6 +3376,7 @@ And I doubt real people care that almost exactly the same software technology th
 Or that essentially no invention is required. It has all been done. It is [established, well-supported, battle-tested, technology](Programming-System). It is siting there waiting for us to take advantage of it.
 
 **You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
+
 
 # FILE:[Early-Adopters](Early-Adopters) 
 Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in several classes:
@@ -3613,6 +3437,7 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
+
 # FILE:[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
@@ -3633,6 +3458,7 @@ This make this happen, we need
 3. and a [way to get paid](How-To-Get-Paid).
 
 And we have to get some [data and programs to prime the pump](Priming-The-Pump).
+
 
 
 
@@ -3795,6 +3621,7 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
+
 # FILE:[Programming-System](Programming-System) 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
 
@@ -3815,6 +3642,7 @@ You'll note that there is a continuing strategy here of making problems into com
 6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
 
 7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
+
 
 
 
@@ -3991,6 +3819,7 @@ Our solution involves multiple steps:
 
 
 
+
 # FILE:[Why-Java](Why-Java) 
 
 The programming language is an "implementation decision"? No!
@@ -4022,6 +3851,7 @@ Java is the best choice because
 2. Java is a powerful "traffic cop", meaning that it connects to anything. It communicates natively over TCP/IP, and through the JNI to other programming environments. (See, for example, the OPM Software Structure](OPM-Software-Structure). This means that where the "real" data and/or algorithm is not in Java, a java language adapter can be written so that is "appears to" in the JVM, hiding the complexity for all other programs.
 
 3. Java is now so firmly established in the programming industry that it isn't going away. Java, along with Javascript and SQL, are most common programming languages, meaning that skills are available (though not necessarily cheap).
+
 
 
 
@@ -4111,6 +3941,7 @@ Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling w
 ***
 
 Your company has a website. Has anyone, since the early nineties *not* had one? Do you recall a strategic or tactical decision - as to whether you should implement your website with HTTP and HTML and have a URL?
+
 
 
 
@@ -4266,6 +4097,7 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
 # FILE:[Canonicalization-of-Data](Canonicalization-of-Data) 
 #### tl;dr
 Any 'thing' can be represented in JSON. Add 'Types' so programs can understand what the 'thing' is. And we don't need syntax.
@@ -4317,6 +4149,7 @@ Therefore the true ("should be") canonicalized form of data exchange between two
 
 ### Types
 NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
+
 
 
 
@@ -4530,10 +4363,12 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 # FILE:[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -4729,6 +4564,29 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
+# FILE:[The-Role-Of-3D](The-Role-Of-3D) 
+Humans are 3D objects. I assume there is no argument. 
+The whole point of the garment industry is to create the 3D objects out of 2D objects, that somewhat cover up a 3D human object, with the appearance being one of the key success criteria.
+
+Cars and Houses are 3D objects. The design of Cars and Houses using the their 3D representation is old hat. It has been done for decades.
+
+The design of garments using their 3D representation is considered leading edge in the garment industry. Why?
+
+It's not for the want of trying. There many companies offering software and websites that do it. One could question they permit "design in 3D" or just "view in 3D". There is more hype than reality about "customization".
+
+But that is not that problem. [Designing in 3D isn't rocket science.](How-to-write-Software-To-Design-Clothes-in-3D)
+
+These are algorithms. To the extent that they are finding traction difficult, they are starving for input, and that lack consumers for their output. 
+In a world that has hundreds of thousands of clothes patterns
+
+> fixme LINK TO/FROM CSS McCalls Simplicity?????
+
+, they are starving for input because those patterns aren't accessible - and they don't contain enough information (but they [can](How-to-fix-the-Construction-Information-Problem)).
+And what's the point of personalizing a garment design in a world that has only long run manufacturing, and no On Demand Manufacturing?
+
+
+
 # FILE:[Potential-Factory-Apps](Potential-Factory-Apps) 
 Factory – 
 * Production Planning
@@ -4754,6 +4612,7 @@ Factory –
 	* Invoicing – outstanding, paid, etc.
 	* Inventories – ATS – Available to Sell
 * Augmented Reality (order of operations, sewing instructions) app, should we really be writing and creating this?
+
 
 
 
@@ -4865,10 +4724,12 @@ Industry –
 
 
 
+
 # FILE:[Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -5025,8 +4886,10 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 # FILE:[The-RBT-System](The-RBT-System) 
 > Kirby to provide
+
 
 
 
@@ -5103,6 +4966,7 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 
+
 # FILE:[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 On linear pipeline it is only possible (or at least only practical) to have buffers between operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
 
@@ -5140,6 +5004,7 @@ The advantages of a shared buffer are:
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+
 
 
 
@@ -5354,6 +5219,7 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
 # FILE:[Humans-in-Automation](Humans-in-Automation) 
 > fixme, orphan page
 
@@ -5461,6 +5327,7 @@ Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry.
 
 
 
+
 # FILE:[Conveyor-Problems](Conveyor-Problems) 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
 
@@ -5475,6 +5342,7 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 1. They are inflexible. A Conveyor goes from A to B; that never changes. If there is a branch in the flow of work it was engineering in, at considerable expense. We made [some mistakes](Conveyor-Mistakes) in the design of the conveyors that are really hard to fix after the fact.
 
 The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Autototes)".
+
 
 
 
@@ -5683,6 +5551,7 @@ that reduces the development cost it simplifies the software it broadens their a
 
 
 
+
 # FILE:[Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) 
 > fixme spider diagram would be good!
 
@@ -5713,6 +5582,7 @@ It includes at least one operation that has no operator: the one that receives t
 
 The physical topology might not have to be the same as the logical topology - the spider legs might be bent, or non-uniformly spaced, to accommodate big equipment, such as cutter, or squeeze in sewing machines or meet OSHA requirements. 
 One could even that could more than one spider body, with one leg shared, so that work can be more widely shared, or more efficently partitioned.
+
 
 
 
@@ -5756,6 +5626,7 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
 
 1. A questionable design point is whether it can pick up and put down its payload without human intervention. This is largely a matter of price.  It is somewhat a matter of size. If the goals is to have a 100 totes sit in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention, then may be they dont need pick up /put down capabilities. 
+
 
 
 
@@ -5929,6 +5800,7 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
 # FILE:[OPM-Ingestion-Process](OPM-Ingestion-Process) 
 The purpose of the [OnPointManfacturing Factory](On-Demand-Manufacturing-Factory) is to manufacturer garments represented as a [Digital Product](The-Digital-Product), and more specifically the file format we call an [App-For-Work](Apps-For-Work).
 
@@ -6025,6 +5897,7 @@ It considers
 
 
 > fixme. more?
+
 
 
 
@@ -6151,10 +6024,229 @@ And so we actually ship orders.
 
 
 
+
+# FILE:[Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) 
+> fixme add summary of this chapter# FILE:[Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) 
+> FIXME these are Kirby's words. My (Dave) problems with this: (a) where does it fit in the flow of the book (b) where's the "so what's"? ie. how so we use these facts to make points about what we are doing 
+
+# Evolution of the book industry
+
+My involvement in the on-demand sector started in the book industry, it wasn’t called that in those days, it was called just in time JIT a name used in the automotive business.  We had an old family company that printed books in long runs, the “on the shelf “ model.  And in those days it went from shelf to shelf to shelf – as many as 5 times the books were packed up and moved to the next set of shelves. Once printed they shipped to the publishers warehouse,  from there they could go to the distributors warehouse, from there they could go to the wholesalers Warehouse, the DC warehouse and finally to the stores shelves for a customer to come into the retail store and buy.   The number of times a book is touched is quite appalling. Not only is the waste horrendous, the cost to the environment was staggering.  At one point 55% of all softcover books were being brought back ( yes, back through all those steps!) and destroyed – and 35% of all hardcovers were being brought back and destroyed.  What a horrible mess, and when you hear the reasons why it was such an unavoidable and tragic waste.
+
+And worse the publishers had no idea how many were out in the supply chain and how many were heading home,  the inefficiency was mind blowing and no one seemed to care.
+To achieve an early version of “on-demand” one customer allowed us to print all or part of the order ( a 1.2 million copy order each year) as long as we have one tractor trailer load ready at all times so that we could deliver within hours of them demanding a shipment.  We knew very early on that more and more the publishers would want their books delivered faster. The problem was that everything was stacked against short runs, from equipment, the paper mills, training, the “that’s the way we have always done it” mind set – it was a staggering hurdle to clear.
+We knew we had to start somewhere but there was no road map so we started in the two areas we enjoyed the most – computers and manufacturing equipment.
+
+We realized very quickly that by focusing on a single format would enable us to streamline many parts of the manufacturing process. We chose the size 6” x 9” size format ( Tom Clancy / John Grisham type authors size) because we thought it was one of the most common sizes and we could get two other common sizes out of the same size of paper size and all you had to do was change one piece of equipment. to accommodate those two sizes    (6 1/8 X 9 ¼   and  5½  X 8 ½ and in the startup phase you need as much business as you can possibly got get. 
+
+> (dave) so this is a link to the (as yet undocumented) 20x20 principle?
+
+We then focused on driving equipment through the use of computers and automating set-up.  Painful first steps and a very rudimentary beginning.
+
+ The concept worked beautifully the books were being delivered in some cases in 24 hours.  At our opening we  bused in a group of publishers from Boston - took pictures of their arrival and an initial part of the tour,  and after lunch we handed them a hard cover, cloth bound book with those pictures bound inside -it was a neat trick and got a lot of attention.  (keep in mind that the rest of the book had been preprinted and was ready to be bound - just waiting for that one 32 page signature of photographs from earlier in the day. 
+
+In the end we made a blundering mistake by not telling the world about our capabilities until after we had open we hearing. We had kept this magnificent plant shrouded in secrecy right up until the moment it opened.  This fantastic new tool was not easy to sell.  We had to teach the publishers how to use it and take full advantage of its capabilities. Keep in mind that at that time publishers had almost no visibility into the supply chain of where the books were going and what books for coming back.  Visability was zero – worse then any Canadian blizzard.  It was a crazy complicated and very inefficient system and a lot of it remains even today.   But it was also the start of something – ColdLogic and a friendship that has spanned almost 20 years, and the start  See the introduction of Dr. Dave Pullin and IBM.
+
+> big point here shouldn't be me, it should be the "100% utiliation 6 week backlog" vs "on Demand"
+
+Unfortunately it takes months and months for the publishers print cycle to test and approve the use of a new plant,  and the burn rate was too much to sustain and eventually we had to sell out.  The exciting part was that we proved that we can deliver books much faster than before.  
+
+We learned so much in those days, but it is a drop in the bucket to what we know today, and I am not sure we have even begun to scratch the surface. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) 
+> Kirby's words. daves problem: where does it fit and what's the the 'so what?'
+
+# Lightning Source – Ingram Content
+
+Well we were experimenting with using old Technology to drive print runs to be shorter and shorter there was a upstart Group in Nashville Tennessee headed up by John Ingram. I have the opportunity to go down and witness the start up which coincidentally was being started in the singer sewing machine cafeteria on the day that I was there there were 17 highly paid IBM executives _(dave: not plausible unless 'executive' means anyone in a suit which means any IBMer at a customer location)_ running a printer the produce two books an hour four in the two hours that I was there. I had to met I was a little baffled as the breakeven seem to be an impossible goal. John assured me it would work someday.  A few months later John called and offered me a position the opportunity to run Lightning Source  (LSI) I took the position because of John’s confidence.  Upon reflection it was crazy – the company had lost a ton of money and I didn’t know the capability of the staff.  Little did I know I would be just a small part in a band of misfits – the most brilliant misfits I know!  I really had no idea that we could build LSI into the largest Book manufacturer in the world. When I arrived I found already in place, thanks to Ed Marino, an unbelievable management team.   We really were a rag tag Group of misfits that somehow gelled together to form a fantastic team…and I loved every day of my time at LSI.  
+
+*Rumour has it* _(dave: we cant say that. We have to assert that it is true or not say it or say something we can say)_ that LSI currently has the ability to ingest over two million files per day. In the garment industry file ingestion takes at least two weeks per file. We need to get that down to one to two seconds, and with no human involvement. 
+
+All aspects of the on-demand sector need to be sharing the same goal, working at the same pace. _Dave:why? it's not obvious why this is true, so give a reason_ The six major software companies in the sector work in silos. _dave: you flipped from books to garments__ Their respective software platforms cannot communicate with each other. For example, one may use the collar bone as the base measurement, while another uses the top of the spine. Likewise, the design group doesn’t communicate with the pattern group, causing confusion, manufacturing mistakes, and delays. But when the company is producing one product every two months, the delays are inconsequential. The goal is for the software companies to coordinate so that their products are compatible, which will reduce the time to production while also reducing the necessary touch points.
+
+One challenge in converting the industry, much like it once was in the book business, is the cost versus value argument. The industry is structured to focus on cost, particularly in corporate financials and employee compensation. But this ignores the value and over all cost savings when an initially higher unit cost is absorbed as part of inventory consolidation, reducing time to market, and immediately available inventory fulfillment. 
+
+The philosophy is one of “on the shelf” versus “on demand and direct to customer.” Both models could be considered successful, depending on how one measures. _dave: too vague. They ARE successful, and the measure is the correct one, not a matter of 'maybe' or 'chose the ,measure that works'_ The “sweet spot” is to determine how much inventory needs to be on the shelf to entice the purchase, and how much needs to be fulfilled on demand and direct to consumer to make the sale. This shits the focus to customer satisfaction, i.e. providing consumer with the garments they want in the sizes they need, making products both readily available and with the right fit. The primary difficulty is that we cannot measure sales that don’t happen, which makes it difficult to estimate market size and anticipate the “sweet spot.”
+
+In addition to the sales and fulfillment argument, the dramatic reduction of waste and the eco-friendly approach to reduced inventory and direct fulfillment should be explored.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) 
+ Printing a copy of a book and then pulping it, it an obvious waste of money and resources. Others things being equal, it should be avoided.
+
+"Book Returns" run at the order of 50% of the copies printed. If this could be avoided, other things being equal, there is a substantial savings in money and resources.
+
+These two statements are not the same, and the clue is in "other things being equal". You can work the difference by understanding all the mechanics of the book industry supply chain, but there is another way to understand what is going on.
+
+Firstly it dangerous to assume that people don't know what they are doing.  Well-established long-term surviving publishers run at returns of the order of 50%. They know that they are doing. Doing it is obviously not a fatal flaw in their industry. Otherwise they'd be dead. But they may no know why they are doing, because evolution doesn't give out browney points for knowing _why_, but only for _doing_ what enables you to survive. 
+
+Secondly, let's look at the industry in a different way. Ask "What if it were free?".  Suppose that the cost of manufacturing an additional copy of a book was zero. How many copies would a rational publisher produce. The answer is infinity and his return rate would be asymptotically close to 100%. Infinity is hard to deal with. So suppose that the cost was just above zero; at least enough so it was worth having procurement look at the grand total. They wouldn't order infinity, but they'd have to ask "when is enough". What would be the criteria to stop making copies even though the cost is negligible.
+
+> fixme sidebar
+***
+> "What if it were free?" is an example of a thinking technique, from the general set called "Outlier Analysis". If you want to understand the effect of changing some parameter, plug in an extreme value and see you can figure what would happen, and then back off the extreme value and see if what you observe the extreme effect existing, probably less extremely, with the less extreme parameter.  If is very useful in Physics. consider the vexing question: if you holding a heavy object while sitting in a boat on a lake, and you throw the weight overboard, does the level of the water in the lake go up or down or stay the same. You can do all the Archimedes stuff, or you can ask what would happen if the heavy object was a Black Hole. In about 2000, the question "what if it were free?" to contact your customer (forecasting email taking over from snail-mail). The typical executiove response to thquestion was to argue about whether email is actually free (it isn't; $2/million emails isn't free; snail-mail costs about $2/piece), but the correct response would have to predict Phishing attacks.
+***
+> fixme: end sidebar
+
+When do you stop making copies of your "Lost Cat" poster? When there is no where else to post them. When do you stop making more copies of your book, when there is no where to put them that has any chance of being sold. When the cost is tiny, but not zero, you put them everywhere you can where the probability of sale covers the tiny cost of the copy.
+
+Publishers are behaving rationally in response to the economics of book manufacturing were the cost of manufacturing a copy is a small fraction of the retail price. The 50% return rate is a reflection of the number of places that exist that have a probably of a sell that justifies the (small) cost of placing a copy in there. 
+The reason published appear to largely unconcerned about return rates, is that they actual don't care about return rates.
+
+Of course [On Demand Manufacturing](On Demand Manufacturing) turns this upside down.
+
+One of the problems of getting publishers to behave rationally (in their own interests) for On Demand books was their lack of understanding of why they have 50% returns, and, in particular, the management structure in place that reflects that reason.  Of course they have someone who is motivated to avoid spending $infinity on copies of the book, but who is generally motivated to provide a large number of copies at least cost, without much concern about returns. That person looks at On Demand Manufacturing and rightfully scoffs at it. It is so absurdly expensive compared to "one more copy" in long run manufacturing,  he is not even going to talk about.
+
+The second problem is the guy that __should__ be talking about it: the executives concerned with sales. They were concerned with the sales of the next Harry Potter or Stephen King or John Grisham. They are looking at sales of millions of copies of one title. Why should they be interested in the sales of title that might amount to a dozen copies in a year?
+
+Publishers are skilled at selecting, publishing and promoting Best Sellers. Why would they spend their time  on a title may sell a dozen copies in a year.
+
+And why should they listen to a data-nerd who says that they should treat the sales of books as random numbers?
+
+While publishers may be great at publishing and promoting a Best Seller, the available evidence suggests that they are appalling at selecting Best Sellers. A single anecdote is sufficient to disprove the hypothesis that publishers can predict book sales: John Grisham was turned down by 28 publishers before one agree to publish his. Many best seller authors have similar stories. A huge proportion of published books turn out to be sales dudes.
+
+It is likely (through not yet provable) that the best mechanism for a publisher to select which books (of unpublished authors) to publish would be random selection. Which is insulting to those whose job it is to select them. Even though it is true.
+
+For titles whose most recent  print-run is now exhausted and the sales rate is small, it is **provable** that the best strategy is to treat sales as random numbers. That is insulting too.
+
+And a dumb pricing mistake made that harder.
+
+Suppose I offered you the change to play a game. You guess a number between 2 and 12, and I roll a pair of dice, and if the total matches your number, I will pay you $1. That's the whole game. You can play the game as many times as you want. What's your strategy? Do you need to work out the probably of guess the number right, in order to decide on your strategy? Do you need a strategy for choosing the "guessed" number? No. You just play the game as many times as you can. Sometimes you win $1; sometimes you don't win $1. There's no downside. You play the game a million times, you get some fraction of a million dollars. 
+
+But if I charged you to play the game, if I charged you different amounts for the number you choose, or paid out different amounts depending on the number that came up, or if I offered you many different patterns of charging, now you have a decision to make. Not only to you have to decide which choices are best, you also have to decide whether it is worth playing the game at all. Even if you could work out that it might be cash positive, you have have to guess whether its worth figuring it out. You have bigger fish to fry.
+
+So the tactical pricing mistake was to make it a decision. To price it so that it might not be profitable, or so that it would profit only if the publisher "chose" the right titles. Of course it flattered the publisher to imply that he could make that choice, ignoring the reality that he could not. It insulted the publisher by implying that his extensive industry knowledge was no more valuable than random number generator, even though that was true.
+
+"what if it were free?" - if cost nothing to make a title available "On Demand", you should roll the dice as many times as you can. It is not a decision. Sometime you will win and sometimes you will not win, but you will never lose.
+
+Of course, _making it_ **cost** nothing to make a title available "On Demand" was a considerable effort but really piggy backed on the movement of all books into digital format, perhaps spurred by e-books, but also a necessary part of modernizing the book industry. Making it cost nothing means making all the work be done by computers and not people. ("If we touch it, we lose").
+
+Making it *cost* nothing, but *pricing* above nothing is a strategic blunder akin to Google charging for Web Searches.
+
+
+***
+Homework: how does this relate to the Garment Industry?
+* Is the cost of manufacturing the garment actually the factor that should dominate the industries thinking?
+* Isn't it closer to "free"?
+* Do we fill any shelf we can with product that has a chance of selling? 
+
+* We don't pulp our returns, we pulp our margins.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -6230,6 +6322,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -6438,6 +6531,7 @@ are also permitted)
 
 
 
+
 # FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
@@ -6479,6 +6573,7 @@ For example, it may be expensive in elapsed time, computation resources or real 
 1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
 
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -6668,6 +6763,7 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
 # FILE:[Mutability-of-Parts](Mutability-of-Parts) 
 ## Can a Part be changed?
 
@@ -6760,6 +6856,7 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
 # FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
@@ -6770,6 +6867,7 @@ Recall that a Part is a connection from a name to a ValueType and Value, and it 
 Where a Part's value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.
 
 Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
+
 
 
 
@@ -6934,6 +7032,7 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
+
 # FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
@@ -6951,6 +7050,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 2. `.remove(partname)`  remove any existing property with the argument partname.
 
 2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
+
 
 
 
@@ -7241,6 +7341,7 @@ Press h to open a hovercard with more details.
 
 
 
+
 # FILE:[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
@@ -7365,6 +7466,7 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
+
 # FILE:[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 
 A `Part Wrapper` adds value to (ie. changes!) an existing `Part` and  presents the result as a `Part`. It does not actually change the Part - it just makes it appear to have changed. See [Changing a Part](The-Part-Interface---Changing-a-Part) to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.
@@ -7412,6 +7514,7 @@ Wrappers often need to change Part's that are deeper than the direct descendants
 
 For example, suppose the function of the Area wrapper it to add the Area value to any Part of a Part that has Height and Width properties.
 > May be that's what `Parts.wrappingIterable(wrapped_part, Part p -> new AreaWrapper(p));` does anyway?
+
 
 
 
@@ -7637,6 +7740,7 @@ icon:{"_valueType":"java.awt.Img"
 
 
 
+
 # FILE:[Exception-Handling](Exception-Handling) 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
 
@@ -7687,6 +7791,7 @@ A client might:
 ```
 
  
+
 
 
 
@@ -7903,6 +8008,7 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
 # FILE:[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
@@ -7919,6 +8025,7 @@ The `|` composes the two commands by making the output of the first command be t
 Writing the commands `find` and `wc` is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.
 
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
+
 
 
 
@@ -8020,6 +8127,7 @@ An App For Work is a specialized WAR containing a PartFunction as it's mainpart,
 The function would work equally well if its invocation is directly programmed, ` fp.apply(parts) ` by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that's what an A4W manager actually does.)
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
+
 
 
 
@@ -8245,6 +8353,7 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
 # FILE:[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
@@ -8372,6 +8481,7 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
 # FILE:[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
@@ -8404,6 +8514,7 @@ This is a relatively simple example, but the same technological approach works f
 The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
+
 
 
 
@@ -8605,6 +8716,7 @@ Valuetypes.
 
 
 
+
 # FILE:[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
@@ -8712,10 +8824,12 @@ FIXME:
 
 
 
+
 # FILE:[Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) 
 This chapter is the detailed explanation of Apps For Work
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -8883,6 +8997,7 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 # FILE:[Data-vs-Function](Data-vs-Function) 
 For normal people the Computer Science concept of an `Object` is hard to conceptualize, and throws up questions like "Why is called a Object? Can't you be more specific?", and is it "Data" (like a "Shirt") or a Program (like "CutWorks").
 
@@ -8905,6 +9020,7 @@ Think of Google Drive or Waze.
 * Do they "contain" the directions from your office to the the airport? Well, sort of. They work it out from the maps they have; or may the get it from a server; or get more maps from the server; or they get help from a GPS satellite which they found from data they got from a server, which they found by asking another server. 
 
 The important point is that _**you don't care**_. You ask it for directions; it gives you the answer. It's the app's problem to figure out the answer. The Shirt App for Work knows about a Shirt in the same way that Waze knows the directions from your office to the Airport. It invented it out of things that it was told and that it knows and things that it found out, with whatever help from whatever server that it needed. At this point, _**you don't care**_.
+
 
 
 
@@ -8954,6 +9070,7 @@ This is similar to  a design decision that The program must be written in Java, 
 
 (*)
 Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , CLforJava, Cypher , JavaScript , Nashorn, Mercury , Oberon , Pascal , MIDletPascal, Oxygene, Perl 6 , PHP , Prolog , TuProlog, Python , R , Rexx , Ruby , Mirah, Scheme , Kawa, SISC, JScheme, Tcl , Visual Basic
+
 
 
 
@@ -9110,6 +9227,7 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
 # FILE:[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 #### tl;dr
 An A4W is a Part stored in a file, in a standard file format (WAR), than can be "dropped into" a Standard Web Application Server,  with automatically added files that make it browsable by a human and accessible data and/or function to other A4Ws running on the same server or other servers.
@@ -9130,6 +9248,7 @@ An A4W is a Part stored in a file, in a standard file format (WAR), than can be 
 3. Registering the A4W in the Server's A4W Registry  (which is available if the server is [A4W Aware](Making-a-Server-A4W-aware)) so that the Part is available to other Part's in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See [Technical details](Technical-details-for-A4W-registration)
 
 These behaviors are automatically added to a Part when an A4W is created by `CreateA4W`. These are default behavoirs but an A4W can provide its own implementation of them.
+
 
 
 
@@ -9376,6 +9495,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 > fixme. isnt this the a4w version of [Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
 
@@ -9540,6 +9660,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[A4W-Managers](A4W-Managers) 
 
 
@@ -9555,6 +9676,7 @@ The way that the A4W Manager shows that choices of A4Ws and the way that it perm
 
 An A4W Manager is a specialized form of A4W Function.
 The implementation of an A4W Manager is an A4W that contains a Part that is a specialized Part Function. That is to say it is that function that this particular Part has that makes it special; there is nothing special about how it is made into an A4W or used as an A4W. [fixme. the exception is the first manager which has to be bootstrapped in the creation process.] Therefore an A4W manager might be acquired, installed and opened just like any other A4W. Since this typically involves using an A4W Manager, there is the "bootstrap" exception. The first A4W manager on a server must be installed without an A4W manager, so the Web Application Server's WAR deployment mechanism must be used. This gives the Server owner control of the system; for example by deploying an A4W Manager that does or does not permit the installation of 'user' A4W Managers.
+
 
 
 
@@ -9738,10 +9860,12 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 # FILE:[Chapter-x-Conclusion](Chapter-x-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -9871,8 +9995,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 
+
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Sep 14 16:35:39 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Sep 14 17:08:15 EDT 2018. Do not edit this page.
 1. [Home](Home)  (777 words 1 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (205 words 1 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (770 words 0 FIXME)
@@ -9905,14 +10030,14 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (15 words 1 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
-1. [How-To-Get-Paid](How-To-Get-Paid)  (1196 words 0 FIXME)
+1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (649 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1270 words 2 FIXME)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (774 words 2 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (746 words 3 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (123 words 1 FIXME)
-1. [Network-Effect](Network-Effect)  (353 words 0 FIXME)
+1. [Network-Effect](Network-Effect)  (391 words 0 FIXME)
 1. [Early-Adopters](Early-Adopters)  (469 words 1 FIXME)
 1. [The-Project](The-Project)  (316 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
@@ -9941,7 +10066,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [OPM-Software-Structure](OPM-Software-Structure)  (866 words 2 FIXME)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
 1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
-## [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  (20 words 1 FIXME)
+## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (20 words 1 FIXME)
 1. [The-Part-Interface](The-Part-Interface)  (101 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (696 words 0 FIXME)
@@ -9963,7 +10088,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Types-and-Schemas](Types-and-Schemas)  (778 words 0 FIXME)
 1. [ValueTypes](ValueTypes)  (669 words 2 FIXME)
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
-## [Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)  (26 words 1 FIXME)
+## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (26 words 1 FIXME)
 1. [An-A4W-file](An-A4W-file)  (648 words 1 FIXME)
 1. [Data-vs-Function](Data-vs-Function)  (541 words 0 FIXME)
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1079 words 0 FIXME)
@@ -9973,7 +10098,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (815 words 4 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
-## [Chapter-8-Conclusion](Chapter-8-Conclusion)  (25 words 1 FIXME)
+## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
 1. [Contents](Contents)  (633 words 102 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
@@ -9984,7 +10109,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Tribute-to-Michael](Tribute-to-Michael)  (5 words 1 FIXME)
 1. [Nicole-Woodis](Nicole-Woodis)  (2 words 1 FIXME)
 ## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  (2 words 1 FIXME)
-1. [History-of-the-name](History-of-the-name)  (858 words 0 FIXME)
+1. [History-of-the-name](History-of-the-name)  (857 words 0 FIXME)
 1. [Value-Proposition](Value-Proposition)  (658 words 0 FIXME)
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)  (3795 words 1 FIXME)
 1. [FAQs-Big-Picture](FAQs-Big-Picture)  (750 words 0 FIXME)
@@ -10103,8 +10228,9 @@ b.	Online
 
 
 
+
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Sep 14 16:35:39 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Sep 14 17:08:15 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10123,12 +10249,12 @@ b.	Online
 1. [Chapter-3-The-Project](Chapter-3-The-Project)
 1. [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
 1. [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)
-1. [Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)
-1. [Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)
-1. [Chapter-8-Conclusion](Chapter-8-Conclusion)
 1. [Chapter-of-people](Chapter-of-people)
 1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
 1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
+1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
+1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
+1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
 1. [Contents](Contents)
@@ -10447,7 +10573,9 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Chapter-of-people](Chapter-of-people) 
+
 
 
 
@@ -10468,6 +10596,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 # FILE:[Bill-Barnes](Bill-Barnes) 
 > fixme. task assigned to Kirby.
+
 
 
 
@@ -10512,6 +10641,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Nicole-Woodis](Nicole-Woodis) 
 > fixme
 
@@ -10523,8 +10653,10 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
 > fixme
+
 
 
 
@@ -10565,6 +10697,7 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
 
 **You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
+
 
 
 
@@ -10698,6 +10831,7 @@ Join us in truly utilizing the existing tools, solutions, programs and technolog
 the data that exists to create a more profitable, responsible, equitable and environmentally conscious
 FAF industry; it’s an agnostic and open network which rewards all participants; please gain further
 understanding of our mission and the .STP by reviewing our FAQ’s and Technical Schematic below.
+
 
 
 
@@ -11174,6 +11308,7 @@ ideas while you’re there.
 
 
 
+
 # FILE:[FAQs-Big-Picture](FAQs-Big-Picture) 
 Apps For Work make it as easy for you to solve your problems on work computers as it is to solve problems on your phone.
 
@@ -11278,6 +11413,7 @@ PAAT will permit manufacturing only upon payment).
 
 
 
+
 # FILE:[FAQs-Making-Money](FAQs-Making-Money) 
 1. **How are my company’s solutions monetized with A4Ws?**
 Answer:  A4W’s are commercialized once a product is made and each “contributor” to that product is
@@ -11355,6 +11491,7 @@ Answer:  The [foundational technologies](Programming-System) we use are the Java
 Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
 that run on another). Implementations are likely to use other commonly known web oriented
 technologies - such as JavaScript, HTML etc., SQL and so on.
+
 
 
 
@@ -11472,6 +11609,7 @@ Java programmer knows).
 
 
 
+
 # FILE:[FAQs-Technical-Questions](FAQs-Technical-Questions) 
 
 
@@ -11572,6 +11710,7 @@ pieces that make up the garment.
 
 
 
+
 # FILE:[Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) 
 
 ### Your process is automated from order through shipping the completed garment. Tell us about that technology.
@@ -11611,6 +11750,7 @@ anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 
   
   
+
 
 
 
@@ -11714,8 +11854,10 @@ Webinar Questions
 
 
 
+
 # FILE:[Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book) 
 > fixme
+
 
 
 
@@ -11738,6 +11880,7 @@ Webinar Questions
 #### [Technical details for A4W registration](Technical-details-for-A4W-registration)
 #### [VDY-3D-file-parsing](VDY-3D-file-parsing)
 #### [Part Diff](Part-Diff)
+
 
 
 
@@ -11890,6 +12033,7 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
 # FILE:[Use-Cases](Use-Cases) 
 ## Use Cases
 We want the STP to be used by other programmers. Therefore it should be simple to use, at least for simple tasks.
@@ -11902,6 +12046,7 @@ For adding new use cases there is [a template in the repository](https://github.
 
  1. [Converting Measurements](Converting-Measurements)
  2. [Changing Style Size](Changing-Style-Size)
+
 
 
 
@@ -12125,6 +12270,7 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+
 # FILE:[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
@@ -12157,6 +12303,7 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 * `asIterable()` wraps each subpart individually before returning.
 
 ***
+
 
 
 
@@ -12274,6 +12421,7 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
 
 
 

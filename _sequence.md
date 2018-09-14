@@ -19,9 +19,7 @@ Getting-Paid-for-Software
 Economics-of-Software
 Economics-of-Robots
 The-Incumbent-Dilemma
-Evolution-of-the-Book-Industry
-Lightning-Source-–-Ingram-Content
-Misunderstanding-Book-Returns
+
 
 IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way
 
@@ -59,6 +57,7 @@ Everything-is-a-NVH
 
 Chapter-4-Apps-For-Work-in-the-Garment-Industry
 The-Garment-Industry
+The-Role-Of-3D
 
 Potential-Factory-Apps
 Potential-Industry-Apps
@@ -81,6 +80,10 @@ OPM-Software-Structure
 OPM-Ingestion-Process
 Order-Consolidation
 
+Chapter-x-On-Demand-in-the-Book-Industry
+Evolution-of-the-Book-Industry
+Lightning-Source-–-Ingram-Content
+Misunderstanding-Book-Returns
 
 Chapter-x-The-Part-Interface
 The-Part-Interface
