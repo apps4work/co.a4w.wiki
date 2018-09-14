@@ -1,8 +1,8 @@
-Note this glossary is sort of automatically generated (and sorted) from Kirby's glossary.xlsx, omitting internal use only terms.
+> Note this glossary is sort of automatically generated (and sorted) from Kirby's glossary.xlsx, omitting internal use only terms.
 
-fixme: getting a complete glossary ( at least finiding the words, if not the description) and linking the pages to the glossary (and vice versa) should be a delegatable task (and partially programmed).
+> fixme: getting a complete glossary ( at least finiding the words, if not the description) and linking the pages to the glossary (and vice versa) should be a delegatable task (and partially programmed).
 
-fixme: let's make this a glossary and and index - ie refs to the pages that refer to the glossary word.
+> fixme: let's make this a glossary and and index - ie refs to the pages that refer to the glossary word.
 
 ***
 
