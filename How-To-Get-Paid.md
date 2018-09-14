@@ -2,6 +2,9 @@ tl;dr;
 We use the fact that people expect to pay for physical products to pay for software that helps created the products.
 
 ***
+
+> fixme. There is substantial repetition between this preamble (that describes the problem) and [this](Getting-Paid-for-Software). Is that good or bad? may be merge this preamble into there and point to it? DO NOT LOOSE the "Solutin" part.
+
 The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
 
 This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
