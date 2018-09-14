@@ -1,5 +1,5 @@
 
-The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going out of business even with that 100% markup.
+The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going bankrupt with that 100% markup.
 
 Even though the actual manufacturing costs represent a small proportion of the retail price, and have been squeezed by off-shoring to low-labor-cost countries, margins are tight, and it's always seen as worth squeezing another cent out of the manufacturing cost. And the lowest cost manufacturing goes hand in hand with the highest volumes. The quality and efficiency of manufacturing, specially in low-labor-cost countries depends at lot on doing the same thing over and over again.
 
