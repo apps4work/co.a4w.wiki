@@ -45,19 +45,22 @@ That's not how you build systems.
 ***
 > fixme
 
-Having hardware guys make things they software find useful, or things they think sofware cant do, is a disaster .. want to go back
+Having hardware guys make things they think software will find useful, or things they think software cant do, is a disaster ...
 
 In 1977 I read an IBM research paper on the problems with the S/370 principles of operation because hardware guys were driving it. 
 
-The famous Edit & Mark operation: very expensive implement in hardware, completely useless to software.
+The famous Edit & Mark operation: very expensive implementation in hardware, completely useless to software.
 Reading between the lines, a hardware engineer saw printed on his bank statement a number like "$1,234.58". Knowing that that's not how a computer stores a number, he designed a single machine instruction - Edit & Mark - that would convert the internal representation into that printed form - insert commas, period, and dollar sign. The problem, as the Paper explained, was that he did not understand how machine instructions were used. No programmer wrote a banking application in machine instructions (or a symbolic assembler). They wrote it in COBOL, and the COBOL compiler generated the machine instruction. There was COBOL language to compose a number in the printed form, but no language to tell the compiler to generate an Edit & Mark instruction, and essentially impossible for the Compiler to deduce from the use of the COBOL language that it should.
 
 The paper proposed designing hardware using actual knowledge of how software is written. To make machine instructions that software needed and could use, rather than something hardware guys thought might be useful.
-They proposed RISC architecture, which IBM put in a drawer, and SUN then made billions out of the concept, making IBM an also-ran in yet another sector.
+The essence of what they proposed is that a Computer should be programmable, not programmed.
+They proposed RISC (Reduced Instruction Set Computer) architecture, which IBM put in a drawer, and SUN then made billions out of the concept, making IBM an also-ran in yet another sector.
 
-2. your words:  there was never a need or worry about empty totes when the RBT concept was being designed - all we were doing were simple scrubs. 
-and 
- hindsight is always so wonderful
+When I criticize [The OPM Factory Design](Conveyor-Mistakes) Kirby ribs me, quite correctly, that I am rewriting history 
+"there was never a need to worry about XXX when the RBT concept was being designed - all we were doing was YYY" and  "hindsight is always so wonderful".  
+The latter is what you get to say when you didn't have foresight.
 
-The latter is what you get to say when you failed have foresight.
-Let's learn from the mistakes and not just repeat them.
+But foresight is really hard. The foresight that a good programming prospective brings is not that we know what we will need to do in the future, it is that we know that we don't know. So good system design avoids hard-wiring decisions that may be regretted, and enables - with varying degrees of pain - the system to be programmed to accommodate need that we have not predicted. In means we needs a set "hardware" that is programmable, not programmed. Soft-wired, not hard-wired.
+
+Given that we are going for the On Demand Business - where the consumer will be much more closely connected to the product development, where consumer needs, or whims, and technology that might deliver them, will be changing faster, by orders of magnitude, than the old long-run business, we need that "program-ability" more than ever.
+
