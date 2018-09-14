@@ -1,4 +1,4 @@
-I talked to the guy selling ribbons. I thought of Ribbons for your Hair, and Yellow ribbons, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
+I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
 
 And then I got to understand that there is a long supply chain of value.
 
