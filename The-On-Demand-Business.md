@@ -7,7 +7,7 @@ Things changed when machines got smarter - they were essentially computers with 
 
 Once Upon a Time printing was performed by a printing press. It made repeated impressions of the same lead master. It's very cheap to produce single impression if you're making thousands of them. It's really expensive to use a printing press to make a single copy. But the printer that's attached to your PC can make a single copy but one that is far more expensive then one millionth of the cost of producing a million copies on a printing press but far cheaper than printing a single copy on a printing press.
 
-But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or weather it prints different pages.
+But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or whether it prints different pages.
 
 
 The adoption of Technology has an interesting pattern. The first thing that people use new technology for is doing old thing in some better way.  And then someone reconceives what it is you were trying to do and creates a new way of achieving it that can only be achieved with a new technology.
@@ -46,7 +46,7 @@ So a large part of the clothes market is inherently a demand for unique product.
 
 Yet we have a supply chain that is built entirely on the basis of producing a large quantity of exactly the same thing. Whether it is machine manufactured or production line manufactured using low-cost labor the process is optimized (both for production quality and cost) to producing the same thing over and over again. 
 
-The **value** of producing _exactly what the customer wants_ is money left on the table by the industry. No one wants to pay more for a product that is necessary but every single time I've asked a lady whether she would pay more for clothes that fit she says yes. And asked weather her she will pay more for clothes that are unique in the way that she wants she always says yes.
+The **value** of producing _exactly what the customer wants_ is money left on the table by the industry. No one wants to pay more for a product that is necessary but every single time I've asked a lady whether she would pay more for clothes that fit she says yes. And asked whether her she will pay more for clothes that are unique in the way that she wants she always says yes.
 
 There is an on-demand garment business waiting to be had. 
 
