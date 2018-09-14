@@ -22,6 +22,7 @@ This is well-worn evolutionary path. A website is a technological replacement fo
 But it didn't _have to_ deliver the same content for each user, and today almost no website does so. The content delivered is customized for each use - may be a completely different experience for each user, or may be just a cookie to facilitate selling the users private information to he highest bidder.
 
 
+
 ***
 [Prev: Economics-of-Software](Economics-of-Software) \| Economics-of-Robots \| [Next: The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
 Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index)  

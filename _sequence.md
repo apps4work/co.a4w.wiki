@@ -45,6 +45,7 @@ Getting-Started-with-Construction-Information
 Benefits-to-The-Supply-Chain
 
 Chapter-3-The-Project
+Network-Effect
 Early-Adopters
 The-Project
 Breaking-the-Chain

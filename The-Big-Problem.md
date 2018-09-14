@@ -63,6 +63,7 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 
+
 ***
 [Prev: The-Picking-Problem](The-Picking-Problem) \| The-Big-Problem \| [Next: How-Software-Works](How-Software-Works)  
 Referenced by  [Contents](Contents) | [Home](Home) | [index](index) | [Our-Small-Problem](Our-Small-Problem) | [The-Picking-Problem](The-Picking-Problem)  

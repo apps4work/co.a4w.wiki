@@ -135,6 +135,7 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
 ***
 [Prev: Exception-Handling](Exception-Handling) \| Extending-Parts \| [Next: Function-Part-Piping](Function-Part-Piping)  
 Referenced by  [Contents](Contents) | [Exception-Handling](Exception-Handling) | [index](index)  

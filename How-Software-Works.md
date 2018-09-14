@@ -64,6 +64,7 @@ But foresight is really hard. The foresight that a good programming prospective 
 The On Demand Business - where the consumer will be much more closely connected to the product development, where consumer needs, or whims, and technology that might deliver them, will be changing faster, by orders of magnitude, than the old long-run business - needs that "program-ability" more than ever.
 
 
+
 ***
 [Prev: The-Big-Problem](The-Big-Problem) \| How-Software-Works \| [Next: Hardware-mindset](Hardware-mindset)  
 Referenced by  [Contents](Contents) | [index](index) | [The-Big-Problem](The-Big-Problem)  
