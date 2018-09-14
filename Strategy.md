@@ -101,6 +101,7 @@ That's our strategy.
 
 
 
+
 ***
 [Prev: Chapter-2-The-Solution](Chapter-2-The-Solution) \| Strategy \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index)  

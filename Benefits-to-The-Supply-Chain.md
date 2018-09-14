@@ -68,6 +68,7 @@ May be we are all in the Information processing business.
 
 
 
+
 ***
 [Prev: Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) \| Benefits-to-The-Supply-Chain \| [Next: Chapter-3-The-Project](Chapter-3-The-Project)  
 Referenced by  [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) | [index](index)  

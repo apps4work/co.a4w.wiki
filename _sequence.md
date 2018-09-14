@@ -8,6 +8,7 @@ The-Big-Problem
 Hardware-mindset
 We-Can-Do-Better
 Leaving-Money-on-the-Table
+Value-in-the-Supply-Chain
 
 The-Billion-Dollar-App
 Attractive-Math
@@ -15,6 +16,7 @@ Attractive-Math
 Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
+Economics-of-Robots
 The-Incumbent-Dilemma
 Evolution-of-the-Book-Industry
 Lightning-Source-–-Ingram-Content

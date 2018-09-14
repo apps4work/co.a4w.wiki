@@ -52,6 +52,7 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
+
 ***
 [Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| Early-Adopters \| [Next: The-Project](The-Project)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Construction-Information](Construction-Information) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [The-Billion-Dollar-App](The-Billion-Dollar-App)  

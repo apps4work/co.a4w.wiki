@@ -97,6 +97,7 @@ And so we actually ship orders.
 
 
 
+
 ***
 [Prev: OPM-Ingestion-Process](OPM-Ingestion-Process) \| Order-Consolidation \| [Next: Chapter-6-The-Part-Interface](Chapter-6-The-Part-Interface)  
 Referenced by  [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [OPM-Ingestion-Process](OPM-Ingestion-Process)  

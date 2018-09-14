@@ -86,6 +86,7 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
 
 
+
 ***
 [Prev: FAQs-Big-Picture](FAQs-Big-Picture) \| FAQs-Making-Money \| [Next: FAQs-Smart-Programming](FAQs-Smart-Programming)  
 Referenced by  [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [Programming-System](Programming-System)  
