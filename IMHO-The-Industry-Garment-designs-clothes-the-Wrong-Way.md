@@ -11,7 +11,7 @@ But the real reason is that I can't help it. I question everything. I wonder why
 ***
  What is wrong with the way that the industry designs clothes is that they don't design clothes.
 
-A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a 3D shape (according some rules that may never have been defeined, but someone "just knows") that the designer desires. 
+A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") what the designer desires. 
 
 Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
 
