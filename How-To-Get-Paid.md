@@ -29,7 +29,8 @@ The currently fashionable means of appropriating money is software-as-a-service 
 
 And there's a whole bunch of other tricks all of which are rather annoying. 
 
-The marketplace we are targeting creates an interesting opportunity for a highly meritorious way of making money.
+## The Solution
+The marketplace we are targeting creates an interesting opportunity for a merit based way of making money.
 
 Firstly it is assumes that you will be making money not just taking money. It's actually not difficult to make useful valuable software that is worth money the problem is appropriating some of that value so that you get a return on your investment. 
 
