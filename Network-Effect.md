@@ -7,9 +7,9 @@ A phone is useless if you are the only person who has one.
 
 So Bell made a phone for his assistant and then could say  "Mr. Watson—Come here—I want to see you". Now there was one conversation that could be had.
 
-Add other person with a phone, and now there are 3 conversions to be had. Add another and there are 6.
+Add other person with a phone, and now there are 3 conversions to be had.  Add another and there are 6. Add another and there are 24. Add another and there are 120 possible conversations (without inventing confernce calls).
 
-The value of the phone increase exponentially with the number of people who have phones. 
+The value of a phone increase exponentially with the number of people who have phones. 
 The value to a new person investing in phone is proportional to number of people who already have phones.
 
 That's the network effect.
@@ -26,4 +26,4 @@ While I doubt that many people have asked why they can't "have an App for it" to
 
 And I doubt real people care that almost exactly the same software technology that is used for Apps on a phone can be used to solve problems as Apps for your Work computer.
 
-Or that essentially no invention is required. It has all been done. It is siting there waiting for us to take advantage of.
+Or that essentially no invention is required. It has all been done. It is siting there waiting for us to take advantage of it.
