@@ -5,7 +5,7 @@ And you know what the customers needs are. He wants a bigger one. The bank is ma
 
 Your job is to explain to the customer why IBM is investing research and development money - fueled by the massive profits made from the bank - in a new product line of smaller computers. Less powerful, more expensive per unit, less profitable for the company and a smaller bonus for the salesman.
 
-You avoid that conversation.
+You avoid that conversation. The customer doesn't care the IBM is investing to try to catch up in the Mini-computer market - that's not the customer's problem. And because IBM's current customers don't care, IBM's venture into that market is halfhearted and fails, creating an corporate emotional scar that will cause it to fumble and lose the next generation: micro-computer.
 
 ***
 
