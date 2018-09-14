@@ -9,7 +9,9 @@ It's not for the want of trying. There many companies offering software and webs
 
 But that is not that problem. [Designing in 3D isn't rocket science.](How-to-write-Software-To-Design-Clothes-in-3D)
 
-These are algorithms. They are starving for input, and that lack consumers for their output.
+These are algorithms. To the extent that they are finding traction difficult, they are starving for input, and that lack consumers for their output. 
+In a world that has hundreds of thousands of clothes patterns, they are starving because they aren't accessible - they don't contain enough information (but they [can](How-to-fix-the-Construction-Information-Problem)).
+And what's the point of personalizing a garment design in a world that has only long run manufacturing, and not On Demand Manufacturing?
 
 
 
