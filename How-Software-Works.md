@@ -9,9 +9,9 @@ It was the multimillion-dollar building sized monstrosities that manifested an a
 
 Programming was almost irelevant.
 
-I picture of the early computers as the Colossus in [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy) with the white robes servants being the programmers, who programmed the Colossus with a single question which spoiler alert had a bug in it.
+I picture the early computers as the Colossus in [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy) with the white robed servants being the programmers, who programmed the Colossus with a single question which (spoiler alert) had a bug in it.
 
-This was undoubtedly the right perspective of the early computers. As a undergraduate I stayed up at night to get the opportunity to feed my Punch Cards to the computer in order to consume my daily allowance of 5 Seconds of computer time. My programs had bugs in too. I would fix my bugs or change them into new bikes and next day get another 5 Seconds of computer time to make a second attempt.
+This was undoubtedly the right perspective of the early computers. As an undergraduate I stayed up at night to get the opportunity to feed my Punch Cards to the computer in order to consume my daily allowance of 5 Seconds of computer time. My programs had bugs in too. I would fix my bugs or change them into new bikes and next day get another 5 Seconds of computer time to make a second attempt.
 
 We served the Colossus.
 
@@ -27,16 +27,16 @@ End side bar
 
 So I joined Professor Eden and two other new graduates, as a Founder member of the Cambridge Energy Research group, energy being the part of real life we chose to study because the first major worldwide energy crisis that just happened. 
 
-My PhD is entitled The structuring of energy systems, and I have come to think of systems holistically. 
+My PhD is entitled The structuring of energy systems, and I have come to think of systems "holistically". 
 
-It was perfectly natural to me just think all the OnPoint manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, enrich software was the overarching controller taking action by controlling the appropriate piece of Hardware.
+It was perfectly natural to me just think all the OnPoint manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, in which software was the overarching controller taking action by controlling the appropriate piece of Hardware.
 
-Bill and Michael had a holistic View of the parts they were doing. Bills Conveyors are and integrated Hall. They take care of themselves  they avoid Deadlocks for example.
+Bill and Michael had a holistic View of the parts they were doing. Bills' Conveyors are an integrated whole. They take care of themselves. They avoid Deadlocks for example.
 
-The PLC maybe a knock a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
+The PLC maybe an archaic a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
 
-The Cutter vendor and the laser Bender look at their demands holistically. 
+The Cutter vendor and the laser Vendor look at their products holistically. 
 
-And Kirby's view of the role of software was glue between each of these pieces.
+And Kirby's view of the role of software was the glue between each of these pieces.
 
 Kirby's View was given these pieces of what
