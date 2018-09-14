@@ -37,15 +37,11 @@ The PLC maybe an archaic a piece of hardware but Michael's programming of it had
 
 The Cutter vendor and the laser Vendor look at their products holistically. 
 
-But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had new view -- no connection to -- the rest of the parts.
+But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had new view -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
 
-And Kirby's view of the role of software was the glue between each of these pieces.
-
-Kirby's View was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
+And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's View was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
 That's not how you build systems.
-
-
 ***
 > fixme
 
