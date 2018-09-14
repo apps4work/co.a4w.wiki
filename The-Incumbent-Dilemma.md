@@ -3,9 +3,9 @@ Imagine you're an IBM salesman in the 1970s. You are very close to your one and 
 
 And you know what the customers needs are. He wants a bigger one. The bank is making money hand-over-fist replacing green eye shades with computers. They could make so much more money if they had a bigger computer. 
 
-Your job is to explain to the customer why IBM is investing research and development money - fueled by the massive profits made from the bank - in a new product line of smaller computers. Less powerful, more expensive per unit, less profitable for the company and a smaller bonus for the salesman.
+Your job is to explain to the customer why IBM is investing research and development money - fueled by the massive profits made from the bank - into a new product line of smaller computers. Less powerful, more expensive per unit, less profitable for the company and a smaller bonus for the salesman.
 
-You avoid that conversation. The customer doesn't care the IBM is investing to try to catch up in the Mini-computer market - that's not the customer's problem. And because IBM's current customers don't care, IBM's venture into that market is halfhearted and fails, creating an corporate emotional scar that will cause it to fumble and lose the next generation: micro-computer.
+You avoid that conversation. The customer doesn't care that IBM is investing to try to catch up in the Mini-computer market - that's not the customer's problem. And because IBM's current customers don't care, IBM's venture into that market is halfhearted and fails, creating an corporate emotional scar that will cause it to fumble and lose the next generation: micro-computer, and ultimately to exit the computer hardware business.
 
 ***
 
