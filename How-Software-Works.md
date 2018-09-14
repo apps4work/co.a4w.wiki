@@ -2,8 +2,8 @@ The great innovation that spurred the computer industry what's the invention of 
 
 Surprisingly that's not true.
 
-[Charles Babbage]() invented the computer and many  of the concepts of software programming.
-Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing]() did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
+[Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) invented the computer and many  of the concepts of software programming.
+Folk like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
 
 It was the multimillion-dollar building sized monstrosities that manifested an actual real computer that kick-started the computer industry.
 
