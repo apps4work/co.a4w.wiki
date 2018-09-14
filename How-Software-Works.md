@@ -44,3 +44,20 @@ And Kirby's view of the role of software was the glue between each of these piec
 Kirby's View was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
 That's not how you build systems.
+
+
+***
+> fixme
+
+Having hardware guys make things they software find useful, or things they think sofware cant do, is a disaster .. want to go back
+
+1. 1977. IBM research paper on the problems with the S/370 principles of operation because hardware guys were driving it. The famous Edit & Mark operation: very expensive implement in hardware, completely useless to software.
+The paper proposed designing hardware using actual knowledge of how software is written.
+Proposed RISC architecture, which IBM put in a draw, and SUN then made billions out of the concept, making IBM an also-ran in yet another sector.
+
+2. your words:  there was never a need or worry about empty totes when the RBT concept was being designed - all we were doing were simple scrubs. 
+and 
+ hindsight is always so wonderful
+
+The latter is what you get to say when you failed have foresight.
+Let's learn from the mistakes and not just repeat them.
