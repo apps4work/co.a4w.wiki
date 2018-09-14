@@ -26,7 +26,7 @@ While I doubt that many people have asked why they can't "have an App for it" to
 
 And I doubt real people care that almost exactly the same software technology that is used for Apps on a phone can be used to solve problems as Apps for your Work computer.
 
-Or that essentially no invention is required. It has all been done. It is siting there waiting for us to take advantage of it.
+Or that essentially no invention is required. It has all been done. It is established, well-supported, battle-tested, technology. It is siting there waiting for us to take advantage of it.
 
 ***
 [Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| Network-Effect \| [Next: Early-Adopters](Early-Adopters)  
