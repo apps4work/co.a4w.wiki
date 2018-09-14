@@ -9,7 +9,7 @@ It was the multimillion-dollar building sized monstrosities that manifested an a
 
 Programming was almost irelevant.
 
-I picture of the early computers as the Colossus in The Hitchhiker's Guide to the Galaxy with the white robes servants being the programmers, who programmed the Colossus with a single question which spoiler alert had a bug in it.
+I picture of the early computers as the Colossus in [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy) with the white robes servants being the programmers, who programmed the Colossus with a single question which spoiler alert had a bug in it.
 
 This was undoubtedly the right perspective of the early computers. As a undergraduate I stayed up at night to get the opportunity to feed my Punch Cards to the computer in order to consume my daily allowance of 5 Seconds of computer time. My programs had bugs in too. I would fix my bugs or change them into new bikes and next day get another 5 Seconds of computer time to make a second attempt.
 
