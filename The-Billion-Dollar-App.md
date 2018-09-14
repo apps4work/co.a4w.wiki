@@ -26,7 +26,7 @@ In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the major
 There's even consensus on what that exception is: it is "My Job". 
 Everyone feels other peoples job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
 
-I have been assured, by professionals in the garment industry, that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
+I have been assured, by professionals in the garment industry, who are absolutely certain that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
 an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
 
 > fixe: sidebar

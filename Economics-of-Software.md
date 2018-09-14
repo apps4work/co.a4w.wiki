@@ -1,4 +1,4 @@
-fixme: editing, context, refs
+fixme: editing, context, refs. (is the Amazon reference relevant?)
 
 ## The business of Amazon is scale
 For the sake of argument let's assume that that statement is correct.
@@ -25,13 +25,13 @@ The interesting thing about programs is that they don't care what the data it is
 
 Facebook programs can draw interesting conclusions from private and personal data that is anonymized. It only gets dangerous when it's connected to people.
 
-Programs that work on data that was commercially useful 10 years ago may produce answers that are of no use that would have been useful  9 years ago. The same programs will work on current data and produce answers that are current. The value comes jointly from having the program and having the data.
+Programs that work on data that was commercially useful 10 years ago may produce answers  that would have been useful  9 years ago, that are of no use now. The same programs will work on current data and produce answers that are current. The value comes jointly from having the program and having the data.
 
 Just because programs know data does not mean that everyone that knows the data. People have put commercially sensitive numbers in spreadsheets and written secrets in Word documents using spreadsheet programs and word processing programs that are publicly available without the necessary implication that they are commercially sensitive numbers or Secrets become public. 
 
-A program that ran on the Amazon website to help an Amazon retail customer reconfigure some parameters of a commercially sensitive product design does not mean that the authors of the program or indeed anybody else even the retail customer have access to the commercially sensitive product design.
+A program that ran on the Amazon website to help an Amazon retail customer reconfigure some parameters of a commercially sensitive product design does not mean that the authors of the program or indeed anybody else or even the retail customer have access to the commercially sensitive product design.
 
-The bringing together of a lot of programs to do clever things to make products that are more valuable combined with the ability to make such products on demand has to be the ultimate form all product value scaling.
+The bringing together of a lot of programs to do clever things to make products that are more valuable combined with the ability to make such products On Demand has to be the ultimate form all product value scaling.
 
 
 
