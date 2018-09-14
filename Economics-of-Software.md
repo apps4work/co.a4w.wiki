@@ -1,4 +1,4 @@
-fixme: editing, context, refs
+fixme: editing, context, refs. (is the Amazon reference relevant?)
 
 ## The business of Amazon is scale
 For the sake of argument let's assume that that statement is correct.
