@@ -17,14 +17,14 @@ It should. Obviously.
 * Pull the neck line and make it sluttier.
 
 Why is this impossible?
-It isn't?
+It isn't!
 
 The reasons given for why it is not done are:
 1. It is impossibly complicated to deduce the altered 2D patterns from the altered 3D shape.
 2. It takes too much computer power to rerender the 3D shape.
 
 That's not how computers work. 
-It is analogous to say that we can't do WYSIWYG editing of documents (making change directly to the image of a document with all it's fancy fonts, kerning, and other visual effects), because we cant figure out how to turn the user's movement of some pixels into the changes in the source document.
+It is analogous to saying that we can't do WYSIWYG editing of documents (making change directly to the image of a document with all it's fancy fonts, kerning, and other visual effects), because we cant figure out how to turn the user's movement of some pixels into the changes in the source document.
 And that we can't rerender the document with all it's fancy fonts, kerning, and visual effects at the speed that the user moves those pixels.
 
 Those facts are true, but we can do WYSIWYG editing of documents.
