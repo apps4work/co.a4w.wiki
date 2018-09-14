@@ -14,3 +14,4 @@ The value to a new person investing in phone is proportional to number of people
 
 That's the network effect.
 Its power is huge, and the difficulty of getting it started is equally huge.
+The keys to getting it started are [Early-Adopters](Early-Adopters).
