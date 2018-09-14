@@ -14,4 +14,9 @@ I suspect Robot's will eventually win, but it is far from a slam-dunk. Perhaps t
 
 The real job is to raise the value of the product.
 
-Human labor is efficient and high quality when humans do the same thing over and over again. Robots are not so constrained. A numerically controlled cutter can accurately cut a piece that it has never cut before. 
+Human labor is efficient and high quality when humans do the same thing over and over again. Robots are not so constrained. A numerically controlled cutter can accurately cut a piece that it has never cut before. They are optimizations like multi-ply cutting, the basic cost is much the same whether the cutter cuts the same thing over and over gain, or cuts a different thing each. Software costs nothing to run, and with good programming, can handle a different set of parameters every time it runs.
+
+Robots can produce the same product over and over again, but they don't have to. And because they don't have to, they wont.
+
+This is well-worn evolutionary path. A website is a technological replacement for a Company Brochure, or for a TV station. And that's how they started. The early websites were "brochureware". An online version of the company's brochure, or sales brochure. The web server had to do no more than read a HTML file for it's disks an send it to each browser instance that asked for it.
+But it didn't _have to_ deliver the same content for each user, and today almost no website does so. The content delivered is customized for each use - may be a completely different experience for each user, or may be just a cookie to facilitate selling the users private information to he highest bidder.
