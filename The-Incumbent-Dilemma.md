@@ -28,7 +28,7 @@ The likely net revenue from the emerging opportunity is going to be negative for
 
 It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
 
-> fixme add sketch graphs of NPV over time
+![](images/incumbent_dilemma.png)
 
 And every year the net present value of the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
 
