@@ -123,16 +123,20 @@ remove () {
   fi
 }
 
+content () {
+   echo "$1" | awk '{print $1" "};{print system("wc -w "$1".md")}' |paste -s -d\ | awk '{if(/Chapter/ || /Appendix/ || /Glossary/ ){print "## ["$1"]("$1")"}else{print "1. ["$1"]("$1")"}};{print " ("$2" words)"}' 
+}
+
 contents () {
   echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE) on `date`. Do not edit this page." > $CONTENTS_FILE
-  cat ${SEQUENCE_FILE} | grep -v ^$ | awk '{if(/Chapter/ || /Appendix/ || /Glossary/ ){print "## ["$0"]("$0")"}else{print "1. ["$0"]("$0")";print system("wc -w "$0".md")}}'  >> $CONTENTS_FILE 
+  do_for_all_in_sequence content  >> $CONTENTS_FILE 
   update_pointers $NAME_FOR_CONTENTS
   WARN "new $CONTENTS_FILE created"
 }
 
 do_for_all_in_sequence () {
         DO_THIS=$1
-        INFO "Doing $DO_THIS for all files"
+        #INFO "Doing $DO_THIS for all files"
 	while IFS='' read -r line || [[ -n "$line" ]]; do
                if [[ "$line" ]] ; then
 		       #INFO "doing $DO_THIS $line"
@@ -189,7 +193,7 @@ elif [[ "$1" == "whole"  ]] ; then
   make_whole
   exit
 
-elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan"  ]] ; then
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan" || "$1" == "content"  ]] ; then
    if [[ "$2" ]] ; then
      $1 $2
    else

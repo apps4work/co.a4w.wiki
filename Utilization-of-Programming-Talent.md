@@ -78,6 +78,7 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
+
 ***
 [Prev: Attractive-Math](Attractive-Math) \| Utilization-of-Programming-Talent \| [Next: Getting-Paid-for-Software](Getting-Paid-for-Software)  
 Referenced by  [Attractive-Math](Attractive-Math) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Home](Home) | [index](index)  
