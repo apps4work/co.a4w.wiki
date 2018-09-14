@@ -1,0 +1,42 @@
+The great innovation that spurred the computer industry what's the invention of the computer.
+
+Surprisingly that's not true.
+
+[Charles Babbage]() invented the computer and many  of the concepts of software programming.
+Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing]() did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
+
+It was the multimillion-dollar building sized monstrosities that manifested an actual real computer that kick-started the computer industry.
+
+Programming was almost irelevant.
+
+I picture of the early computers as the Colossus in The Hitchhiker's Guide to the Galaxy with the white robes servants being the programmers, who programmed the Colossus with a single question which spoiler alert had a bug in it.
+
+This was undoubtedly the right perspective of the early computers. As a undergraduate I stayed up at night to get the opportunity to feed my Punch Cards to the computer in order to consume my daily allowance of 5 Seconds of computer time. My programs had bugs in too. I would fix my bugs or change them into new bikes and next day get another 5 Seconds of computer time to make a second attempt.
+
+We served the Colossus.
+
+***
+
+But at the same time something different happened to my life.
+
+Has a graduating theoretical physicist I had listened to the head of the Cavendish Laboratory professor sir Brian Pippard, who made it clear that a PhD was a stupid career move, yep the chief Examiner for the theoretical physics finals, Professor Richard Eden, Cherry Picked from the graduating class and sold the idea that who study complex systems should apply the skills two more real life situations. Not that the beginning of the universe isn't the part of real life it's just a not a part of everyday life for my people.
+
+Sidebar: Professor Eden was not his correct title. In British universities and most particularly the older ones like Cambridge, professor was a term used for the guy in charge. Brian Pippard. The top researchers had the title 'reader' a significance completely lost all Americans, American universities use the term Professor form or less anyone who's not an undergraduate or a janitor. So Richard Aiden was only Professor Richard Eaton when we were meeting with Americans.
+
+End side bar
+
+So I joined Professor Eden and two other new graduates, as a Founder member of the Cambridge Energy Research group, energy being the part of real life we chose to study because the first major worldwide energy crisis that just happened. 
+
+My PhD is entitled The structuring of energy systems, and I have come to think of systems holistically. 
+
+It was perfectly natural to me just think all the OnPoint manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, enrich software was the overarching controller taking action by controlling the appropriate piece of Hardware.
+
+Bill and Michael had a holistic View of the parts they were doing. Bills Conveyors are and integrated Hall. They take care of themselves  they avoid Deadlocks for example.
+
+The PLC maybe a knock a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
+
+The Cutter vendor and the laser Bender look at their demands holistically. 
+
+And Kirby's view of the role of software was glue between each of these pieces.
+
+Kirby's View was given these pieces of what
