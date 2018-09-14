@@ -2,7 +2,7 @@ I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _
 
 And then I got to understand that there is a long supply chain of value.
 
-Brands understand their customer and may sell the value of their Brand and might sell greater value if they went into the On-demand business. But the supply chain sells to the next step the supply chain. The Ribbon guy has to sell the value of his ribbon to the zipper manufacturer, who has to sell the value of his zipper to the garment manufacturer, or may be the garment designer.
+Brands understand their customer and may sell the value of their Brand and might sell greater value if they went into the On-demand business. But the supply chain sells to the next step in the supply chain. The Ribbon guy has to sell the value of his ribbon to the zipper manufacturer, who has to sell the value of his zipper to the garment manufacturer, or may be the garment designer.
 
 I even found the guy who manufacturers thread. In particular, thread that he claims has extra-ordinary value - carbon fiber-based thread. He sells to the guy who makes ribbon, who sells to the guy who makes zippers, who sell to the guy who makes garments, who sells to the customer.
 
