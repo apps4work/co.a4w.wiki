@@ -6,7 +6,7 @@ Robots may deliver zero labor costs, which may mean zero unit cost over raw mate
 
 1. Human labor costs are already pretty low in low labor cost countries. And there's no reason to assume that labor in those countries will choose to starve rather than work for even lower rates if those are the only choices.
 
-2. Robots etc will have ton of capital cost to recover. Robots are expensive to develop. Programmers are expensive, and programming is hard.
+2. Robots will have ton of capital cost to recover. Robots are expensive to develop. Programmers are expensive, and programming is hard.
 
 So Robot based manufacturing will be competing on volume against established competitors that have optimized on volume, in the hope of winning the war on cost, weighed down by the amortized cost of expensive developers, against low cost labor without a floor price.
 
