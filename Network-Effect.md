@@ -16,7 +16,7 @@ That's the network effect.
 Its power is huge, and the difficulty of getting it started is equally huge.
 The keys to getting it started are [Early-Adopters](Early-Adopters).
 
-Another key is publicity. This book is part of that effort. The name "Apps For Work" was chosen expressly for its ability to convey the key idea in a sound bite. 
+Another key is publicity. This book is part of that effort. The name "Apps For Work" was [chosen](History-of-the-name) expressly for its ability to convey the key idea in a sound bite - for the largest possible audience, which means the least accessible audience.
 
 People get "Apps". "I have  an Apps for that".
 
