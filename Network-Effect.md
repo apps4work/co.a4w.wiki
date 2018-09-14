@@ -15,3 +15,15 @@ The value to a new person investing in phone is proportional to number of people
 That's the network effect.
 Its power is huge, and the difficulty of getting it started is equally huge.
 The keys to getting it started are [Early-Adopters](Early-Adopters).
+
+Another key is publicity. This book is part of that effort. The name "Apps For Work" was chosen expressly for its ability to convey the key idea in a sound bite. 
+
+People get "Apps". "I have  an Apps for that".
+
+People get "work". It is that tedious thing you have to do to pay put food on the table. Or something you pay others to do for you.
+
+While I doubt that many people have asked why they can't "have an App for it" to solve problems at work, not because they don't want it but because they have no idea that it is possible.
+
+And I doubt real people care that almost exactly the same software technology that is used for Apps on a phone can be used to solve problems as Apps for your Work computer.
+
+Or that essentially no invention is required. It has all been done. It is siting there waiting for us to take advantage of.
