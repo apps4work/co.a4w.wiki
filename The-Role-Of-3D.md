@@ -7,7 +7,9 @@ The design of garments using their 3D representation is considered leading edge 
 
 It's not for the want of trying. There many companies offering software and websites that do it. One could question they permit "design in 3D" or just "view in 3D". There is more hype than reality about "customization".
 
-But that is not that problem. 
+But that is not that problem. [Designing in 3D isn't rocket science.](How-to-write-Software-To-Design-Clothes-in-3D)
+
+These are algorithms. They are starving for input, and that lack consumers for their output.
 
 
 
