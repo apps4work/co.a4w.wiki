@@ -17,7 +17,7 @@ Trivial example. How to write a function F(n) to calculate N factorial.
 
 > end side bar
 
-For those who think this a joke, it isn't. In math is it "proof by induction", but in real life it's a useful thinking technique for some problems. Imagine a world in which your problem is solved, and ask what it looks like. Some of the thing you see in that world are the things you have to make true to solve your problem.
+For those who think this a joke, it isn't. In math is it "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
 
 
 
@@ -36,7 +36,7 @@ The harder cases are where the construction information has to changed. This wou
 
 * Suppose she wants to add a collar, or a belt, or a jacket. Not by adding individual pieces, but by picking them out of a library. They come with construction information too.
 
-* Suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The design pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result.
+* Suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat pieces is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The designer pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result. THe construction rule that the two pieces should be sewn back together along the new wiggly lines remains intact and correct.
 
 
 My assertion here is that given the construction information for garment is in the garment specification (in the `Part`), smart editing software should not have any great difficulty maintaining that the "invariant" that construction information is in the in the `Part`.
