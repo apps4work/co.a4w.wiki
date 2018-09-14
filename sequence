@@ -124,7 +124,7 @@ remove () {
 }
 
 content () {
-   echo "$1" | awk '{print $1" "};{print system("wc -w "$1".md")}' |paste -s -d\ | awk '{if(/Chapter/ || /Appendix/ || /Glossary/ ){print "## ["$1"]("$1")"}else{print "1. ["$1"]("$1")"}};{print " ("$2" words)"}' 
+   echo "$1" | awk '{print $1" "};{print system("wc -w "$1".md")};{print system("grep -ci fixme "$1".md")}' |paste -s -d\ | awk '{if(/Chapter/ || /Appendix/ || /Glossary/ ){print "## ["$1"]("$1")"}else{print "1. ["$1"]("$1")"}};{print " ("$2" words "$5" FIXME)"}' |paste -s -d\  #note the space at the end!
 }
 
 contents () {

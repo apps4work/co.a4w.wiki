@@ -92,6 +92,8 @@ Java programmer knows).
 
 
 
+
+
 ***
 [Prev: FAQs-Making-Money](FAQs-Making-Money) \| FAQs-Smart-Programming \| [Next: FAQs-Technical-Questions](FAQs-Technical-Questions)  
 Referenced by  [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) | [Contents](Contents) | [FAQs-Making-Money](FAQs-Making-Money) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [Strategy](Strategy) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [Why-Java](Why-Java)  
