@@ -200,6 +200,9 @@ elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointer
      do_for_all_in_sequence $1
    fi
 elif [[ "$1" == "" ]] ; then
+
+   git pull 
+
    do_for_all_in_sequence remove
 # trash things to avoid gratuitous links appearing
    echo "Being created ..." > $ORPHANS_FILE
@@ -212,6 +215,8 @@ elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence update_pointers
    make_referers
    make_orphans
+
+   /data/conf/git.sh commit "reseq"
 else
    ABORT "unknown command! $1"
 fi

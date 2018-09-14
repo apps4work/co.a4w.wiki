@@ -60,6 +60,7 @@ The on-demand sector is complicated and the further it reaches out from manufact
 
 
 
+
 ***
 [Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| Introduction-To-The-On-Demand-Business \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
 Referenced by  [Contents](Contents) | [index](index) | [The-Production-Process-diagram](The-Production-Process-diagram)  

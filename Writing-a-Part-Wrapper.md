@@ -119,6 +119,7 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
+
 ***
 [Prev: Writing-a-Part](Writing-a-Part) \| Writing-a-Part-Wrapper \| [Next: JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
 Referenced by  [Contents](Contents) | [index](index) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [Writing-a-Part](Writing-a-Part)  

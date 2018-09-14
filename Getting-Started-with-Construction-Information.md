@@ -76,6 +76,7 @@ And when you have done that, you have leg up on writing the [billion dollar app]
 
 
 
+
 ***
 [Prev: How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) \| Getting-Started-with-Construction-Information \| [Next: Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  
 Referenced by  [Contents](Contents) | [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App)  

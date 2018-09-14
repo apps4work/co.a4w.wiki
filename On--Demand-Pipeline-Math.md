@@ -134,6 +134,7 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
 ***
 [Prev: On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) \| On--Demand-Pipeline-Math \| [Next: Humans-in-Automation](Humans-in-Automation)  
 Referenced by  [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  

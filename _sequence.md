@@ -5,6 +5,7 @@ Chapter-1-The-Problem
 Our-Small-Problem
 The-Picking-Problem
 The-Big-Problem
+How-Software-Works
 Hardware-mindset
 We-Can-Do-Better
 Leaving-Money-on-the-Table

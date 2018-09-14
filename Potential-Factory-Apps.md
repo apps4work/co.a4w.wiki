@@ -58,6 +58,7 @@ Factory –
 
 
 
+
 ***
 [Prev: The-Garment-Industry](The-Garment-Industry) \| Potential-Factory-Apps \| [Next: Potential-Industry-Apps](Potential-Industry-Apps)  
 Referenced by  [Contents](Contents) | [Early-Adopters](Early-Adopters) | [index](index) | [The-Garment-Industry](The-Garment-Industry)  

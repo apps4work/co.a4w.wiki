@@ -90,7 +90,8 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
+
 ***
-[Prev: The-Big-Problem](The-Big-Problem) \| Hardware-mindset \| [Next: We-Can-Do-Better](We-Can-Do-Better)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Big-Problem](The-Big-Problem)  
+[Prev: How-Software-Works](How-Software-Works) \| Hardware-mindset \| [Next: We-Can-Do-Better](We-Can-Do-Better)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [How-Software-Works](How-Software-Works) | [index](index)  
 
