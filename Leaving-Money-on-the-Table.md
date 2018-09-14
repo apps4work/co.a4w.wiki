@@ -9,6 +9,17 @@ The Apparel Industry acts as if their customers' size and shape can be described
 
 There are good commercial reasons for this 'size blindness': the size of the Shelf (or rack or warehouse), and, somewhat, the manufacturing run length. More sizes means more inventory, more working capital, more risk, more errors in forecasting, more discounting, higher production costs, and lower net margins.
 
+> Fixme Sidebar
+
+Cell Size Matters: If you guess, sorry, forecast a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
+If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
+
+If you divide the population into smaller cells, say men who buy blue caps, your error bar is a larger percentage of your smaller cell. For example it might be 5% of the 500 men - which is 25 (which is less that 30!), but there two of them - so the total error is 50. The more cells there are, the smaller population in each cell, the bigger the total error is. 
+
+In the garment industry "Error bar" is spelled "remainders" or "discounts" or "lost margin".
+
+> fixme end sidebar
+
 But Size Matters
 
 Anecdotal evidence from discussions with ladies is clear that that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did it, it would only be if the discount was sufficient was pay for the cost and/or effort to alter the clothes to make them fit. They are not going to _wear_ clothes that don't fit. 
