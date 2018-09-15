@@ -24,7 +24,8 @@ The problems with all existing implementations of AGVs are:
 1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.
 
 So we envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
->How much do Kiva robots cost?
+>[How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
+
 > A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
 
 1. It is a high volume product. Priced so that people will buy a lot, so that its devcelopment costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
