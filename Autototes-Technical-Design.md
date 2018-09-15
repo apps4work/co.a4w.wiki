@@ -1,6 +1,6 @@
 The [Autotote](Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
 In modern hardware technology that means the hardware does not perform 'logic' operations using relays, levers, or interlocks, or similar mechanical devices if the logic can be handed to the software to perform.
-On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes of software.
+On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes (sensors) of software.
 
 Our design assumption is that an autotote's on board computer will be a [Raspberry Pi (RPi) ](https://en.wikipedia.org/wiki/Raspberry_Pi) or equivalent, (although an alternative might be an [Arduino](https://www.arduino.cc/) with a greater dependency of on a central server for logic and data).
 
@@ -26,63 +26,62 @@ So, for example, the parts cost of placing 10 laser/detectors to monitor movemen
 
 ## Hardware
 
-   1. *Frame, Wheels*, steering, for stability and movement
-   2. Tote *pickup*/attachment mechanics
-   3. *Motors *for movement, steering, pickup
-   4. *sensors *- position, movement, near something, at somewhere,
+1. *Frame, Wheels*, steering, for stability and movement
+1. Tote *pickup*/attachment mechanics
+1. *Motors *for movement, steering, pickup
+1. *sensors *- position, movement, near something, at somewhere,
    pressure (eg tote present), ~weight (tote has content) ~distance (from
    something), battery voltage
-   5. *power* - battery, charging mechanism/hookup - power wiring to
+1. *power* - battery, charging mechanism/hookup - power wiring to
    motors, steering, sensors, computer
-   6. Computer case, *mount*, wiring,  switches
+1. Computer case, *mount*, wiring,  switches
 
 ## Software
 
-   1.  *Network* communications
-   2.  *where* am I?   [*globally*: eg  at X,Y near sue's desk, at not X1,
+1.  *Network* communications
+1.  *where* am I?   [*globally*: eg  at X,Y near sue's desk, at not X1,
    Y1 near jane's desk]  Informs Server [can compute from own sensors] or
    told by server (building senses it's robot)
-   3.  where are other things [ data from server]
-   4.  Where should I *go* [instruction from server] [eg goto  X1,Y1 near
+1.  where are other things [ data from server]
+1.  Where should I *go* [instruction from server] [eg goto  X1,Y1 near
    jane's desk]
-   5.  *Path* to get there [locally computed or server instructions]
+1.  *Path* to get there [locally computed or server instructions]
 
  ## *Movement* loop:
 
-   1.   move wheels/steering
-   2.   is something in way? report, replan, startover
-   3.   where am I?
-   4.   am I there?    [eg at X1,Y1 near jane's desk]
-   5.   , else loop
+1.   move wheels/steering
+1.   is something in way? report, replan, startover
+1.   where am I?
+1.   am I there?    [eg at X1,Y1 near jane's desk]
+1.   , else loop
 
 ## *Picking* up loop
 
-    1.   move wheels/steering/ pickup mechanism
-    2.   where am I ? [local sensors]
-    3.   am I there?   [eg at desk top]
-    4. , else loop
-    5.  have I picked up a tote, does it have [no] content as expected
+1.   move wheels/steering/ pickup mechanism
+1.   where am I ? [local sensors]
+1.   am I there?   [eg at desk top]
+1. , else loop
+1.  have I picked up a tote, does it have [no] content as expected
 
 ## *Monitoring*
-    1. check battery, other sensors, report, go to charging station as
-required, go for maintenance,
-    1. Positioning support, eg, beaconing its id
+1. check battery, other sensors, report, 
+1. go to charging station as required, 
+1. go for maintenance,
+1. Positioning support, eg, beaconing its id
 
 ## *Server*
-    1. Positioning support,  reading building-level sensors, to find robots
-position/id,  keep "map" up to date, inform robots.
-    1. connect factory knowledge to tote movement, instruct robots
-    calculate paths, positions, hold points,
-    1. Resolve exceptions
-    1. Queue priority, tote storage
+1. Positioning support,  reading building-level sensors, to find robots position/id,  
+1. keep "map" up to date, inform robots.
+1. connect factory knowledge to tote movement, instruct robots
+1. calculate paths, positions, hold points,
+1. Resolve exceptions
+1. Queue priority, tote storage
 
 ## *General requirements*
-    Passive pickup/dropoff points, cheap and low tech, preferably not
-powered (no motors), definitely not smart. (no computer, no network). .
-easy to install. eg hook on wall/desk. Shiny sticker to locate it.
-
-   tote - standard totes.
-
-   robot. commodity parts. "cheap" but most of the cost.
-
-   building. cheap to kit out. "plug and play"
+1.     Passive pickup/dropoff points:
+    1. cheap and low tech
+    1. preferably not powered (no motors), definitely not smart.(no computer, no network). .
+    1. easy to install. eg hook on wall/desk. Shiny sticker to locate it.
+1. tote - standard totes.
+1. robot. commodity parts. "cheap" but expect to be most of the cost.
+1. building. cheap to kit out. "plug and play" (sticker on wall, not cut wire in concrete).
