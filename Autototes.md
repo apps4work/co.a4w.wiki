@@ -34,7 +34,9 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 1. It can pick up and put down its payload without human intervention. Because
     1. Partly largely a matter of price and size.  If it is cheap enough to have a 100 autototes sitting in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention.
-    2. Increased automation requires that somethings need to be done that are unworthy of human time. Storage is one of them, and it is likely that dismounting the tote into a strage place is much more cost effective than havingto store both tote and autotote. 
+    2. Increased automation requires that somethings need to be done that are unworthy of human time.
+        1. Storage: it is likely that dismounting the tote into a storage place is much more cost effective than having to store both tote and autotote. 
+        2. Combining the content of two totes into one tote. This a function that can be used for many purposes.
 
 The high level technical design is [here](Autototes-Technical-Design)
 
