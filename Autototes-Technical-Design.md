@@ -22,3 +22,67 @@ There is  a wide range of sensors available for the RPi, and they are remarkably
 But for example a light sensor is $2 for 20, and a laser diode $2/10. A (stationary) LIDAR is $30.
 
 So, for example, the parts cost of placing 10 laser/detectors to monitor movement of mechanical arms to pick up and put down the tote would be $3.
+
+
+## Hardware
+
+   1. *Frame, Wheels*, steering, for stability and movement
+   2. Tote *pickup*/attachment mechanics
+   3. *Motors *for movement, steering, pickup
+   4. *sensors *- position, movement, near something, at somewhere,
+   pressure (eg tote present), ~weight (tote has content) ~distance (from
+   something), battery voltage
+   5. *power* - battery, charging mechanism/hookup - power wiring to
+   motors, steering, sensors, computer
+   6. Computer case, *mount*, wiring,  switches
+
+## Software
+
+   1.  *Network* communications
+   2.  *where* am I?   [*globally*: eg  at X,Y near sue's desk, at not X1,
+   Y1 near jane's desk]  Informs Server [can compute from own sensors] or
+   told by server (building senses it's robot)
+   3.  where are other things [ data from server]
+   4.  Where should I *go* [instruction from server] [eg goto  X1,Y1 near
+   jane's desk]
+   5.  *Path* to get there [locally computed or server instructions]
+
+ ## *Movement* loop:
+
+   1.   move wheels/steering
+   2.   is something in way? report, replan, startover
+   3.   where am I?
+   4.   am I there?    [eg at X1,Y1 near jane's desk]
+   5.   , else loop
+
+## *Picking* up loop
+
+    1.   move wheels/steering/ pickup mechanism
+    2.   where am I ? [local sensors]
+    3.   am I there?   [eg at desk top]
+    4. , else loop
+    5.  have I picked up a tote, does it have [no] content as expected
+
+## *Monitoring*
+    1. check battery, other sensors, report, go to charging station as
+required, go for maintenance,
+    1. Positioning support, eg, beaconing its id
+
+## *Server*
+    1. Positioning support,  reading building-level sensors, to find robots
+position/id,  keep "map" up to date, inform robots.
+    1. connect factory knowledge to tote movement, instruct robots
+    calculate paths, positions, hold points,
+    1. Resolve exceptions
+    1. Queue priority, tote storage
+
+## *General requirements*
+    Passive pickup/dropoff points, cheap and low tech, preferably not
+powered (no motors), definitely not smart. (no computer, no network). .
+easy to install. eg hook on wall/desk. Shiny sticker to locate it.
+
+   tote - standard totes.
+
+   robot. commodity parts. "cheap" but most of the cost.
+
+   building. cheap to kit out. "plug and play"
