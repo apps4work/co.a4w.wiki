@@ -1,0 +1,1 @@
+The [Autotote](Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works).
