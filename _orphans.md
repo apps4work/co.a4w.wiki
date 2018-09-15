@@ -1,5 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Fri Sep 14 17:15:16 EDT 2018. Do not edit it
+> This page is automatically built on Sat Sep 15 16:29:30 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -18,9 +18,3 @@
 1. [_Sidebar](_Sidebar)
 1. [test-orphan](test-orphan)
 1. [_whole](_whole)
-
-|sidebar|
-| --- |
-| this is a desc |
-
-

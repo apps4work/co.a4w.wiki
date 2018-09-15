@@ -28,6 +28,7 @@ Strategy
 The-Production-Process-diagram
 Introduction-To-The-On-Demand-Business
 The-On-Demand-Business
+Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
 The-Digital-Product
@@ -76,6 +77,8 @@ Conveyor-Problems
 Conveyor-Mistakes
 Ideal-Conveyor-Based-On-Demand-Factory
 Autototes
+AutoTote-Traffic-Management
+Autototes-Technical-Design
 OPM-Software-Structure
 OPM-Ingestion-Process
 Order-Consolidation
@@ -115,7 +118,6 @@ Data-vs-Function
 A4W-is-a-Portable-Object
 A4W-Technical-Structure
 Making-an-A4W-a-service
-Making-Web-Application-Server-STP-Aware
 Technical-details-for-A4W-registration
 A4W-Managers
 co-a4w-create-A4wCreator
@@ -131,6 +133,7 @@ index
 Glossary
 
 Chapter-of-people
+Kirby-Best
 Bill-Barnes
 Tribute-to-Michael
 Nicole-Woodis
