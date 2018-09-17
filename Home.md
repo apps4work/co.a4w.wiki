@@ -42,9 +42,9 @@ The solution wont make itself. Its needs  [the project](The-Project) to get it d
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
 ### Technical Details
-We explain [the Part Interface](Chapter-6-The-Part-Interface) and [Apps For Work](Chapter-7-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
+We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
 
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-6-The-Part-Interface) and [Apps For Work](Chapter-7-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](The-Project), 
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
