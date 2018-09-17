@@ -2,7 +2,7 @@
 
  
 # What the problem is – You care because you have this pain.
-Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation has by-passed by the garment industry.
+Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation has by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - may be Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
