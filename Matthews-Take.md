@@ -21,7 +21,7 @@ Think this isn’t true?  
 
 
 
-Just research, or rather, ask an executive at one of these organizations, or similar, how long it takes to introduce a new product to a consumer.  Many companies we’re familiar with work off time horizons between 6-14 mos. and the industry leader in the global enterprise segment is Inditex, where it has been said to be able to get a new product to shelf in as little as 3-4 weeks, but this is certainly not their entire SKU count. Additionally, the caveat with this is the ‘newness’ of the style that is said to hit this time mark (i.e. carryover).  Related to this, sustainability, environmental awareness and living wage practices are not considered in this equation, and yes, overdevelop and the consequent mark downs at retail, still affect the most prominent of brands, retailers and designers.
+Just research, or rather, ask any individual from a design or product development apprentice to an executive at one of these organizations, or similar, how long it takes to introduce a new product to a consumer.  Many companies we’re familiar with work off time horizons between 6-14 mos. and the industry leader in the global enterprise segment is Inditex, where it has been said to be able to get a new product to shelf (not the consumer) in as little as 3-4 weeks, but this is certainly not their entire SKU count. Additionally, the caveat with this is the ‘newness’ of the style that is said to hit this time mark (i.e. carryover style - incl. link?).  Related to this, sustainability, environmental awareness and living wage practices are not considered in this equation, and yes, overdevelop and the consequent mark downs at retail, still affect the most prominent of brands, retailers and designers.
 
 
 
