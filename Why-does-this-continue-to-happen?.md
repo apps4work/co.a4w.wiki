@@ -1,4 +1,4 @@
-The Fashion and Apparel industry remain stuck in a development cycle that inhibits quick response, on-demand manufacturing, and in many cases sustainable profitability.
+![Excuses Abound](https://www.google.com/search?q=dilbert+on+excuses&rlz=1C1CHBF_enUS812US812&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiPnorv0cXdAhVqi1QKHXM6AAAQ_AUIDigB&biw=1280&bih=615#imgrc=GJ3zihiRgJZyEM:)The Fashion and Apparel industry remain stuck in a development cycle that inhibits quick response, on-demand manufacturing, and in many cases sustainable profitability.
 
 ![https://www.google.com/search?q=dilbert+on+excuses&rlz=1C1CHBF_enUS812US812&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiPnorv0cXdAhVqi1QKHXM6AAAQ_AUIDigB&biw=1280&bih=615#imgrc=GJ3zihiRgJZyEM:](Excuses Abound)
 
