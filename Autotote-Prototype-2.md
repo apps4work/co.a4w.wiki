@@ -1,4 +1,4 @@
-# Prototype 1
+# Prototype 2
 The purpose of the first prototype was
 
 1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
@@ -9,7 +9,7 @@ The purpose of the first prototype was
 
 4. To see I could assemble something out of bits of the factory conveyor system and I could find in the factory!
 
-![](images/autotote_prototype1.jpg)
+![](images/autotote_prototype2.jpg)
 
 The test result was positive. It could pick up the tote (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
 As send in the picturem the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
