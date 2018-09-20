@@ -7,7 +7,7 @@ The purpose of the first prototype was
 
 3. To test whether a tote can be held by it's lip. THe industry standard totes have ~0.5 inch plastic lip at the top on all four sides. The prototype is holding the tote with two steel prongs under the lip on the short side. The tote in the picture is full of papers and weights ~3.7 Kg, and is considerably heavier than a tote loaded with a garment working-in-progress.
 
-4. To see I could assemble something out of bits of the factory conveyor system and I could find in the factory!
+4. To see if I could assemble something out of bits of the factory conveyor system and I could find in the factory!
 
 ![](images/autotote_prototype1.jpg)
 
