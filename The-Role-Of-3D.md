@@ -22,6 +22,7 @@ And what's the point of personalizing a garment design in a world that has only 
 
 
 
+
 ***
 [Prev: The-Garment-Industry](The-Garment-Industry) \| The-Role-Of-3D \| [Next: Potential-Factory-Apps](Potential-Factory-Apps)  
 Referenced by  [Contents](Contents) | [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [The-Garment-Industry](The-Garment-Industry) | [The-Picking-Problem](The-Picking-Problem)  

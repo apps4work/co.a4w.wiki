@@ -77,6 +77,7 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 
+
 ***
 [Prev: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
 Referenced by  [Contents](Contents) | [Home](Home) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index)  

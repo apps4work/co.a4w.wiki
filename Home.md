@@ -104,6 +104,7 @@ into open physical product development where the generality of the Part Interfac
 
 
 
+
 ***
 [Prev: none] \| Home \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
 Referenced by  [Contents](Contents) | [index](index)  

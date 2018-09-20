@@ -88,6 +88,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 
 
+
 ***
 [Prev: Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) \| The-Part-Interface \| [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
 Referenced by  [An-A4W-file](An-A4W-file) | [Apps-For-Work](Apps-For-Work) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project) | [Why-Java](Why-Java)  

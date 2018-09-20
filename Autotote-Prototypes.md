@@ -6,6 +6,7 @@ I have made and tested three prototypes
 2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.
 
 Someof the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
+
 ***
 [Prev: Autototes-Technical-Design](Autototes-Technical-Design) \| Autotote-Prototypes \| [Next: Autotote-Prototype-1](Autotote-Prototype-1)  
 Referenced by  [Autototes-Technical-Design](Autototes-Technical-Design) | [Contents](Contents) | [index](index)  

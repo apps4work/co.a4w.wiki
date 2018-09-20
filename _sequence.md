@@ -85,6 +85,7 @@ Autotote-Prototype-2
 Autotote-Prototype-3
 Autotote-Prototype-3
 Autotote-Sensor-Challenges
+Autotote-Charging
 
 OPM-Software-Structure
 OPM-Ingestion-Process

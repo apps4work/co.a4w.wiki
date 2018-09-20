@@ -108,6 +108,7 @@ Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry.
 
 
 
+
 ***
 [Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Humans-in-Automation \| [Next: Conveyor-Problems](Conveyor-Problems)  
 Referenced by  [Contents](Contents) | [index](index) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [Strategy](Strategy)  

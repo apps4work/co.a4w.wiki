@@ -88,6 +88,7 @@ So, for example, the parts cost of placing 10 laser/detectors to monitor movemen
 
 Nowe take a laugh at my [prototypes](Autotote-Prototypes) designed to prove that I can't do anything mechanical.
 
+
 ***
 [Prev: AutoTote-Traffic-Management](AutoTote-Traffic-Management) \| Autototes-Technical-Design \| [Next: Autotote-Prototypes](Autotote-Prototypes)  
 Referenced by  [Autototes](Autototes) | [AutoTote-Traffic-Management](AutoTote-Traffic-Management) | [Contents](Contents) | [How-Software-Works](How-Software-Works) | [index](index)  

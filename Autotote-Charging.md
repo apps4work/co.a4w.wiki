@@ -22,3 +22,8 @@ In the limit every tote  hanger could be a charging hanger and every tote could 
 This would minimize the battery capacity that the autotote had to carry around (but trading it for the battery in the tote), but with the effect minimizing the out-of-use time for the autotote to be idle being charged. 
 
 In effect this is a mechanism for the autotote to swop out its battery, but without requiring an extra physical mechanism to do the swop. 
+
+***
+[Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autotote-Charging \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
+Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index)  
+

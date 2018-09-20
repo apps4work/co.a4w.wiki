@@ -18,7 +18,8 @@ In general there is a design tradeoff between precision mechanics and sensors. G
 With cheap sensors and expensive mechanics, the latter would seem likely to be the better economics.
 
 The autotote should have sensors for detecting objects in front of it as an emergency protection, and might have auxiliary sensors for confirmation. For example, a pressure sensor under the tote enables the software to confirm that it has picked up a tote, or put down a tote, and give it an approximation of the weight of the content. This would enable it to detect exceptions, such as dropping the tote, an expected tote not being there, and if the content is grossly incorrect.
+
 ***
-[Prev: Autotote-Prototype-3](Autotote-Prototype-3) \| Autotote-Sensor-Challenges \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
-Referenced by  [Autotote-Prototype-3](Autotote-Prototype-3) | [Contents](Contents) | [index](index)  
+[Prev: Autotote-Prototype-3](Autotote-Prototype-3) \| Autotote-Sensor-Challenges \| [Next: Autotote-Charging](Autotote-Charging)  
+Referenced by  [Autotote-Prototype-3](Autotote-Prototype-3) | [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index)  
 

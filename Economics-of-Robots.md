@@ -27,6 +27,7 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 
 
 
+
 ***
 [Prev: Economics-of-Software](Economics-of-Software) \| Economics-of-Robots \| [Next: The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
 Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index)  

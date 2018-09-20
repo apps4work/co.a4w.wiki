@@ -174,6 +174,7 @@ SUPPLY CHAIN AND INVENTORY STOCK COULD BE MOST CRITICAL FACTOR
 COTTON, T-SHIRT- MANUFACTURING EXAMPLE – WTF?!?
 
 
+
 ***
 [Prev: Nicole-Woodis](Nicole-Woodis) \| Matthews-Take \| [Next: Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  
 Referenced by  [Contents](Contents) | [index](index) | [Nicole-Woodis](Nicole-Woodis)  

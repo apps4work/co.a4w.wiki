@@ -128,6 +128,7 @@ Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Bu
 
 
 
+
 ***
 [Prev: Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) \| The-On-Demand-Business \| [Next: Making-the-On-Demand-Business](Making-the-On-Demand-Business)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Home](Home) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [The-Project](The-Project)  

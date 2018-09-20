@@ -60,6 +60,7 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
+
 ***
 [Prev: Network-Effect](Network-Effect) \| Early-Adopters \| [Next: The-Project](The-Project)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Construction-Information](Construction-Information) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [index](index) | [Network-Effect](Network-Effect) | [Priming-The-Pump](Priming-The-Pump) | [The-Billion-Dollar-App](The-Billion-Dollar-App)  

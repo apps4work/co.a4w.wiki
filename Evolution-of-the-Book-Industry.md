@@ -69,6 +69,7 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
 ***
 [Prev: Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) \| Evolution-of-the-Book-Industry \| [Next: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  
 Referenced by  [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) | [Contents](Contents) | [index](index)  
