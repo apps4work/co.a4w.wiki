@@ -1,6 +1,6 @@
-# Prototype 2
-The second prototype was physically constructed by a pro. The design is my fault.
-The purpose of this prototype was
+# Prototype 3
+
+The purpose of the third prototype was address the problems of the second prototype and extend the function to have sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
 
 1. To test a tote pick up mechanism. THis was a steel H shape, with the top of the H fitting the lip of the tote. The H was attached to a screw thread (from a 3D printer) such that a motor turning the screw moved the H up and down. Note the thread in 36 inches long, even the movement necessary to pick and put down the tote is ~ 1 inch. BUt the long thread, which introduces minimal extra cost, would allow the auto tote to hang the tote at a range of heights, such a set of hangers on a wall.
 
@@ -9,7 +9,7 @@ The purpose of this prototype was
 3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi) and therefore have the device operate standalone, and so use as a development/test vehicle for smarter programming.
 
 
-![](images/autotote_prototype2.jpg)
+![](images/autotote_prototype3.jpg)
 
 The test result was negative.
 
