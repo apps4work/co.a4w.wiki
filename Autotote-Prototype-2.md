@@ -6,7 +6,7 @@ The purpose of this prototype was
 
 2. To move and turn the tricycle configuration using real wheels, motors attached to the single active wheel, using battery powered motors. The wheels we standard "robot wheels". The motors were commodity geared motors (small fast reversible electric motors geared to whatever RPM required, available as a single unit for less that $20. The turn mechanism was a single motor, very low RPM, turn the "fork" that held the rive wheel. The Drive wheel was power by a pair of quite low RPM motors driving a single axle. The pairing worked (in the sense that they did not bind - I feared that that inevitable variations in speed or start up would cause one moptors to bind the otyher - by they didn't).
 
-3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi)
+3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi) and therefore have the device operate standalone, and so use as a development/test vehicle for smarter programming.
 
 
 ![](images/autotote_prototype2.jpg)
@@ -19,8 +19,7 @@ The test result was negative.
 
 3. The pickup mechanism failed. The weight on the screw causes the nylon screw thread to bind, and heat and melt.
 
-I was unable find commodity 
+I was unable find commodity motors to upgrade the power, but I discovered the viscous feedback loop in the design process. Bigger motors and heavier and they consume higher currents (the next level motor I could find was 10-100 times increase in current, and 10 times the weight); higher currents require bigger batteries which weight more (the prototype use LiOn batteries, which are light), heavier batteries (possibly lead-acid batteries which are heavy) requires bigger motors. This suggests that find the right sized motor and corresponding battery is a critical design issue.
 
- It could pick up the tote (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
-As send in the picturem the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
+Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
 
