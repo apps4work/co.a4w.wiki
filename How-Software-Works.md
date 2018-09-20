@@ -42,6 +42,23 @@ But each one of them created a _programmed_ system. A hardwired system. A system
 And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's View was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
 That's not how you build systems.
+Our problem showed that the approach to systems is wrong.
+
+No one in their right mind would populate a factory with a collection of machines and operators and hope they organized themselves into a production system.
+
+You'd design how the parts would fit together, and probably hardwire many design decisions.
+
+You'd add managers and supervisors to organize and monitor the production, and seal with inevitable variations, problems, and changes. 
+
+Those Humans are the software that builds the hardwired devices into a system.
+
+In the On Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to so, it even if they could.
+
+The decisions are too frequent because On Demand implies high degrees of variation and volume. They too difficult because they are based on another of real-time data. They are insignificant because each decision effects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
+
+Therefore for an On Demand Factory the software that composes the parts of the factory must be actual software. Humans can't handle it.
+
+But it cannot just be software that hardwires the parts of the factory together.
 ***
 
 Having hardware guys make things they think software will find useful, or things they think software cant do, is a disaster ...
