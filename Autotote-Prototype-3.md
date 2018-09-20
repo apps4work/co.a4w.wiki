@@ -6,7 +6,7 @@ The purpose of the third prototype was address the problems of the second protot
 
 2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
 
-3. Th .. e prototype had various sensors
+3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up.
 
 
 ![](images/autotote_prototype3.jpg)
