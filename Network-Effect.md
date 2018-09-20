@@ -33,6 +33,7 @@ Or that essentially no invention is required. It has all been done. It is [estab
 
 
 
+
 ***
 [Prev: Chapter-3-The-Project](Chapter-3-The-Project) \| Network-Effect \| [Next: Early-Adopters](Early-Adopters)  
 Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [index](index)  

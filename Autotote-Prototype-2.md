@@ -23,3 +23,8 @@ I was unable find commodity motors to upgrade the power, but I discovered the vi
 
 Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
 
+
+***
+[Prev: Autotote-Prototype-1](Autotote-Prototype-1) \| Autotote-Prototype-2 \| [Next: Autotote-Prototype-3](Autotote-Prototype-3)  
+Referenced by  [Autotote-Prototype-1](Autotote-Prototype-1) | [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index)  
+

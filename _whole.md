@@ -1,4 +1,4 @@
-Whole file automatically generated on Sat Sep 15 16:29:26 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Sep 20 10:53:29 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
 _How Apps For Work revolutionize Physical Product Development_
@@ -44,9 +44,9 @@ The solution wont make itself. Its needs  [the project](The-Project) to get it d
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
 ### Technical Details
-We explain [the Part Interface](Chapter-6-The-Part-Interface) and [Apps For Work](Chapter-7-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
+We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
 
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-6-The-Part-Interface) and [Apps For Work](Chapter-7-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](The-Project), 
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
@@ -104,8 +104,13 @@ into open physical product development where the generality of the Part Interfac
 
 
 
+
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
+# Summary of the program
+
+ 
 # What the problem is – You care because you have this pain.
+Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation has by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - may be Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
@@ -125,6 +130,7 @@ What people want: “what I want, how I want it, when I want it”
 * The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
 * There a particular challenge facing established companies in the sector - 
 [The Incumbent Dilemma](The-Incumbent-Dilemma)
+
 
 
 
@@ -280,6 +286,7 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 
 
+
 # FILE:[The-Picking-Problem](The-Picking-Problem) 
 
 What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
@@ -318,6 +325,7 @@ By that wasn't the big problem. That was when I learnt that "Documented DXF Stan
 Why is that a cardinality problem? Why don't other users of cutters with laser pickers have the same problem? Because there markers are used over and over again, thousands of time, manufacturing the same parts (typically not cloth parts) and so they can afford to create -- by hand if necessary -- a unique file to drive the laser.
 
 We use a Marker once; it has to be created automatically, and to have the matching laser control file created automatically, and the cutter and laser files furnish correctly and in sync to the devices. We do this every few minutes. Long Run manufacturers that use the Laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
+
 
 
 
@@ -424,6 +432,7 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 
+
 # FILE:[How-Software-Works](How-Software-Works) 
 The great innovation that spurred the computer industry what's the invention of the computer.
 
@@ -494,6 +503,7 @@ The On Demand Business - where the consumer will be much more closely connected 
 
 
 
+
 # FILE:[Hardware-mindset](Hardware-mindset) 
 ![](https://i.redditmedia.com/Mzh_x4rsmkno7AQikAVguzosm7LgKQply0BDTfL17Nw.jpg?fit=crop&crop=faces%2Centropy&arh=2&w=960&s=301a378550de4982ab8cf17eac821ba7)
 
@@ -514,6 +524,7 @@ Throughout the product design and manufacturing process is it self-evident that 
 The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
 A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+
 
 
 
@@ -705,6 +716,7 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+
 # FILE:[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
 The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going bankrupt with that 100% markup.
@@ -754,6 +766,7 @@ And by 'industry' I don't mean just the Brands, I mean the [entire supply chain]
 
 
 
+
 # FILE:[Value-in-the-Supply-Chain](Value-in-the-Supply-Chain) 
 I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
 
@@ -769,6 +782,7 @@ I feel for him because the process of getting his value to be appreciated by, an
 Each step in the supply chain is guarded by someone who primary question will be "is it cheaper?". By someone whose connection to the customer's valuation of the benefit is only slightly less remote that the supplier, and who, honestly and reasonably, doesn't know, and will most likely not take the risk.
 
 In this information world, we can do better. In the On-Demand Business we can connect the supplier directly with the consumer, taking out the risk, leaving the supplier and the consumer to strike a deal on the value vs cost.
+
 
 
 
@@ -825,6 +839,7 @@ If you are not going to be Johnny-come-lately and you aren't going to bet your b
 If you are going to be the Software Engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
 
 These two needs are the motivation for [Apps For Work](Apps-For-Work).
+
 
 
 
@@ -991,6 +1006,7 @@ This is clearly true not only of faces but bodies. Including the fact that "attr
 
 
 
+
 # FILE:[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 
 The world has more programming talent than is being usefully deployed.
@@ -1003,6 +1019,7 @@ _That's where the big money is for programmers, but how is that a useful deploym
 Malware is often an incredible feat of programming, but how is that a useful deployment of programming talent?
 
 Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard, and have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for Software to be made to help the physical product industries, how better off would consumers be, how much better would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it?
+
 
 
 
@@ -1316,6 +1333,7 @@ Like a market is supposed to be.
 
 
 
+
 # FILE:[Economics-of-Software](Economics-of-Software) 
 fixme: editing, context, refs. (is the Amazon reference relevant?)
 
@@ -1429,6 +1447,7 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+
 # FILE:[Economics-of-Robots](Economics-of-Robots) 
 
 
@@ -1452,6 +1471,7 @@ Robots can produce the same product over and over again, but they don't have to.
 
 This is well-worn evolutionary path. A website is a technological replacement for a Company Brochure, or for a TV station. And that's how they started. The early websites were "brochureware". An online version of the company's brochure, or sales brochure. The web server had to do no more than read a HTML file for it's disks an send it to each browser instance that asked for it.
 But it didn't _have to_ deliver the same content for each user, and today almost no website does so. The content delivered is customized for each use - may be a completely different experience for each user, or may be just a cookie to facilitate selling the users private information to he highest bidder.
+
 
 
 
@@ -1547,6 +1567,7 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
+
 # FILE:[IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) 
 > fixme
 
@@ -1591,6 +1612,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
+
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 # what the solution is – what can be done about it
 
@@ -1604,6 +1626,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 * [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
 * [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
 Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
+
 
 
 
@@ -1779,6 +1802,7 @@ That's our strategy.
 
 
 
+
 # FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
 > fixme. could use some pictures. may be a 'diagram'.
 
@@ -1915,6 +1939,7 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
 # FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
 > Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
 
@@ -1936,6 +1961,7 @@ Speed, and value – exactly what you wanted when you wanted it….and you paid 
 What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
 
 The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
+
 
 
 
@@ -2111,6 +2137,7 @@ Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Bu
 
 
 
+
 # FILE:[Making-the-On-Demand-Business](Making-the-On-Demand-Business) 
 
 On-demand Manufacturing is the enabling technology but it's not the only technology that needs to be present to capture the on-demand garment business. 
@@ -2176,6 +2203,7 @@ The On Demand Business will not take over the entire garment business. There wil
 The On Demand sector of the garment industry will have similarly interesting  interactions with the tradition garment industry. The ability have just exactly what you want will attract the crazies and the extremists, and the trendsetters and the early adopters. If you are invest a million unit run, to populate the shelves for the coming fall collations, you might wanted to pay attention to the On Demand Garment business as the place were trends that might jeopardize your investment or help you tune it, would show first.
 
 
+
 # FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
 ### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
 
@@ -2237,6 +2265,7 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
+
 # FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
 ### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
 
@@ -2252,6 +2281,7 @@ and
 My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
 
 Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+
 
 
 
@@ -2344,6 +2374,7 @@ These things become possible because the `Part Interface` creates the fiction th
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
 
 It's not Rocket Science, It's Computer Science!
+
 
 
 
@@ -2531,8 +2562,10 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
+
 
 
 
@@ -2639,6 +2672,7 @@ The intention of the Part interface is to eliminate the second case. It cannot, 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
 	
+
 
 
 
@@ -2858,6 +2892,7 @@ In our view of an open system of product specifications you don't need to own an
 
 
 
+
 # FILE:[How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) 
 
 
@@ -2912,6 +2947,7 @@ What really helps though is predictability, which comes down repeatability. The 
 So, dear Programmer Reader, go do that for a dress, or rather a garment, or rather any `Part` that has 2D  pieces and Construction Information. Make your Billion dollars.
 
 Which get us to [How to fix the Construction Information Problem](How-to-fix-the-Construction-Information-Problem).
+
 
 
 
@@ -3019,6 +3055,7 @@ So our fundamental vision of the automated Factory is not the science fiction bl
 
 
 
+
 # FILE:[How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) 
 > fixme
 
@@ -3068,6 +3105,7 @@ So now the edge cases. Starting and Stopping.
 Stopping isn't a problem. When the dress looks the way the designed wants it to look, and On Demand Factory will make the dress that looks like that. It has, by assumption, all the information it needs.
 
 The problem is starting. [How do we get the egg into the chicken?](Getting-Started-with-Construction-Information)
+
 
 
 
@@ -3163,6 +3201,7 @@ And when you have done that, you have leg up on writing the [billion dollar app]
 
 
 
+
 # FILE:[Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) 
 This book talks a lot about the benefit to the Brands, and the benefits and threats to establish tool vendors, and benefits to software nerds.
 
@@ -3215,6 +3254,7 @@ So that that person can decide if the benefit is worth the extra you want to cha
 Like markets are supposed to work.
 
 May be we are all in the Information processing business.
+
 
 
 
@@ -3313,6 +3353,7 @@ how to make the solution happen – how does it get done. Why we Might Succeed, 
 
 
 
+
 # FILE:[Network-Effect](Network-Effect) 
 The be all and end all of this project is the Network Effect.
 
@@ -3345,6 +3386,7 @@ And I doubt real people care that almost exactly the same software technology th
 Or that essentially no invention is required. It has all been done. It is [established, well-supported, battle-tested, technology](Programming-System). It is siting there waiting for us to take advantage of it.
 
 **You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
+
 
 
 
@@ -3409,6 +3451,7 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
+
 # FILE:[The-Project](The-Project) 
 # The Project
 ![programs make data](images/programs_make_data.png)
@@ -3429,6 +3472,7 @@ This make this happen, we need
 3. and a [way to get paid](How-To-Get-Paid).
 
 And we have to get some [data and programs to prime the pump](Priming-The-Pump).
+
 
 
 
@@ -3595,6 +3639,7 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
+
 # FILE:[Programming-System](Programming-System) 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
 
@@ -3615,6 +3660,7 @@ You'll note that there is a continuing strategy here of making problems into com
 6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
 
 7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
+
 
 
 
@@ -3795,6 +3841,7 @@ Our solution involves multiple steps:
 
 
 
+
 # FILE:[Why-Java](Why-Java) 
 
 The programming language is an "implementation decision"? No!
@@ -3826,6 +3873,7 @@ Java is the best choice because
 2. Java is a powerful "traffic cop", meaning that it connects to anything. It communicates natively over TCP/IP, and through the JNI to other programming environments. (See, for example, the OPM Software Structure](OPM-Software-Structure). This means that where the "real" data and/or algorithm is not in Java, a java language adapter can be written so that is "appears to" in the JVM, hiding the complexity for all other programs.
 
 3. Java is now so firmly established in the programming industry that it isn't going away. Java, along with Javascript and SQL, are most common programming languages, meaning that skills are available (though not necessarily cheap).
+
 
 
 
@@ -3917,6 +3965,7 @@ Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling w
 ***
 
 Your company has a website. Has anyone, since the early nineties *not* had one? Do you recall a strategic or tactical decision - as to whether you should implement your website with HTTP and HTML and have a URL?
+
 
 
 
@@ -4076,6 +4125,7 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+
 # FILE:[Canonicalization-of-Data](Canonicalization-of-Data) 
 #### tl;dr
 Any 'thing' can be represented in JSON. Add 'Types' so programs can understand what the 'thing' is. And we don't need syntax.
@@ -4127,6 +4177,7 @@ Therefore the true ("should be") canonicalized form of data exchange between two
 
 ### Types
 NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
+
 
 
 
@@ -4344,10 +4395,12 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 # FILE:[Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -4547,6 +4600,7 @@ None of those distinctions in the middle section actually help anybody. The dist
 
 
 
+
 # FILE:[The-Role-Of-3D](The-Role-Of-3D) 
 Humans are 3D objects. I assume there is no argument. 
 The whole point of the garment industry is to create the 3D objects out of 2D objects, that somewhat cover up a 3D human object, with the appearance being one of the key success criteria.
@@ -4566,6 +4620,7 @@ In a world that has hundreds of thousands of clothes patterns
 
 , they are starving for input because those patterns aren't accessible - and they don't contain enough information (but they [can](How-to-fix-the-Construction-Information-Problem)).
 And what's the point of personalizing a garment design in a world that has only long run manufacturing, and no On Demand Manufacturing?
+
 
 
 
@@ -4595,6 +4650,7 @@ Factory –
 	* Invoicing – outstanding, paid, etc.
 	* Inventories – ATS – Available to Sell
 * Augmented Reality (order of operations, sewing instructions) app, should we really be writing and creating this?
+
 
 
 
@@ -4710,10 +4766,12 @@ Industry –
 
 
 
+
 # FILE:[Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) 
 > Specifics about the factory
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -4874,8 +4932,10 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+
 # FILE:[The-RBT-System](The-RBT-System) 
 > Kirby to provide
+
 
 
 
@@ -4956,6 +5016,7 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 
+
 # FILE:[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
 On linear pipeline it is only possible (or at least only practical) to have buffers between operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
 
@@ -4993,6 +5054,7 @@ The advantages of a shared buffer are:
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
 The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+
 
 
 
@@ -5211,6 +5273,7 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+
 # FILE:[Humans-in-Automation](Humans-in-Automation) 
 > fixme, orphan page
 
@@ -5320,6 +5383,7 @@ Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry.
 
 
 
+
 # FILE:[Conveyor-Problems](Conveyor-Problems) 
 Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
 
@@ -5334,6 +5398,7 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 1. They are inflexible. A Conveyor goes from A to B; that never changes. If there is a branch in the flow of work it was engineering in, at considerable expense. We made [some mistakes](Conveyor-Mistakes) in the design of the conveyors that are really hard to fix after the fact.
 
 The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Autototes)".
+
 
 
 
@@ -5546,6 +5611,7 @@ that reduces the development cost it simplifies the software it broadens their a
 
 
 
+
 # FILE:[Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) 
 > fixme spider diagram would be good!
 
@@ -5588,11 +5654,12 @@ One could even that could more than one spider body, with one leg shared, so tha
 
 
 
+
 # FILE:[Autototes](Autototes) 
 Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
 
 The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
-That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. I feat that cannot be achieved with a tote of a conveyor.
+That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
 
 The problems with all existing implementations of AGVs are:
 
@@ -5604,7 +5671,7 @@ The problems with all existing implementations of AGVs are:
 
 1. While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts & sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.
 
-1. They are expect to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost a lot. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
+1. They are expected to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost is high. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
 
 1. Because they are expensive there would be only a few in the factory. 
 
@@ -5619,15 +5686,20 @@ So we envisage a new breed of AGV, an "Autotote", something that owes more to a 
 
 > A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
 
-1. It is a high volume product. Priced so that people will buy a lot, so that its devcelopment costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
+1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
+
+1. It is built out of commodity parts. For example, an on-board computer like a Raspberry Pi - which starts at $5. Motors might be the in-wheel motors used in [electric skateboards](https://www.youtube.com/watch?v=hLWSiO-JQjg), which may also be the source of battery technology. In general, it should ride upon the rapidly developing consumer technology, (see new the [competitor](https://youtu.be/ELVJSqdO25Q?t=49) to the top electric skateboard, at a quarter the price). THis is analogous to the development of RAID disks.
 
 2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
 
-1. It can pick up and put down its payload without human intervention. Because
-    1. Partly largely a matter of price and size.  If it is cheap enough to have a 100 autototes sitting in the corner and do nothing until they are needed, they need to be cheap and pack into space well. If they are cheap enough that they can hang around waiting for human intervention.
-    2. Increased automation requires that somethings need to be done that are unworthy of human time. Storage is one of them, and it is likely that dismounting the tote into a strage place is much more cost effective than havingto store both tote and autotote. 
+1. It can pick up and put down its payload (the tote) without human intervention. This allows for fully automated processes such as:
+    1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
+    2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
+    1. Connecting to another tote handling system, such as existing conveyors
+    2. In General being able to fully automate operations that are unworthy of human time.
 
 The high level technical design is [here](Autototes-Technical-Design)
+
 
 
 
@@ -5714,7 +5786,8 @@ The trivial solution of just let them go in a straight line from where they are 
 
 The most likely best answer is, ironically, to invent "conveyors", or "roads", so that the autototes travel in a disciplined fashion, analogously to how drivers are supposed to drive cars, but with the benefit of global knowledge and control. More like driver-less cars could be. Unlike conveyors the "virtual conveyors" could be reconfigured as needed, as do things that real conveyors can't (such as cross in 2D), and could do some of the tricks that driver-less-car-only roads will be able to, such a prepare a gap in traffic so that an autotote can cross the flow, with no slowing down and minimal clearances.
 
-Should be a fun algorithm to develop for a programmer wishing to get started on driver-less car operations.# FILE:[Autototes-Technical-Design](Autototes-Technical-Design) 
+Should be a fun algorithm to develop for a programmer wishing to get started on driver-less car operations.
+# FILE:[Autototes-Technical-Design](Autototes-Technical-Design) 
 The [Autotote](Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
 In modern hardware technology that means the hardware does not perform 'logic' operations using relays, levers, or interlocks, or similar mechanical devices if the logic can be handed to the software to perform.
 On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes (sensors) of software.
@@ -5801,7 +5874,116 @@ So, for example, the parts cost of placing 10 laser/detectors to monitor movemen
     1. easy to install. eg hook on wall/desk. Shiny sticker to locate it.
 1. tote - standard totes.
 1. robot. commodity parts. "cheap" but expect to be most of the cost.
-1. building. cheap to kit out. "plug and play" (sticker on wall, not cut wire in concrete).# FILE:[OPM-Software-Structure](OPM-Software-Structure) 
+1. building. cheap to kit out. "plug and play" (sticker on wall, not cut wire in concrete).
+
+Nowe take a laugh at my [prototypes](Autotote-Prototypes) designed to prove that I can't do anything mechanical.
+# FILE:[Autotote-Prototypes](Autotote-Prototypes) 
+
+I have made and tested three prototypes
+
+1. [Prototype 1](Autotote-Prototype-1) was to test mechanical ideas for the design.
+2. [Prototype 2](Autotote-Prototype-2) had motors and computer and was intended to actually operate under manual control or computer control.
+2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.# FILE:[Autotote-Prototype-1](Autotote-Prototype-1) 
+# Prototype 1
+The purpose of the first prototype was
+
+1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
+
+2. To test the tricycle configuration for the wheels, with a single drive & steering wheel, and two passive wheels, an with the wheels approximately in the footprint of the tote. Robots experts poo-poo tricycle designs, because they are less stable than four wheels designs, and so tip over in difficult terrain. But we don't have difficult terrain; we have fairly smooth, horizontal, level, concrete factory floor. Concentrating the active behavior into a single wheel should have cost benefits, and in particular is far less demanding on the wheel infrastructure to travel in a straight line (which is the tote's most frequent activity) than a pair of active wheels (plus one or two dolly wheels) that must be turn in _exact_ consistency to move in a straight line. It seems obvious to me that we should design the activity that is most common to be the easiest activity for the device to perform.
+
+3. To test whether a tote can be held by it's lip. THe industry standard totes have ~0.5 inch plastic lip at the top on all four sides. The prototype is holding the tote with two steel prongs under the lip on the short side. The tote in the picture is full of papers and weights ~3.7 Kg, and is considerably heavier than a tote loaded with a garment working-in-progress.
+
+4. To see if I could assemble something out of bits of the factory conveyor system and I could find in the factory!
+
+![](images/autotote_prototype1.jpg)
+
+The test result was positive. A tote, fully loaded, would hang on a static hanger consisting of a steel H with the top of the H in the tote's lip. The prototype autotote could pick up the tote on to its own H (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
+
+As seen in the picture the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
+# FILE:[Autotote-Prototype-2](Autotote-Prototype-2) 
+# Prototype 2
+The second prototype was physically constructed by a pro. The design is my fault.
+The purpose of this prototype was
+
+1. To test a tote pick up mechanism. THis was a steel H shape, with the top of the H fitting the lip of the tote. The H was attached to a screw thread (from a 3D printer) such that a motor turning the screw moved the H up and down. Note the thread in 36 inches long, even the movement necessary to pick and put down the tote is ~ 1 inch. BUt the long thread, which introduces minimal extra cost, would allow the auto tote to hang the tote at a range of heights, such a set of hangers on a wall.
+
+2. To move and turn the tricycle configuration using real wheels, motors attached to the single active wheel, using battery powered motors. The wheels we standard "robot wheels". The motors were commodity geared motors (small fast reversible electric motors geared to whatever RPM required, available as a single unit for less that $20. The turn mechanism was a single motor, very low RPM, turn the "fork" that held the rive wheel. The Drive wheel was power by a pair of quite low RPM motors driving a single axle. The pairing worked (in the sense that they did not bind - I feared that that inevitable variations in speed or start up would cause one moptors to bind the otyher - by they didn't).
+
+3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi) and therefore have the device operate standalone, and so use as a development/test vehicle for smarter programming.
+
+
+![](images/autotote_prototype2.jpg)
+
+The test result was negative.
+
+1. The motors were not capable of moving the wheels under the required load. This is either under-powered motors or over-demanding load. That load was unnecessarily high problem because the autotote was build in steel and was heavier than I intended.
+
+2. The steering mechanism worked - in the sense that the motor could turn the steeering wheel, and the steering wheel steered the autotote.
+
+3. The pickup mechanism failed. The weight on the screw causes the nylon screw thread to bind, and heat and melt.
+
+I was unable find commodity motors to upgrade the power, but I discovered the viscous feedback loop in the design process. Bigger motors and heavier and they consume higher currents (the next level motor I could find was 10-100 times increase in current, and 10 times the weight); higher currents require bigger batteries which weight more (the prototype use LiOn batteries, which are light), heavier batteries (possibly lead-acid batteries which are heavy) requires bigger motors. This suggests that find the right sized motor and corresponding battery is a critical design issue.
+
+Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
+
+# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
+# Prototype 3
+
+The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
+
+1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
+
+2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
+
+3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up.
+
+
+![](images/autotote_prototype3.jpg)
+
+The test result was not totally successful.
+
+1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
+
+2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
+
+2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
+
+
+I concluded from this third prototype that it's time to get some real hardware experts involved.
+
+# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
+# Prototype 3
+
+The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
+
+1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
+
+2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
+
+3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up.
+
+
+![](images/autotote_prototype3.jpg)
+
+The test result was not totally successful.
+
+1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
+
+2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
+
+2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
+
+
+I concluded from this third prototype that it's time to get some real hardware experts involved.
+
+# FILE:[Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) 
+The autotote sensor needs are
+
+1. To know where it is in the factory. It's job is to go from A (where it is)  to B (where the tote needs to be picked up from or taken to) so it needs where A and B are in the factory 2D space, and to know where it can and cannot travel to get from A to B. Knowledge be distributed between the server and the autotote in many ways. The server might only tell the auto where B is, or it may give explicit instructions at the level of "start Motor 2". This does not matter from the point of view if the information required from the sensors.
+
+2. It needs to know where it is relative to nearby objects. In driving a car, the GPS system tells you which city you are in, which road you are on, which junction you are approaching, but it does not have sufficent accuracy to tell you how to turn the corner without hitting the curb, nor sufficient information to tell you how to avoid hitting the pedestrian crossing the road. Therefore I assume the autotote needs sensors to provide local knowledge accurate enough to miss a fixed obstacle, to "dock" with target, and to avoid hitting a moving object, that cannot be provided by the mechanism that tells it where it is in the factory. I assume that fixed objects (like columns and table and targets) will be known (eg to the server) having been discovered or programmed at initialization. I assume the autototes and the server will know about the presence of other autototes and control interactions, so that a collision would be only result from a malfunction or a bug in the programming. I assume the only other moving object is a human, or human controlled device (a vacuum cleaner), and that the role of the autotoe is to detect it, stop, and wait for it to get out of the way. I also assume that the design speed of the autotote is 60 ft/min which means collisions with humans would not cause injury, and which under OSHA rules means it does not need sensors. (Compare with conveyors which have  speeds of 80-100 ft/min but take longer routes).
+
+3. It needs to mananage docking, pick up and put down of a tote.# FILE:[OPM-Software-Structure](OPM-Software-Structure) 
 > fixme: YES I intend that his level of technical gorp be in the main body of the book.
  
 The core of the software that runs the OPM factory manufacturing operation is this:
@@ -5866,6 +6048,7 @@ And so the entire manufacturing operation software is described by this:
 > fixme: draw a picture.
 
 However, this is the process for manufacturing garments. Before we can do that we have [to work out what we should manufacturer](OPM-Ingestion-Process), which is where [Apps For Work](Apps-For-Work) quite literally come into the process.
+
 
 
 
@@ -6020,6 +6203,7 @@ It considers
 
 
 
+
 # FILE:[Order-Consolidation](Order-Consolidation) 
 
 [Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
@@ -6126,8 +6310,10 @@ And so we actually ship orders.
 
 
 
+
 # FILE:[Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) 
 > fixme add summary of this chapter
+
 # FILE:[Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) 
 > FIXME these are Kirby's words. My (Dave) problems with this: (a) where does it fit in the flow of the book (b) where's the "so what's"? ie. how so we use these facts to make points about what we are doing 
 
@@ -6198,6 +6384,7 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+
 # FILE:[Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) 
 > Kirby's words. daves problem: where does it fit and what's the the 'so what?'
 
@@ -6214,6 +6401,7 @@ One challenge in converting the industry, much like it once was in the book busi
 The philosophy is one of “on the shelf” versus “on demand and direct to customer.” Both models could be considered successful, depending on how one measures. _dave: too vague. They ARE successful, and the measure is the correct one, not a matter of 'maybe' or 'chose the ,measure that works'_ The “sweet spot” is to determine how much inventory needs to be on the shelf to entice the purchase, and how much needs to be fulfilled on demand and direct to consumer to make the sale. This shits the focus to customer satisfaction, i.e. providing consumer with the garments they want in the sizes they need, making products both readily available and with the right fit. The primary difficulty is that we cannot measure sales that don’t happen, which makes it difficult to estimate market size and anticipate the “sweet spot.”
 
 In addition to the sales and fulfillment argument, the dramatic reduction of waste and the eco-friendly approach to reduced inventory and direct fulfillment should be explored.
+
 
 
 
@@ -6347,10 +6535,12 @@ Homework: how does this relate to the Garment Industry?
 
 
 
+
 # FILE:[Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) 
 # The Part Interface
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -6428,6 +6618,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -6640,6 +6831,7 @@ are also permitted)
 
 
 
+
 # FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ### The Part Interface - Principles
 This page describes *why* the Part Interface is what it is.
@@ -6681,6 +6873,7 @@ For example, it may be expensive in elapsed time, computation resources or real 
 1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
 
 * see [The Part Interface - Details](The-Part-Interface---Details)
+
 
 
 
@@ -6874,6 +7067,7 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
 # FILE:[Mutability-of-Parts](Mutability-of-Parts) 
 ## Can a Part be changed?
 
@@ -6968,6 +7162,7 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+
 # FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
@@ -6978,6 +7173,7 @@ Recall that a Part is a connection from a name to a ValueType and Value, and it 
 Where a Part's value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.
 
 Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
+
 
 
 
@@ -7146,6 +7342,7 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
+
 # FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
@@ -7163,6 +7360,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 2. `.remove(partname)`  remove any existing property with the argument partname.
 
 2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
+
 
 
 
@@ -7457,6 +7655,7 @@ Press h to open a hovercard with more details.
 
 
 
+
 # FILE:[Writing-a-Part](Writing-a-Part) 
 ## How to Write a Part
 As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
@@ -7583,6 +7782,7 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
+
 # FILE:[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 
 A `Part Wrapper` adds value to (ie. changes!) an existing `Part` and  presents the result as a `Part`. It does not actually change the Part - it just makes it appear to have changed. See [Changing a Part](The-Part-Interface---Changing-a-Part) to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.
@@ -7630,6 +7830,7 @@ Wrappers often need to change Part's that are deeper than the direct descendants
 
 For example, suppose the function of the Area wrapper it to add the Area value to any Part of a Part that has Height and Width properties.
 > May be that's what `Parts.wrappingIterable(wrapped_part, Part p -> new AreaWrapper(p));` does anyway?
+
 
 
 
@@ -7859,6 +8060,7 @@ icon:{"_valueType":"java.awt.Img"
 
 
 
+
 # FILE:[Exception-Handling](Exception-Handling) 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
 
@@ -7909,6 +8111,7 @@ A client might:
 ```
 
  
+
 
 
 
@@ -8129,6 +8332,7 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+
 # FILE:[Function-Part-Piping](Function-Part-Piping) 
 Linix nerds have at their disposal an incredibily power tool: 
 [Linux Pipes](https://www.guru99.com/linux-pipe-grep.html)
@@ -8145,6 +8349,7 @@ The `|` composes the two commands by making the output of the first command be t
 Writing the commands `find` and `wc` is real programming. Composing them is not. But it does require a writing command lines, knowing what commands exist, their often obscure, short, name and their cryptic options.
 
 But it is easy to envisage a GUI that would have the same functional effect, but providing a more human palatable interface to choose the command, the options and the composition.
+
 
 
 
@@ -8248,6 +8453,7 @@ An App For Work is a specialized WAR containing a PartFunction as it's mainpart,
 The function would work equally well if its invocation is directly programmed, ` fp.apply(parts) ` by some other program, which would normally be the case when programming, rather than human request, is determining the execution flow. (Of course, that's what an A4W manager actually does.)
 
 PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which is the typical programming paradigm for intra-program programming. This is called [Function Part Piping](Function-Part-Piping).
+
 
 
 
@@ -8477,6 +8683,7 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+
 # FILE:[Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
 
@@ -8606,6 +8813,7 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+
 # FILE:[Types-and-Schemas](Types-and-Schemas) 
 # Types and Schemas
 ### tl;dr; 
@@ -8638,6 +8846,7 @@ This is a relatively simple example, but the same technological approach works f
 The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
+
 
 
 
@@ -8843,6 +9052,7 @@ Valuetypes.
 
 
 
+
 # FILE:[Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 ## A `ValueType` Object ...
 
@@ -8952,10 +9162,12 @@ FIXME:
 
 
 
+
 # FILE:[Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) 
 This chapter is the detailed explanation of Apps For Work
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -9127,6 +9339,7 @@ See [A4W file Technical Structure](A4W-Technical-Structure)
 
 
 
+
 # FILE:[Data-vs-Function](Data-vs-Function) 
 For normal people the Computer Science concept of an `Object` is hard to conceptualize, and throws up questions like "Why is called a Object? Can't you be more specific?", and is it "Data" (like a "Shirt") or a Program (like "CutWorks").
 
@@ -9149,6 +9362,7 @@ Think of Google Drive or Waze.
 * Do they "contain" the directions from your office to the the airport? Well, sort of. They work it out from the maps they have; or may the get it from a server; or get more maps from the server; or they get help from a GPS satellite which they found from data they got from a server, which they found by asking another server. 
 
 The important point is that _**you don't care**_. You ask it for directions; it gives you the answer. It's the app's problem to figure out the answer. The Shirt App for Work knows about a Shirt in the same way that Waze knows the directions from your office to the Airport. It invented it out of things that it was told and that it knows and things that it found out, with whatever help from whatever server that it needed. At this point, _**you don't care**_.
+
 
 
 
@@ -9200,6 +9414,7 @@ This is similar to  a design decision that The program must be written in Java, 
 
 (*)
 Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , CLforJava, Cypher , JavaScript , Nashorn, Mercury , Oberon , Pascal , MIDletPascal, Oxygene, Perl 6 , PHP , Prolog , TuProlog, Python , R , Rexx , Ruby , Mirah, Scheme , Kawa, SISC, JScheme, Tcl , Visual Basic
+
 
 
 
@@ -9360,6 +9575,7 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
 # FILE:[Making-an-A4W-a-service](Making-an-A4W-a-service) 
 #### tl;dr
 An A4W is a Part stored in a file, in a standard file format (WAR), than can be "dropped into" a Standard Web Application Server,  with automatically added files that make it browsable by a human and accessible data and/or function to other A4Ws running on the same server or other servers.
@@ -9380,6 +9596,7 @@ An A4W is a Part stored in a file, in a standard file format (WAR), than can be 
 3. Registering the A4W in the Server's A4W Registry  (which is available if the server is [A4W Aware](Making-a-Server-A4W-aware)) so that the Part is available to other Part's in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See [Technical details](Technical-details-for-A4W-registration)
 
 These behaviors are automatically added to a Part when an A4W is created by `CreateA4W`. These are default behavoirs but an A4W can provide its own implementation of them.
+
 
 
 
@@ -9623,6 +9840,7 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
+
 # FILE:[A4W-Managers](A4W-Managers) 
 
 
@@ -9638,6 +9856,7 @@ The way that the A4W Manager shows that choices of A4Ws and the way that it perm
 
 An A4W Manager is a specialized form of A4W Function.
 The implementation of an A4W Manager is an A4W that contains a Part that is a specialized Part Function. That is to say it is that function that this particular Part has that makes it special; there is nothing special about how it is made into an A4W or used as an A4W. [fixme. the exception is the first manager which has to be bootstrapped in the creation process.] Therefore an A4W manager might be acquired, installed and opened just like any other A4W. Since this typically involves using an A4W Manager, there is the "bootstrap" exception. The first A4W manager on a server must be installed without an A4W manager, so the Web Application Server's WAR deployment mechanism must be used. This gives the Server owner control of the system; for example by deploying an A4W Manager that does or does not permit the installation of 'user' A4W Managers.
+
 
 
 
@@ -9825,10 +10044,12 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+
 # FILE:[Chapter-x-Conclusion](Chapter-x-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+
 
 
 
@@ -9962,8 +10183,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 
+
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Sep 14 17:15:13 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Sep 15 16:29:27 EDT 2018. Do not edit this page.
 1. [Home](Home)  (777 words 1 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (205 words 1 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (770 words 0 FIXME)
@@ -9972,7 +10194,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [How-Software-Works](How-Software-Works)  (1164 words 0 FIXME)
 1. [Hardware-mindset](Hardware-mindset)  (657 words 0 FIXME)
 1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
-1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (863 words 2 FIXME)
+1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (949 words 2 FIXME)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (748 words 1 FIXME)
 1. [Attractive-Math](Attractive-Math)  (177 words 1 FIXME)
@@ -9986,7 +10208,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Strategy](Strategy)  (1089 words 2 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
-1. [The-On-Demand-Business](The-On-Demand-Business)  (4314 words 0 FIXME)
+1. [The-On-Demand-Business](The-On-Demand-Business)  (1843 words 0 FIXME)
+1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (145 words 0 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1347 words 1 FIXME)
@@ -10026,7 +10249,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Conveyor-Problems](Conveyor-Problems)  (400 words 0 FIXME)
 1. [Conveyor-Mistakes](Conveyor-Mistakes)  (3757 words 3 FIXME)
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  (516 words 1 FIXME)
-1. [Autototes](Autototes)  (712 words 0 FIXME)
+1. [Autototes](Autototes)  (808 words 0 FIXME)
+1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
+1. [Autototes-Technical-Design](Autototes-Technical-Design)  (700 words 0 FIXME)
 1. [OPM-Software-Structure](OPM-Software-Structure)  (866 words 2 FIXME)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
 1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
@@ -10062,17 +10287,17 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1079 words 0 FIXME)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)  (227 words 2 FIXME)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)  (223 words 1 FIXME)
-1. [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)  (981 words 3 FIXME)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (815 words 4 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (645 words 104 FIXME)
+1. [Contents](Contents)  (657 words 106 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (278 words 0 FIXME)
+1. [index](index)  (284 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
+1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
 1. [Bill-Barnes](Bill-Barnes)  (6 words 1 FIXME)
 1. [Tribute-to-Michael](Tribute-to-Michael)  (5 words 1 FIXME)
 1. [Nicole-Woodis](Nicole-Woodis)  (2 words 1 FIXME)
@@ -10198,8 +10423,9 @@ b.	Online
 
 
 
+
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Sep 14 17:15:13 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Sat Sep 15 16:29:27 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10208,6 +10434,8 @@ b.	Online
 1. [Apps-For-Work](Apps-For-Work)
 1. [Attractive-Math](Attractive-Math)
 1. [Autototes](Autototes)
+1. [Autototes-Technical-Design](Autototes-Technical-Design)
+1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
 1. [Bill-Barnes](Bill-Barnes)
 1. [Breaking-the-Chain](Breaking-the-Chain)
@@ -10267,12 +10495,13 @@ b.	Online
 1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 1. [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)
+1. [Kirby-Best](Kirby-Best)
 1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)
 1. [Levels-of-Automation](Levels-of-Automation)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)
-1. [Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
+1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
 1. [Mutability-of-Parts](Mutability-of-Parts)
 1. [Network-Effect](Network-Effect)
@@ -10546,6 +10775,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Chapter-of-people](Chapter-of-people) 
 
 
@@ -10567,9 +10797,12 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Kirby-Best](Kirby-Best) 
-> fixme# FILE:[Bill-Barnes](Bill-Barnes) 
+> fixme
+# FILE:[Bill-Barnes](Bill-Barnes) 
 > fixme. task assigned to Kirby.
+
 
 
 
@@ -10618,6 +10851,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
 # FILE:[Nicole-Woodis](Nicole-Woodis) 
 > fixme
 
@@ -10631,8 +10865,186 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+
+# FILE:[Matthews-Take](Matthews-Take) 
+
+
+
+We live in an on-demand world the way we, especially as Americans, consume, travel and entertain depending upon services and organizations that can give us what we want, when we want it, and how we want it.  
+
+
+
+
+Universally, statistics show that births outnumber deaths by more than 2 to 1 daily, and thus, yes, globally we continue the trend of overpopulating our planet.  The $3 Trillion-dollar global [Garment Industry](https://github.com/apps4work/co.a4w/wiki/The-Garment-Industry) is in great need of adopting the technological advancements in digitization and automation that other global industries have benefitted from for years in order to drive progress and new efficiencies in this industry.  At last check, most people on earth wear clothes and continue to increase the demand for fashion and apparel products.  Whether it be in work wear, haute couture, ready to wear, active wear, maternity, special occasion, children’s wear and the list of segments goes on; of course, some sectors continue to grow faster than others, however, the net/net is: more clothes will be made in the future especially in the this age of consumerism and personalization, but the pressing questions, how, who and what methods will change the luddite mindset that infects this industry and causes it to shy away from the adaptation to existing and new technologies in the market place?  What new methods, technologies and avenues can this industry take to increase productivity, while meeting the specific needs of the ‘new’ consumer as brands, retailers and designers bring and sell clothes in this global market?
+
+
+
+
+ The biggest apparel brands in the world like Nike, H&amp;M, Inditex, LVHM, Adidas, Uniqlo, Hermes, VF Corp. surely understand this and yet essentially all these brands, and virtually all other smaller and emerging brands operate from an inefficient concept to commercialization paradigm that was developed decades ago.
+
+
+
+
+Think this isn’t true?  
+
+
+
+
+Just research, or rather, ask any individual from a design or product development apprentice to an executive at one of these organizations, or similar, how long it takes to introduce a new product to a consumer.  Many companies we’re familiar with work off time horizons between 6-14 mos. and the industry leader in the global enterprise segment is Inditex, where it has been said to be able to get a new product to shelf (not the consumer) in as little as 3-4 weeks, but this is certainly not their entire SKU count.  It is easy to witness [the garment industry designs clothes the wrong way](https://github.com/apps4work/co.a4w/wiki/IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) Additionally, the caveat with this is the ‘newness’ of the style that is said to hit this time mark (i.e. carryover style - incl. link?).  Related to this, sustainability, environmental awareness and living wage practices are not considered in this equation, and yes, overdevelop and the consequent mark downs at retail, still affect the most prominent of brands, retailers and designers.
+
+
+[Why does this continue to happen](https://github.com/apps4work/co.a4w/wiki/Why-does-this-continue-to-happen%3F)
+
+(Address why this is?) 
+
+
+
+
+There are several reasons why this design, production and go-to-market model is still in existence and we will take a tertiary look at some of the contributing factors, however, by no means will we fully peel back the onion, so to speak, as surely it will have most crying over the dysfunction that remains in the concept to commercialization chain.  The incumbent technologies that many in this industry employ, and the tragic lack of connectedness between seemingly complementary solutions is one of the driving reasons for this bootlessness.  Instead of driving ourselves into a state of utter melancholy and despair if we dove too far into this quagmire, we will explore a different approach to manufacturing (relying on digitization and automation), that of which has been proven quite successful in other industries and a paradigm that is incredibly popular and pervasive, not only in this country, but around the globe. This model is what is termed the on-demand, just in time, or quick response model (<anchor id="_Hlk524016046"/><ulink url="https://www.youtube.com/watch?v=lkguVjS_WrE&amp;feature=youtu.be">nothing entirely new</ulink>). 
+
+
+
+
+Related to that, it should know that much of the content in this book has been written by ‘2 boomers,’ gentlemen with no foundational apparel industry experience, and a flare for not caring about styles, what’s popular, what isn’t, etc. and perhaps most important, traditional production conventions and norms (especially the existing models that hamstring the industry). This proves to be a strength and on occasion, a weakness.  Both gentlemen evangelized and steered early adopters of the [On-Demand Movement](https://github.com/apps4work/co.a4w/wiki/The-On-Demand-Business)   to create a whole new paradigm in the book printing/publishing industry. The on-demand model that they instituted drove a new market and increased profitability and efficiencies in what was once an extremely slow to move, unprofitable and waning industry.  One wrought with waste, lost profits and dead inventory. 
+
+
+
+
+As someone with experience in both the retail and production aspects of the apparel and fashion industry, I can attest this is not a too far different state of wellbeing, or lack thereof, from the book printing industry before on demand turned it on its ear.  I hear the conversations that swirls around at industry mixers, global trade events, fashion consortiums/shows and the like.  I read agendas for group groveling sessions and seeing the plaguing questions constantly published related to how the industry gets better, faster, more profitable, able to meet the demands of the consumers and so on and so on and so on…  More so, there seems to be so much empty rhetoric on exactly how, who and what truly innovative and connected solutions, both technology and apparel companies, are implementing to bring their products to market in a more profitable and sustainable manner, breaking from this antiquated, cumbersome and destructive model.  Consequently, we all who keep a pulse on this industry, have witnessed the penalties and loss that has been <anchor id="_GoBack"/>suffered, and continues to paralyze many players in this industry, because they have chosen not to evolve their businesses, by refusing to seek out and embrace a more future proof, updated model (that being, producing a garment, once it is sold vs. producing a garment, based on arbitrary forecasts and predictions of some future state of consumer demand for a specified good which may or may not sell at its projected and profitable price point).
+
+
+
+
+Einstein said, “Insanity Is Doing the Same Thing Over and Over Again and Expecting Different Results…” 
+
+
+
+
+Is this damn industry ever going to change, or just keep up with the platitudes?  Is the technology and services that are ‘provided’ to and that the industry is predicated upon ever going to change, be truly innovative?  Will some white knight hackers ever understand the amount of money that could be made to drive disruptive opportunity, and consequently, create applications that will ‘connect’ the disparate tools that all major in emerging brands in this industry use to design, market, produce and sell their products?  Seriously, anyone, anything going to really change the way one day your flip phone was replaced by typing on a phone via a large piece of glass?  Now, that’s change, and who could argue, that wasn’t successful and perhaps influential???
+
+
+
+
+We know and are familiar with the long forecasted, stale products, ‘broken design, produce and hope to sell at MSRP’ model in the fashion and apparel industry.  The brands and retailers that still prescribe to this archaic model benefit from pigeonholing themselves and their consumers into an outdated, and frankly, dead model, however, the upside for them they believe is in focusing on the cheaper aspects of this existing model (mention Supply Chain practices???), and yes, they usually do not pay attention to, or fully comprehend what <ulink url="https://www.investopedia.com/terms/u/unitcost.asp%20">unit cost</ulink> is.  Furthermore, they are risk averse and don’t want to fully pursue the value and increased profits of offering something curated and chosen by the consumer, produced by them utilizing an on-demand methodology.
+
+
+
+
+These are the laggards that are avoiding the subscription economy and the ones who’ll ultimately go the way of the dinosaur in this new age of retail in fashion and apparel.
+
+
+
+
+Also keep in mind again this model of on-demand is <ulink url="https://www.youtube.com/watch?v=lkguVjS_WrE&amp;feature=youtu.be">nothing entirely new</ulink>!  For years thought leaders have talked about driving this type of business model in the global fashion of and apparel industry.  Given this isn’t a completely new concept, it should not be that challenging to fast forward and push the on-demand revolution, as is simply makes some much financial sense in several regards.  Furthermore, it doesn't necessarily require massive venture capital or technology services or a viral marketing scheme, it simply requires identifying the barrier(s) and finding a way around it – we have done this with OPM and PAAT.  And, as the industry realizes that this on-demand model is gaining momentum, which is has in recent years, more lemmings will follow this more profitable and progressive model.  
+
+
+
+
+Although who knows?  If we use history as our guide, something must give, and there will be more reticence in the near future than acceptance, so let’s see and cheer for the innovators who want to modernize and the forward thinkers who want to seize the opportunity and understand the myriad of benefits on-demand can most assured provide.
+
+
+
+
+So, getting back to our main objective, what does on demand really mean and given the claim made above regarding its pervasiveness, where does it, or rather, doesn’t exist?
+
+
+
+
+While they are not to confused, on-demand, from my/our perspective shares its existence thanks in part to both the subscription and sharing economy.  Maybe there will be more on this later, maybe not, either way, back to On-Demand.  Those two other concepts are something for you the reader to think about and consider… 
+
+
+
+
+Have you ever heard of Spotify, Starbucks, Hulu, StitchFix, Grub Hub, Pandora, Lyft, Airbnb, TaskRabbit, Netflix and the list goes on…???
+
+
+
+
+Think about the world we live -- you need your dog walked and fed, you want your car washed, you want to listen to a song that was your favorite in high school, you want a custom made latte, someone to mount shelving in your garage, there is an app to enable all of these products and services to be brought to fruition, data stored somewhere to enable this; organizations, individuals and solutions at the ready, with inventories of product and/or data, services to meet your personalized and immediate requests, made and executed upon or delivered specifically for and to you-
+
+
+
+
+BUT, do you really know what on demand means, and if this is so prevalent, then what is up with this industry??? (revisit w/opining later)
+
+
+
+
+On demand means the consumer has the ability to choose a product or service (or create one themselves) from their favorite brand or organization, personalize their order and not be forced to settle for something that maybe isn't personally curated to their tastes or desires.  The concept of on-demand also assumes that the aforementioned consumer receives that good or service in a relatively small amount of time.
+
+
+
+
+Think about it, on demand companies such as Spotify, Grub Hub, Pandora, Netflix, Hulu even your local cable company…what do you want to watch, hear, eat, and so forth?  Think is doesn’t exist, think again!
+
+
+
+
+On demand is also going above and beyond normal customer expectations by making a service or product distinctive and offering new and existing partners and clientele not just what you think they'll want now, but things that you believe they could want available to them in the future – look at the Starbucks model, how many types of lattes, tea, blended drinks, smoothies, etc. can you on-demand order for yourself (86k+ combos)? This mind you started with basic coffee, or to some, brown caffeinated water.  In 1971 Starbucks was created, as a coffee bean roaster, named after a famous character in Moby Dick…they sold no coffee, coffee drinks and the like for the first several years of their existence.
+
+
+
+
+However, about 10 years after their humble beginnings one of the founders of Starbucks hired a marketing guy named Howard Schultz, and shortly thereafter on a business trip to Milan, Schultz had his ‘ah-ha’ moment visiting and watching how cafés there operated.  Then in 1987 the owners of Starbucks decided to sell, Schultz wanted it to drive his vision, consequently raised money (buying SBUX for approx. $3M) on the promise of opening an additional 125 stores in the next 5 years, and well, you know where this goes from here…on-demand, personalized products, sold at a premium price, AND delivered quickly.  AND, if it’s not done right the first time, it will be done however many times till the customer is thrilled to pieces.  How’s that for a foundation to create a <ulink url="https://en.wikipedia.org/wiki/Net_Promoter">NPS?</ulink>
+
+
+
+
+On that note, on demand also has to do with immediacy -- meaning not in an hour or not in 3 weeks you really can't say a service, or a product offering is on demand if you cannot provide what is being demanded when it is being demanded, or can you, and what is a reasonable amount of time based on the good or service you are offering? (Opine answer, 5 business days in this industry)
+
+
+
+
+Before we jump into the benefits this could offer the fashion and apparel industry, let’s go back for a moment and look at the hospitality sector and specifically the restaurant industry.  For the On-Demand provider there's also tremendous value in this because it does not leave enough space or time for a potential customer to look elsewhere for what he or she believes may be a better option than your service and/or product, this gives the on-demand provider a major competitive advantage.  Of course, this presents its own challenges for the vendor.  Think about maintaining inventories of scale, warehousing and the logistics of picking it up and shuffling supplies and inventories back and forth through third parties, the goods and or services which you offer that comprise your value-added offering of being an ‘On-Demand’ business.  Of course, this is considering an ODMing provider will be offering variations, different styles or, let’s say metaphorically, menu items, ordered on demand and in a quantity the end consumer wants.
+
+
+
+
+(What is there was a connected community/ecosystem and/or network where all of these ‘ingredients, being thread, fabric or bread, salmon existed and where accessible)?  Develop this more?
+
+
+
+
+Do you know who consistently lands at the top of the list yearly when America’s best restaurants are rated?
+
+
+
+
+Need to discuss more the TCF model…
+
+
+
+
+***
+
+
+
+
+We are in the process of and then uncovering it we feel that digitization in automation -- this especially in the fashion apparel industry. 
+
+
+
+
+As opposed to, something that is personalized. For now, we'll just talk about so examples would be hospitality industry also 
+
+
+
+
+The most popular restaurant in America 
+
+
+
+
+SUPPLY CHAIN AND INVENTORY STOCK COULD BE MOST CRITICAL FACTOR
+
+
+
+
+COTTON, T-SHIRT- MANUFACTURING EXAMPLE – WTF?!?
+
 # FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
 > fixme
+
 
 
 
@@ -10675,6 +11087,7 @@ Our goal is to make it as easy as that for Apps for work and as it is for Apps o
 Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
 
 **You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
+
 
 
 
@@ -10810,6 +11223,7 @@ Join us in truly utilizing the existing tools, solutions, programs and technolog
 the data that exists to create a more profitable, responsible, equitable and environmentally conscious
 FAF industry; it’s an agnostic and open network which rewards all participants; please gain further
 understanding of our mission and the .STP by reviewing our FAQ’s and Technical Schematic below.
+
 
 
 
@@ -11290,6 +11704,7 @@ ideas while you’re there.
 
 
 
+
 # FILE:[FAQs-Big-Picture](FAQs-Big-Picture) 
 Apps For Work make it as easy for you to solve your problems on work computers as it is to solve problems on your phone.
 
@@ -11396,6 +11811,7 @@ PAAT will permit manufacturing only upon payment).
 
 
 
+
 # FILE:[FAQs-Making-Money](FAQs-Making-Money) 
 1. **How are my company’s solutions monetized with A4Ws?**
 Answer:  A4W’s are commercialized once a product is made and each “contributor” to that product is
@@ -11473,6 +11889,7 @@ Answer:  The [foundational technologies](Programming-System) we use are the Java
 Tomcat), and the Internet (the connect between computers that invoke from one computer, programs
 that run on another). Implementations are likely to use other commonly known web oriented
 technologies - such as JavaScript, HTML etc., SQL and so on.
+
 
 
 
@@ -11594,6 +12011,7 @@ Java programmer knows).
 
 
 
+
 # FILE:[FAQs-Technical-Questions](FAQs-Technical-Questions) 
 
 
@@ -11696,6 +12114,7 @@ pieces that make up the garment.
 
 
 
+
 # FILE:[Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) 
 
 ### Your process is automated from order through shipping the completed garment. Tell us about that technology.
@@ -11735,6 +12154,7 @@ anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 
   
   
+
 
 
 
@@ -11842,8 +12262,10 @@ Webinar Questions
 
 
 
+
 # FILE:[Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book) 
 > fixme
+
 
 
 
@@ -11868,6 +12290,7 @@ Webinar Questions
 #### [Technical details for A4W registration](Technical-details-for-A4W-registration)
 #### [VDY-3D-file-parsing](VDY-3D-file-parsing)
 #### [Part Diff](Part-Diff)
+
 
 
 
@@ -12024,6 +12447,7 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
 # FILE:[Use-Cases](Use-Cases) 
 ## Use Cases
 We want the STP to be used by other programmers. Therefore it should be simple to use, at least for simple tasks.
@@ -12036,6 +12460,7 @@ For adding new use cases there is [a template in the repository](https://github.
 
  1. [Converting Measurements](Converting-Measurements)
  2. [Changing Style Size](Changing-Style-Size)
+
 
 
 
@@ -12263,6 +12688,7 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+
 # FILE:[VDY-3D-file-parsing](VDY-3D-file-parsing) 
 Commits made in **mohit-xml-vdy** branch contain the following files:
 
@@ -12295,6 +12721,7 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 * `asIterable()` wraps each subpart individually before returning.
 
 ***
+
 
 
 
@@ -12414,6 +12841,7 @@ For most items it's simple multiplying with a factor or doing a scale transform,
 2. We should not expect to do that which is intrinsically impossible: Either the valueType knows how to do it to the value, or the Wrapper knows how to do it, possibly by depending on what valueTypesdoes know. (like isGeometry() or get parts() [and return parts as PHYSICAL_LENGTH?].
 
 If neither party knows, it can't be done, and the question becomes can we detect failure and if we can what do we do about failure (failure silently, throw an exception, ...)
+
 
 
 

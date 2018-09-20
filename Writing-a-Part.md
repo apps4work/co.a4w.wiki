@@ -124,6 +124,7 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
+
 ***
 [Prev: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) \| Writing-a-Part \| [Next: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
 Referenced by  [Contents](Contents) | [index](index) | [Traversing-a-Part](Traversing-a-Part) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  

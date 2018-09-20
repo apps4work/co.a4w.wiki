@@ -14,3 +14,8 @@ The purpose of the first prototype was
 The test result was positive. A tote, fully loaded, would hang on a static hanger consisting of a steel H with the top of the H in the tote's lip. The prototype autotote could pick up the tote on to its own H (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
 
 As seen in the picture the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
+
+***
+[Prev: Autotote-Prototypes](Autotote-Prototypes) \| Autotote-Prototype-1 \| [Next: Autotote-Prototype-2](Autotote-Prototype-2)  
+Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index)  
+

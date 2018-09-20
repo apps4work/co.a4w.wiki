@@ -79,6 +79,13 @@ Ideal-Conveyor-Based-On-Demand-Factory
 Autototes
 AutoTote-Traffic-Management
 Autototes-Technical-Design
+Autotote-Prototypes
+Autotote-Prototype-1
+Autotote-Prototype-2
+Autotote-Prototype-3
+Autotote-Prototype-3
+Autotote-Sensor-Challenges
+
 OPM-Software-Structure
 OPM-Ingestion-Process
 Order-Consolidation
@@ -137,6 +144,7 @@ Kirby-Best
 Bill-Barnes
 Tribute-to-Michael
 Nicole-Woodis
+Matthews-Take
 
 Chapter-of-stuff-that-needs-to-find-a-place
 

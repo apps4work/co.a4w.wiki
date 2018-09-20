@@ -97,7 +97,8 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
 ***
-[Prev: Autototes-Technical-Design](Autototes-Technical-Design) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Autototes-Technical-Design](Autototes-Technical-Design) | [Contents](Contents) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
+[Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
 
