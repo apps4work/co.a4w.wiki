@@ -1,8 +1,13 @@
 # Prototype 1
 The purpose of this prototype was
 
-1. To test the AhAh idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
+1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
 
-2. To test the tricycle configuration for the wheels, with a single drive & steering wheel, and two passive wheels, an with the wheels approximately in the footprint of the tote. Robots experts poo-poo tricycle desogns, because they are less stable than four wheels designs, and so tip over in difficult terrain. But we don't have difficult terrain; we have fairly smooth, horizontal, level, concrete factory floor. Concentrating the active behavioir into a single wheel should have cost benefits, and in particular is far less demanding on the wheel infrastructure to travel in a straight line (which is the tote's most frequent activity) than a pair of active wheels (plus one or two dolly wheels) that must be turn in _exact_ consistency to move i a straight line.
+2. To test the tricycle configuration for the wheels, with a single drive & steering wheel, and two passive wheels, an with the wheels approximately in the footprint of the tote. Robots experts poo-poo tricycle designs, because they are less stable than four wheels designs, and so tip over in difficult terrain. But we don't have difficult terrain; we have fairly smooth, horizontal, level, concrete factory floor. Concentrating the active behavior into a single wheel should have cost benefits, and in particular is far less demanding on the wheel infrastructure to travel in a straight line (which is the tote's most frequent activity) than a pair of active wheels (plus one or two dolly wheels) that must be turn in _exact_ consistency to move i a straight line.
+
+3. To test whether a tote can be held by it's lib. THe industry standard totes have ~0.5 inch plastic lip at the top on all four sides. The prototype is holding the tote with two steel prongs under the lip on the short side. The tote in the picture is full of papers and weights ~3.7 Kg, and is considerably heavier than a tote loaded with a garment working-in-progress.
 
 ![](images/autotote_prototype1.jpg)
+
+The test result was positive. It could pick up the tote (with the pickup mechanism operated by hand), and moved and turned (by hand) on the factory floor with tipping or dropping the tote.
+
