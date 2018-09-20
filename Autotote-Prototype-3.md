@@ -15,9 +15,9 @@ The test result was not totally successful.
 
 1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
 
-2. The chain lift mechanism worked, also suffered from in adequate motor power, by more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of fthe tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
+2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
 
-2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the challenges we have with sensors.
+2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
 
 
 I concluded from this third prototype that it's time to get some real hardware experts involved.
