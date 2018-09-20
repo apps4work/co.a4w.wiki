@@ -11,5 +11,6 @@ The purpose of the first prototype was
 
 ![](images/autotote_prototype1.jpg)
 
-The test result was positive. It could pick up the tote (with the pickup mechanism operated by hand), and moved and turned (by hand) on the factory floor with tipping or dropping the tote.
+The test result was positive. It could pick up the tote (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
+As send in the picturem the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
 
