@@ -30,12 +30,18 @@ We discovered this was not because the tools weren't suitable for their customer
 We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary or affordable in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
 
 Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it
+### [The Solution](Chapter-2-The-Solution)
+
+Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
 
 The solution we choose is an open competitive Marketplace for tools in contrast to the current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
 
 This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance to not being left behind.
 
 We show how existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer.
+
+### [The Project](Chapter-3-The-Project)
+The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
 The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
@@ -71,12 +77,9 @@ and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- p
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-### [The Solution](Chapter-2-The-Solution)
+ 
 
-Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out, 
 
-### [The Project](Chapter-3-The-Project)
-The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
 ### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
