@@ -34,8 +34,6 @@ Our problem is how to get the existing industry to grasp the On-Demand Business 
 
 ### [The Solution](Chapter-2-The-Solution)
 
-Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
-
 The solution we choose is an open competitive Marketplace for tools in contrast to the current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
 
 This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance to not being left behind.
@@ -44,17 +42,11 @@ We show how existing software technology can be used to the benefit of both the 
 
 ### [The Project](Chapter-3-The-Project)
 
-The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
+
 
 The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
 ### Technical Details
-
-
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
-[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
-or [general purpose](The-Project), 
-into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as would be found in a JSON string.
 
@@ -83,12 +75,12 @@ This is an opportunity for product developers and for those who provide the tool
 
 We describe how early adopters are making contributions to the creation of the network effect, be they data providers, tool providers, or algorithm providers. This is a value-feedback loop among those players, but also one that will offer significant first-mover advantages.
 
+There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
+or [general purpose](The-Project), 
+into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 
-When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity - the On Demand Business](The-On-Demand-Business) 
-and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing [the right problem](The-Big-Problem) the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
-And 
-[IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
  
 
