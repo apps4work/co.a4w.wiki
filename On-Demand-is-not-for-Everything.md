@@ -19,7 +19,9 @@ When Princess Michelle wears a striking new dress that "everyone wants", everyon
 
 Major design houses will watch for trends in the On-Demand business, and will shorten cycle times - using many of the same Apps For Work that drive the On-Demand business - and will be forced to increase customer choice including the number of sizes, and Long Run manufacturers will increase flexibility to be able to serve them.
 
-Garment Component suppliers will see trends first in On-Demand, and will establish credibility, evidence, and data supporting their business value, that will be applied on the Long Run business.
+Garment Component suppliers, with direct access to consumers in On-Demand retail outlets, will see trends first in On-Demand, and will establish credibility, evidence, and data supporting their business value, that will be applied on the Long Run business.
+
+The technology -- the Apps For Work -- that On-Demand Retailers have available to promote, present, select, and customize On-Demand Products will migrate to off-the-shelf products, in somewhat less flexible forms.
 
 The On Demand business will advance the whole industry.
 
