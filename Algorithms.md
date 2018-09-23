@@ -42,5 +42,11 @@ Given canonicalised product specification, such as all the dresses designed, man
 
 > if the idea that an algorithm can design dresses seems impossible to you, remember that it's just a bunch of numbers. As long it is semantically sensible numbers (not just a bunch of 1s and 0s), discovering correlations between the numbers that present dress and the number that represent sales is no different from using numbers to influence elections.
 
+***
+
+Automation is all about Algorithms. Simple or complex algorithms. It is about using software to replace tedious human actions, or actions that require the processing of too much data, too fast, and too much precision for a human to handle.
+
+Creating an automated system is about connecting algorithms together. Programs talking to Programs. Whether the algorithms are fixing historical accidents (like endians and Seam allowance), or future accidents (Version 2 of something), or enabling a granularity of control - as needed by On Demand Manufacturing - or producing product designs and specifications that can be customized to customer requirements with surgical precision, to create higher value products, it is all about algorithms and our ability to efficiently and effective deploy them, and the ability of algorithm creators to appropriate their share of the value created.
+
 
 
