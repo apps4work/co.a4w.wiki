@@ -34,17 +34,17 @@ And every year the net present value of the establish customer base declines a l
 
 There is a point at which the curves cross. Except they don't. At time t in the chart the net present value of the remaining established customer base is equal to the net present value of the future opportunity. That would appeared to be the point at which the accountant flips the decision.
 
-But it's not. The rising curve of Net Present Value of the future opportunity is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to curve C which is just starting off at that point. It doesn't crossover curve A until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new opportunity path, and so on.
+But it's not. The rising curve of Net Present Value of the future opportunity is the rising curve that it would have been had it being invested in. The company that followed the accountants advice and stuck to the established customer base didn't invest in it. Switching over at time t would be switching over to the 'Johny-Come-Lately' curve which is just starting off at that point. It doesn't crossover the 'OLD' curve until time T2. but that's only if the company started investing at time t which it wasn't because at time t established customer path was better then the them comparable new opportunity path, and so on.
 
 The point at which the company would decide to change moves out forever, until the company and its established customer base is no more.
 
-RIP IBM Kodak Etc. This is the same conclusion, although represented in economics, as in [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
+RIP IBM, Kodak, Etc. This is the same conclusion, although represented in economics, as in [The Innovators Dilemma](https://www.amazon.com/Innovators-Dilemma-Revolutionary-Change-Business/dp/0062060244).
 
-If you're a customer that is part of the established customer base all such a company you have to wonder when you should take the leap. 
+If you're a customer that is part of that established customer base of such a company, you have to wonder when *you* should take the leap, and become a defector. 
 
 If you are a customer developing garments or retailing garments or manufacturing garments, the rise of Apps For Work is an opportunity. 
 
-If you're an established provider of software in the Garment industry it is an opportunity but also a threat.
+If you're an established provider of software in the Garment industry it is an opportunity, but also a threat.
 
 
 ***
