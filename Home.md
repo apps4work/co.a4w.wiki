@@ -20,7 +20,7 @@ It is at [http://apps4work.info](https://github.com/apps4work/co.a4w/wiki). FIXM
 
 If you get the wikipedia-problem, come back and read it in the sequence we hope makes most sense. You can see that [here](Contents). 
 
-Or you can take it[a la carte](index).
+Or you can take it [a la carte](index).
 
 ### [The Problem](Chapter-1-The-Problem)
 
@@ -30,6 +30,8 @@ We discovered this was not because the tools weren't suitable for their customer
 We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary or affordable in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
 
 Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it
+
+
 ### [The Solution](Chapter-2-The-Solution)
 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
@@ -41,9 +43,18 @@ This creates a dilemma for the incumbent tool providers. They can ignore the On-
 We show how existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer.
 
 ### [The Project](Chapter-3-The-Project)
+
 The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
 The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+
+### Technical Details
+
+
+There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
+or [general purpose](The-Project), 
+into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as would be found in a JSON string.
 
@@ -65,12 +76,14 @@ In the same way that having Apps work on the phone was not an accident but requi
 
 We have a new way for software - for algorithms that add value to physical products specifications - to appropriate value  for their software, and for the products in the supply-chain, traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
 
+We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
+
+## Conclusion
 This is an opportunity for product developers and for those who provide the tools for product developers and for software creators. It is an opportunity that is well suited to the state of the technology and to the desires of the consumers. It is an opportunity just begging to be taken.
 
 We describe how early adopters are making contributions to the creation of the network effect, be they data providers, tool providers, or algorithm providers. This is a value-feedback loop among those players, but also one that will offer significant first-mover advantages.
 
-We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
-We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
+
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity - the On Demand Business](The-On-Demand-Business) 
 and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing [the right problem](The-Big-Problem) the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
@@ -84,13 +97,7 @@ And
 ### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
-### Technical Details
-We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
 
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
-[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
-or [general purpose](The-Project), 
-into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 ## The Style of This Book
 ![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
