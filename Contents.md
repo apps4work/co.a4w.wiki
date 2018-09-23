@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Sep 23 12:52:51 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Sep 23 17:42:24 EDT 2018. Do not edit this page.
 1. [Home](Home)  (1611 words 1 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (427 words 1 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (770 words 0 FIXME)
@@ -26,7 +26,7 @@
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (454 words 0 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1347 words 1 FIXME)
-1. [Algorithms](Algorithms)  (763 words 0 FIXME)
+1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (15 words 1 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
@@ -140,7 +140,6 @@
 1. [Changing-Style-Size](Changing-Style-Size)  (1066 words 0 FIXME)
 1. [VDY-3D-file-parsing](VDY-3D-file-parsing)  (265 words 0 FIXME)
 1. [Converting-Measurements](Converting-Measurements)  (451 words 0 FIXME)
-
 
 ***
 [Prev: Appendix](Appendix) \| Contents \| [Next: Contents-Kirby](Contents-Kirby)  

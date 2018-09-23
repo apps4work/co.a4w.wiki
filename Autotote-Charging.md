@@ -24,6 +24,7 @@ This would minimize the battery capacity that the autotote had to carry around (
 In effect this is a mechanism for the autotote to swop out its battery, but without requiring an extra physical mechanism to do the swop. 
 
 
+
 ***
 [Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autotote-Charging \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
 Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index)  

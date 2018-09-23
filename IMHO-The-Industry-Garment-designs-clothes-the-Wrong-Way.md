@@ -45,6 +45,7 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
+
 ***
 [Prev: The-Incumbent-Dilemma](The-Incumbent-Dilemma) \| IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  

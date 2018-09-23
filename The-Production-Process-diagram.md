@@ -137,6 +137,7 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
 ***
 [Prev: Strategy](Strategy) \| The-Production-Process-diagram \| [Next: Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Strategy](Strategy)  

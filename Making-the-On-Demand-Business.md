@@ -66,6 +66,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
 ***
 [Prev: The-On-Demand-Business](The-On-Demand-Business) \| Making-the-On-Demand-Business \| [Next: On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
 Referenced by  [Contents](Contents) | [index](index) | [The-On-Demand-Business](The-On-Demand-Business)  

@@ -115,7 +115,7 @@ remove () {
   SOURCE=$1
   if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Prev"`" ] ; then
      
-     head -n-4 $SOURCE.md > ${TEMP_FILE}
+     head -n-5 $SOURCE.md > ${TEMP_FILE}
      cp -pb ${TEMP_FILE} $SOURCE.md
      INFO "old index removed from $SOURCE"
   else

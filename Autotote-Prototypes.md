@@ -8,6 +8,7 @@ I have made and tested three prototypes
 Someof the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
 
 
+
 ***
 [Prev: Autototes-Technical-Design](Autototes-Technical-Design) \| Autotote-Prototypes \| [Next: Autotote-Prototype-1](Autotote-Prototype-1)  
 Referenced by  [Autototes-Technical-Design](Autototes-Technical-Design) | [Contents](Contents) | [index](index)  

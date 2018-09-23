@@ -71,6 +71,7 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 
 
+
 ***
 [Prev: How-To-Get-Paid](How-To-Get-Paid) \| How-to-write-Software-To-Design-Clothes-in-3D \| [Next: Construction-Information](Construction-Information)  
 Referenced by  [Contents](Contents) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [The-Role-Of-3D](The-Role-Of-3D)  

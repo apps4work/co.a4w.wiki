@@ -9,6 +9,7 @@ Should be a fun algorithm to develop for a programmer wishing to get started on 
 
 
 
+
 ***
 [Prev: Autototes](Autototes) \| AutoTote-Traffic-Management \| [Next: Autototes-Technical-Design](Autototes-Technical-Design)  
 Referenced by  [Autototes](Autototes) | [Contents](Contents) | [index](index)  

@@ -26,6 +26,7 @@ Providing there was no load (wheels in the air), the RPi with the appropriate Mo
 
 
 
+
 ***
 [Prev: Autotote-Prototype-1](Autotote-Prototype-1) \| Autotote-Prototype-2 \| [Next: Autotote-Prototype-3](Autotote-Prototype-3)  
 Referenced by  [Autotote-Prototype-1](Autotote-Prototype-1) | [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index)  
