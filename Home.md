@@ -70,6 +70,11 @@ We have a new way for software - for algorithms that add value to physical produ
 
 We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
 
+
+
+### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
+Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
+
 ## Conclusion
 This is an opportunity for product developers and for those who provide the tools for product developers and for software creators. It is an opportunity that is well suited to the state of the technology and to the desires of the consumers. It is an opportunity just begging to be taken.
 
@@ -85,9 +90,6 @@ into open physical product development where the generality of the Part Interfac
  
 
 
-
-### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
-Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
 
 
