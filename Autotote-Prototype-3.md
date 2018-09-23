@@ -26,6 +26,8 @@ I concluded from this third prototype that it's time to get some real hardware e
 
 
 
+
+
 ***
 [Prev: Autotote-Prototype-2](Autotote-Prototype-2) \| Autotote-Prototype-3 \| [Next: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  
 Referenced by  [Autotote-Prototype-2](Autotote-Prototype-2) | [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index)  

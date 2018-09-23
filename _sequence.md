@@ -32,6 +32,7 @@ Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
 The-Digital-Product
+Algorithms
 eco-systems
 Open-Product-Licence
 Apps-For-Work

@@ -1,5 +1,7 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Thu Sep 20 14:26:13 EDT 2018. Do not edit it
+> This page is automatically built on Sun Sep 23 12:52:54 EDT 2018. Do not edit it
+
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
 
 1. [_Footer](_Footer)
 
@@ -11,6 +13,7 @@
 
 1. [Why-does-this-continue-to-happen?](Why-does-this-continue-to-happen?)
 # Not in Book (pages not referenced in _sequence.md ) 
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
 1. [_Footer](_Footer)
 1. [_orphans](_orphans)
 1. [Pleas-for-more-totes](Pleas-for-more-totes)

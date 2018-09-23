@@ -50,3 +50,8 @@ Creating an automated system is about connecting algorithms together. Programs t
 
 
 
+
+***
+[Prev: The-Digital-Product](The-Digital-Product) \| Algorithms \| [Next: eco-systems](eco-systems)  
+Referenced by  [Contents](Contents) | [index](index) | [The-Digital-Product](The-Digital-Product)  
+

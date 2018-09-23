@@ -2,6 +2,7 @@
 
 
 
+
 ***
 [Prev: Order-Consolidation](Order-Consolidation) \| Chapter-x-On-Demand-in-the-Book-Industry \| [Next: Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  
 Referenced by  [Contents](Contents) | [index](index) | [Order-Consolidation](Order-Consolidation) | [The-On-Demand-Business](The-On-Demand-Business)  
