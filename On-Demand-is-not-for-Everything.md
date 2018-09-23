@@ -13,6 +13,16 @@ My socks and t-shirts will always be made by long-run manufacturing, possibly in
 
 Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
 
+Starbucks is an On-Demand Business. But not every up of coffee is made by a Starbucks barista. But the quality of coffee you can by in McDonalds is far better than it was before Starbucks. My office coffee machine makes better coffee, whether or not it uses Starbucks K-Cups. A motorway service station in the UK went from offering black swill to having three Starbucks outlets within 100 ft of each other. Starbucks advanced the whole retail coffee industry.
+
+When Princess Michelle wears a striking new dress that "every wants", everyone will go to an On Demand Business to get it, because that's want they want, and they want it now.  
+
+Major design houses will watch for trends in the On-Demand business, and will shorten cycle times - using many of the same Apps For Work that drive the On-Demand business - and will be forced to increase customer choice including the number of sizes, and Long Run manufacturers will increase flexibility to be able to serve them.
+
+Garment Component suppliers will see trends first in On-Demand, and will establish credibility, evidence, and data supporting their business value, that will be applied on the Long Run business.
+
+The On Demand business will advance the whole industry.
+
 
 
 
