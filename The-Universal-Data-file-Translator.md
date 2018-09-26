@@ -24,7 +24,29 @@ This is from [https://www.astm.org/Standards/D6673.htm](https://www.astm.org/Sta
 > 1.2 The file format for the pattern data exchange file defined by this standard (Practice D6673) complies with the Drawing Interchange File (DXF) format. Autodesk, Inc. developed the DXF format for transferring data between their AutoCAD(r) product and other software applications. This standard documents the manner in which pattern data should be represented within the DXF format. Users of this standard should have Autodesk, Inc.'s documentation on Drawing Interchange Files, found in the AutoCAD Reference Manual, in order to assure compatibility to all DXF format specifications. The AutoCAD Version 13 DXF specification is to be used. The file format for the grade rule table exchange file is an ASCII text file.
 
 
-The paragraphs speak eloquently to why this should be considered an anachronism. 
+The paragraphs speak eloquently to why this should be considered an anachronism, not only in details, but also in the general principle of a "standard data file". 
 > fixme
+
+1. The Computer Science information representation as advanced greatly in DXF was originally introduced in December 1982 as part of AutoCAD 1.0. In particular the million fold improvement in price-performance of memory and storage has afforded the luxury of a more self-descriptive syntax, which makes extensibility much easier. And there is no need of a specialist syntax; JSON or XML is good enough.
+
+2. There's no way a dxf file is "a digital product specification". The limitations are spelt out in the description above. While the information contained in DXF file is part of information required, it is a disconnected from the other information. Construction information is the most obvious missing data.
+
+3. But the condemning factor is that it _is_ a file format. Consider how the web works in practice. Servers send files, in the HTML format, to browsers. Currently the leading edge is HTML5 - although the numbering system is quirky and includes, for example, quirk-mode HTML. Servers and browsers are engaged in  a literally non-stop evolution. Nobody says "Stop the Internet; everyone must upgrade to the next level of HTML". Servers have to deal with browsers that are behind or ahead in their support and browsers have to deal with servers that are behind or ahead of them.
+
+Sometimes the answer is that "It wont work" ... crank up a copy of Netscape, if you can find one, and point it at the latest SPA Website. It wont work. Sometimes it will degrade gracefully, but most often, if the gulf isn't too wide, it will be do a decent job of operating acceptably correctly.
+
+Invariably this is because some programming has been inserted in the flow - either on the server-side or the browser side - to handle the differences. Packages such as jQuery are there so that javascript programmers don't have to worry about browser differences. If you look a the source of most leading edge HTML pages they do little more than name the Javascript program should be run that will determine what the page looks like and how it behaves.
+
+I suspect if we re-architected the web with today's knowledge, a webpage would simply be the name of a (javascript) program that is to be downloaded and executed.
+
+Programs solve problems.
+
+If a replaced for the DXF file format were invented, perhaps addressing the limitations listed in its description, programs would have to be written and inserted into the flow, to solve the problems created my the new version.
+
+A4W reverses this. It is build on the principle that programs solve problems, that programs are the creators of recipients of data, and that data file formats can be few or many, and are a matter of convenience for programs if and when they need them, but are a distraction - a detour - that should not be force upon the programs. 
+
+Consider, for example, how a javascript program handles a JSON "file". ...
+> fixme - I wrote this already. Where?
+
 
 
