@@ -6,9 +6,9 @@ What our solution does is breakdown the problem into parts that are individual p
 
 There is also a short-cut. The short-cut is attractive - in that it is short (smaller initial investment), but it is also a dead end (lower later returns). The returns on the short are linear with the investment; the returns on the A4W solution are exponential with the investment.
 
-The short cut is a bi-lateral translator. Suppose, for example, that there are 6 data file formats, L, G, H, B, M, and X for containing substantially the same information -  sewn product specification for example. A bilateral translator would be a translator from one of them, say G, to another, say H. Note that this is different from a translator from H to G, and that there are 240 bi-lateral translators, for these 6 formats. If you need only only of these 240 translators is is definitely cheaper to create in unique bi-lateral translator, than it is to do anything to solve the full problem.
+The short cut is a bi-lateral translator. Suppose, for example, that there are 6 data file formats, L, G, H, B, M, and X for containing substantially the same information -  sewn product specification for example. A bilateral translator would be a translator from one of them, say G, to another, say H. Note that this is different from a translator from H to G, and that there are 72 bi-lateral translators, for these 6 formats. If you need only only of these 72 translators it is definitely cheaper to create in unique bi-lateral translator, than it is to do anything to solve the full problem.
 
-The ASTM DXF file is a example of an attempt solve the general problem without 240 bi-lateral translations. 
+The ASTM DXF file is a example of an attempt solve the general problem without 72 bi-lateral translations, that dates back several decades. 
 
 
 
