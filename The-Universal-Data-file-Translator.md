@@ -45,8 +45,8 @@ If a replaced for the DXF file format were invented, perhaps addressing the limi
 
 A4W reverses this. It is build on the principle that programs solve problems, that programs are the creators of recipients of data, and that data file formats can be few or many, and are a matter of convenience for programs if and when they need them, but are a distraction - a detour - that should not be force upon the programs. 
 
-Consider, for example, how a javascript program handles a JSON "file". ...
-> fixme - I wrote this already. Where?
+As described [here](Canonicalization-of-Data#syntax) programs don't work with data files. They work work with programming objects.
+> fixme 
 
 
 
