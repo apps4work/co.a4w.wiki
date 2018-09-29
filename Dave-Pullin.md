@@ -2,6 +2,19 @@ I am Dave Pullin and I am weird -- if only because I regard weird as a complimen
 
 I come from an unbroken lineage of ancestors, many of whom were farmers, including my father, and my siblings, and everybody I knew as a child.
 
-My mother describes my childhood, not in terms of my incessant inclination to take things to pieces to find out how that worked, but her relief the first time I put something back together so that it still worked. (If she knew what I has actually doing her relief should have been that I didn't burn the house down or electrocute myself).
+My mother describes my childhood, not in terms of my incessant inclination to take things apart to find out how that worked, but her relief the first time I put something back together so that it worked. (If she knew what I has actually doing her relief should have been that I didn't burn the house down or electrocute myself).
 
-Then I became weird by doing something normal. I went to university and was the first person in my family to get a degree. But for the son of a farmer who didn't finish grade school and a mother who was notoriously bottom of her class, I kinda hit the ball out the park. I went to one top universities in the world - Cambridge - joined the Cavendish Laboratary - one of the Physics departments in the world, and was top of my class in Theoretical Physics. I feel a little like 
+Then I became weird by doing something normal. I went to university and got a degree. I was the first person in my family to do; it wasn't normal.  But for the son of a farmer who didn't finish grade school and a mother who was notoriously bottom of her class, I kinda hit the ball out the park. I went to one top universities in the world - Cambridge - joined the Cavendish Laboratary - one of the Physics departments in the world, and was top of my class in Theoretical Physics. 
+
+I feel a little like Forrest Gump. 
+I didn't know the weird looking guy I met on the stairs every day as a result of our synchonized coffee habit, but I recognized his picture in the Cambridge Evening News when he won a[rize. It was a foriegn prize, so it only made the back page. It was Brian Josephson and he'd won that year's Nobel Prize for Physics. 
+
+During my time at the Cavendish, the department got 8 new Nobel prize winners. (and, ironical, none since that time!). 
+
+I met the guy in a cafeteria whose lack of control over his arms made spaghetti a really bad choice of meal. I encountered him later in life when, as IBM UK's Director of Software I had programmers working on how he would control a computer when he lost remaining small ability to move a finger. They were developing cursor control based eye movements.
+
+Stephen Hawking's predecessor as Lucasian Professor of Mathematics was, of course, Isaac Newton, so when the department boasts of the achievements of its alumni includes the discovery of Gravity, black holes, splitting the atom, and, interesting for my future career, the invention of computers - Charles Babbage.
+
+Stephen Hawking's successor as Lucasian Professor of Mathematics was another student working for the same advisor, Professor Richard Eden and I was and he formulated Super String Theory. I discovered from Richard's autobiography that Richard did not consider him to be the smartest student. Modesty forbids ...
+
+More interestingly, as physic
