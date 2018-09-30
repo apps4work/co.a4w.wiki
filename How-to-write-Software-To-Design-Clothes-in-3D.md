@@ -8,7 +8,7 @@ The state of the art for designing in 3D is
 
 If you dont like the result, go back to #1, rinse and repeat.
 
-Show a millenial a 3D picture of a dress, that she's should wants to be a bit shorter, and she will stick her finger on the screen at hem, swipe her finger up and winder why the hem doesn't move with her finger.
+Show a millenial a 3D picture of a dress, that she's wants to be a bit shorter, and she will stick her finger on the screen at hem, swipe her finger up and wonder why the hem doesn't move with her finger.
 
 It should. Obviously.
 
