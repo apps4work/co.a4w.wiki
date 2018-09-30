@@ -35,8 +35,8 @@ It's important to understand how humans make decisions.
 
 The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
 
-Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their gut makes good decisions. They know that because their gut tells them. 
-> fixme : replace 'gut' sentences with quotes from Stephen Colbert a the White Correspondents dinner saying the same thing. + link to youtube video
+Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. [They make their decisions with their gut.](https://youtu.be/2X93u3anTco?t=111) And their gut makes good decisions. They know that because their gut tells them. 
+
 
 This means human decision-makers to distain facts especially when they are precise and in the form of data. They are not interested in rule or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells them.
 
