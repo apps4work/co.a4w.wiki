@@ -9,7 +9,7 @@ It's not for the want of trying. There many companies offering software and webs
 
 But that is not that problem. [Designing in 3D isn't rocket science.](How-to-write-Software-To-Design-Clothes-in-3D)
 
-These are algorithms. To the extent that they are finding traction difficult, they are starving for input, and that lack consumers for their output. 
+These are algorithms. They are finding traction difficult, because they are starving for input and that lack consumers for their output. 
 In a world that has hundreds of thousands of clothes patterns
 
 > fixme LINK TO/FROM CSS McCalls Simplicity?????
