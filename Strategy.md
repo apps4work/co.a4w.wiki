@@ -9,14 +9,15 @@ In my career, I learnt three things about [strategy](http://dilbert.com/strip/20
 
 Dilbert knows what a strategy is.
 ![we dont do that](images/we-dont-do-that.jpg)
-> fixme insert that dilbert comic strip about strategy. (I cant find the whole strip of which this is the key frame. This is better)
-![cups](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6)
+>sidebar 
+>![cups](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6)
 
 A strategy is a decision **not** to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
 
-> fixme, side bar on what a brainstorm isn't. ref de Bono (the following isn't the best)
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt)
+>sidebar 
+>### what a brainstorm isn't. ref de Bono (the following isn't the best)
+>![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt)
 
 ## Strengths and Weakness
 "Strengths and Weakness" is the typical start of a strategy brainstorm, particularly when looking at then opposition.
@@ -34,12 +35,12 @@ Exploiting the technology of the times, the defending King would his valuables -
 The Castle was build with the strongest walls it was possible to be build, and the attacking King who do everything he could to  breach those walls. 
 "Everything he could" - that means he didn't have a strategy.
 
-### The ugly strategy
+### The Ugly strategy
 His Strengths and Weakness's brainstorm would rapidly determine that the Strengths are the walls, and would eventually figure out that weaknesses where the doors. Doors are, by definition, breaches in the walls. Placed designed for doing exactly what the attacking King wants to do: enter the Castle.
 
 So his strategy might be, not to attack the walls, but to attack the doors - the weaknesses. See: it is now a strategy because it contains "not". It is just not a good strategy.
 
-### The good strategy
+### The Good strategy
 It is not a good strategy because the defending King can do "Strengths and Weaknesses" and come up with the same conclusion.
 And he can do something about it: he puts extra defenses on the Doors. Draw bridges, portculless, boiling oil, and extra soldiers.
 
@@ -66,9 +67,10 @@ All action planning should start with the one same question "What am I trying to
 If you dont know what you are trying to do it is extremely unlikely you will come up with the best way to do it.
 
 (Of course not knowing, or declaring, what you are trying to do is an excellent way of hiding, from yourself or others,  that fact that you don't know how to do it. See [Human decision making](Humans-in-Automation))
-![clear strategy](http://pix.makestrides.org/cartoons/Dilbert_Clear-Strategy.jpg)
+>sidebar
+>![clear strategy](http://pix.makestrides.org/cartoons/Dilbert_Clear-Strategy.jpg)
 
-The Attacking King is probably trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
+The Attacking King is trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
 While the gold and daughter are fiercely defended, or, imprisoned by the Seige, the bulk of the wealth is largely undefended, and up for grabs.
 
 So the Attacking King grabs them, and the Defending King fires his Defense Strategy Consultant. (The purpose of Consultants is to agree with the client until the client turns out to be wrong and then be fired because it was "his idea")
@@ -83,7 +85,7 @@ His best strategy is to get together with the Defending King, organize the count
 
 That's our strategy.
 
-![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
+>sidebar![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
 
 
 
