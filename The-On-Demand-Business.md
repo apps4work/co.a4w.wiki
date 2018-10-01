@@ -9,6 +9,7 @@ Once Upon a Time printing was performed by a printing press. It made repeated im
 
 But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or whether it prints different pages.
 
+## The adoption of Technology
 
 The adoption of Technology has an interesting pattern. The first thing that people use new technology for is doing old thing in some better way.  And then someone reconceives what it is you were trying to do and creates a new way of achieving it that can only be achieved with a new technology.
 Often the first form of adoption is a minor transform whereas the second form is the major transformation.
@@ -35,6 +36,8 @@ The traditional approach to those titles was not to print them. They just weren'
 
 If they were worth printing then it was a highly speculative business because printing one copy was too expensive and too slow and while printing 'the minimum economic quantity' lead to warehousing costs and typically to many copies that got destroyed.
 LSI, with its ability to print a book faster than you can pick a copy off the shelf, opened up a whole new business area which enabled titles to be economically printed. As well as eating into the lower the volume and all titles that would have been printed by conventional printing prices and stored in warehouses.
+
+## Garment Manufacturing
 
 Clothes manufactured not just by machines but by machines controlled by computers are obviously analogous to printing books.  But there is an important difference. The consumer wants to read the same book as other people are reading if it's supposed to be the same book. Clothes consumers either don't care whether they're wearing similar clothes to somebody else but they care that their clothes fits their unique body, or they actively don't want to be wearing clothes that look like the same clothes as someone else. 
 
