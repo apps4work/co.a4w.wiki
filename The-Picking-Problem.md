@@ -1,11 +1,8 @@
 
 What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
 
-> fixme: sidebar
+> sidebar
 If the process of making a garment is to chop up a sheet of cloth and then sew the pieces back together again, why not miss out both steps? See [The Role of 3D](The-Role-Of-3D).
-> fixme: end side bar
-
-
 
 In long-run manufacturing it isn't. The cutter cut may be 10, may be as much as 250, plies (layers) of cloth, using a layout that has been optimzed to jam as many left-leg peices as can be fitted on the table. The Picker (person) simply picks up a few of these piles and takes them to sewers. Nothing complicated. 
 
