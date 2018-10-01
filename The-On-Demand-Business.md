@@ -9,7 +9,7 @@ Once Upon a Time printing was performed by a printing press. It made repeated im
 
 But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or whether it prints different pages.
 
-## The adoption of Technology
+## The Adoption of Technology
 
 The adoption of Technology has an interesting pattern. The first thing that people use new technology for is doing old thing in some better way.  And then someone reconceives what it is you were trying to do and creates a new way of achieving it that can only be achieved with a new technology.
 Often the first form of adoption is a minor transform whereas the second form is the major transformation.
