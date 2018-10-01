@@ -27,9 +27,9 @@ Or you can take it [a la carte](index).
 We had a problem with automating manufacturing. Even though we used the best tools in the industry, it was nearly impossible to get them to do the automated manufacturing we wanted. 
 We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
 
-We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary or affordable in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
+We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
 
-Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it
+Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problme, does not mean you have to solve it. Just because tere is a hole in the market, doesn't mean there is a market in the hole.
 
 
 ### [The Solution](Chapter-2-The-Solution)
