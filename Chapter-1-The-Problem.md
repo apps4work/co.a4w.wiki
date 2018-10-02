@@ -3,8 +3,10 @@ We cobbled together a solution, while wondering why everyone else in Automated M
 
 Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - may be Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
 
-When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity: for [the On Demand Business](The-On-Demand-Business) 
-and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing [the right problem](The-Big-Problem) the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
+When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](The-On-Demand-Business) 
+and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
+
+At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing [the right problem](The-Big-Problem) the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
