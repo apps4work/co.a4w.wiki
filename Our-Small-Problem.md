@@ -10,7 +10,7 @@ Now we had a fancy top-of-the-line high-speed numerically-controlled cutter, and
 
 And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - just needed to know where to send totes.
 
-So my job was simply to join the parts together. All but the RBT system being bought from the same vendor, the leading integrated Automation company..
+So my job was simply to join the parts together. All but the RBT system being bought from the same vendor, the leading integrated Automation company.
 
 That was the small problem. It should have been a weekend job; maybe a week.
 
@@ -30,9 +30,9 @@ From the very outset, we were in the the **On Demand Business**. Our customers o
 
 I use quotes around "SKUs" because the term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs", the majority of which had never been made, but not a single item in stock. 
 
-While the steps you go through to make a garment are the same in the On Demand Garment Manufacturing are the same as in the Long Run Manufacturing, and the same in 1-Off garment manufacturing, the _carnality_ is very different, which means the automation needs are very different.
+While the steps you go through to actually make a garment in On Demand Garment Manufacturing are the same as in Long-Run Manufacturing, and even are the same as in 1-Off garment manufacturing, the _cardinality_ is very different. And this means the automation needs are very different also.
 
-I'm not talking about the obvious carnality differences  with 1-Off manufacturing.
+I'm not talking about the obvious cardinality differences  with 1-Off manufacturing.
 My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. 
 There are $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
 There's a recent fashion trend to put Numerically Control Cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesman, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
