@@ -26,7 +26,11 @@ IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way
 Chapter-2-The-Solution
 Strategy
 The-Production-Process-diagram
+
 Introduction-To-The-On-Demand-Business
+The-On-Demand-Sectors
+Virtual-Scanners
+
 The-On-Demand-Business
 Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More

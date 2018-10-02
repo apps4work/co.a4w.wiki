@@ -1,16 +1,16 @@
-Whole file automatically generated on Sun Sep 23 17:42:46 EDT 2018. Do not edit it
+Whole file automatically generated on Tue Oct  2 12:23:40 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
 _How Apps For Work revolutionize Physical Product Development_
 
 ***
 
-![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
+>sidebar![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
 
 ## Start Here; Read This First
-> The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
+>sidebar The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
-> My goal is that this page is best one-page version of the whole story that we can write. And it links to the chapters, for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
+>sidebar My goal is that this page is best one-page version of the whole story that we can write. And it links to the chapters, for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
 
 ## How do you take your book?
 This is an On Demand Business book so we intend to deliver What you want, How you Want it, When you want it.
@@ -18,7 +18,7 @@ This is an On Demand Business book so we intend to deliver What you want, How yo
 You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, wipe the page on your e-book, or use a manual page turner for the dead tree edition.
 
 Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. 
-It is at [http://apps4work.info](https://github.com/apps4work/co.a4w/wiki). FIXME MAKE SURE THAT THE PRINTED URL ADDRESS IS CORRECT IN THE BOOK AND WORKS !! 
+It is at [http://apps4work.info/book](http://apps4work.info/book). 
 
 If you get the wikipedia-problem, come back and read it in the sequence we hope makes most sense. You can see that [here](Contents). 
 
@@ -29,9 +29,9 @@ Or you can take it [a la carte](index).
 We had a problem with automating manufacturing. Even though we used the best tools in the industry, it was nearly impossible to get them to do the automated manufacturing we wanted. 
 We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
 
-We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary or affordable in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
+We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
 
-Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it
+Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problme, does not mean you have to solve it. Just because tere is a hole in the market, doesn't mean there is a market in the hole.
 
 
 ### [The Solution](Chapter-2-The-Solution)
@@ -50,7 +50,7 @@ The Project is the means by which we can bring this to fruition. At its core it 
 
 ### Technical Details
 
-The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as would be found in a JSON string.
+The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as are in a JSON string.
 
 It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to problems, including those inherent in Data File formats, is programs talking programs.
 But the program can be manifested as file which makes did easy for people and systems to evolve from current practice to the future systems. 
@@ -58,17 +58,17 @@ But the program can be manifested as file which makes did easy for people and sy
 Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
 
 Our solution is not Magic. It does not instantly make any program be able to speak to any other program.  
-In particular programs can only work on data for which they understand it's the semantics of that data. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects/
+In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
 This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
 
 Our solution breaks down the infinite schema problem into a series of finite schema problems starting at the most primitive JSON data types, through to any level of high semantics in the form of what we call typed JSON, which means schema names at any level of the hierarchy within the JSON.  It breaks down the infinite problem into a series of finite problems that we can be solved independently by interested participants, and where conflicts exist it can be solved in the only way that computers can solve complex which is with a program to translate one to the other.
 
-We chose infrastructure in order that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as I've got an app for it.
+We chose infrastructure so that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as I've got an app for it.
 The same core technology that runs apps on Android is used to run Apps for Work. The difference is that Apps For Work primarily run on a work computers/servers with an interface to a human, when necessary, using is a browser. 
 
-In the same way that having Apps work on the phone was not an accident but requires the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention:   little more than drawing the lines on a road to establish Lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the apps for work cost for would be very challenging but it's all been done, and is supported by major software organizations it is battle-tested over the last 20 years, and, if it matters, it's available in versions that are free and open source.
+In the same way that having Apps work on the phone was not an accident but requires the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish Lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the Apps for Work makes would be very challenging but it's all been done, and is supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
 
-We have a new way for software - for algorithms that add value to physical products specifications - to appropriate value  for their software, and for the products in the supply-chain, traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
+We have a new way for software, specifically for algorithms that add value to physical products specifications, to appropriate value  for their software, and for that software and other products in the supply-chain traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
 
 We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
 
@@ -95,11 +95,12 @@ into open physical product development where the generality of the Part Interfac
 
 
 
-## The Style of This Book
-![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
-
-***
-![dave and kirby](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+>sidebar 
+>## The Style of This Book
+>![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
+>
+>***
+>![dave and kirby](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
 
 
@@ -348,11 +349,8 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
 
-> fixme: sidebar
+> sidebar
 If the process of making a garment is to chop up a sheet of cloth and then sew the pieces back together again, why not miss out both steps? See [The Role of 3D](The-Role-Of-3D).
-> fixme: end side bar
-
-
 
 In long-run manufacturing it isn't. The cutter cut may be 10, may be as much as 250, plies (layers) of cloth, using a layout that has been optimzed to jam as many left-leg peices as can be fitted on the table. The Picker (person) simply picks up a few of these piles and takes them to sewers. Nothing complicated. 
 
@@ -820,7 +818,7 @@ There are good commercial reasons for this 'size blindness': the size of the She
 
 > Fixme Sidebar
 
-Cell Size Matters: If you guess, sorry, forecast a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
+Cell Size Matters: If you guess - sorry, forecast - a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
 If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
 
 If you divide the population into smaller cells, say men who buy blue caps, your error bar is a larger percentage of your smaller cell. For example it might be 5% of the 500 men - which is 25 (which is less that 30!), but there two of them - so the total error is 50. The more cells there are, the smaller population in each cell, the bigger the total error is. 
@@ -828,7 +826,8 @@ If you divide the population into smaller cells, say men who buy blue caps, your
 In the garment industry "Error bar" is spelled "remainders" or "markdown" or "lost margin".
 
 But it is worse than that. 
-The "error bar" in form of Markdowns, is about how many you had left over. The other side of the bar is how many you didn't have to sell. Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather making sure you can sell that you produce, (like [books](Misunderstanding-Book-Returns)) More, smaller, cells, means bigger error bars, which means more over-production, which means more markdowns.
+One side of the "error bar"  is how many you had left over, which translates into  markdowns,. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
+Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather making sure you can sell that you produce, (like [books](Misunderstanding-Book-Returns)) More, smaller, cells, means bigger error bars, which means more over-production, which means more markdowns.
 
 > fixme end sidebar
 
@@ -1826,14 +1825,15 @@ In my career, I learnt three things about [strategy](http://dilbert.com/strip/20
 
 Dilbert knows what a strategy is.
 ![we dont do that](images/we-dont-do-that.jpg)
-> fixme insert that dilbert comic strip about strategy. (I cant find the whole strip of which this is the key frame. This is better)
-![cups](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6)
+>sidebar 
+>![cups](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6)
 
 A strategy is a decision **not** to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
 
-> fixme, side bar on what a brainstorm isn't. ref de Bono (the following isn't the best)
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt)
+>sidebar 
+>### what a brainstorm isn't. ref de Bono (the following isn't the best)
+>![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt)
 
 ## Strengths and Weakness
 "Strengths and Weakness" is the typical start of a strategy brainstorm, particularly when looking at then opposition.
@@ -1851,12 +1851,12 @@ Exploiting the technology of the times, the defending King would his valuables -
 The Castle was build with the strongest walls it was possible to be build, and the attacking King who do everything he could to  breach those walls. 
 "Everything he could" - that means he didn't have a strategy.
 
-### The ugly strategy
+### The Ugly strategy
 His Strengths and Weakness's brainstorm would rapidly determine that the Strengths are the walls, and would eventually figure out that weaknesses where the doors. Doors are, by definition, breaches in the walls. Placed designed for doing exactly what the attacking King wants to do: enter the Castle.
 
 So his strategy might be, not to attack the walls, but to attack the doors - the weaknesses. See: it is now a strategy because it contains "not". It is just not a good strategy.
 
-### The good strategy
+### The Good strategy
 It is not a good strategy because the defending King can do "Strengths and Weaknesses" and come up with the same conclusion.
 And he can do something about it: he puts extra defenses on the Doors. Draw bridges, portculless, boiling oil, and extra soldiers.
 
@@ -1883,9 +1883,10 @@ All action planning should start with the one same question "What am I trying to
 If you dont know what you are trying to do it is extremely unlikely you will come up with the best way to do it.
 
 (Of course not knowing, or declaring, what you are trying to do is an excellent way of hiding, from yourself or others,  that fact that you don't know how to do it. See [Human decision making](Humans-in-Automation))
-![clear strategy](http://pix.makestrides.org/cartoons/Dilbert_Clear-Strategy.jpg)
+>sidebar
+>![clear strategy](http://pix.makestrides.org/cartoons/Dilbert_Clear-Strategy.jpg)
 
-The Attacking King is probably trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
+The Attacking King is trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
 While the gold and daughter are fiercely defended, or, imprisoned by the Seige, the bulk of the wealth is largely undefended, and up for grabs.
 
 So the Attacking King grabs them, and the Defending King fires his Defense Strategy Consultant. (The purpose of Consultants is to agree with the client until the client turns out to be wrong and then be fired because it was "his idea")
@@ -1900,7 +1901,15 @@ His best strategy is to get together with the Defending King, organize the count
 
 That's our strategy.
 
-![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
+It has one of the most important attributes of a successful strategy: it doesn't matter if other players know what your strategy is.
+
+A strategy that depends on secrecy of the strategy is inherently vulnerable. The obvious vulnerability is breach in the secrecy, but the equally dangerous one is that if you can work out what the best strategy ought to be, then so can someone else. Much better if it does not matter if they do; better still is a strategy that benefits by broadcasting it.
+
+When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it's future victims (at least smart ones) knew exactly what trap they were walking into, but could do nothing about it. Worse, doing things that leant against the Microsoft strategy actually hurt them, but had no effect in preventing the establishment of the monopoly, or on the log term negative effects. Their choice was to loose in the short run *and* loose in the wrong run, or just loose in the long run.
+
+Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, and powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
+
+>sidebar![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
 
 
 
@@ -2139,7 +2148,34 @@ The on-demand sector is complicated and the further it reaches out from manufact
 
 
 
-# FILE:[The-On-Demand-Business](The-On-Demand-Business) 
+# FILE:[The-On-Demand-Sectors](The-On-Demand-Sectors) 
+
+We visualize the on-demand business as four equal segments of a circle.  
+
+The first quarter in the design world is the “creative” this is where the Tommy Hilfiger’s,  Ralph Lorean’s, Ann Klein’s  reside   they do the creative drawings, the pen and ink, watercolor sketches, mood boards etc. They’re the brains behind thinking differently in creating a garment in a way slightly differently  then any competitor 
+The second quadrant holds the technical geniuses of the industry. They translate the creative design into into a set of instructions that can be manufactured into the garment included in the set of instructions other grading I Someone sample the order of operations etc.
+
+The third quadrant is the best-known and that is the on-demand manufacturing Martian portion is where these instructions are sent to create one garment
+
+The third and final quadrant is the retail Space the Amazons of the world
+
+The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
+
+Of the four quadrants the fourth is the most sophisticated and generally receives a vast amount of their information electronically. The other three quadrants are in the Stone Age comparatively. The information flow from the creative to the technical watering quadrant is the same as it was 50 years ago. And to make matters worse much of the information is created Lost re-created Lost and created again. The end Industry cannot afford such a inefficiency and that’s purely information flow.# FILE:[Virtual-Scanners](Virtual-Scanners) 
+
+A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
+
+Obviously the better the data base the better the results - to a point. 
+
+Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
+
+**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
+
+The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
+
+The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
+
+The Iris Report had chosen to work with Human Solutions well before we were aware of Perfect Fit.  We allowed both companies to work independently as we did with the physical scanning companies.  What we failed to do was limit or predefine the input values so that a side to side comparison would be more valuable.  As you will see, the results greatly favor Perfit Fit.  The reason for this is that 2 of Per inputs were body measurements. It was our fault for not having defined that before the project started. They are currently working on a model that will limit the measurements. # FILE:[The-On-Demand-Business](The-On-Demand-Business) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
 The Industrial Revolution introduced "dumb machines" that were really good at making the same thing over and over again. Machines were dumb; that's all they could do.
@@ -2151,6 +2187,7 @@ Once Upon a Time printing was performed by a printing press. It made repeated im
 
 But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or whether it prints different pages.
 
+## The Adoption of Technology
 
 The adoption of Technology has an interesting pattern. The first thing that people use new technology for is doing old thing in some better way.  And then someone reconceives what it is you were trying to do and creates a new way of achieving it that can only be achieved with a new technology.
 Often the first form of adoption is a minor transform whereas the second form is the major transformation.
@@ -2165,6 +2202,7 @@ Movies are expensive things to make. That they can be experience by moviegoers a
 
 The initial use of that technology was to serve the same thing to everyone. Nowadays a web server never serves the same thing twice. Even if the only difference is a cookie there to help it spy on you, every web page is different. And we have compute  games which are essentially movies made up on the spot for individual circumstances.
 
+## Book Industry
 In the book industry, Kirby at Lightning Source set up [the ability to print books](Chapter-x-On-Demand-in-the-Book-Industry) using what are essentially glorified PC printers. Printers that print each letter (actually each dot of each letter) of each word of each page individually Under Computer control.  The natural inclination of everyone involved was to emulate printing presses. I recall how proudly  an LSI employee told me that they now had a six weeks back log - showing how successful they were at generating business. I saw that as a problem. They were going for the printing press business. The problem with that is that they are a really expensive printing press. The company had invested a ton of money in these giant PC printers and wanted a return on its investment. It gets the best return they thought by maximizing the utilization. They could not afford to have this expensive equipment standing Idle. So they set out to find customers for their printing. Printing almost anything was better than having their printers standing Idle. And so they regarded as an achievement that they had sold sufficient to keep them busy for the next 6 weeks giving them 6 weeks to find more customers.
 
 In handling the Big Data LSI the most common question I was asked was which books should they print speculatively for stock in the event that they had no customers to print for. This was not only the most common question, it was also the most stupid question. It showed a complete lack of the understanding  of the core value of their technology.
@@ -2177,6 +2215,8 @@ The traditional approach to those titles was not to print them. They just weren'
 
 If they were worth printing then it was a highly speculative business because printing one copy was too expensive and too slow and while printing 'the minimum economic quantity' lead to warehousing costs and typically to many copies that got destroyed.
 LSI, with its ability to print a book faster than you can pick a copy off the shelf, opened up a whole new business area which enabled titles to be economically printed. As well as eating into the lower the volume and all titles that would have been printed by conventional printing prices and stored in warehouses.
+
+## Garment Manufacturing
 
 Clothes manufactured not just by machines but by machines controlled by computers are obviously analogous to printing books.  But there is an important difference. The consumer wants to read the same book as other people are reading if it's supposed to be the same book. Clothes consumers either don't care whether they're wearing similar clothes to somebody else but they care that their clothes fits their unique body, or they actively don't want to be wearing clothes that look like the same clothes as someone else. 
 
@@ -3132,7 +3172,7 @@ The state of the art for designing in 3D is
 
 If you dont like the result, go back to #1, rinse and repeat.
 
-Show a millenial a 3D picture of a dress, that she's should wants to be a bit shorter, and she will stick her finger on the screen at hem, swipe her finger up and winder why the hem doesn't move with her finger.
+Show a millenial a 3D picture of a dress, that she's wants to be a bit shorter, and she will stick her finger on the screen at hem, swipe her finger up and wonder why the hem doesn't move with her finger.
 
 It should. Obviously.
 
@@ -4900,7 +4940,7 @@ It's not for the want of trying. There many companies offering software and webs
 
 But that is not that problem. [Designing in 3D isn't rocket science.](How-to-write-Software-To-Design-Clothes-in-3D)
 
-These are algorithms. To the extent that they are finding traction difficult, they are starving for input, and that lack consumers for their output. 
+These are algorithms. They are finding traction difficult, because they are starving for input and that lack consumers for their output. 
 In a world that has hundreds of thousands of clothes patterns
 
 > fixme LINK TO/FROM CSS McCalls Simplicity?????
@@ -5236,7 +5276,48 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 # FILE:[The-RBT-System](The-RBT-System) 
-> Kirby to provide
+## RBT (Recirculating Backbone Technology) System and Theory
+
+
+At first glance RBT is a simple a transport system taking a garment from the cutters to each sewing operation and then directly to shipping.  But like many items that appear to be simple it is not. The algorithms that control the system are complex and the complexity is growing.
+
+In this section we will examine the other aspects of the RBT system including efficiency, adding value, optimization specialization, load leveling, worker psychology, training and of course, where it is going in the future. 
+
+There are several parts to the RBT system, 
+1)  the ingestion – (we will come back to the problems cause by separating this out as a starting place).
+2) the upper brain 
+3) the backbones 
+4) the ribs 
+5) the operation stations 
+6) the return backbones 
+7) the lower brain 
+8) the ramp to the upper brain 
+9) the packing loop 
+10) the useless connection*
+11) the packing spur 
+12) the packing station.  (we will come back to the problems cause by separating this out as an ending point.
+
+Let’s get into the theory of the RBT.   The first and foremost important part is the “in-line” efficiency.  Almost everyone is aware that Henry Ford is attributed with developing the in-line system for its efficiency.  An in-line system is where a product flows from one station to the next station in sequence to maximize productivity and minimize waste and time between operations.  Nothing has been developed the matches the in-line system for efficiency. However, the biggest issue with the in-line system is the time it takes to change over to a new product. It can range into weeks and months in the automotive industry. 
+
+Our RBT system has changed all that – we have the ability to get all of the benefits from “in-line” productivity but we can reconfigure the line every 1.5 seconds. It can and we do change over the line every second and a half all day long.   This continuous change over allows for many advantages.  The first advantage is the incredible diversity of products that can be run on the RBT.  This diversity also allows us to add value by giving each customer exactly what they want without disrupting the inline manufacturing and efficiency benefits.  This creation of value is incredibly important part of the on-demand and RBT System, “getting the customer exactly what they want when they want it.”
+
+ 
+### Learning & Training
+It is critically important that a company using the RBT system can get sewers up to speed quickly.  By separating each operation into a simple function it becomes faster and easier to train a new operator on that particular operation. Our goal at some point is to try and break down each operation so the new sewer could be trained to do the highest quality work in hours and not days. From there it would be up to the individual associate to decide whether they wanted to keep learning or specialize in just that operation. We do believe in the ranking system we’re each operator is placed in the category of learning, Bronze, Silver, Gold, Master.  Although that sounds quite simple it’s not because there are other factors that we have to weigh into the ranking.
+The VIS system ( Visual Instruction System ).  At each sewing station there is a 22 inch touch screen monitor that allows the sewer the ability to get further instructions or call for help. When the tote arrives and is scanned in,  up pops on the screen a video of the two parts of cloth fabric that must be sewn together.  It gives them instructions on the type of stitch and hints and additional notes.  There’ll be a picture of the completed garment with highlighted outlines of the parts they’re working on,  there’ll be all the time information necessary, such as how much time has been allotted to sew  this operation,  it will tell them the best time they’ve ever taken,  the best time anyone has ever taken,  the best recorded time and the value of the operation in terms of standard dress functions.  In other words all the information they would ever need to complete the job.
+optimization of cutting sewing shipping Future versions
+
+>fixme …Dave – I think we should only say we are working on a completely different and new generation of machines.
+
+### How does RBT work?
+Let’s start with the cutting system.  Multiple cutters cut fabric into individual pieces by a robotic arm and are on a long flat table. These pieces are identified using a laser system  and put into yellow totes.  Each tote has a bar code license plate on either end that correspond with the individual job.  There is never more than one garment in each tote although there could be several totes for one garment.  Once the product is cut it is put onto the ingestion track of the RBT system. It now begins its journey through the system. It enters the RBT upper brain and continues down the raceway until it reaches a barcode reader.
+
+At the bar code reader there is a query of the tote by the system.  It all happens in the blink of an eye. The RBT  system asks what the tote needs.  It responds by saying it needs a single needle sewer.  RBT responds to that with “we have 17 single needle sewers operating today what color thread do you need?”  The tote replies I need white thread.  RBT replies to that with we have five of the 17 single needles on white thread… what operation do you need performed?  At that point the tote replies. “I need the left sleeve of the Vera Leone wedding gown sewn to the body meaning I need a gold level sewer or above)  at that point the RBT replies that of the 17 single needles operating today five are on white thread and three are qualified”.  The tote askes what sewer will get me through the line fastest?”   to which the RBT will reply sewer at station 321 has the least amount of working front of her I will send you there. That whole exchange takes a blink of an eye.
+
+The tote proceeds on the system to station 321 which is the third backbone the second set of ribs and station #1.   Once at station 321 the sewer will take that tote, sew the sleeve onto the dress and put the tote on the lower portion of the backbone so can recirculate back to the brain. 
+At this point the tote will enter the lower brain until it reaches a ramp that will take it back to the upper brain and rejoin the rest the totes back to the barcode reader. The tote will continue to go around the brain until all the operations are completed.
+
+Once the job has been finished and all the operations performed it will proceed to the packing Loop and then the packing spur and then straight into the packing system that will send it UPS, USPS or FedEx directly to the customer.
 
 
 
@@ -5626,8 +5707,8 @@ It's important to understand how humans make decisions.
 
 The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
 
-Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. They make their decisions with their gut. And their gut makes good decisions. They know that because their gut tells them. 
-> fixme : replace 'gut' sentences with quotes from Stephen Colbert a the White Correspondents dinner saying the same thing. + link to youtube video
+Given a complex decision with many facts and complex interelations between those facts, and most particularly it those facts are represented as number and relationships represented as equations, the normal human decision-making process ignores all that stuff. [They make their decisions with their gut.](https://youtu.be/2X93u3anTco?t=111) And their gut makes good decisions. They know that because their gut tells them. 
+
 
 This means human decision-makers to distain facts especially when they are precise and in the form of data. They are not interested in rule or relationships among the data. In fact they will frequently declare that the date is wrong. And a hundred percent of the time will declare that any conclusion drawn from the data is wrong. They know that because there's gut tells them.
 
@@ -6008,8 +6089,7 @@ The problems with all existing implementations of AGVs are:
 1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.
 
 So we envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
->[How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
-
+>sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
 > A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
 
 1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
@@ -10723,7 +10803,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Sep 23 17:42:24 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Sep 23 17:42:46 EDT 2018. Do not edit this page.
 1. [Home](Home)  (1611 words 1 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (427 words 1 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (770 words 0 FIXME)
@@ -10973,7 +11053,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Sun Sep 23 17:42:24 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Sun Sep 23 17:42:46 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

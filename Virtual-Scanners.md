@@ -12,3 +12,7 @@ The Iris Report included two virtual scanners, the main one that was the basis f
 The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
 
 The Iris Report had chosen to work with Human Solutions well before we were aware of Perfect Fit.  We allowed both companies to work independently as we did with the physical scanning companies.  What we failed to do was limit or predefine the input values so that a side to side comparison would be more valuable.  As you will see, the results greatly favor Perfit Fit.  The reason for this is that 2 of Per inputs were body measurements. It was our fault for not having defined that before the project started. They are currently working on a model that will limit the measurements. 
+***
+[Prev: The-On-Demand-Sectors](The-On-Demand-Sectors) \| Virtual-Scanners \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
+Referenced by  [Contents](Contents) | [index](index) | [The-On-Demand-Sectors](The-On-Demand-Sectors)  
+
