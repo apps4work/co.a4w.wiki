@@ -1,16 +1,16 @@
 
-What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
+What happens to the pieces of cloth on the table once the Cutter has cut up a sheet of cloth? We pick up them and sew them back together again. The "Picking Problem" is the "picking up" part of that answer. Why is it a problem?
 
 > sidebar
 If the process of making a garment is to chop up a sheet of cloth and then sew the pieces back together again, why not miss out both steps? See [The Role of 3D](The-Role-Of-3D).
 
-In long-run manufacturing it isn't. The cutter cut may be 10, may be as much as 250, plies (layers) of cloth, using a layout that has been optimzed to jam as many left-leg peices as can be fitted on the table. The Picker (person) simply picks up a few of these piles and takes them to sewers. Nothing complicated. 
+In Long-Run manufacturing it isn't. The cutter cuts maybe 10, maybe as many as 250 plies (layers) of cloth, using a layout that has been optimized to jam in as many left-leg pieces as can be fitted on the table. The Picker (a person) simply picks up a few of these piles and takes them to the sewers. Nothing complicated. 
 
-If the layout (the Marker, as it is called) contained left legs and right legs its not hard for the picket to distinguish the piles of one from the other, and having learnt will then cut 10 or hundreds of copies of the same cut, with the left and right piles in the same place.
+If the layout (the Marker, as it is called) contains left legs and right legs, it's not hard for the Picker to distinguish the piles of one from the other, and, having learnt, will then cut 10 or hundreds of copies of the same cut, with the left and right piles in the same place.
 
-In On Demand manufacturing, we never do the same thing twice. The marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is there position of all the rest of the pieces of that garment and they may be mixed in with pieces from a dozen garments, including perhaps sight variations in sizes of the same garment. The picker cannot learn the position of pieces because it is a one-off marker. What she might learn is shaped of frequent pieces but it is dangerous if she uses that knowledge because pieces with slight variations may appear the same, but they are not.
+In On-Demand manufacturing, we never do the same thing twice. The Marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is the position of all the rest of the pieces of that garment and they may be mixed in with pieces from a dozen other garments, including perhaps slight variations in sizes of the same garment. The Picker cannot learn the position of the pieces because it is a one-off marker. What she might learn is the shape of frequent pieces but it is dangerous if she uses that knowledge because pieces with slight variations may appear the same when they are not.
 
-Therefore our picking must be done by something that knows which pieces are where - specificity which piece of which garment in where on the table.
+Therefore, our picking must be done by something that knows which pieces are where - specificity which piece of which garment in where on the table.
 
 This is an obvious task for a robot, but we could not find a suitable robot at the time 
 (See [Levels of Automation](Levels-of-Automation)).  Fortunately we are not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process identifying the piece to be picked up, in a specified order, into defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser Controlled Angel".
