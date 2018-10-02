@@ -85,6 +85,14 @@ His best strategy is to get together with the Defending King, organize the count
 
 That's our strategy.
 
+It has one of the most important attributes of a successful strategy: it doesn't matter if other players know what your strategy is.
+
+A strategy that depends on secrecy of the strategy is inherently vulnerable. The obvious vulnerability is breach in the secrecy, but the equally dangerous one is that if you can work out what the best strategy ought to be, then so can someone else. Much better if it does not matter if they do; better still is a strategy that benefits by broadcasting it.
+
+When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it's future victims (at least smart ones) knew exactly what trap they were walking into, but could do nothing about it. Worse, doing things that leant against the Microsoft strategy actually hurt them, but had no effect in preventing the establishment of the monopoly, or on the log term negative effects. Their choice was to loose in the short run *and* loose in the wrong run, or just loose in the long run.
+
+Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma], 
+
 >sidebar![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
 
 
