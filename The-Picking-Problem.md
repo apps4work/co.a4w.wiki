@@ -4,22 +4,22 @@ What happens to the pieces of cloth on the table once the Cutter has cut up a sh
 > sidebar
 If the process of making a garment is to chop up a sheet of cloth and then sew the pieces back together again, why not miss out both steps? See [The Role of 3D](The-Role-Of-3D).
 
-In Long-Run manufacturing it isn't. The cutter cuts maybe 10, maybe as many as 250 plies (layers) of cloth, using a layout that has been optimized to jam in as many left-leg pieces as can be fitted on the table. The Picker (a person) simply picks up a few of these piles and takes them to the sewers. Nothing complicated. 
+In Long-Run manufacturing, it isn't. The cutter cuts maybe 10, maybe as many as 250 plies (layers) of cloth, using a layout that has been optimized to jam in as many left-leg pieces as can be fitted on the table. The Picker (a person) simply picks up a few of these piles and takes them to the sewers. Nothing complicated. 
 
-If the layout (the Marker, as it is called) contains left legs and right legs, it's not hard for the Picker to distinguish the piles of one from the other, and, having learnt, will then cut 10 or hundreds of copies of the same cut, with the left and right piles in the same place.
+If the layout (the Marker, as it is called) contains left legs and right legs, it's not hard for the Picker to distinguish the piles of one from the other, and, having learnt, then be able to cut and pick up 10 or hundreds of copies of the same cut, with the left and right piles in the same place.
 
-In On-Demand manufacturing, we never do the same thing twice. The Marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is the position of all the rest of the pieces of that garment and they may be mixed in with pieces from a dozen other garments, including perhaps slight variations in sizes of the same garment. The Picker cannot learn the position of the pieces because it is a one-off marker. What she might learn is the shape of frequent pieces but it is dangerous if she uses that knowledge because pieces with slight variations may appear the same when they are not.
+In On-Demand manufacturing, we never do the same thing twice. The Marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is the position of all the rest of the pieces of that garment; and they may be mixed in with pieces from a dozen other garments, including perhaps slight variations in sizes of the same garment. The Picker cannot learn the position of the pieces because it is a one-off marker. What she might learn is the shape of frequent pieces but even then it is dangerous if she actually uses that knowledge because pieces with slight variations may appear the same when they are not.
 
-Therefore, our picking must be done by something that knows which pieces are where - specificity which piece of which garment in where on the table.
+Therefore, our picking must be done by something that knows which pieces are where - specifically which piece of which garment is where on the table.
 
 This is an obvious task for a robot, but we could not find a suitable robot at the time 
-(See [Levels of Automation](Levels-of-Automation)).  Fortunately we are not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process identifying the piece to be picked up, in a specified order, into defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser Controlled Angel".
+(See [Levels of Automation](Levels-of-Automation)). Fortunately, we were not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process, identifying the pieces to be picked up, in a specified order, in defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser-Controlled Angel".
 
-We bought the Laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
+We bought the laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
  
-Surprisingly the salesman told me that I had to do work to provide it with the data, because how else would the laser know where the piece of cloth is to pick?
+Surprisingly, the salesman told me that I had to do work to provide it with the data, because how else would the laser know where the piece of cloth is to pick up?
 
-   "Why do I need to tell?" I asked "Surely it obeys the dog-with-no-legs rule? (Where do you find a dog with no legs? Where you put it.). Your cutter just cut the piece; it knos exactly where it cut; it has no legs; pick it from there!"
+"Why do I need to tell?" I asked "Surely it obeys the dog-with-no-legs rule? (Where do you find a dog with no legs? Where you put it.). Your cutter just cut the piece; it knos exactly where it cut; it has no legs; pick it from there!"
   
 But the Carnality got me again. I supposed I should not have been surprised to discover that in order to get the information into laser required a human to load a file, rather than a program to program communication, neither from my manufacturing supervision program nor the Vendor's Cutter control software. And I had wriiten the crappiest, most unprofessional, piece of software I had every (yet) produced, to fake the actions of a human, to make their GUI work with a human.
 
