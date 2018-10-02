@@ -30,51 +30,15 @@ From the very outset, we were in the the **On Demand Business**. Our customers o
 
 I use quotes around "SKUs" because the term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs", the majority of which had never been made, but not a single item in stock. 
 
-While the steps you go through to actually make a garment in On Demand Garment Manufacturing are the same as in Long-Run Manufacturing, and even are the same as in 1-Off garment manufacturing, the _cardinality_ is very different. And this means the automation needs are very different also.
+While the steps you go through to actually make a garment in On Demand Garment Manufacturing are the same as in Long-Run Manufacturing, and even are the same as in 1-Off Garment Manufacturing, the _cardinality_ is very different. And that means the automation needs are very different also.
 
-I'm not talking about the obvious cardinality differences  with 1-Off manufacturing.
-My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. 
-There are $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
-There's a recent fashion trend to put Numerically Control Cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesman, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
+I'm not talking about the obvious cardinality differences  with 1-Off manufacturing. My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. These days, there are $15,000 PFAPF sewing machines for the hobby 1-off garment makers. And there's a recent fashion trend to put numerically-controlled cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesmen, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
 
-We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments. We are talking about a serious high-volume on-demand business, not a toy or a hobby.
+We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments. We are talking about a serious, high-volume, on-demand business; not a toy or a hobby.
 
-So  when I was shocked to find that getting the numerical instructions into the cutter required a unique human action, and was not simply programs talking to programs, I didn't recognize that it our business that unique human action needed to be performed 100,000 times, but in the long run business, perhaps only once. That's the huge carnality difference.
+So when I was shocked to find that getting the numerical instructions into the cutter required a unique human action and was not simply programs talking to programs, it was because I didn't recognize that in our business that unique human action needed to be performed 100,000 times; but in the long-run manufacturing business, perhaps only once. That's the huge cardinality difference.
 
 I'm pretty thick, so it took me even longer to understand 'cardinality' caused the [Picking Problem](The-Picking-Problem).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
