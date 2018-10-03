@@ -1,4 +1,13 @@
-Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
+[The Problems](The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
+
+[Our chosen Strategy](Strategy#our-strategy) is an open, competitive Marketplace for tools. Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit.  
+
+We manifest the concept of [The Digital Product](The-Digital-Product) as a defined computer entity: an [App For Work](Apps-For-Work).
+
+We show how existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer.
+
+
+ geHaving formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
