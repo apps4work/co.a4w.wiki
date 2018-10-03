@@ -1,4 +1,4 @@
-Whole file automatically generated on Tue Oct  2 12:23:40 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 08:04:23 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 # The On-Demand Business
 _How Apps For Work revolutionize Physical Product Development_
@@ -7,13 +7,10 @@ _How Apps For Work revolutionize Physical Product Development_
 
 >sidebar![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
 
-## Start Here; Read This First
->sidebar The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
+## Start Here; Read This First: How do you take your book?[^1]
+[^1]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
->sidebar My goal is that this page is best one-page version of the whole story that we can write. And it links to the chapters, for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
-
-## How do you take your book?
-This is an On Demand Business book so we intend to deliver What you want, How you Want it, When you want it.
+This is an On Demand Business book so we intend to deliver _What you want, How you Want it, When you want it_.
 
 You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, wipe the page on your e-book, or use a manual page turner for the dead tree edition.
 
@@ -24,75 +21,7 @@ If you get the wikipedia-problem, come back and read it in the sequence we hope 
 
 Or you can take it [a la carte](index).
 
-### [The Problem](Chapter-1-The-Problem)
-
-We had a problem with automating manufacturing. Even though we used the best tools in the industry, it was nearly impossible to get them to do the automated manufacturing we wanted. 
-We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
-
-We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
-
-Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problme, does not mean you have to solve it. Just because tere is a hole in the market, doesn't mean there is a market in the hole.
-
-
-### [The Solution](Chapter-2-The-Solution)
-
-The solution we choose is an open competitive Marketplace for tools in contrast to the current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
-
-This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance to not being left behind.
-
-We show how existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer.
-
-### [The Project](Chapter-3-The-Project)
-
-
-
-The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
-
-### Technical Details
-
-The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as are in a JSON string.
-
-It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to problems, including those inherent in Data File formats, is programs talking programs.
-But the program can be manifested as file which makes did easy for people and systems to evolve from current practice to the future systems. 
-
-Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
-
-Our solution is not Magic. It does not instantly make any program be able to speak to any other program.  
-In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
-This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
-
-Our solution breaks down the infinite schema problem into a series of finite schema problems starting at the most primitive JSON data types, through to any level of high semantics in the form of what we call typed JSON, which means schema names at any level of the hierarchy within the JSON.  It breaks down the infinite problem into a series of finite problems that we can be solved independently by interested participants, and where conflicts exist it can be solved in the only way that computers can solve complex which is with a program to translate one to the other.
-
-We chose infrastructure so that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as I've got an app for it.
-The same core technology that runs apps on Android is used to run Apps for Work. The difference is that Apps For Work primarily run on a work computers/servers with an interface to a human, when necessary, using is a browser. 
-
-In the same way that having Apps work on the phone was not an accident but requires the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish Lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the Apps for Work makes would be very challenging but it's all been done, and is supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
-
-We have a new way for software, specifically for algorithms that add value to physical products specifications, to appropriate value  for their software, and for that software and other products in the supply-chain traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
-
-We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
-
-
-
-### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
-Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
-
-## Conclusion
-This is an opportunity for product developers and for those who provide the tools for product developers and for software creators. It is an opportunity that is well suited to the state of the technology and to the desires of the consumers. It is an opportunity just begging to be taken.
-
-We describe how early adopters are making contributions to the creation of the network effect, be they data providers, tool providers, or algorithm providers. This is a value-feedback loop among those players, but also one that will offer significant first-mover advantages.
-
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
-[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
-or [general purpose](The-Project), 
-into open physical product development where the generality of the Part Interface will returns on investment across all industries.
-
-
-
- 
-
-
-
+Or just [read on](The-Story-in-One-Page) ...
 
 
 >sidebar 
@@ -153,14 +82,94 @@ into open physical product development where the generality of the Part Interfac
 
 
 
+# FILE:[The-Story-in-One-Page](The-Story-in-One-Page) 
+This page is best one-page version of the whole story that we can write. And it links to the chapters, for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
+
+### [The Problem](Chapter-1-The-Problem)
+
+We had a problem with automating manufacturing. Even though we used the best tools in the industry, it was nearly impossible to get them to do the automated manufacturing we wanted. 
+We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
+
+We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
+
+Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem, does not mean you have to solve it. 
+
+### [The Opportunity](Chapter-x-The-On-Demand-Business)
+Just because there is a hole in the market, doesn't mean there is a market in the hole.
+
+Is there a market for on demand products? Is there a market for on-demand garments?
+
+Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all?
+
+Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
+
+Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
+
+This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance to not being left behind.
+
+### [The Solution](Chapter-2-The-Solution)
+
+The solution we choose is an open competitive Marketplace for tools in contrast to the current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
+
+
+
+We show how existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer.
+
+### [The Project](Chapter-3-The-Project)
+
+
+
+The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+
+### Technical Details
+
+The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as are in a JSON string.
+
+It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to problems, including those inherent in Data File formats, is programs talking programs.
+But the program can be manifested as file which makes did easy for people and systems to evolve from current practice to the future systems. 
+
+Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
+
+Our solution is not Magic. It does not instantly make any program be able to speak to any other program.  
+In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
+This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
+
+Our solution breaks down the infinite schema problem into a series of finite schema problems starting at the most primitive JSON data types, through to any level of high semantics in the form of what we call typed JSON, which means schema names at any level of the hierarchy within the JSON.  It breaks down the infinite problem into a series of finite problems that we can be solved independently by interested participants, and where conflicts exist it can be solved in the only way that computers can solve complex which is with a program to translate one to the other.
+
+We chose infrastructure so that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as I've got an app for it.
+The same core technology that runs apps on Android is used to run Apps for Work. The difference is that Apps For Work primarily run on a work computers/servers with an interface to a human, when necessary, using is a browser. 
+
+In the same way that having Apps work on the phone was not an accident but requires the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish Lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the Apps for Work makes would be very challenging but it's all been done, and is supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
+
+We have a new way for software, specifically for algorithms that add value to physical products specifications, to appropriate value  for their software, and for that software and other products in the supply-chain traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
+
+We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
+
+
+
+### [The Garment Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
+Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
+
+## Conclusion
+This is an opportunity for product developers and for those who provide the tools for product developers and for software creators. It is an opportunity that is well suited to the state of the technology and to the desires of the consumers. It is an opportunity just begging to be taken.
+
+We describe how early adopters are making contributions to the creation of the network effect, be they data providers, tool providers, or algorithm providers. This is a value-feedback loop among those players, but also one that will offer significant first-mover advantages.
+
+There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+[Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
+or [general purpose](The-Project), 
+into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
-Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation has by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - may be Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
+Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - maybe Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
 
-When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great [Opportunity - the On Demand Business](The-On-Demand-Business) 
-and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App)- provided we could solve that same problem. At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product), it isn't addressing [the right problem](The-Big-Problem) the right way, and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
+When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](The-On-Demand-Business) 
+and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
+
+At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product); it isn't addressing [the right problem](The-Big-Problem) the right way; and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
+
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
@@ -256,24 +265,25 @@ What people want: “what I want, how I want it, when I want it”
 # FILE:[Our-Small-Problem](Our-Small-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a [big problem for us](The-Big-Problem). 
 
-[Kirby](Kirby-Best) and I had been working together for ages, so when he decided to turn his little cottage industry manufacturing company into a serious manufacturing plant, he asked if I would 'do the software'. No big deal. He had purchased the industry leading automation hardware and he just wanted me to do the software joined it together. Can't be much for a problem given the best working tools.
+[Kirby](Kirby-Best) and I had been working together for ages, so when he decided to turn his little cottage industry manufacturing company into a serious manufacturing plant, he asked if I would 'do the software'. No big deal. He had purchased the industry-leading automation hardware and he just wanted me to do the software to join it together. I didn't think it could be much of a problem given the best working tools.
 
-Prior to this, I had written Kirby's website that accepted customer orders, organized them and delivered to the production ladies as a list of work orders. Each work order contained a list of which patterns the cutter (a person with scissors and a stack of cardboard patterns) should cut from a particular color of cloth, and checklist of the operations that sewers had to do to construct each garment in the work order.
+Prior to this, I had written Kirby's website that accepted customer orders, organized them, and delivered them to the production ladies as a list of work orders. Each work order contained a list of which patterns the cutter (a person with scissors and a stack of cardboard patterns) should cut from a particular color of cloth, and a checklist of the operations that sewers had to do to construct each garment in the work order.
 
-So I had automated customer-order through to entry of the production system, but from then on it was humans following instructions.
+So I had already automated customer-order through to entry of the production system, but from then on it was humans following instructions.
 
-Now we had a fancy top-of-the-line high speed numerically controlled cutter (and the guy with scissors was out of a job, we thought). And a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to tell give the cutter the instructions as what to cut, like I have for the person with the scissors, and the instructions for the laser to drive the picking. Of course the numerically controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the Cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
+Now we had a fancy top-of-the-line high-speed numerically-controlled cutter, and the guy with scissors was out of a job, (or so we thought). And we had a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to give the cutter the instructions as what to cut, like I had for the person with the scissors; and to give the laser the instructions to drive the picking. Of course the numerically-controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
 
-And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - needs to know where to send totes.
+And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - just needed to know where to send totes.
 
-So my job was simply to join the parts together. All but the RBT system being bought from the same vendor, the leading integrated Automation company..
+So my job was simply to join the parts together. All but the RBT system being bought from the same vendor, the leading integrated Automation company.
 
-That was the small problem. It should have been a weekend job; may be week.
+That was the small problem. It should have been a weekend job; maybe a week.
 
 It turned out to be a big problem. It took thousands of hours of programming to make it work. 
 
-And it took several years of swearing at the vendor. 
-I could not fathom why the top vendor manufacturing automation in the industry had neither products nor expertise to support our manufacturing automation. Why they didn't understand the needs of their customers or the business they were in.
+And it took several years of swearing at the vendor.
+ 
+I could not fathom why the top vendor manufacturing automation in the industry had neither the products nor the expertise to support our manufacturing automation. Why they didn't understand the needs of their customers or the business they were in?
 
 It turned out that they did.
 
@@ -281,20 +291,17 @@ They understood the needs of their customers and the business they were in, and 
 
 But it turned out that we weren't in **that** business.
 
-From the very outset we were in the the **On Demand Business**. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted, when they wanted it, after they had purchased it.
+From the very outset, we were in the the **On Demand Business**. Our customers ordered garments from one of our websites, choosing among millions of "SKUs" and then we made the product for them, the way they wanted, when they wanted it, after they had purchased it.
 
-I use quotes around "SKUs" because there term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs", the majority of which had never been made, but not a single item in stock. 
+I use quotes around "SKUs" because the term means "Stock Keeping Unit" but we never had any stock. We had tens of millions of "SKUs", the majority of which had never been made, but not a single item in stock. 
 
-While the steps you go through to make a garment are the same in the On Demand Garment Manufacturing are the same as in the Long Run Manufacturing, and the same in 1-Off garment manufacturing, the _carnality_ is very different, which means the automation needs are very different.
+While the steps you go through to actually make a garment in On Demand Garment Manufacturing are the same as in Long-Run Manufacturing, and even are the same as in 1-Off Garment Manufacturing, the _cardinality_ is very different. And that means the automation needs are very different also.
 
-I'm not talking about the obvious carnality differences  with 1-Off manufacturing.
-My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. 
-There are $15,000 PFAPF sewing machines for the hobby 1-off garment makers. 
-There's a recent fashion trend to put Numerically Control Cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesman, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
+I'm not talking about the obvious cardinality differences  with 1-Off manufacturing. My Mom was in the 1-Off garment manufacturing business. A Singer sewing machine was all the automation she needed. These days, there are $15,000 PFAPF sewing machines for the hobby 1-off garment makers. And there's a recent fashion trend to put numerically-controlled cutters in 1-Off "micro-manufacturing facilities", which is great business for the machine salesmen, and, no doubt, a write-off or marketing expense for the purchaser. We are not talking about 1-Off.
 
-We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments. We are talking about a serious high-volume on-demand business, not a toy or a hobby.
+We are talking about the difference between manufacturing 100,000 copies of the same garment and manufacturing 100,000 unique garments. We are talking about a serious, high-volume, on-demand business; not a toy or a hobby.
 
-So  when I was shocked to find that getting the numerical instructions into the cutter required a unique human action, and was not simply programs talking to programs, I didn't recognize that it our business that unique human action needed to be performed 100,000 times, but in the long run business, perhaps only once. That's the huge carnality difference.
+So when I was shocked to find that getting the numerical instructions into the cutter required a unique human action and was not simply programs talking to programs, it was because I didn't recognize that in our business that unique human action needed to be performed 100,000 times; but in the long-run manufacturing business, perhaps only once. That's the huge cardinality difference.
 
 I'm pretty thick, so it took me even longer to understand 'cardinality' caused the [Picking Problem](The-Picking-Problem).
 
@@ -312,74 +319,41 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[The-Picking-Problem](The-Picking-Problem) 
 
-What happens to the pieces of cloth on the table once the Cutter has cut a sheet of cloth up? You pick up them and sew them back together again. The "picking problem" is the "picking up" part of that answer. Why is it a problem?
+What happens to the pieces of cloth on the table once the Cutter has cut up a sheet of cloth? We pick up them and sew them back together again. The "Picking Problem" is the "picking up" part of that answer. Why is it a problem?
 
 > sidebar
 If the process of making a garment is to chop up a sheet of cloth and then sew the pieces back together again, why not miss out both steps? See [The Role of 3D](The-Role-Of-3D).
 
-In long-run manufacturing it isn't. The cutter cut may be 10, may be as much as 250, plies (layers) of cloth, using a layout that has been optimzed to jam as many left-leg peices as can be fitted on the table. The Picker (person) simply picks up a few of these piles and takes them to sewers. Nothing complicated. 
+In Long-Run manufacturing, it isn't. The cutter cuts maybe 10, maybe as many as 250 plies (layers) of cloth, using a layout that has been optimized to jam in as many left-leg pieces as can be fitted on the table. The Picker (a person) simply picks up a few of these piles and takes them to the sewers. Nothing complicated. 
 
-If the layout (the Marker, as it is called) contained left legs and right legs its not hard for the picket to distinguish the piles of one from the other, and having learnt will then cut 10 or hundreds of copies of the same cut, with the left and right piles in the same place.
+If the layout (the Marker, as it is called) contains left legs and right legs, it's not hard for the Picker to distinguish the piles of one from the other, and, having learnt, then be able to cut and pick up 10 or hundreds of copies of the same cut, with the left and right piles in the same place.
 
-In On Demand manufacturing, we never do the same thing twice. The marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is there position of all the rest of the pieces of that garment and they may be mixed in with pieces from a dozen garments, including perhaps sight variations in sizes of the same garment. The picker cannot learn the position of pieces because it is a one-off marker. What she might learn is shaped of frequent pieces but it is dangerous if she uses that knowledge because pieces with slight variations may appear the same, but they are not.
+In On-Demand manufacturing, we never do the same thing twice. The Marker is made for a single use of one-ply cut. The layout of the left leg and right leg pieces are unique for this one cut, and so is the position of all the rest of the pieces of that garment; and they may be mixed in with pieces from a dozen other garments, including perhaps slight variations in sizes of the same garment. The Picker cannot learn the position of the pieces because it is a one-off marker. What she might learn is the shape of frequent pieces but even then it is dangerous if she actually uses that knowledge because pieces with slight variations may appear the same when they are not.
 
-Therefore our picking must be done by something that knows which pieces are where - specificity which piece of which garment in where on the table.
+Therefore, our picking must be done by something that knows which pieces are where - specifically which piece of which garment is where on the table.
 
 This is an obvious task for a robot, but we could not find a suitable robot at the time 
-(See [Levels of Automation](Levels-of-Automation)).  Fortunately we are not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process identifying the piece to be picked up, in a specified order, into defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser Controlled Angel".
+(See [Levels of Automation](Levels-of-Automation)). Fortunately, we were not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process, identifying the pieces to be picked up, in a specified order, in defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser-Controlled Angel".
 
-We bought the Laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
+We bought the laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
  
-Surprisingly the salesman told me that I had to do work to provide it with the data, because how else would the laser know where the piece of cloth is to pick?
+Surprisingly, the salesman told me that I had to do the work to provide it with the data, because how else would the laser know where the piece of cloth is to pick up?
 
-   "Why do I need to tell?" I asked "Surely it obeys the dog-with-no-legs rule? (Where do you find a dog with no legs? Where you put it.). Your cutter just cut the piece; it knos exactly where it cut; it has no legs; pick it from there!"
+"Why do I need to tell it?" I asked. "Surely it obeys the dog-with-no-legs rule? (i.e. where do you find a dog with no legs? Where you put it.). Your cutter just cut the piece; it knows exactly where it cut; it has no legs; pick it up from there!"
   
-But the Carnality got me again. I supposed I should not have been surprised to discover that in order to get the information into laser required a human to load a file, rather than a program to program communication, neither from my manufacturing supervision program nor the Vendor's Cutter control software. And I had wriiten the crappiest, most unprofessional, piece of software I had every (yet) produced, to fake the actions of a human, to make their GUI work with a human.
+But cardinality got me again. I suppose I should not have been surprised to discover that in order to get the information from the cutter into the laser required a human to load a file, rather than a program to program communication, neither from my manufacturing supervision program nor the vendor's Cutter control software. And I had written the crappiest, most unprofessional piece of software I had ever (yet) produced, to fake the actions of a human, to make their GUI work with a human.
 
-But that wasn't the big problem. The file isn't the same file that is sent to the cutter. It is a completely different file. It is dxf file. DXF being a Documented Standard File Format. But, happily, the pattern software could export a dxf file; what's more a "Standard dxf file".
+But that wasn't the big problem. The file needed by the laser isn't the same file that is sent to the cutter. It is a completely different file. It is a dxf file. DXF being a Documented Standard File Format. But, happily, the pattern software could export a dxf file; what's more a "Standard dxf file".
 
-I guess I should not have been surprised to discover that it would only export the file if a human told it to. And it was a different GUI. So Yes, that was when I got to write the absolutely crappiest piece of software I have ever written, that operates like a blind person, feeling around a screen trying to find the button to press.
+I guess I should not have been surprised to discover that it would only export the file if a human told it to. And it was a different GUI. So yes, that was when I got to write the absolutely crappiest piece of software I have ever written, that operates like a blind person feeling around a screen trying to find the button to press.
 
-By that wasn't the big problem. That was when I learnt that "Documented DXF Standard File Format" and  exported "Standard dxf file" are two completely different things. It wasn't that the file format wasn't a PITA (that's a programming term; it stands for Pain In The Neck), it was, but that's a few days of work to overcome. It was that the exported "standard data file" did not contain the information that was needed to direct the laser. It contained the position and shapes of the pieces, but did not contain in a program-reliable way the identity of the pieces. It wasn't that the source program didn't know the data. It fact it "labelled" the pieces in the sense that if you printed the file a human could tell you 95% of the time which piece goes with which label. So I ended up writing a program equivalent to a blind man reading a print out. The program found the right association easily 90% of the time, with a lot more programming got to 95% to match the human, and like the human the remaining 5% was a toss up so it got 2 to 3% wrong. That's unprofessional program, but the best that could be done even with 100 of hours of work.
+But that still wasn't the big problem. That was when I learnt that "Documented DXF Standard File Format" and  exported "Standard dxf file" are two completely different things. It wasn't that the file format wasn't a PITA (that's a programming term; it stands for Pain In The Neck); it was, but that's a few days of work to overcome. It was that the exported "standard data file" did not contain the information that was needed to direct the laser. It contained the position and shapes of the pieces, but did not contain, in a program-reliable way, the identity of the pieces. It wasn't that the source program didn't know the data. In fact, it "labelled" the pieces in the sense that if you printed the file, a human could tell you 95% of the time which piece went with which label. So I ended up writing a program equivalent to a blind man reading a print out. The program found the right association easily 90% of the time; with a lot more programming, it got to 95% to match the human; and, like a human, the remaining 5% was a toss up so it got 2 to 3% wrong. That's unprofessional programming, but the best that could be done even with 100 of hours of work.
 
-Why is that a cardinality problem? Why don't other users of cutters with laser pickers have the same problem? Because there markers are used over and over again, thousands of time, manufacturing the same parts (typically not cloth parts) and so they can afford to create -- by hand if necessary -- a unique file to drive the laser.
+Why is that a cardinality problem? Why don't other users of cutters with laser pickers have the same problem? Because their markers are used over and over again, thousands of times, manufacturing the same parts (typically not cloth parts) and so they can afford to create -- by hand if necessary -- a unique file to drive the laser.
 
-We use a Marker once; it has to be created automatically, and to have the matching laser control file created automatically, and the cutter and laser files furnish correctly and in sync to the devices. We do this every few minutes. Long Run manufacturers that use the Laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
+We use a Marker once. It has to be created automatically; to have the matching laser-control file created automatically; and to furnish the cutter and laser files correctly and in sync to the devices. We do this over and over again, every few minutes. Long-Run manufacturers that use the laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
 
 
 
@@ -1731,6 +1705,441 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
+# FILE:[Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) 
+> fixme# FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
+>comment Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
+
+# Introduction
+To us the world is broken into two models – “on-demand” or  “on the shelf”.
+You are either producing for your customer what they want and getting it to them quickly or you are producing to put it on a shelf in the hopes it will sell someday. 
+
+And although on-demand is often referred to as on-demand manufacturing, that is only the middle of the equation. A small but critical part of the equation.  Its just one step in the process between creation and customer – the more that is done to streamline and automate on either side the more efficient it is for everybody.  Its not just about manufacturing or the makers space its about so much more!
+
+## In the Beginning….
+
+On-demand has been around for long time. Its not new in the apparel industry, the book industry and particularly in the restaurant business, but it is changing and changing at a very rapid pace, and everything digital is driving it at light speed.  The concept and definition of on-demand is getting more and more refined, connected and end to end.  There is no question that the digital and on-line world are critical influencers and without them the progress would be difficult or impossible.
+
+Just think of restaurants, they have been serving food primarily “on demand” for a long long time. One of the first to really streamline and simply food product and service was McDonalds.  Although other had done it before, McDonalds took it to a whole new level…and took it further up and down the supply chain.    It is very important to note the words “streamline” and “up and down the supple chain” as these are two important aspects of understanding the on-demand sector and we will come back that that many times during the book.
+
+The next step was adding value or customization – Timothy’s Coffees of the world and Starbucks took it to a whole new level of speed and customization, and the customer received exactly what they wanted fast and efficiently and they paid for it.  And if Starbucks didn’t make it to your satisfaction they would make it again! 
+Speed, and value – exactly what you wanted when you wanted it….and you paid for it.
+
+What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
+
+The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[The-On-Demand-Sectors](The-On-Demand-Sectors) 
+
+We visualize the on-demand business as four equal segments of a circle.  
+
+The first quarter in the design world is the “creative” this is where the Tommy Hilfiger’s,  Ralph Lorean’s, Ann Klein’s  reside   they do the creative drawings, the pen and ink, watercolor sketches, mood boards etc. They’re the brains behind thinking differently in creating a garment in a way slightly differently  then any competitor 
+The second quadrant holds the technical geniuses of the industry. They translate the creative design into into a set of instructions that can be manufactured into the garment included in the set of instructions other grading I Someone sample the order of operations etc.
+
+The third quadrant is the best-known and that is the on-demand manufacturing Martian portion is where these instructions are sent to create one garment
+
+The third and final quadrant is the retail Space the Amazons of the world
+
+The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
+
+# FILE:[Virtual-Scanners](Virtual-Scanners) 
+
+A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
+
+Obviously the better the data base the better the results - to a point. 
+
+Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
+
+**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
+
+The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
+
+The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
+
+# FILE:[The-On-Demand-Business](The-On-Demand-Business) 
+The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
+
+The Industrial Revolution introduced "dumb machines" that were really good at making the same thing over and over again. Machines were dumb; that's all they could do.
+
+Things changed when machines got smarter - they were essentially computers with control over mechanical parts.(Which is a description that applies to a Manufacturing Robot, but also to an entire 
+[On Demand Manufacturing Factory](On-Demand-Manufacturing-Factory)) And once a computer controls the moving parts it no longer has to move them in a way that is the same over and over again. 
+
+Once Upon a Time printing was performed by a printing press. It made repeated impressions of the same lead master. It's very cheap to produce single impression if you're making thousands of them. It's really expensive to use a printing press to make a single copy. But the printer that's attached to your PC can make a single copy but one that is far more expensive then one millionth of the cost of producing a million copies on a printing press but far cheaper than printing a single copy on a printing press.
+
+But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or whether it prints different pages.
+
+## The Adoption of Technology
+
+The adoption of Technology has an interesting pattern. The first thing that people use new technology for is doing old thing in some better way.  And then someone reconceives what it is you were trying to do and creates a new way of achieving it that can only be achieved with a new technology.
+Often the first form of adoption is a minor transform whereas the second form is the major transformation.
+
+For example there was a time when programmers used typewriters connected to computers. A programmer would type a line command, press enter, and the computer would type a line or two of response. A day's computing would leave a mess of paper on the floor. 
+
+Then came visual display units. TVs with keyboards attached. And so the line command entered by the programmer would show on the TV and the lines that computer outputs would be printed underneath them as the lines moved up the screen until they eventually appeared to fall off the top. Just like paper moving through the typewriter. You can see this in today's Linux terminal emulators or in the C prompt in Windows. 
+
+And then someone asked "what are we really trying to do here?" We are trying to make a human and a computer communicate. We're not trying to emulate a typewriter. So given that the TV screen is a two-dimensional area into which letters can be placed at any position the technology can do more than a typewriter can. And so was born the graphics user interface which led to PCs and computer is becoming accessible to normal people.
+
+Movies are expensive things to make. That they can be experience by moviegoers at a price of a few dollars is because the same experience can be delivered to millions and millions of movie goers. TV production is similarly expensive to make but even cheaper to distribute since broadcasting technology broadcasts the same thing to an unlimited number of TV receivers. When websites were invented they were initially emulators of Broadcasting. They served the same content to every browser. But the actual technology was required to make the content served for each browser individually for each browser request. And it cost more to serve up a web page than it would have cost to show the same web page on a TV screen, the cost per TV screen would be a lot less. 
+
+The initial use of that technology was to serve the same thing to everyone. Nowadays a web server never serves the same thing twice. Even if the only difference is a cookie there to help it spy on you, every web page is different. And we have compute  games which are essentially movies made up on the spot for individual circumstances.
+
+## Book Industry
+In the book industry, Kirby at Lightning Source set up [the ability to print books](Chapter-x-On-Demand-in-the-Book-Industry) using what are essentially glorified PC printers. Printers that print each letter (actually each dot of each letter) of each word of each page individually Under Computer control.  The natural inclination of everyone involved was to emulate printing presses. I recall how proudly  an LSI employee told me that they now had a six weeks back log - showing how successful they were at generating business. I saw that as a problem. They were going for the printing press business. The problem with that is that they are a really expensive printing press. The company had invested a ton of money in these giant PC printers and wanted a return on its investment. It gets the best return they thought by maximizing the utilization. They could not afford to have this expensive equipment standing Idle. So they set out to find customers for their printing. Printing almost anything was better than having their printers standing Idle. And so they regarded as an achievement that they had sold sufficient to keep them busy for the next 6 weeks giving them 6 weeks to find more customers.
+
+In handling the Big Data LSI the most common question I was asked was which books should they print speculatively for stock in the event that they had no customers to print for. This was not only the most common question, it was also the most stupid question. It showed a complete lack of the understanding  of the core value of their technology.
+
+The value of their technology is its the ability to print a book in 6 seconds. The corresponding weakness was that the book printed in 6 seconds cost considerably more to print then one millionth of the cost of printing a million books on a printing press. But a printing press can't print a book in 6 seconds. It needs hours to prepare for printing the book and then it can print one copy in one second. And, just like any business, the owner wants his capital investment to be fully utilized and so the printing business runs with a six-week backlog. So a printing press can print one copy of a book 6 weeks after you asked for it plus a few hours and 1 second. While you're at it you might as well print a few hundred or thousand or million copies because they cost very little more. LSI could print you one copy 6 weeks and 6 seconds after you asked for it. At a cost for the one copy that was far less than the printing press cost for one copy but where the second copy would cost just as much as the first.
+
+The unique capability that LSI had what's the ability to print a copy 6 seconds after you asked for it. Their business depended on finding customers for whom that was valuable. The answer, of course, was the long tail in the customer demand curve where there are huge numbers of titles, each of which sells relatively infrequently but which, in aggregate, make up a significant chunk of Book Sales. 
+
+The traditional approach to those titles was not to print them. They just weren't available unless some vanity publisher was paid by a vanity author. They were not commercial.
+
+If they were worth printing then it was a highly speculative business because printing one copy was too expensive and too slow and while printing 'the minimum economic quantity' lead to warehousing costs and typically to many copies that got destroyed.
+LSI, with its ability to print a book faster than you can pick a copy off the shelf, opened up a whole new business area which enabled titles to be economically printed. As well as eating into the lower the volume and all titles that would have been printed by conventional printing prices and stored in warehouses.
+
+## Garment Manufacturing
+
+Clothes manufactured not just by machines but by machines controlled by computers are obviously analogous to printing books.  But there is an important difference. The consumer wants to read the same book as other people are reading if it's supposed to be the same book. Clothes consumers either don't care whether they're wearing similar clothes to somebody else but they care that their clothes fits their unique body, or they actively don't want to be wearing clothes that look like the same clothes as someone else. 
+
+Ladies are horrified to show up at a wedding wearing the same outfit as the bride's mother. There is a cultural desire to wear something different from every other lady in the room and also something different from what you wore yesterday. And it's only acceptable to wear what you wore last year if it is still fashionable, and there is an entire industry the fashion industry whose main commercial purpose is to make sure that what you wore last year is not fashionable.
+
+But, regardless of appearance of uniqueness, it's always important that clothes fit, and that makes for uniqueness if your body shape happens to be unique. And the industry maintains a fiction that women can be described by a single integer and not even use odd integers. If a woman cannot decide between a size 12 and a size 14 and perhaps returns both or she returns one then she returns the wrong one, according to some expert, then she is deemed stupid. The possibility that this is because she is not a size 12 nor size 14, but in fact a size 13 doesn't seem to occur to us. 
+
+So a large part of the clothes market is inherently a demand for unique product. Unique in appearance and/or in size. And it only requires one thing to be unique to make the garment unique. Women spend an enormous amount of money having brand new products altered to be what they want.
+
+Yet we have a supply chain that is built entirely on the basis of producing a large quantity of exactly the same thing. Whether it is machine manufactured or production line manufactured using low-cost labor the process is optimized (both for production quality and cost) to producing the same thing over and over again. 
+
+The **value** of producing _exactly what the customer wants_ is money left on the table by the industry. No one wants to pay more for a product that is necessary but every single time I've asked a lady whether she would pay more for clothes that fit she says yes. And asked whether her she will pay more for clothes that are unique in the way that she wants she always says yes.
+
+There is an on-demand garment business waiting to be had. 
+
+Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Business)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Making-the-On-Demand-Business](Making-the-On-Demand-Business) 
+
+On-demand Manufacturing is the enabling technology but it's not the only technology that needs to be present to capture the on-demand garment business. 
+
+People are not ordering On Demand garments. They're not ordering them because no one is selling them and no one is selling them because no one is designing them and no one is designing them because no one is producing the software that will enable designers to design them.
+
+And noone is producing the software because it's too hard. It's not hard to produce software or at least there are Legions of programmers quite capable of producing very sophisticated software but it's hard for those programmers to get into the Garment industry. It's much easier for them to go make money providing Slicker algorithms for banks to steal each other people's money more easily, than it is to make software that will make a better Garment. Or indeed most other physical products. 
+
+This is not because the product design and Manufacturing industry does not have computers or software. It's because the computers and software in the industry are first generation. They are computers and programs that do what we used to do, but do it in some way better. 
+
+We have replaced a man with a pair of scissors with a computer-controlled cutting blade. But they're still an operator they're controlling the cutter. The cutter requires digital input and so we replaced a pattern maker who draws lines on paper with a pattern maker who draws lines on a screen and so the lines can be passed to the cutter machine. On the whole We have replaced and human doing a job with a human using a computer to do the job. We have built computer aided design and computer-aided Manufacturing. Humans added by computers.
+
+We need the second generation implementation of computers and programs for making products. 
+
+To get to that we need to look at the whole picture differently. Let us imagine that there will be a computer with a program that will make a product. It will take the idea in the mind of the designer or a consumer of something that they want or need and produce the physical thing.
+
+And then let's ask what points in that process does the computer need help from a human.
+
+And then, as a practical implementation, think about how we want to break up that single computer and that single program into many programs and possibly many computers.
+
+So instead of conceiving of a process which is essentially humans working together with some help from computers, where humans tie together the parts of the process, we see it as an integrated computer process where humans intervene or assist where it seems useful for them to do so.
+
+In this new vision it is obvious that there is a single digital representation of the product being worked on it. It is obvious that programs dip into that representation to find out facts that it needs and put into that representation the facts that it creates... Its work products.
+
+It's obvious that humans do not need to be involved in telling a program where some data is or in moving data from one computer to another. These are things that computer and programs should be able to take care of themselves. Human might be involved in a decision to use a particular program to achieve some desired result and a human might be involved in a decision as to when to perform a particular step, but no human needs to be involved and how a program makes a program work or when it works when there is no human decision required.
+
+In the current process we tolerate a lot of unnecessary human involvement. It is tolerable because it happens relatively infrequently and it is arguably necessary because humans are essentially controlling the process. For example our supplier of our nesting software emphasized how we might run the software over the weekend to save 1% of fabric utilization. The vendor was unconcerned that a cut file needed to be transferred to the cutter operator or that the operator needed to choose which cut file to cut next.
+
+This is more than reasonable if you're about to cut a hundred thousand instances of the product. A 1% saving in fabric is a significant amount of money. And humans typically needs to be involved readying the factory for a run length of 100,000. And the decision that we are all ready to do it with the latest and best and correct cut file is a sensible human decision point.
+
+On the other hand the on-demand business we can't spend the weekend optimizing the cut file because we can only spend five minutes making the entire product and there is very little point in optimizing the last 1% saving a fabric if we delay the production by 2 days. And the decision to cut one instance of that product isn't important enough to involve a human, and isn't really a decision at all, and happens every minute or so and would be an incredible waste of a human.
+
+So a single vision of a computer that's controlling the manufacturing is obvious when the business is the on-demand business.
+
+When you expand the vision to the complete design and Manufacturing the same notion applies. There is necessarily a process of going from an idea of what someone wants through the creative process of making the specification of a physical object that represents the idea and to all of the manufacturing rules that will cause the manufacturing machinery to make the product, and there is also human decision as to whether the product is something they want to be made, but the necessary involvement of humans and the order in which the involvement might happen becomes more variable. 
+
+The most obvious variation of order is the reversal of Manufacturing and the retail purchase decision. In the on-demand business we're not going to make it until it's sold. We are not going to speculatively stock shelves or warehouses with product that we  hope someone will buy. We will not guess what size fit that someone or what combinations of options they might want or what fabric they might want the clothes made with. And we will not constrain the possible combinations of options, sizes, fabrics and so forth to what we have space to fit in the warehouse or on the Shelf in a retail store or in our working capital allowance. Nor will we markdown the products. I asked an assistant in Target how much a pair of jeans were the answer was "they are still $29.99". I was struck by the "still" because of the implication that a markdown was inevitable.
+
+Less obvious reversals of sequence is the creative decision. A designer makes certain decisions. A designer obviously has in mind something that is the essence of their design. But somewhere prior to manufacturing every decision has to be made, since the retail purchaser it's only choosing among product that has already being made. In the on-demand business any decision is potentially deferrable to the retail customer. The designer may have ideas as to what fabric the garment should be made out of but if the product is going to be on-demand-manufactured it's pretty straightforward to allow a retail customer to choose a different fabric. That creates a whole new Route To Market for fabric manufacturers. Instead of selling into the product development cycle they have the opportunity to sell directly to the end-user. This obviously creates opportunity for simple variation such as the same fabric in a vastly larger collection of alternative colors. This can be handled straightforwardly by On Demand retail software that can present a garment in a color that it's never been made in, as easy as it can present the garment in another color that has never being made in. 
+
+But the concept can be extended given the ever-increasing capabilities of representational software. We should expect to be able to show the benefits of fabric that differ in more physical aspects. For example fabrics stretch differently or are semi-transparent or bend differently. We should expect the state-of-the-art representation of a garment to be three-dimensional photo-realistic movie of the potential customer wearing the Garment in a realistic usage scenario. Nobody will buy a wet-suit if they can't see themselves swim through the water in the wet-suit. And the manufacturer of a fancy zipper, I'm sorry Aqua closure, will want to sell his product on the basis of the appearance and function of the aqua closure in real live action.
+
+Therefore it the design decision as to whether to include a better but more expensive Aqua closure or a bigger or smaller one or whatever else might be reasonable variations in the wet suit May in fact become part of the purchase decision rather than a design decision. 
+
+I am not saying that every person will Design every garment from scratch. Some garments, like my socks, are going to have no purchaser input into them they're going to continue to be made in their millions of identical socks. And they're still going to cost a few cents to be manufactured and sold for less than a dollar. But the consumer will come to expect to be able to make choices in Greater variety then they can now. To add or remove a pocket, or some other feature that makes it special for them. Software will become capable a varying the design in ways the customer wants but doesn't know how to do. Visual feedback by being able to show the customer in the dress that she wants being the primary determinant of whether she's going to buy it. Unlike the decision to manufacture a hundred thousand copies of the dress, the decision to purchase 1 copy of the dress is going to involve less professional decision makers. Just the purchaser. 
+
+It is easy to see the American Consumer come to regard the Garments shown on an On Demand Retail site in the same way that Americans view menus in Restaurants. Menus are merely suggestions from which to compose what you really want. "Hold the mayo" and "Hold the pockets" become equally viewed as entitlements.
+
+Garments are well-positioned in price for the on-demand business. I designed my own house starting with a blank sheet of paper and $50 house design software but I used a professional to draw out the construction plans and he used an engineer to ensure that the structure would stay up. There's no way anyone is going to bet hundreds of thousands of dollars on their own design without professional approval. (But, incidentally, that $50 software, 20 years ago, had far more 'intelligence' built in to it, about designing a house, than the best $100,000 software today for Dress design has intelligence built in to it for designing a dress).
+
+But spending a few tens of dollars to make dress that you designed doesn't seem like a prohibitive risk. 
+
+Even Manufacturing dresses On Demand where the manufacturer or the software designer was underwriting the accuracy of the translation of the idea into a physical product is not that big a deal. Consider Starbucks. If you order a fancy coffee and then tell them that the coffee they made wasn't consistent with the long list of instructions you gave, they'll throw the coffee away and make another one. 
+
+Shifting design decisions to the retail purchaser creates a whole new opportunity for making money. Today all the decisions that affect the price of the product are made prior to the involvement of the actual consumer of the product. She is left with a take-it-or-leave decision (or may be leave it until it gets marked-down). The decisions are made with a heavy bias towards lowest cost. Other things being equal, the right commercial decision is always "lowest cost". But those decisions are made without knowing whether other things are equal. Is it worth paying a few cents extra for a "better" thread? That's a hard decision because you don't know whether it is "better" enough to justify the extra few cents, but what you know, for certain, is that the extra cents will increase the cost, and the cost is clear and obvious for everyone else to see. It is easier for you to be seen to be successful keeping your costs down. You may never been seen contributing the "better" thread to the product. So the production system is biased to towards cost. (Even in an industry in which the actual production cost is a small fraction of the retail price - like Books and Garments and PCs).
+
+If you move the decision to the purchaser, it's a whole new ball game. "$1 extra for Carbon Fiber reinforced thread", as an actual proposition to the purchaser that pays the $1 and is aware that the threads broke on her last wet-suit, may be a far better business.  "$10 extra if you buy the dress 'optimized to make you look cute'" is a better proposition made to the person who would look cute, and who sees herself looking cute, and can decide if it is worth $10 to look cute, than a software proposition to a production designer to make the dresses she designs look "better".
+
+And $10 times the number of people that you can make look cuter, is probably a lot more money than the software licence the designer will pay, because "cuter" is in the eye of the beholder and the $10 is in her wallet, but "better" is debatable. The margin on the "$1 extra for Carbon Fiber reinforced thread" is probably close to 100%, versus the margin you get if you can sell the idea to the designer.  
+
+The On Demand Business will not take over the entire garment business. There will always be a Long Run garment business. My socks and my tee shirts will continue be made in Long Runs of millions. Harry Potter novels will be printed in Long Runs, not On Demand. Broadcast TV isn't going away in favor or personalized On Demand content (although look at the effect of Facebook on TV consumption).  You-Tube hasn't replaced movies or cable TV -- but look at how they interact. (Take John Oliver's HBO show and its YouTube channel as an example).
+
+The On Demand sector of the garment industry will have similarly interesting  interactions with the tradition garment industry. The ability have just exactly what you want will attract the crazies and the extremists, and the trendsetters and the early adopters. If you are invest a million unit run, to populate the shelves for the coming fall collations, you might wanted to pay attention to the On Demand Garment business as the place were trends that might jeopardize your investment or help you tune it, would show first.
+
+
+
+
+
+
+# FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
+### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
+
+What you are missing is the money you are [leaving on the table](Leaving-Money-on-the-Table).
+
+Yes absolutely, it costs more. It costs more to make it in the US and it will cost more to make it on demand. It will cost more to ship it individually  to your customer by FedEx then it would to shipped to a distribution center in a big truck with a thousand other garments. 
+
+It costs more to make a coffee in Starbucks than it did to make that brown stuff people used to sell as coffee for a dollar. But Starbucks sells the coffee for 5 to ten times the price.
+
+Starbucks gets that they are in the business of making and selling value.
+If your coffee in Starbucks is not exactly wanted they will throw it away and make you a new one. They don't sell it at a discount to someone else.  The Garment industry needs to get into the business of creating and selling value. 
+
+
+Nobody wants to pay more for anything than they have to. But you should do Market surveys to find out how much people are willing to pay full clothes that fit. How much are people willing to pay for dress that they know for certain is unique? How much are they willing to pay to get what they want, the way they want it, when they wanted it?
+
+They are Americans after all!
+
+![coffee cup](images/coffee-cup.jpg)
+
+Commonly consumers pay for full price for brand new clothes and then pay 50%  to  150% more to have those garments made to fit them. The difference in the cost of On Demand Manufacturing in the US compared to Long Run Manufacturing in Asia is _tiny_ compared to the value that this industry is [leaving on the table](Leaving-Money-on-the-Table).
+
+The majority of the Garment industry is *not* a low margin business. Outside of the bulk socks and underwear business the actual manufacturing cost is a small percentage of the Retail Price. It's like books, and the [Misunderstanding of Book Returns](Misunderstanding-Book-Returns). 
+
+Low-margin businesses have no choice but to focus on costs. If you buy for 99 cents and sell for a dollar, a ten-percent decrease in costs is a 10 fold increase in profit. If you buy for 1 cent and sell for a dollar, a 100% decrease in costs is a 1% increase in profits.
+
+High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar,  a change in product that increases your costs by 10 times increases profits if it increases your sales by more thaa 10%.
+
+An important means making your product high margin is Branding. Talking to many consumers - particularly ladies - and experts in the industry suggests that much of the Brand loyalty is sizing. "I always buy Brand X, because their size 14 fits me, but brand Y's size 14 does not."
+
+If that's true, the company that makes a size that actually fits the customer - which means On Demand - inevitably at higher cost - it will be the company that appropriates the high margin, not "The Brand".
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
+### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
+
+
+* Cable TV didn't replace broadcast TV.
+* Websites didn't replace Cable TV.
+* You-Tube videos have not, and will not, replace the movie industry, or TV content development.
+
+and
+
+* On Demand wont replace Long Run
+
+My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
+
+Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+
+Starbucks is an On-Demand Business. But not every cup of coffee is made by a Starbuck's barista. But the quality of coffee you can by in McDonalds is far better now than it was before Starbucks. My office coffee machine makes better coffee, whether or not the K-Cups are Starbucks. A motorway service station in the UK went from offering black swill to having three Starbucks outlets within 100 ft of each other. Starbucks advanced the whole retail coffee industry.
+
+When Princess Michelle wears a striking new dress that "everyone wants", everyone will go to an On Demand Business to get it, because that's what they want, and they want it now.  
+
+Major design houses will watch for trends in the On-Demand business, and will shorten cycle times - using many of the same Apps For Work that drive the On-Demand business - and will be forced to increase customer choice including the number of sizes, and Long Run manufacturers will increase flexibility to be able to serve them. Some of the industry will turn from cost minimization to value maximization, because opportunities will exist and because On Demand competition will force it.
+
+Some bright, creative, unheard of, design student will become the next Ralph Lauren because their design got visibility in an On Demand retail outlet, and manufactured in a On Demand Manufacturing factory, and went viral.
+
+Garment Component suppliers, with direct access to consumers in On-Demand retail outlets, will see trends first in On-Demand, and will establish credibility, evidence, and data supporting their business value, that will be applied in the Long Run business.
+
+The technology -- the Apps For Work -- that On-Demand Retailers have available to promote, present, select, and customize On-Demand Products will migrate to off-the-shelf, long-run, products, even if in somewhat less flexible forms.
+
+The On Demand business will advance the whole industry.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
 
@@ -2041,440 +2450,6 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
-> Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
-
-# Introduction
-To us the world is broken into two models – “on-demand” or  “on the shelf”.
-You are either producing for your customer what they want and getting it to them quickly or you are producing to put it on a shelf in the hopes it will sell someday. 
-
-And although on-demand is often referred to as on-demand manufacturing, that is only the middle of the equation. A small but critical part of the equation.  Its just one step in the process between creation and customer – the more that is done to streamline and automate on either side the more efficient it is for everybody.  Its not just about manufacturing or the makers space its about so much more!
-
-## In the Beginning….
-
-On-demand has been around for long time. Its not new in the apparel industry, the book industry and particularly in the restaurant business, but it is changing and changing at a very rapid pace, and everything digital is driving it at light speed.  The concept and definition of on-demand is getting more and more refined, connected and end to end.  There is no question that the digital and on-line world are critical influencers and without them the progress would be difficult or impossible.
-
-Just think of restaurants, they have been serving food primarily “on demand” for a long long time. One of the first to really streamline and simply food product and service was McDonalds.  Although other had done it before, McDonalds took it to a whole new level…and took it further up and down the supply chain.    It is very important to note the words “streamline” and “up and down the supple chain” as these are two important aspects of understanding the on-demand sector and we will come back that that many times during the book.
-
-The next step was adding value or customization – Timothy’s Coffees of the world and Starbucks took it to a whole new level of speed and customization, and the customer received exactly what they wanted fast and efficiently and they paid for it.  And if Starbucks didn’t make it to your satisfaction they would make it again! 
-Speed, and value – exactly what you wanted when you wanted it….and you paid for it.
-
-What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
-
-The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[The-On-Demand-Sectors](The-On-Demand-Sectors) 
-
-We visualize the on-demand business as four equal segments of a circle.  
-
-The first quarter in the design world is the “creative” this is where the Tommy Hilfiger’s,  Ralph Lorean’s, Ann Klein’s  reside   they do the creative drawings, the pen and ink, watercolor sketches, mood boards etc. They’re the brains behind thinking differently in creating a garment in a way slightly differently  then any competitor 
-The second quadrant holds the technical geniuses of the industry. They translate the creative design into into a set of instructions that can be manufactured into the garment included in the set of instructions other grading I Someone sample the order of operations etc.
-
-The third quadrant is the best-known and that is the on-demand manufacturing Martian portion is where these instructions are sent to create one garment
-
-The third and final quadrant is the retail Space the Amazons of the world
-
-The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
-
-Of the four quadrants the fourth is the most sophisticated and generally receives a vast amount of their information electronically. The other three quadrants are in the Stone Age comparatively. The information flow from the creative to the technical watering quadrant is the same as it was 50 years ago. And to make matters worse much of the information is created Lost re-created Lost and created again. The end Industry cannot afford such a inefficiency and that’s purely information flow.# FILE:[Virtual-Scanners](Virtual-Scanners) 
-
-A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
-
-Obviously the better the data base the better the results - to a point. 
-
-Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
-
-**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
-
-The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
-
-The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
-
-The Iris Report had chosen to work with Human Solutions well before we were aware of Perfect Fit.  We allowed both companies to work independently as we did with the physical scanning companies.  What we failed to do was limit or predefine the input values so that a side to side comparison would be more valuable.  As you will see, the results greatly favor Perfit Fit.  The reason for this is that 2 of Per inputs were body measurements. It was our fault for not having defined that before the project started. They are currently working on a model that will limit the measurements. # FILE:[The-On-Demand-Business](The-On-Demand-Business) 
-The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
-
-The Industrial Revolution introduced "dumb machines" that were really good at making the same thing over and over again. Machines were dumb; that's all they could do.
-
-Things changed when machines got smarter - they were essentially computers with control over mechanical parts.(Which is a description that applies to a Manufacturing Robot, but also to an entire 
-[On Demand Manufacturing Factory](On-Demand-Manufacturing-Factory)) And once a computer controls the moving parts it no longer has to move them in a way that is the same over and over again. 
-
-Once Upon a Time printing was performed by a printing press. It made repeated impressions of the same lead master. It's very cheap to produce single impression if you're making thousands of them. It's really expensive to use a printing press to make a single copy. But the printer that's attached to your PC can make a single copy but one that is far more expensive then one millionth of the cost of producing a million copies on a printing press but far cheaper than printing a single copy on a printing press.
-
-But if you're going to use your PC printer to print a page the cost per page are the same whether it prints the same page over and over again or whether it prints different pages.
-
-## The Adoption of Technology
-
-The adoption of Technology has an interesting pattern. The first thing that people use new technology for is doing old thing in some better way.  And then someone reconceives what it is you were trying to do and creates a new way of achieving it that can only be achieved with a new technology.
-Often the first form of adoption is a minor transform whereas the second form is the major transformation.
-
-For example there was a time when programmers used typewriters connected to computers. A programmer would type a line command, press enter, and the computer would type a line or two of response. A day's computing would leave a mess of paper on the floor. 
-
-Then came visual display units. TVs with keyboards attached. And so the line command entered by the programmer would show on the TV and the lines that computer outputs would be printed underneath them as the lines moved up the screen until they eventually appeared to fall off the top. Just like paper moving through the typewriter. You can see this in today's Linux terminal emulators or in the C prompt in Windows. 
-
-And then someone asked "what are we really trying to do here?" We are trying to make a human and a computer communicate. We're not trying to emulate a typewriter. So given that the TV screen is a two-dimensional area into which letters can be placed at any position the technology can do more than a typewriter can. And so was born the graphics user interface which led to PCs and computer is becoming accessible to normal people.
-
-Movies are expensive things to make. That they can be experience by moviegoers at a price of a few dollars is because the same experience can be delivered to millions and millions of movie goers. TV production is similarly expensive to make but even cheaper to distribute since broadcasting technology broadcasts the same thing to an unlimited number of TV receivers. When websites were invented they were initially emulators of Broadcasting. They served the same content to every browser. But the actual technology was required to make the content served for each browser individually for each browser request. And it cost more to serve up a web page than it would have cost to show the same web page on a TV screen, the cost per TV screen would be a lot less. 
-
-The initial use of that technology was to serve the same thing to everyone. Nowadays a web server never serves the same thing twice. Even if the only difference is a cookie there to help it spy on you, every web page is different. And we have compute  games which are essentially movies made up on the spot for individual circumstances.
-
-## Book Industry
-In the book industry, Kirby at Lightning Source set up [the ability to print books](Chapter-x-On-Demand-in-the-Book-Industry) using what are essentially glorified PC printers. Printers that print each letter (actually each dot of each letter) of each word of each page individually Under Computer control.  The natural inclination of everyone involved was to emulate printing presses. I recall how proudly  an LSI employee told me that they now had a six weeks back log - showing how successful they were at generating business. I saw that as a problem. They were going for the printing press business. The problem with that is that they are a really expensive printing press. The company had invested a ton of money in these giant PC printers and wanted a return on its investment. It gets the best return they thought by maximizing the utilization. They could not afford to have this expensive equipment standing Idle. So they set out to find customers for their printing. Printing almost anything was better than having their printers standing Idle. And so they regarded as an achievement that they had sold sufficient to keep them busy for the next 6 weeks giving them 6 weeks to find more customers.
-
-In handling the Big Data LSI the most common question I was asked was which books should they print speculatively for stock in the event that they had no customers to print for. This was not only the most common question, it was also the most stupid question. It showed a complete lack of the understanding  of the core value of their technology.
-
-The value of their technology is its the ability to print a book in 6 seconds. The corresponding weakness was that the book printed in 6 seconds cost considerably more to print then one millionth of the cost of printing a million books on a printing press. But a printing press can't print a book in 6 seconds. It needs hours to prepare for printing the book and then it can print one copy in one second. And, just like any business, the owner wants his capital investment to be fully utilized and so the printing business runs with a six-week backlog. So a printing press can print one copy of a book 6 weeks after you asked for it plus a few hours and 1 second. While you're at it you might as well print a few hundred or thousand or million copies because they cost very little more. LSI could print you one copy 6 weeks and 6 seconds after you asked for it. At a cost for the one copy that was far less than the printing press cost for one copy but where the second copy would cost just as much as the first.
-
-The unique capability that LSI had what's the ability to print a copy 6 seconds after you asked for it. Their business depended on finding customers for whom that was valuable. The answer, of course, was the long tail in the customer demand curve where there are huge numbers of titles, each of which sells relatively infrequently but which, in aggregate, make up a significant chunk of Book Sales. 
-
-The traditional approach to those titles was not to print them. They just weren't available unless some vanity publisher was paid by a vanity author. They were not commercial.
-
-If they were worth printing then it was a highly speculative business because printing one copy was too expensive and too slow and while printing 'the minimum economic quantity' lead to warehousing costs and typically to many copies that got destroyed.
-LSI, with its ability to print a book faster than you can pick a copy off the shelf, opened up a whole new business area which enabled titles to be economically printed. As well as eating into the lower the volume and all titles that would have been printed by conventional printing prices and stored in warehouses.
-
-## Garment Manufacturing
-
-Clothes manufactured not just by machines but by machines controlled by computers are obviously analogous to printing books.  But there is an important difference. The consumer wants to read the same book as other people are reading if it's supposed to be the same book. Clothes consumers either don't care whether they're wearing similar clothes to somebody else but they care that their clothes fits their unique body, or they actively don't want to be wearing clothes that look like the same clothes as someone else. 
-
-Ladies are horrified to show up at a wedding wearing the same outfit as the bride's mother. There is a cultural desire to wear something different from every other lady in the room and also something different from what you wore yesterday. And it's only acceptable to wear what you wore last year if it is still fashionable, and there is an entire industry the fashion industry whose main commercial purpose is to make sure that what you wore last year is not fashionable.
-
-But, regardless of appearance of uniqueness, it's always important that clothes fit, and that makes for uniqueness if your body shape happens to be unique. And the industry maintains a fiction that women can be described by a single integer and not even use odd integers. If a woman cannot decide between a size 12 and a size 14 and perhaps returns both or she returns one then she returns the wrong one, according to some expert, then she is deemed stupid. The possibility that this is because she is not a size 12 nor size 14, but in fact a size 13 doesn't seem to occur to us. 
-
-So a large part of the clothes market is inherently a demand for unique product. Unique in appearance and/or in size. And it only requires one thing to be unique to make the garment unique. Women spend an enormous amount of money having brand new products altered to be what they want.
-
-Yet we have a supply chain that is built entirely on the basis of producing a large quantity of exactly the same thing. Whether it is machine manufactured or production line manufactured using low-cost labor the process is optimized (both for production quality and cost) to producing the same thing over and over again. 
-
-The **value** of producing _exactly what the customer wants_ is money left on the table by the industry. No one wants to pay more for a product that is necessary but every single time I've asked a lady whether she would pay more for clothes that fit she says yes. And asked whether her she will pay more for clothes that are unique in the way that she wants she always says yes.
-
-There is an on-demand garment business waiting to be had. 
-
-Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Business)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Making-the-On-Demand-Business](Making-the-On-Demand-Business) 
-
-On-demand Manufacturing is the enabling technology but it's not the only technology that needs to be present to capture the on-demand garment business. 
-
-People are not ordering On Demand garments. They're not ordering them because no one is selling them and no one is selling them because no one is designing them and no one is designing them because no one is producing the software that will enable designers to design them.
-
-And noone is producing the software because it's too hard. It's not hard to produce software or at least there are Legions of programmers quite capable of producing very sophisticated software but it's hard for those programmers to get into the Garment industry. It's much easier for them to go make money providing Slicker algorithms for banks to steal each other people's money more easily, than it is to make software that will make a better Garment. Or indeed most other physical products. 
-
-This is not because the product design and Manufacturing industry does not have computers or software. It's because the computers and software in the industry are first generation. They are computers and programs that do what we used to do, but do it in some way better. 
-
-We have replaced a man with a pair of scissors with a computer-controlled cutting blade. But they're still an operator they're controlling the cutter. The cutter requires digital input and so we replaced a pattern maker who draws lines on paper with a pattern maker who draws lines on a screen and so the lines can be passed to the cutter machine. On the whole We have replaced and human doing a job with a human using a computer to do the job. We have built computer aided design and computer-aided Manufacturing. Humans added by computers.
-
-We need the second generation implementation of computers and programs for making products. 
-
-To get to that we need to look at the whole picture differently. Let us imagine that there will be a computer with a program that will make a product. It will take the idea in the mind of the designer or a consumer of something that they want or need and produce the physical thing.
-
-And then let's ask what points in that process does the computer need help from a human.
-
-And then, as a practical implementation, think about how we want to break up that single computer and that single program into many programs and possibly many computers.
-
-So instead of conceiving of a process which is essentially humans working together with some help from computers, where humans tie together the parts of the process, we see it as an integrated computer process where humans intervene or assist where it seems useful for them to do so.
-
-In this new vision it is obvious that there is a single digital representation of the product being worked on it. It is obvious that programs dip into that representation to find out facts that it needs and put into that representation the facts that it creates... Its work products.
-
-It's obvious that humans do not need to be involved in telling a program where some data is or in moving data from one computer to another. These are things that computer and programs should be able to take care of themselves. Human might be involved in a decision to use a particular program to achieve some desired result and a human might be involved in a decision as to when to perform a particular step, but no human needs to be involved and how a program makes a program work or when it works when there is no human decision required.
-
-In the current process we tolerate a lot of unnecessary human involvement. It is tolerable because it happens relatively infrequently and it is arguably necessary because humans are essentially controlling the process. For example our supplier of our nesting software emphasized how we might run the software over the weekend to save 1% of fabric utilization. The vendor was unconcerned that a cut file needed to be transferred to the cutter operator or that the operator needed to choose which cut file to cut next.
-
-This is more than reasonable if you're about to cut a hundred thousand instances of the product. A 1% saving in fabric is a significant amount of money. And humans typically needs to be involved readying the factory for a run length of 100,000. And the decision that we are all ready to do it with the latest and best and correct cut file is a sensible human decision point.
-
-On the other hand the on-demand business we can't spend the weekend optimizing the cut file because we can only spend five minutes making the entire product and there is very little point in optimizing the last 1% saving a fabric if we delay the production by 2 days. And the decision to cut one instance of that product isn't important enough to involve a human, and isn't really a decision at all, and happens every minute or so and would be an incredible waste of a human.
-
-So a single vision of a computer that's controlling the manufacturing is obvious when the business is the on-demand business.
-
-When you expand the vision to the complete design and Manufacturing the same notion applies. There is necessarily a process of going from an idea of what someone wants through the creative process of making the specification of a physical object that represents the idea and to all of the manufacturing rules that will cause the manufacturing machinery to make the product, and there is also human decision as to whether the product is something they want to be made, but the necessary involvement of humans and the order in which the involvement might happen becomes more variable. 
-
-The most obvious variation of order is the reversal of Manufacturing and the retail purchase decision. In the on-demand business we're not going to make it until it's sold. We are not going to speculatively stock shelves or warehouses with product that we  hope someone will buy. We will not guess what size fit that someone or what combinations of options they might want or what fabric they might want the clothes made with. And we will not constrain the possible combinations of options, sizes, fabrics and so forth to what we have space to fit in the warehouse or on the Shelf in a retail store or in our working capital allowance. Nor will we markdown the products. I asked an assistant in Target how much a pair of jeans were the answer was "they are still $29.99". I was struck by the "still" because of the implication that a markdown was inevitable.
-
-Less obvious reversals of sequence is the creative decision. A designer makes certain decisions. A designer obviously has in mind something that is the essence of their design. But somewhere prior to manufacturing every decision has to be made, since the retail purchaser it's only choosing among product that has already being made. In the on-demand business any decision is potentially deferrable to the retail customer. The designer may have ideas as to what fabric the garment should be made out of but if the product is going to be on-demand-manufactured it's pretty straightforward to allow a retail customer to choose a different fabric. That creates a whole new Route To Market for fabric manufacturers. Instead of selling into the product development cycle they have the opportunity to sell directly to the end-user. This obviously creates opportunity for simple variation such as the same fabric in a vastly larger collection of alternative colors. This can be handled straightforwardly by On Demand retail software that can present a garment in a color that it's never been made in, as easy as it can present the garment in another color that has never being made in. 
-
-But the concept can be extended given the ever-increasing capabilities of representational software. We should expect to be able to show the benefits of fabric that differ in more physical aspects. For example fabrics stretch differently or are semi-transparent or bend differently. We should expect the state-of-the-art representation of a garment to be three-dimensional photo-realistic movie of the potential customer wearing the Garment in a realistic usage scenario. Nobody will buy a wet-suit if they can't see themselves swim through the water in the wet-suit. And the manufacturer of a fancy zipper, I'm sorry Aqua closure, will want to sell his product on the basis of the appearance and function of the aqua closure in real live action.
-
-Therefore it the design decision as to whether to include a better but more expensive Aqua closure or a bigger or smaller one or whatever else might be reasonable variations in the wet suit May in fact become part of the purchase decision rather than a design decision. 
-
-I am not saying that every person will Design every garment from scratch. Some garments, like my socks, are going to have no purchaser input into them they're going to continue to be made in their millions of identical socks. And they're still going to cost a few cents to be manufactured and sold for less than a dollar. But the consumer will come to expect to be able to make choices in Greater variety then they can now. To add or remove a pocket, or some other feature that makes it special for them. Software will become capable a varying the design in ways the customer wants but doesn't know how to do. Visual feedback by being able to show the customer in the dress that she wants being the primary determinant of whether she's going to buy it. Unlike the decision to manufacture a hundred thousand copies of the dress, the decision to purchase 1 copy of the dress is going to involve less professional decision makers. Just the purchaser. 
-
-It is easy to see the American Consumer come to regard the Garments shown on an On Demand Retail site in the same way that Americans view menus in Restaurants. Menus are merely suggestions from which to compose what you really want. "Hold the mayo" and "Hold the pockets" become equally viewed as entitlements.
-
-Garments are well-positioned in price for the on-demand business. I designed my own house starting with a blank sheet of paper and $50 house design software but I used a professional to draw out the construction plans and he used an engineer to ensure that the structure would stay up. There's no way anyone is going to bet hundreds of thousands of dollars on their own design without professional approval. (But, incidentally, that $50 software, 20 years ago, had far more 'intelligence' built in to it, about designing a house, than the best $100,000 software today for Dress design has intelligence built in to it for designing a dress).
-
-But spending a few tens of dollars to make dress that you designed doesn't seem like a prohibitive risk. 
-
-Even Manufacturing dresses On Demand where the manufacturer or the software designer was underwriting the accuracy of the translation of the idea into a physical product is not that big a deal. Consider Starbucks. If you order a fancy coffee and then tell them that the coffee they made wasn't consistent with the long list of instructions you gave, they'll throw the coffee away and make another one. 
-
-Shifting design decisions to the retail purchaser creates a whole new opportunity for making money. Today all the decisions that affect the price of the product are made prior to the involvement of the actual consumer of the product. She is left with a take-it-or-leave decision (or may be leave it until it gets marked-down). The decisions are made with a heavy bias towards lowest cost. Other things being equal, the right commercial decision is always "lowest cost". But those decisions are made without knowing whether other things are equal. Is it worth paying a few cents extra for a "better" thread? That's a hard decision because you don't know whether it is "better" enough to justify the extra few cents, but what you know, for certain, is that the extra cents will increase the cost, and the cost is clear and obvious for everyone else to see. It is easier for you to be seen to be successful keeping your costs down. You may never been seen contributing the "better" thread to the product. So the production system is biased to towards cost. (Even in an industry in which the actual production cost is a small fraction of the retail price - like Books and Garments and PCs).
-
-If you move the decision to the purchaser, it's a whole new ball game. "$1 extra for Carbon Fiber reinforced thread", as an actual proposition to the purchaser that pays the $1 and is aware that the threads broke on her last wet-suit, may be a far better business.  "$10 extra if you buy the dress 'optimized to make you look cute'" is a better proposition made to the person who would look cute, and who sees herself looking cute, and can decide if it is worth $10 to look cute, than a software proposition to a production designer to make the dresses she designs look "better".
-
-And $10 times the number of people that you can make look cuter, is probably a lot more money than the software licence the designer will pay, because "cuter" is in the eye of the beholder and the $10 is in her wallet, but "better" is debatable. The margin on the "$1 extra for Carbon Fiber reinforced thread" is probably close to 100%, versus the margin you get if you can sell the idea to the designer.  
-
-The On Demand Business will not take over the entire garment business. There will always be a Long Run garment business. My socks and my tee shirts will continue be made in Long Runs of millions. Harry Potter novels will be printed in Long Runs, not On Demand. Broadcast TV isn't going away in favor or personalized On Demand content (although look at the effect of Facebook on TV consumption).  You-Tube hasn't replaced movies or cable TV -- but look at how they interact. (Take John Oliver's HBO show and its YouTube channel as an example).
-
-The On Demand sector of the garment industry will have similarly interesting  interactions with the tradition garment industry. The ability have just exactly what you want will attract the crazies and the extremists, and the trendsetters and the early adopters. If you are invest a million unit run, to populate the shelves for the coming fall collations, you might wanted to pay attention to the On Demand Garment business as the place were trends that might jeopardize your investment or help you tune it, would show first.
-
-
-
-
-
-
-# FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
-### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
-
-What you are missing is the money you are [leaving on the table](Leaving-Money-on-the-Table).
-
-Yes absolutely, it costs more. It costs more to make it in the US and it will cost more to make it on demand. It will cost more to ship it individually  to your customer by FedEx then it would to shipped to a distribution center in a big truck with a thousand other garments. 
-
-It costs more to make a coffee in Starbucks than it did to make that brown stuff people used to sell as coffee for a dollar. But Starbucks sells the coffee for 5 to ten times the price.
-
-Starbucks gets that they are in the business of making and selling value.
-If your coffee in Starbucks is not exactly wanted they will throw it away and make you a new one. They don't sell it at a discount to someone else.  The Garment industry needs to get into the business of creating and selling value. 
-
-
-Nobody wants to pay more for anything than they have to. But you should do Market surveys to find out how much people are willing to pay full clothes that fit. How much are people willing to pay for dress that they know for certain is unique? How much are they willing to pay to get what they want, the way they want it, when they wanted it?
-
-They are Americans after all!
-
-![coffee cup](images/coffee-cup.jpg)
-
-Commonly consumers pay for full price for brand new clothes and then pay 50%  to  150% more to have those garments made to fit them. The difference in the cost of On Demand Manufacturing in the US compared to Long Run Manufacturing in Asia is _tiny_ compared to the value that this industry is [leaving on the table](Leaving-Money-on-the-Table).
-
-The majority of the Garment industry is *not* a low margin business. Outside of the bulk socks and underwear business the actual manufacturing cost is a small percentage of the Retail Price. It's like books, and the [Misunderstanding of Book Returns](Misunderstanding-Book-Returns). 
-
-Low-margin businesses have no choice but to focus on costs. If you buy for 99 cents and sell for a dollar, a ten-percent decrease in costs is a 10 fold increase in profit. If you buy for 1 cent and sell for a dollar, a 100% decrease in costs is a 1% increase in profits.
-
-High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar,  a change in product that increases your costs by 10 times increases profits if it increases your sales by more thaa 10%.
-
-An important means making your product high margin is Branding. Talking to many consumers - particularly ladies - and experts in the industry suggests that much of the Brand loyalty is sizing. "I always buy Brand X, because their size 14 fits me, but brand Y's size 14 does not."
-
-If that's true, the company that makes a size that actually fits the customer - which means On Demand - inevitably at higher cost - it will be the company that appropriates the high margin, not "The Brand".
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
-### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
-
-
-* Cable TV didn't replace broadcast TV.
-* Websites didn't replace Cable TV.
-* You-Tube videos have not, and will not, replace the movie industry, or TV content development.
-
-and
-
-* On Demand wont replace Long Run
-
-My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
-
-Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
-
-Starbucks is an On-Demand Business. But not every cup of coffee is made by a Starbuck's barista. But the quality of coffee you can by in McDonalds is far better now than it was before Starbucks. My office coffee machine makes better coffee, whether or not the K-Cups are Starbucks. A motorway service station in the UK went from offering black swill to having three Starbucks outlets within 100 ft of each other. Starbucks advanced the whole retail coffee industry.
-
-When Princess Michelle wears a striking new dress that "everyone wants", everyone will go to an On Demand Business to get it, because that's what they want, and they want it now.  
-
-Major design houses will watch for trends in the On-Demand business, and will shorten cycle times - using many of the same Apps For Work that drive the On-Demand business - and will be forced to increase customer choice including the number of sizes, and Long Run manufacturers will increase flexibility to be able to serve them. Some of the industry will turn from cost minimization to value maximization, because opportunities will exist and because On Demand competition will force it.
-
-Some bright, creative, unheard of, design student will become the next Ralph Lauren because their design got visibility in an On Demand retail outlet, and manufactured in a On Demand Manufacturing factory, and went viral.
-
-Garment Component suppliers, with direct access to consumers in On-Demand retail outlets, will see trends first in On-Demand, and will establish credibility, evidence, and data supporting their business value, that will be applied in the Long Run business.
-
-The technology -- the Apps For Work -- that On-Demand Retailers have available to promote, present, select, and customize On-Demand Products will migrate to off-the-shelf, long-run, products, even if in somewhat less flexible forms.
-
-The On Demand business will advance the whole industry.
 
 
 
@@ -10803,16 +10778,16 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sun Sep 23 17:42:46 EDT 2018. Do not edit this page.
-1. [Home](Home)  (1611 words 1 FIXME)
-## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (427 words 1 FIXME)
-1. [Our-Small-Problem](Our-Small-Problem)  (770 words 0 FIXME)
-1. [The-Picking-Problem](The-Picking-Problem)  (1070 words 2 FIXME)
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct  2 20:50:57 EDT 2018. Do not edit this page.
+1. [Home](Home)  (1638 words 1 FIXME)
+## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (428 words 1 FIXME)
+1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
+1. [The-Picking-Problem](The-Picking-Problem)  (1091 words 0 FIXME)
 1. [The-Big-Problem](The-Big-Problem)  (721 words 0 FIXME)
 1. [How-Software-Works](How-Software-Works)  (1377 words 0 FIXME)
 1. [Hardware-mindset](Hardware-mindset)  (657 words 0 FIXME)
 1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
-1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (949 words 2 FIXME)
+1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (959 words 2 FIXME)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (748 words 1 FIXME)
 1. [Attractive-Math](Attractive-Math)  (177 words 1 FIXME)
@@ -10823,10 +10798,12 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1076 words 0 FIXME)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (480 words 1 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
-1. [Strategy](Strategy)  (1089 words 2 FIXME)
+1. [Strategy](Strategy)  (1282 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
-1. [The-On-Demand-Business](The-On-Demand-Business)  (1843 words 0 FIXME)
+1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
+1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
+1. [The-On-Demand-Business](The-On-Demand-Business)  (1854 words 0 FIXME)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (454 words 0 FIXME)
@@ -10836,7 +10813,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Open-Product-Licence](Open-Product-Licence)  (15 words 1 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
-1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (649 words 0 FIXME)
+1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1270 words 2 FIXME)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (774 words 2 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (746 words 3 FIXME)
@@ -10855,20 +10832,20 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Everything-is-a-NVH](Everything-is-a-NVH)  (226 words 1 FIXME)
 ## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  (21 words 1 FIXME)
 1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
-1. [The-Role-Of-3D](The-Role-Of-3D)  (224 words 1 FIXME)
+1. [The-Role-Of-3D](The-Role-Of-3D)  (221 words 1 FIXME)
 1. [Potential-Factory-Apps](Potential-Factory-Apps)  (188 words 0 FIXME)
 1. [Potential-Industry-Apps](Potential-Industry-Apps)  (387 words 0 FIXME)
 ## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)  (21 words 1 FIXME)
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  (256 words 2 FIXME)
-1. [The-RBT-System](The-RBT-System)  (4 words 0 FIXME)
+1. [The-RBT-System](The-RBT-System)  (1186 words 1 FIXME)
 1. [Levels-of-Automation](Levels-of-Automation)  (414 words 0 FIXME)
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  (1013 words 0 FIXME)
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  (1168 words 5 FIXME)
-1. [Humans-in-Automation](Humans-in-Automation)  (1403 words 3 FIXME)
+1. [Humans-in-Automation](Humans-in-Automation)  (1378 words 2 FIXME)
 1. [Conveyor-Problems](Conveyor-Problems)  (400 words 0 FIXME)
 1. [Conveyor-Mistakes](Conveyor-Mistakes)  (3757 words 3 FIXME)
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  (516 words 1 FIXME)
-1. [Autototes](Autototes)  (865 words 0 FIXME)
+1. [Autototes](Autototes)  (866 words 0 FIXME)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
 1. [Autotote-Prototypes](Autotote-Prototypes)  (54 words 0 FIXME)
@@ -10918,9 +10895,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (705 words 114 FIXME)
+1. [Contents](Contents)  (717 words 116 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (302 words 0 FIXME)
+1. [index](index)  (306 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10937,7 +10914,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [FAQs-Smart-Programming](FAQs-Smart-Programming)  (547 words 0 FIXME)
 1. [FAQs-Technical-Questions](FAQs-Technical-Questions)  (592 words 0 FIXME)
 1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  (170 words 0 FIXME)
-1. [Webinar-Questions](Webinar-Questions)  (656 words 0 FIXME)
+1. [Webinar-Questions](Webinar-Questions)  (664 words 0 FIXME)
 ## [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)  (2 words 1 FIXME)
 1. [implementation-notes](implementation-notes)  (14 words 0 FIXME)
 1. [Part-Diff](Part-Diff)  (60 words 0 FIXME)
@@ -11053,7 +11030,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Sun Sep 23 17:42:46 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Tue Oct  2 20:50:57 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11168,6 +11145,7 @@ b.	Online
 1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
 1. [The-On-Demand-Business](The-On-Demand-Business)
+1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
 1. [The-Part-Interface](The-Part-Interface)
 1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
@@ -11187,6 +11165,7 @@ b.	Online
 1. [Value-Proposition](Value-Proposition)
 1. [ValueTypes](ValueTypes)
 1. [VDY-3D-file-parsing](VDY-3D-file-parsing)
+1. [Virtual-Scanners](Virtual-Scanners)
 1. [Webinar-Questions](Webinar-Questions)
 1. [We-Can-Do-Better](We-Can-Do-Better)
 1. [Why-Java](Why-Java)
@@ -12894,7 +12873,16 @@ Webinar Questions
 	1. Our business is ideal for online orders, but we also feel that as retail changes it also works perfectly—We believe the “store of the future” will be much more—you go to a store, pick your style, (feel it, touch it, maybe try on a sample size?), personalize it, order it, and it arrives the next day—exactly how you want it. That’s value that everybody wants. 
 
 3. Your process is automated from order through shipping. Tell us about the technology.
-	1. We have a saying, “if we touch it, we have lost money.” Everything has to be automated. So, our system; we developed in house. Here is how it works—it takes the order online—sends to the cutter—then there are 2 buckets, one with type of cloth and a second with the color of cloth. ($$$Accumulate orders until ready.) Is this in the right place? $$$ In the morning the cutter $$$$$$$$-- The Gerber Virtek Laser System shows on the table. Pull out 23 yards 8” of this type of material in this color. The Gerber 2500 (robotic arm) cuts all the $$premeasured$$ pieces. The laser system points out each piece (in reverse sewing order)—it is then put in a tote and on the conveyer (RBT) system (which was inspired by the Ford- In Line System). In line is the most efficient for a single product but takes weeks to change over. With our conveyer system we can (and do) change over every 1.5 seconds. Type of equipment needed: single needle (15), color of thread (white thread 8), type of operation (i.e. left sleeve, for Taylar Leigh dress)—4 sewers highly qualified sewer or that $$$. Which one will get through the fastest? (i.e. Sally only has 2 totes.)
+	1. We have a saying, “if we touch it, we have lost money.” Everything has to be automated. So, our system; we developed in house. Here is how it works—
+              1. it takes the order online—sends to the cutter—then there are 2 buckets, one with type of cloth and a second with the color of cloth.    
+              1. Accumulate orders until ready
+              1. i.) Is this in the right place? 
+              1. In the morning the cutter 
+              1. The Gerber Virtek Laser System shows on the table. Pull out 23 yards 8” of this type of material in this color. 
+              1. The Gerber 2500 (robotic arm) cuts all the premeasured pieces. 
+              1. The laser system points out each piece (in reverse sewing order)—it is then put in a tote and on the conveyer (RBT) system (which was inspired by the Ford- In Line System). 
+              1. In line is the most efficient for a single product but takes weeks to change over. With our conveyer system we can (and do) change over every 1.5 seconds. Type of equipment needed: single needle (15), color of thread (white thread 8), type of operation (i.e. left sleeve, for Taylar Leigh dress)—4 sewers highly qualified sewer or that                                                         
+1. Which one will get through the fastest? (i.e. Sally only has 2 totes.)
 
 4. On Demand is not really about moving an entire production run out of Asia. How should we be thinking about it?
 	1. Either/and model meaning not one or other

@@ -82,6 +82,6 @@ Or just [read on](The-Story-in-One-Page) ...
 
 
 ***
-[Prev: none] \| Home \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
+[Prev: none] \| Home \| [Next: The-Story-in-One-Page](The-Story-in-One-Page)  
 Referenced by  [Contents](Contents) | [index](index)  
 

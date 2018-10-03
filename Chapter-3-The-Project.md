@@ -79,5 +79,5 @@ At its core it depends on the network effect, and in particular the benefits tha
 
 ***
 [Prev: Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) \| Chapter-3-The-Project \| [Next: Network-Effect](Network-Effect)  
-Referenced by  [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) | [Contents](Contents) | [Home](Home) | [index](index)  
+Referenced by  [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) | [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

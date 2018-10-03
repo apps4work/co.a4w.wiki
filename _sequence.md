@@ -1,5 +1,5 @@
 Home
-
+The-Story-in-One-Page
 
 Chapter-1-The-Problem
 Our-Small-Problem
@@ -23,10 +23,7 @@ The-Incumbent-Dilemma
 
 IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way
 
-Chapter-2-The-Solution
-Strategy
-The-Production-Process-diagram
-
+Chapter-x-The-On-Demand-Business
 Introduction-To-The-On-Demand-Business
 The-On-Demand-Sectors
 Virtual-Scanners
@@ -35,6 +32,12 @@ The-On-Demand-Business
 Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
+
+Chapter-2-The-Solution
+Strategy
+The-Production-Process-diagram
+
+
 The-Digital-Product
 Algorithms
 eco-systems

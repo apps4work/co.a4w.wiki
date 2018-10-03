@@ -81,6 +81,6 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 ***
-[Prev: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
-Referenced by  [Contents](Contents) | [Home](Home) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index)  
+[Prev: On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
+Referenced by  [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

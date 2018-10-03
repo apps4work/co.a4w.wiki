@@ -238,5 +238,5 @@ Like a market is supposed to be.
 
 ***
 [Prev: Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) \| Getting-Paid-for-Software \| [Next: Economics-of-Software](Economics-of-Software)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Home](Home) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
 

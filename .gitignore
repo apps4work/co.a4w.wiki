@@ -11,6 +11,8 @@
 ## git add .
 ## commit "ignoring files that now ignored by gitignore"
 
+.~*
+
 nbproject/private/
 build/
 nbbuild/
