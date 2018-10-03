@@ -1,7 +1,6 @@
-> fixme dictation garbling
-
 
 ## Making Clothes for Programmers[^1]
+
 >sidebar[^1]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
 >Making clothes for programmers is much the same as making clothes for normal people).
 
@@ -10,18 +9,18 @@ I once led a team of people who involved in making nuclear submarines. It's basi
 
 If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
 
-And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere". 
+And if you are a mathematician you would be happy with the statement "imagine that a woman was a sphere". 
 So let's imagine that a woman is a naked sphere and our job, Mister programmer, is to put clothes on her.
 
 If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
 
-The problem is that the only material we have make to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman. On the other hand if you cut out a segment of the circle. (That's like cutting a slice of pizza out of a pizza for you technical people) and then join the pizza together along the cut lines, you have to bend the pizza into a cone in order to get the join to work.
+The problem is that the only material we have to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman, not even a spherical woman. On the other hand if you cut out a segment of the circle. That's like cutting a slice of pizza out of a pizza for you technical people and then join the pizza together along the cut lines, you have to bend the pizza into a cone - a 3D shape - in order to get the join to work.
 
 Your pizza, made into a cone, will fit the woman who is a sphere the better than your flat cloth. Not much better; it would fit better if she were cone shaped.
 
-If you cut your pizza with a wavy line and join the wavy lines together you can change exactly how the pizza fits the woman. 
+If you cut your pizza with a wavy line and join the wavy lines together you can change how the pizza fits the woman. 
 
-For example if you make the cuts so that they are convex to the piece of pizza that you're removed, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
+For example if you make the cuts so that they are convex to the piece of pizza that you are removing, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
 
 tl;dr; we we cut pieces of cloth and join them back together again because we can turn to the 2D cloth into 3D shapes that fit the target 3D shape. 
 
