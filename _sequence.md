@@ -47,6 +47,9 @@ eco-systems
 Apps-For-Work
 Programming-System
 Why-Java
+Data-Files,-Programs,-Classes,-Objects
+Canonicalization-of-Data
+Everything-is-a-NVH
 Open-Product-Licence
 
 How-To-Get-Paid
@@ -66,9 +69,7 @@ Breaking-the-Chain
 Priming-The-Pump
 
 Why-we-Might-Succeed
-Data-Files,-Programs,-Classes,-Objects
-Canonicalization-of-Data
-Everything-is-a-NVH
+
 
 Chapter-4-Apps-For-Work-in-the-Garment-Industry
 The-Garment-Industry

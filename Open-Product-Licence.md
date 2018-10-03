@@ -157,6 +157,6 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 
 ***
-[Prev: Why-Java](Why-Java) \| Open-Product-Licence \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index) | [Why-Java](Why-Java)  
+[Prev: Everything-is-a-NVH](Everything-is-a-NVH) \| Open-Product-Licence \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
+Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [Everything-is-a-NVH](Everything-is-a-NVH) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index)  
 

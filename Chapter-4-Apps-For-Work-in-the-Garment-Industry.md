@@ -73,6 +73,6 @@
 
 
 ***
-[Prev: Everything-is-a-NVH](Everything-is-a-NVH) \| Chapter-4-Apps-For-Work-in-the-Garment-Industry \| [Next: The-Garment-Industry](The-Garment-Industry)  
-Referenced by  [Contents](Contents) | [Everything-is-a-NVH](Everything-is-a-NVH) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+[Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Chapter-4-Apps-For-Work-in-the-Garment-Industry \| [Next: The-Garment-Industry](The-Garment-Industry)  
+Referenced by  [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
 

@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 14:41:00 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 14:42:17 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -3090,6 +3090,392 @@ Java is the best choice because
 
 
 
+# FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
+# Data Files, Programs, Classes, Objects 
+
+## Data files
+"Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
+
+Standard Data files rapidly become throttles on the communication between the two programs. Even if the two programs have a mutual understanding on the semantics of some data, they can't express it in the Standard Data File - and so something breaks. Usually the notion the Standard Data File is "Standard".
+
+This suggests that "data files" are not the definition of the problem, they are not a necessary or essential element of a solution, and in fact they are part of the problem.
+
+## Programs
+The problem this "two programs communicating". Because that's how work gets done. I have a program A that does part of what I need done, and Program B that does some more that I need done. In the general case I want them to work an a single "thing" so I get both A and B to do their things to it. If A and B get get on and do that completely automatically that's great, because automatic programs can always be turned in to manually controlled programs, but the reverse in not true.
+
+Note that the example of HTML files between web server and browser has evolved into program-to-program communications. Modern web application serve minimal HTML whose primary function is to hand control to a javascript program. Then the JavaScript program takes care of everything else, including dealing with vagueries and incompatibilities of browsers, servers and content.
+
+## Classes
+In Java a program is a Class, plus more classes. It might, for example, be a Class "Shirt" - that represents a shirt; most likely that Class would be a subclass of the Class SewnProduct, which might be a subclass of Class Product.
+
+## Objects
+Actually Class Shirt does not represent **a** shirt, it's represents **all possible** Shirts. To represent a particular Shirt on Object has to be instantiated. An object has it behavior defined by the Class Shirt but the facts that make it a particular shirt contained in the Object. 
+
+So when a user works with my program A to say he wants a Green Shirt, that program A creates an Object that has class Shirt and has data that says color=Green. So when I want my program B to take over and do its thing, I want it to work on my **Green Shirt** not just any shirt or the set of all possible Shirts. It is the **Object** that needs to be communicated not (just) the Class.
+
+In reality there's a lot more to being a Shirt than its color. More realistically there would not be a Class Shirt; there would be a Class SewnProduct and everything that makes an instance of SewnProduct be your shirt - it's color, it's patterns, it's buttons, and so forth would be values set in the Object instance.
+
+Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
+
+Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Canonicalization-of-Data](Canonicalization-of-Data) 
+#### tl;dr
+Any 'thing' can be represented in JSON. Add 'Types' so programs can understand what the 'thing' is. And we don't need syntax.
+***
+
+[Canonicalization](https://en.wikipedia.org/wiki/Canonicalization) is key to the development of Information Systems because it enables a program to work on more data, which raises the value of the program, which increases the likelihood that any given program will be written, which increases the value of presenting data in a canonical form.
+
+The earliest computers stored 0's and 1's in forms that were entirely specific to a particular computer and program. A program (which would be entirely specific to that computer) would "know" that 0's and 1's at an entirely specific hardware physical location had significance "known" only to that program.
+
+### 'Files' canonicalized collections of bits
+The invention of "files" - named collections of bits - 0's and 1's - that separated the program from the knowledge of the physical location enabled programs to be written that manipulated the "files" in a general purpose way - for example to "move" or "copy" a file, or de-fragmenting disk space. Such programs are a core part of the "Operating System". This is canonicalization of 0's and 1's at a very primitive level. Important concepts are "opacity" and "description".
+The content of the files is opaque to the operating system; it associates no meaning to the bits. But it can do the jobs of copying and moving and defragmentation because it has a description of the bits external to the bits themselves; specifically it knows the length - the number of bits that make up the file. On the other hand, the physical location of the bits is opaque to the program using the file. This implied a Programming Interface (API) so that program can read and write bits, without knowing where they are stored, and the program and operating system can maintain a common knoweldge of how may bits make up the file.
+
+### 'Characters'
+A convention that bits could be interpreted in groups of 6 (later 8, now up to 32) bits and deemed as representing characters such as "A" or "é" or "側" enabled programs to be written that maintained consistency between, for example, keyboard input, word manipulation, and printing. Unfortunately the conventions evolved erratically leading to confusion - perhaps between "é" and "側" - which is no longer a problem, having been resolved by description (the identification of a code page), and canonicalization (let's all use 'utf8'). Note that description and canonicalization work hand-in-hand. If data that described as "Ascii" needs to be passed to a program that requires 'utf8', a program can translate Ascii code points to the corresponding utf8 code points. This is not always perfect because the reverse case - a program expecting Ascii but reciveing utf8 can only be done if the utf8 charcaters contains only characters that are representable in Ascii. "A" yes,  "側" no, or "é" may be.
+
+### 'Tables'
+The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonicalization of both the representation of data and the representation of a program.  The former being the idea that (all?) data could be represented as "tables" - set of columns and many rows. The latter being a specific language to express operation on such data. This enabled many programs to be written that did useful things with the data, so as to vastly improve the productivity of programmers for getting value out of data. A programmer can write SQL that says `SELECT sum(balance) from ACCOUNTS where customer_number=12345` without caring about how the data is stored, or how the relevant data is found. Another programmer can write indexing algorithms without caring what data it might index, and another can write access path optimization. None of them care about where the data files are kept by the hardware, or how an "A" is represented as bits. The programmers one line of SQL invokes use of thousands of lines of programs, and those same programs can get used by thousands of instances of one-of-of-SQL.
+
+In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
+
+### 'Objects'
+The term `Object` is intentionally vague. It's merit is that it can represent "anything". It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
+
+Programming systems have many different realizations of `Object`, but many (most? all?) can be canonicalized as a Name/Value Hierarchy. That is to say an Object consists of a series of Named Values, where some of the Values are themselves Objects.
+
+[JSON](https://www.json.org/) is a widely used syntax for expressing a Name/Value Hierarchy as a string of characters. JSON's evolution is a "modern day standard" story. It was created by one person, [Douglas Crockford](https://en.wikipedia.org/wiki/Douglas_Crockford), not a committee; it was adopted because of its usefulness not by edict. It became a standard by Douglas Crockford's declaration and a Standard by adoption as is by a Standards Body.
+
+### Syntax
+JOSN's wide adoption can reasonably be interpreted as an accepted form of canonicalization of Name/Value Hierarchies, _as a character string syntax_, and by implication Name/Value Hierarchies abstract of syntax. Most programs and programmers don't deal with syntax (except when swearing at compilers for "syntax error"). For example in javascript the typical involvement with JSON-as-a-string is
+```
+   var o = JSON.parse(json_as_a_string);
+   ...// all interesting work is performed on javascript objects
+   var json_as_a_string = JSON.stringify(o);
+```
+that is to say all the interesting work is done operating on the NVH in the form of a native (javascript) object. The manifestation as a string is only necessary when force to communicate _as a string_, which is introduces all the complexities of syntax necessary to to create a linear string out of a complex structure. The syntax describes the structure in ways that are unnecessary in the NVH's native object representation:
+* [ represents beginning of the string representation of an array
+* { represents beginning of the string representation of an object
+* " represents beginning of the string representation of an string
+* " represents end of the string representation of an string, unless it is preceded by \ in which case it doesn't end the string.
+* etc.
+
+In any decent programming system the length of a String is a known fact that is not determined looking for a " that is not preceded by a \\. Inserting a " in the middle of a string does not confuse the programming system into thinking the string stops at the ", nor change the meaning of what is "after" the string. These are problems caused by reducing the NVH to a string. There are non-decent programming languages, specifically C and C++, which have _exactly_ that problem but using the character whose byte value is zero, rather the quote character as the terminator, on the grounds that users can't type the character whose byte value is zero. However malicious programs can, so the result of the that idiotic programming idiom was "buffer overruns" and the birth of the multi-billion dollar disaster - the malware industry. The representation of complex structures as flat strings is an accident waiting to happen.
+
+### Name/Value Hierarchy
+Therefore the true ("should be") canonicalized form of data exchange between two programs is the NVH, *abstract of any syntax*. Representation as a String in JSON format should be no problem, when it is necessary, but should not be a necessary part of communication between the programs.
+
+[The Part Interface](The_Part_Interface) is defined with intention of being a convenient, uniform, and adequately powerful programming interface across which two programs can communicate an NVH.
+
+### Types
+NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Everything-is-a-NVH](Everything-is-a-NVH) 
+> FIXME should be a sidebar
+
+A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
+```
+The Multiverse
+  /Our_universe
+    /The_milky_way   **Type="Galaxy"**
+       /our_sun
+         /earth
+           /usa
+              /com
+                 /mydomain
+                    /myserver
+                      /myapplication  **Type="web application"**
+                        /my_garment_collection
+                          /my_shirt   **Type="sewn Product"**
+                            /left_sleeve
+                               /patterns
+                                  /polygon
+                                      /line
+                                         /point
+                                            /x   **Type="coordinate"**
+                                               /digits **Type="number"**
+                                                  /3
+                                                     /1 **Type="bit"**
+```
+Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy
+```
+The Multiverse
+  /Our_universe
+    /The_milky_way   **Type="Galaxy"**
+       /our_sun
+         /earth
+           /usa
+              /com
+                 /mydomain
+```
+```                 
+                    /myFILEserver **Type="file server"**
+                      /myapplication  **Type="file folder"**
+                        /my_garment_collection **="zip file"**
+                          /my_shirt   **Type="folder in zip file"**
+                            /left_sleeve  **Type="folder in zip file"**
+                               /patterns    **Type="dxf file in zip file"**
+                                  /polygon    **Type="AutoCAD format Section"**
+```
+```
+                                      /line
+                                         /point
+                                            /x   **Type="coordinate"**
+                                               /digits **Type="number"**
+                                                  /3
+                                                     /1 **Type="bit"**
+```
+None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
 
@@ -4358,392 +4744,6 @@ Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling w
 ***
 
 Your company has a website. Has anyone, since the early nineties *not* had one? Do you recall a strategic or tactical decision - as to whether you should implement your website with HTTP and HTML and have a URL?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
-# Data Files, Programs, Classes, Objects 
-
-## Data files
-"Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
-
-Standard Data files rapidly become throttles on the communication between the two programs. Even if the two programs have a mutual understanding on the semantics of some data, they can't express it in the Standard Data File - and so something breaks. Usually the notion the Standard Data File is "Standard".
-
-This suggests that "data files" are not the definition of the problem, they are not a necessary or essential element of a solution, and in fact they are part of the problem.
-
-## Programs
-The problem this "two programs communicating". Because that's how work gets done. I have a program A that does part of what I need done, and Program B that does some more that I need done. In the general case I want them to work an a single "thing" so I get both A and B to do their things to it. If A and B get get on and do that completely automatically that's great, because automatic programs can always be turned in to manually controlled programs, but the reverse in not true.
-
-Note that the example of HTML files between web server and browser has evolved into program-to-program communications. Modern web application serve minimal HTML whose primary function is to hand control to a javascript program. Then the JavaScript program takes care of everything else, including dealing with vagueries and incompatibilities of browsers, servers and content.
-
-## Classes
-In Java a program is a Class, plus more classes. It might, for example, be a Class "Shirt" - that represents a shirt; most likely that Class would be a subclass of the Class SewnProduct, which might be a subclass of Class Product.
-
-## Objects
-Actually Class Shirt does not represent **a** shirt, it's represents **all possible** Shirts. To represent a particular Shirt on Object has to be instantiated. An object has it behavior defined by the Class Shirt but the facts that make it a particular shirt contained in the Object. 
-
-So when a user works with my program A to say he wants a Green Shirt, that program A creates an Object that has class Shirt and has data that says color=Green. So when I want my program B to take over and do its thing, I want it to work on my **Green Shirt** not just any shirt or the set of all possible Shirts. It is the **Object** that needs to be communicated not (just) the Class.
-
-In reality there's a lot more to being a Shirt than its color. More realistically there would not be a Class Shirt; there would be a Class SewnProduct and everything that makes an instance of SewnProduct be your shirt - it's color, it's patterns, it's buttons, and so forth would be values set in the Object instance.
-
-Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
-
-Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Canonicalization-of-Data](Canonicalization-of-Data) 
-#### tl;dr
-Any 'thing' can be represented in JSON. Add 'Types' so programs can understand what the 'thing' is. And we don't need syntax.
-***
-
-[Canonicalization](https://en.wikipedia.org/wiki/Canonicalization) is key to the development of Information Systems because it enables a program to work on more data, which raises the value of the program, which increases the likelihood that any given program will be written, which increases the value of presenting data in a canonical form.
-
-The earliest computers stored 0's and 1's in forms that were entirely specific to a particular computer and program. A program (which would be entirely specific to that computer) would "know" that 0's and 1's at an entirely specific hardware physical location had significance "known" only to that program.
-
-### 'Files' canonicalized collections of bits
-The invention of "files" - named collections of bits - 0's and 1's - that separated the program from the knowledge of the physical location enabled programs to be written that manipulated the "files" in a general purpose way - for example to "move" or "copy" a file, or de-fragmenting disk space. Such programs are a core part of the "Operating System". This is canonicalization of 0's and 1's at a very primitive level. Important concepts are "opacity" and "description".
-The content of the files is opaque to the operating system; it associates no meaning to the bits. But it can do the jobs of copying and moving and defragmentation because it has a description of the bits external to the bits themselves; specifically it knows the length - the number of bits that make up the file. On the other hand, the physical location of the bits is opaque to the program using the file. This implied a Programming Interface (API) so that program can read and write bits, without knowing where they are stored, and the program and operating system can maintain a common knoweldge of how may bits make up the file.
-
-### 'Characters'
-A convention that bits could be interpreted in groups of 6 (later 8, now up to 32) bits and deemed as representing characters such as "A" or "é" or "側" enabled programs to be written that maintained consistency between, for example, keyboard input, word manipulation, and printing. Unfortunately the conventions evolved erratically leading to confusion - perhaps between "é" and "側" - which is no longer a problem, having been resolved by description (the identification of a code page), and canonicalization (let's all use 'utf8'). Note that description and canonicalization work hand-in-hand. If data that described as "Ascii" needs to be passed to a program that requires 'utf8', a program can translate Ascii code points to the corresponding utf8 code points. This is not always perfect because the reverse case - a program expecting Ascii but reciveing utf8 can only be done if the utf8 charcaters contains only characters that are representable in Ascii. "A" yes,  "側" no, or "é" may be.
-
-### 'Tables'
-The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonicalization of both the representation of data and the representation of a program.  The former being the idea that (all?) data could be represented as "tables" - set of columns and many rows. The latter being a specific language to express operation on such data. This enabled many programs to be written that did useful things with the data, so as to vastly improve the productivity of programmers for getting value out of data. A programmer can write SQL that says `SELECT sum(balance) from ACCOUNTS where customer_number=12345` without caring about how the data is stored, or how the relevant data is found. Another programmer can write indexing algorithms without caring what data it might index, and another can write access path optimization. None of them care about where the data files are kept by the hardware, or how an "A" is represented as bits. The programmers one line of SQL invokes use of thousands of lines of programs, and those same programs can get used by thousands of instances of one-of-of-SQL.
-
-In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
-
-### 'Objects'
-The term `Object` is intentionally vague. It's merit is that it can represent "anything". It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
-
-Programming systems have many different realizations of `Object`, but many (most? all?) can be canonicalized as a Name/Value Hierarchy. That is to say an Object consists of a series of Named Values, where some of the Values are themselves Objects.
-
-[JSON](https://www.json.org/) is a widely used syntax for expressing a Name/Value Hierarchy as a string of characters. JSON's evolution is a "modern day standard" story. It was created by one person, [Douglas Crockford](https://en.wikipedia.org/wiki/Douglas_Crockford), not a committee; it was adopted because of its usefulness not by edict. It became a standard by Douglas Crockford's declaration and a Standard by adoption as is by a Standards Body.
-
-### Syntax
-JOSN's wide adoption can reasonably be interpreted as an accepted form of canonicalization of Name/Value Hierarchies, _as a character string syntax_, and by implication Name/Value Hierarchies abstract of syntax. Most programs and programmers don't deal with syntax (except when swearing at compilers for "syntax error"). For example in javascript the typical involvement with JSON-as-a-string is
-```
-   var o = JSON.parse(json_as_a_string);
-   ...// all interesting work is performed on javascript objects
-   var json_as_a_string = JSON.stringify(o);
-```
-that is to say all the interesting work is done operating on the NVH in the form of a native (javascript) object. The manifestation as a string is only necessary when force to communicate _as a string_, which is introduces all the complexities of syntax necessary to to create a linear string out of a complex structure. The syntax describes the structure in ways that are unnecessary in the NVH's native object representation:
-* [ represents beginning of the string representation of an array
-* { represents beginning of the string representation of an object
-* " represents beginning of the string representation of an string
-* " represents end of the string representation of an string, unless it is preceded by \ in which case it doesn't end the string.
-* etc.
-
-In any decent programming system the length of a String is a known fact that is not determined looking for a " that is not preceded by a \\. Inserting a " in the middle of a string does not confuse the programming system into thinking the string stops at the ", nor change the meaning of what is "after" the string. These are problems caused by reducing the NVH to a string. There are non-decent programming languages, specifically C and C++, which have _exactly_ that problem but using the character whose byte value is zero, rather the quote character as the terminator, on the grounds that users can't type the character whose byte value is zero. However malicious programs can, so the result of the that idiotic programming idiom was "buffer overruns" and the birth of the multi-billion dollar disaster - the malware industry. The representation of complex structures as flat strings is an accident waiting to happen.
-
-### Name/Value Hierarchy
-Therefore the true ("should be") canonicalized form of data exchange between two programs is the NVH, *abstract of any syntax*. Representation as a String in JSON format should be no problem, when it is necessary, but should not be a necessary part of communication between the programs.
-
-[The Part Interface](The_Part_Interface) is defined with intention of being a convenient, uniform, and adequately powerful programming interface across which two programs can communicate an NVH.
-
-### Types
-NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Everything-is-a-NVH](Everything-is-a-NVH) 
-> FIXME should be a sidebar
-
-A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
-```
-The Multiverse
-  /Our_universe
-    /The_milky_way   **Type="Galaxy"**
-       /our_sun
-         /earth
-           /usa
-              /com
-                 /mydomain
-                    /myserver
-                      /myapplication  **Type="web application"**
-                        /my_garment_collection
-                          /my_shirt   **Type="sewn Product"**
-                            /left_sleeve
-                               /patterns
-                                  /polygon
-                                      /line
-                                         /point
-                                            /x   **Type="coordinate"**
-                                               /digits **Type="number"**
-                                                  /3
-                                                     /1 **Type="bit"**
-```
-Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy
-```
-The Multiverse
-  /Our_universe
-    /The_milky_way   **Type="Galaxy"**
-       /our_sun
-         /earth
-           /usa
-              /com
-                 /mydomain
-```
-```                 
-                    /myFILEserver **Type="file server"**
-                      /myapplication  **Type="file folder"**
-                        /my_garment_collection **="zip file"**
-                          /my_shirt   **Type="folder in zip file"**
-                            /left_sleeve  **Type="folder in zip file"**
-                               /patterns    **Type="dxf file in zip file"**
-                                  /polygon    **Type="AutoCAD format Section"**
-```
-```
-                                      /line
-                                         /point
-                                            /x   **Type="coordinate"**
-                                               /digits **Type="number"**
-                                                  /3
-                                                     /1 **Type="bit"**
-```
-None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -10949,7 +10949,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:37:40 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:41:00 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10982,8 +10982,10 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (857 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
-1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
+1. [Programming-System](Programming-System)  (451 words 0 FIXME)
+1. [Why-Java](Why-Java)  (488 words 1 FIXME)
+1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1270 words 2 FIXME)
@@ -10995,9 +10997,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Early-Adopters](Early-Adopters)  (469 words 1 FIXME)
 1. [The-Project](The-Project)  (316 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
-1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Priming-The-Pump](Priming-The-Pump)  (288 words 0 FIXME)
-1. [Why-Java](Why-Java)  (488 words 1 FIXME)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1238 words 1 FIXME)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)
@@ -11204,7 +11204,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 14:37:40 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 14:41:00 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

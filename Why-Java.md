@@ -41,6 +41,6 @@ Java is the best choice because
 
 
 ***
-[Prev: Programming-System](Programming-System) \| Why-Java \| [Next: Open-Product-Licence](Open-Product-Licence)  
+[Prev: Programming-System](Programming-System) \| Why-Java \| [Next: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  
 Referenced by  [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Programming-System](Programming-System) | [The-Part-Interface](The-Part-Interface)  
 
