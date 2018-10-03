@@ -1,4 +1,3 @@
-# The Project
 ![programs make data](images/programs_make_data.png)
 
 There is an obvious relationship between data and programs. Programs take in data, do something useful, and produce data. That includes "Garbage in - Garbage out", put it also includes "nothing in - nothing out"; it is hard for a program to produce something useful if it cannot get the data to work on, and it is also pointless to produce output data if that data can't be used in the real world. It is also pointless to produce data if there are no programs that can do anything with it.
