@@ -149,7 +149,6 @@ ValueTypes
 Technical-Characteristics-of-ValueType-objects
 
 Chapter-x-Apps-For-Work
-An-A4W-file 
 Data-vs-Function
 A4W-is-a-Portable-Object
 A4W-Technical-Structure

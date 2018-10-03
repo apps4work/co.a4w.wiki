@@ -40,5 +40,5 @@ Java is the best choice because
 
 ***
 [Prev: Programming-System](Programming-System) \| Why-Java \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
-Referenced by  [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Programming-System](Programming-System) | [The-Part-Interface](The-Part-Interface)  
+Referenced by  [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Programming-System](Programming-System)  
 

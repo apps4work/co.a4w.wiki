@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 18:18:19 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 18:30:19 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -7019,21 +7019,28 @@ Homework: how does this relate to the Garment Industry?
 
 
 # FILE:[Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) 
-# The Part Interface
 
-> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
-The park interface is a Java interface that enables programs to access a data structure analogous to the data in Jackson in a canonical form. 
+The `Part interface` is a Java interface that enables programs to access a data structure analogous to the data in JSON in a canonical form. 
 
 The part interface solves the problem that a programmer has in writing an algorithm to know how to get its input data. The data appears to the program as a series of named value pairs with types and including compound values that are objects or arrays.
 
-Depart interface is not magic it does not enable any application to talk to any application. It deals with canonicalizing the basic attributes of the data which is where is it and what is the format. 
+The `Part interface` is not magic. It does not enable any application to talk to any application. It deals with abstracting the basic attributes of the data, which is where is it and what is the format. 
 
-the implementer of the parts interface is responsible for where it is and for providing it in a standard format being those Primitives that exist within Jason.
+The implementer of the `Part interface` is responsible for where it is and for providing it in a standard format being those Primitives that exist within JSON.
 
-a client using the part interface does not have to worry about the number format or the name format or the location all of the data.
+A client using the `Part interface` does not have to worry about the number format or the name format or the location all of the data.
 
-That does not of itself and able to be programmed to understand any data because everyday that has a deeper level of semantics. It's one thing to understand that the value of a name value pair is a number. It is another thing to understand that the number is the X part of a coordinate or the age of the designer or the size of the shirt. Deeper level of semantics is dealt with by schema. if
+A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](An-A4W-File) which is used by real people.
+
+It is specifically a Java Object. See [Why Java](Why-Java), and also an [example for how non-java programs are used in this environment](OPM-Software-Structure).
+
+The `Part interface` is how Java programs deal with the Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
+
+* see [The Part Interface - Principles](The-Part-Interface---Principles)
+* see [The Part Interface - Details](The-Part-Interface---Details)
+
+That does not, of itself, make it able to be programmed to understand any data because all data has a deeper level of semantics. It's one thing to understand that the value of a name value pair is a number. It is another thing to understand that the number is the X part of a coordinate or the age of the designer or the size of the shirt. Deeper level of semantics is dealt with by [schema](Types-and-Schemas).
 
 
 
@@ -7105,98 +7112,6 @@ That does not of itself and able to be programmed to understand any data because
 
 
 # FILE:[The-Part-Interface](The-Part-Interface) 
-A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](An-A4W-File) which is used by real people.
-
-It is specifically a Java Object. See [Why Java](Why-Java), and also an [example for how non-java programs are used in this environment](OPM-Software-Structure).
-
-
-The `Part interface` is how Java programs deal with the Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
-
-* see [The Part Interface - Principles](The-Part-Interface---Principles)
-* see [The Part Interface - Details](The-Part-Interface---Details)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[The-Part-Interface---Overview](The-Part-Interface---Overview) 
 This is the necessary and sufficient interface to make an Object be a
 Part.You should not write dependencies on any Part supporting any interface
@@ -9722,83 +9637,6 @@ FIXME:
 
 
 # FILE:[Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) 
-This chapter is the detailed explanation of Apps For Work
-
-> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[An-A4W-file](An-A4W-file) 
-> fixme prev and next broken on this file!! 
-
-[prev is supposed to][Chapter-7-Apps-For-Work](Chapter-7-Apps-For-Work)
-
-[next is supposed to be][Data-vs-Function](Data-vs-Function)
-
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
 A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs using the [Part Interface](The-Part-Interface).
@@ -9817,26 +9655,6 @@ The important things that humans do with an A4W are
 3. You can reference them. A4W's placed on a server have a URL just like a web page or any internet resource. So you might refer to it as something like http://a4whub.com/davepullin/shirt42.  But just like web pages mostly the reference would be by clicking a link or an icon or a picture rather than typing a URL.
 
 4. You combine them. Just a Part (the smarts inside an A4W) can be a [Part Function](Function-Parts-and-Apps-For-Work), an A4W can be used as a function. (See [Data vs Function](Data-vs-Function)). A A4W may be a Shirt, or it may be a collection of Shirts. A Collection of Shirts is made by giving a Collector (which is a function) a Shirt, and then another Shirt. A Pants-suit A4W might be a Collector that has been given a pants A4W and a jacket A4W. The act of a human "combining A4Ws" is performed with the help of agent software [an A4W Manager](A4W-Managers) which an User Interface, such as drop-an-drop or cut-and-paste, that "apply this A4W to that A4W". Such as "put this Shirt in my Shirt Collection".
-     
-
-
-
-
-See [A4W file Technical Structure](A4W-Technical-Structure)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -10776,7 +10594,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 17:43:09 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 18:18:19 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10821,12 +10639,12 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (779 words 1 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (738 words 0 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
-## [Chapter-3-The-Project](Chapter-3-The-Project)  (186 words 1 FIXME)
+## [Chapter-3-The-Project](Chapter-3-The-Project)  (93 words 0 FIXME)
 1. [Network-Effect](Network-Effect)  (391 words 0 FIXME)
-1. [Early-Adopters](Early-Adopters)  (472 words 0 FIXME)
+1. [Early-Adopters](Early-Adopters)  (473 words 0 FIXME)
 1. [The-Feedback-Loop](The-Feedback-Loop)  (313 words 0 FIXME)
+1. [Priming-The-Pump](Priming-The-Pump)  (299 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
-1. [Priming-The-Pump](Priming-The-Pump)  (288 words 0 FIXME)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1237 words 0 FIXME)
 ## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  (21 words 1 FIXME)
 1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
@@ -10839,11 +10657,14 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [The-RBT-System](The-RBT-System)  (1186 words 1 FIXME)
 1. [Levels-of-Automation](Levels-of-Automation)  (414 words 0 FIXME)
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  (1013 words 0 FIXME)
-1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  (1168 words 5 FIXME)
-1. [Humans-in-Automation](Humans-in-Automation)  (1378 words 2 FIXME)
+1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  (1171 words 6 FIXME)
+1. [Humans-in-Automation](Humans-in-Automation)  (1387 words 0 FIXME)
 1. [Conveyor-Problems](Conveyor-Problems)  (400 words 0 FIXME)
-1. [Conveyor-Mistakes](Conveyor-Mistakes)  (3757 words 3 FIXME)
+1. [Conveyor-Mistakes](Conveyor-Mistakes)  (3751 words 1 FIXME)
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  (516 words 1 FIXME)
+1. [OPM-Software-Structure](OPM-Software-Structure)  (847 words 1 FIXME)
+1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
+1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
 1. [Autototes](Autototes)  (866 words 0 FIXME)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
@@ -10855,9 +10676,6 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
 1. [Autotote-Charging](Autotote-Charging)  (878 words 0 FIXME)
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
-1. [OPM-Software-Structure](OPM-Software-Structure)  (866 words 2 FIXME)
-1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
-1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
 ## [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)  (7 words 1 FIXME)
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
@@ -11030,7 +10848,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 17:43:09 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 18:18:19 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
