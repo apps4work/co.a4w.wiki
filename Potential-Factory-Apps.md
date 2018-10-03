@@ -1,5 +1,5 @@
 
-> fixme. change laundry list into whole sentences, withy explanations. Kirby
+> fixme. change laundry list into whole sentences, with explanations. Kirby
 
 Factory – 
 * Production Planning
