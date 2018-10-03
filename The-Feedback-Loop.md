@@ -101,6 +101,6 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 ***
-[Prev: Early-Adopters](Early-Adopters) \| The-Project \| [Next: Breaking-the-Chain](Breaking-the-Chain)  
-Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [The-Digital-Product](The-Digital-Product) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+[Prev: Early-Adopters](Early-Adopters) \| The-Feedback-Loop \| [Next: Breaking-the-Chain](Breaking-the-Chain)  
+Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [Programming-System](Programming-System) | [The-Digital-Product](The-Digital-Product)  
 

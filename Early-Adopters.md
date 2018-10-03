@@ -64,6 +64,6 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 
 
 ***
-[Prev: Network-Effect](Network-Effect) \| Early-Adopters \| [Next: The-Project](The-Project)  
+[Prev: Network-Effect](Network-Effect) \| Early-Adopters \| [Next: The-Feedback-Loop](The-Feedback-Loop)  
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Construction-Information](Construction-Information) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [index](index) | [Network-Effect](Network-Effect) | [Priming-The-Pump](Priming-The-Pump) | [The-Billion-Dollar-App](The-Billion-Dollar-App)  
 

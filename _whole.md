@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 17:33:34 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 17:43:08 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -4014,7 +4014,7 @@ May be we are all in the Information processing business.
 # FILE:[Chapter-3-The-Project](Chapter-3-The-Project) 
 The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
-At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+At its core it depends on the [network effect](Network-Effect), and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
@@ -4138,22 +4138,20 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 
 3. Algorithm providers. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to pursue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two established players who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture. We the [Schema processing algorithms](Priming-The-Pump) as something to cut your teeth on, and [Construction Information](Construction-Information) as a first industry specific app, and then there's (The Billion Dollar App)[The-Billion-Dollar-App] to go for! We enumerated other opportunities in [Potential Industry Apps](Potential Industry Apps) and [Potential-Factory-Apps](Potential-Factory-Apps)
 
-> fixme: sidebar anecdote
-
-The early 1980's a young kid named Bill Gates fantasized of "a computer in every home". Conventinoal wisdom at the time questioned this prophecy:
-1. How would you fit a computer inside an ordinary house?
-2. How fit the support team in an ordinary house?
-3. What would an ordinary family use a computer for?
-
-Technology and hot lines to India fixed the first two. But the go-to answer, at that time, for third question was "Organizing Your Recipes". You spend a lot of time Organizing Your Recipes, right?
-
-Nobody had clue what ordinary people would do with a computer in their home, any more than than would have had a clue at the inconceivable idea with a computer, vastly more powerful than the mainframes of the day, that fitted in your pocket, or even the idea that making phone calls would become a minor function of a phone.
-
-And Bill Gates was wrong. There are very few homes in the US that have only *one* computer.
-
-I have no doubt that we have yet to conceive of the App For Work that will have the most beneficial effect on human life.
-
-
+> sidebar
+>
+>The early 1980's a young kid named Bill Gates fantasized of "a computer in every home". Conventional wisdom at the time questioned this prophecy:
+>1. How would you fit a computer inside an ordinary house?
+>2. How fit the support team in an ordinary house?
+>3. What would an ordinary family use a computer for?
+>
+>Technology and hot lines to India fixed the first two. But the go-to answer, at that time, for third question was >"Organizing Your Recipes". You spend a lot of time Organizing Your Recipes, right?
+>
+>Nobody had clue what ordinary people would do with a computer in their home, any more than than would have had a clue >at the inconceivable idea with a computer, vastly more powerful than the mainframes of the day, that fitted in your >pocket, or even the idea that making phone calls would become a minor function of a phone.
+>
+>And Bill Gates was wrong. There are very few homes in the US that have only *one* computer.
+>
+>I have no doubt that we have yet to conceive of the App For Work that will have the most beneficial effect on human life.
 
 
 
@@ -4194,8 +4192,9 @@ I have no doubt that we have yet to conceive of the App For Work that will have 
 
 
 
-# FILE:[The-Project](The-Project) 
-# The Project
+
+
+# FILE:[The-Feedback-Loop](The-Feedback-Loop) 
 ![programs make data](images/programs_make_data.png)
 
 There is an obvious relationship between data and programs. Programs take in data, do something useful, and produce data. That includes "Garbage in - Garbage out", put it also includes "nothing in - nothing out"; it is hard for a program to produce something useful if it cannot get the data to work on, and it is also pointless to produce output data if that data can't be used in the real world. It is also pointless to produce data if there are no programs that can do anything with it.
@@ -4563,17 +4562,16 @@ May be it can succeed like the web?
 
 ***
 
-> fixme: side bar anecdote
-
-My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
-While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
-The dealer charge $100/hour for its employees time. 
-
-I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. $25's worth of employee time to find a number to sell a part overpriced at $5. 
-
-Why could I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!
-
-Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
+>sidebar
+>My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
+>While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
+>The dealer charge $100/hour for its employees time. 
+>
+>I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. $25's worth of employee time to find a number to sell a part overpriced at $5. 
+>
+>Why couldn't I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!
+>
+>Fixing the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
 
 
 ***
@@ -10788,9 +10786,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 15:45:29 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 17:33:34 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
-1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
+1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1091 words 0 FIXME)
@@ -10814,24 +10812,24 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
-## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
+## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (272 words 0 FIXME)
 1. [Strategy](Strategy)  (1466 words 0 FIXME)
+1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (859 words 0 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1358 words 0 FIXME)
-1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
+1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (705 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
-1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (705 words 0 FIXME)
+1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1634 words 0 FIXME)
-1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
+1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (779 words 1 FIXME)
-1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (746 words 3 FIXME)
+1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (738 words 0 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (186 words 1 FIXME)
 1. [Network-Effect](Network-Effect)  (391 words 0 FIXME)
@@ -10844,8 +10842,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
 1. [The-Role-Of-3D](The-Role-Of-3D)  (221 words 1 FIXME)
 1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
-1. [Potential-Factory-Apps](Potential-Factory-Apps)  (188 words 0 FIXME)
-1. [Potential-Industry-Apps](Potential-Industry-Apps)  (387 words 0 FIXME)
+1. [Potential-Factory-Apps](Potential-Factory-Apps)  (199 words 1 FIXME)
+1. [Potential-Industry-Apps](Potential-Industry-Apps)  (398 words 1 FIXME)
 ## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)  (21 words 1 FIXME)
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  (256 words 2 FIXME)
 1. [The-RBT-System](The-RBT-System)  (1186 words 1 FIXME)
@@ -11042,7 +11040,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 15:45:29 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 17:33:34 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
