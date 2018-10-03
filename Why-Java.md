@@ -1,9 +1,7 @@
 
 The programming language is an "implementation decision"? No!
 
-Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM.
-
-> fixme. we dont actually know if nonJava will work. insert result of Will's testing
+Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM. Bleeding Edge trendy languages such a Scala compile to the JVM and Scala objects and Java objects can be used interchangeably.
 
 So there is an implementation decision to choice among those languages, but it is not a choice among "any langanguare that is compilable to the JVM" .. it is programs that **are** compiled to the JVM.
 
