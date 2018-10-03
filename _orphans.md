@@ -1,9 +1,7 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Wed Oct  3 08:04:27 EDT 2018. Do not edit it
+> This page is automatically built on Wed Oct  3 12:19:11 EDT 2018. Do not edit it
 
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
-
-1. [Dave-Pullin](Dave-Pullin)
 
 1. [_Footer](_Footer)
 
@@ -18,7 +16,6 @@
 1. [Why-does-this-continue-to-happen?](Why-does-this-continue-to-happen?)
 # Not in Book (pages not referenced in _sequence.md ) 
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
-1. [Dave-Pullin](Dave-Pullin)
 1. [_Footer](_Footer)
 1. [_orphans](_orphans)
 1. [Pleas-for-more-totes](Pleas-for-more-totes)

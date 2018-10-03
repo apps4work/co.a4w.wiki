@@ -136,6 +136,6 @@ Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Bu
 
 
 ***
-[Prev: Virtual-Scanners](Virtual-Scanners) \| The-On-Demand-Business \| [Next: Making-the-On-Demand-Business](Making-the-On-Demand-Business)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [The-Project](The-Project) | [Virtual-Scanners](Virtual-Scanners)  
+[Prev: Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) \| Technology-Driven-Business \| [Next: Making-the-On-Demand-Business](Making-the-On-Demand-Business)  
+Referenced by  [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index)  
 

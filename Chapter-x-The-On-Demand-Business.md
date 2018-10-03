@@ -1,5 +1,5 @@
-> fixme
+
 ***
-[Prev: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) \| Chapter-x-The-On-Demand-Business \| [Next: Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  
-Referenced by  [Contents](Contents) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+[Prev: The-Incumbent-Dilemma](The-Incumbent-Dilemma) \| Chapter-x-The-On-Demand-Business \| [Next: Technology-Driven-Business](Technology-Driven-Business)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

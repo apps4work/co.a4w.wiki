@@ -12,26 +12,29 @@ Leaving-Money-on-the-Table
 Value-in-the-Supply-Chain
 
 The-Billion-Dollar-App
-Attractive-Math
 
 Utilization-of-Programming-Talent
 Getting-Paid-for-Software
 Economics-of-Software
 Economics-of-Robots
-The-Incumbent-Dilemma
-
 
 IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way
 
+The-Incumbent-Dilemma
+
 Chapter-x-The-On-Demand-Business
+Technology-Driven-Business
+Making-the-On-Demand-Business
+On-Demand-Manufacturing-Costs-More
+On-Demand-is-not-for-Everything
+
 Introduction-To-The-On-Demand-Business
 The-On-Demand-Sectors
 Virtual-Scanners
 
-The-On-Demand-Business
-Making-the-On-Demand-Business
-On-Demand-Manufacturing-Costs-More
-On-Demand-is-not-for-Everything
+
+
+
 
 Chapter-2-The-Solution
 Strategy
@@ -154,6 +157,7 @@ Bill-Barnes
 Tribute-to-Michael
 Nicole-Woodis
 Matthews-Take
+Dave-Pullin
 
 Chapter-of-stuff-that-needs-to-find-a-place
 

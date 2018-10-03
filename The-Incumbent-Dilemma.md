@@ -93,6 +93,6 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 ***
-[Prev: Economics-of-Robots](Economics-of-Robots) \| The-Incumbent-Dilemma \| [Next: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Economics-of-Robots](Economics-of-Robots) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Strategy](Strategy)  
+[Prev: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) \| The-Incumbent-Dilemma \| [Next: Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [Strategy](Strategy)  
 

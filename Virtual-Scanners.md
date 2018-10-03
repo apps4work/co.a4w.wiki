@@ -13,6 +13,6 @@ The second virtual scanner was from Perfect Fit a new company to the fashion wor
 
 
 ***
-[Prev: The-On-Demand-Sectors](The-On-Demand-Sectors) \| Virtual-Scanners \| [Next: The-On-Demand-Business](The-On-Demand-Business)  
+[Prev: The-On-Demand-Sectors](The-On-Demand-Sectors) \| Virtual-Scanners \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
 Referenced by  [Contents](Contents) | [index](index) | [The-On-Demand-Sectors](The-On-Demand-Sectors)  
 

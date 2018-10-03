@@ -94,6 +94,6 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 ***
-[Prev: Attractive-Math](Attractive-Math) \| Utilization-of-Programming-Talent \| [Next: Getting-Paid-for-Software](Getting-Paid-for-Software)  
-Referenced by  [Attractive-Math](Attractive-Math) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+[Prev: The-Billion-Dollar-App](The-Billion-Dollar-App) \| Utilization-of-Programming-Talent \| [Next: Getting-Paid-for-Software](Getting-Paid-for-Software)  
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

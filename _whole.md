@@ -1,18 +1,30 @@
-Whole file automatically generated on Wed Oct  3 08:04:23 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 12:19:07 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
-# The On-Demand Business
+<center style='page-break-before:always'>
+<h1>The On-Demand Business</h1>
+
 _How Apps For Work revolutionize Physical Product Development_
 
-***
+by
 
->sidebar![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
+[Dave Pullin](Dave-Pullin)
+
+and
+
+[Kirby Best](Kirby-Best)
+
+
+![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
+</center style='page-break-after:always'>
+
+***
 
 ## Start Here; Read This First: How do you take your book?[^1]
 [^1]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
 This is an On Demand Business book so we intend to deliver _What you want, How you Want it, When you want it_.
 
-You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, wipe the page on your e-book, or use a manual page turner for the dead tree edition.
+You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, swipe the page on your e-book, or use a manual page turner for the dead tree edition.
 
 Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. 
 It is at [http://apps4work.info/book](http://apps4work.info/book). 
@@ -29,7 +41,7 @@ Or just [read on](The-Story-in-One-Page) ...
 >![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
 >
 >***
->![dave and kirby](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+>![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
 
 
@@ -83,7 +95,7 @@ Or just [read on](The-Story-in-One-Page) ...
 
 
 # FILE:[The-Story-in-One-Page](The-Story-in-One-Page) 
-This page is best one-page version of the whole story that we can write. And it links to the chapters, for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
+This page is best one-page version of the whole story that we can write. It links to the chapters for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
 
 ### [The Problem](Chapter-1-The-Problem)
 
@@ -165,32 +177,26 @@ We cobbled together a solution, while wondering why everyone else in Automated M
 
 Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - maybe Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
 
-When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](The-On-Demand-Business) 
+When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](Chapter-x-The-On-Demand-Business) 
 and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
 
-At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product); it isn't addressing [the right problem](The-Big-Problem) the right way; and it is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
+At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product); it isn't addressing [the right problem](The-Big-Problem) the right way; 
+
+It is an industry that thinks in terms of the "first round" of technology introduction - [the hardware mindset](Hardware-mindset) - and has yet to grasp the software revolution.
+
+Software is different. It has [different economics](Economics-of-Software) in that it scales better than anything else while its development costs suffer from vicious dis-economies of scale.
+
+The absence of software centric systems approach means industry is [way behind in its product development process](We-Can-Do-Better). 
+It optimizes it's supply-chain, rather than supplying what the customer wants.
+It conceals [value in the supply chain](Value-in-the-Supply-Chain), and as a result the industry is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
+
+But software has it's problems too. We have an inefficient, unsociable, awful  [utilization of programming talent](Utilization-of-Programming-Talent), 
+and [terrible tricks for software value appropriation](Getting-Paid-for-Software).
 
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
-
-How we got here what are the critical issues? ( what are we solving for?)
-* [old/bad/absent stuff in the industry, Hardware mindset, CAD/CAM vs HAD/HAM or CD/CM](Hardware-mindset)
-* [opportunity for better (margins, TAT, etc)](We-Can-Do-Better)
-* technology driving, customers driving, suppliers lagging?
-* how we got to here [us specifically in OPM – it’s a real problem]
-[we need a reason for there to be a on demand business, it’s not a problem, it’s a solution]
-What people want: “what I want, how I want it, when I want it”
-
-* Specific to garments, and general: books, coffee, “etc”
-*  [garment industry focus on cost not value, 150% of price spent on alternations, money left on table](Leaving-Money-on-the-Table)
-* inefficient unsociable awful  [utilization of programming talent](Utilization-of-Programming-Talent).
-* [Awful software value appropriation](Getting-Paid-for-Software)
-* [economics of software – Amazon is scale](Economics-of-Software)
-* The issues in each sector (what issues are left? what sectors - may be this beongs in the 4th section (garment Ind))
-* There a particular challenge facing established companies in the sector - 
-[The Incumbent Dilemma](The-Incumbent-Dilemma)
+And solving these problems creates a new problem: [The Incumbent Dilemma](The-Incumbent-Dilemma)
 
 
 
@@ -889,12 +895,23 @@ Everyone feels other peoples job can be replaced by algorithms but _their_ job c
 I have been assured, by professionals in the garment industry, who are absolutely certain that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
 an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
 
-> fixe: sidebar
+>sidebar
+>
+>BTW if you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
+>
+>A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans >are much more predictable than that.
+>
+>Humans have been subject to countless generations of [sexual selection](https://en.wikipedia.org/wiki/Sexual_selection), and we are pretty clear about what we consider "attractive" and, surprisingly, it is >"average". Not "normal", but "average". Most humans deviate from the average of many humans, but the average of many (even a relatively small number of) humans is what we consider attractive. 
+>![average faces](http://1.bp.blogspot.com/-nVYbLa7aTyY/UlSmgq0hTmI/AAAAAAAABJo/ZMjFZ-_peTc/s320/average+male+faces.png)
+>You can check this out for yourself [here](http://faceresearch.org/demos/average).
+>
+>The most obvious mathematical characteristic we look for is 
+>[bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry)
+>aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
+>
+>This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they >adjust clothing to create bilateral symmetry where it did not quite exist.
 
-BTW if you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
-See [Attractive Maths](Attractive-Math).
 
->fixme: end sidebar 
 
 Or you may be comfortable with the position that it can be done, but it _wont_ be done.
 
@@ -917,95 +934,6 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Attractive-Math](Attractive-Math) 
-FIXME: SUGGEST THIS IS A SIDEBAR, interesting pictures 
-
-A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.
-
-Humans have been subject to countless generations of [sexual selection](https://en.wikipedia.org/wiki/Sexual_selection), and we are pretty clear about what we consider "attractive" and, surprisingly, it is "average". Not "normal", but "average". Most humans deviate from the average of many humans, but the average of many (even a relatively small number of) humans is what we consider attractive. 
-![average faces](http://1.bp.blogspot.com/-nVYbLa7aTyY/UlSmgq0hTmI/AAAAAAAABJo/ZMjFZ-_peTc/s320/average+male+faces.png)
-You can check this out for yourself [here](http://faceresearch.org/demos/average).
-
-The most obvious mathematical characteristic we look for is 
-[bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry)
-aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
-
-This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
 
 
 
@@ -1415,9 +1343,8 @@ Like a market is supposed to be.
 
 
 # FILE:[Economics-of-Software](Economics-of-Software) 
-fixme: editing, context, refs. (is the Amazon reference relevant?)
 
-## The business of Amazon is scale
+It has been said that the business of Amazon is "scale", and has been pretty successful at doing that.
 For the sake of argument let's assume that that statement is correct.
 
 The entity that has the best scaling parameters of anything in existence is software. The cost of running a program once and the cost of running it n times is the same. It has zero incremental cost. Even for , perhaps especially for, very large n.
@@ -1563,6 +1490,54 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 
 
 
+# FILE:[IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) 
+> fixme
+
+IMHO = In My Humble Opinion
+
+where "humble" is used in the internet sense of "I am being an arrogant prick".
+
+My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look at it from a different prospective, especially if armed with a pile of tools that might useful.
+
+But the real reason is that I can't help it. I question everything. I wonder why I do that?
+
+***
+ What is wrong with the way that the industry designs clothes is that they don't design clothes.
+
+A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") what the designer desires. 
+
+Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
+
+But a little thought shows that it is the cutting line that should be the afterthought. Here is a piece I defined with appropriate size and shape - with the required wiggly edges to create the pleasing 3D effect. Now I want to manufacture it and since I have decided to join the edges together with sewing and not super-glue, I need some extra fabric for the seamstress to work with - the seam allowance added to the piece to get to the cut line.
+
+But really the piece shouldn't be the starting point, either.
+
+It is analogous to designing a house by drawing a plan marking the positions of nails and 2x4s. 
+You can't build house without knowing where the nails and 2x4s go, but you don't design a house that way.
+The design of house gets turned into "where that nails and 2x4s go", not the other way around.
+
+An analogy for programmers: it is like you writing ones and zeroes and having a compiler turn it into Java. 
+Yes I know we have programs that can do that (why wouldn't we? - we are nerds), but that's not how we do programming.
+
+A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[The-Incumbent-Dilemma](The-Incumbent-Dilemma) 
 
 Imagine you're an IBM salesman in the 1970s. You are very close to your one and only customer, a bank. You have an office  in his headquarters and an entire floor of dedicated systems engineers in his data center. Your job is as much to represent your customers needs to the company as it is to sell the company's products to the customer. 
@@ -1657,154 +1632,8 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
-# FILE:[IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) 
-> fixme
-
-IMHO = In My Humble Opinion
-
-where "humble" is used in the internet sense of "I am being an arrogant prick".
-
-My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look at it from a different prospective, especially if armed with a pile of tools that might useful.
-
-But the real reason is that I can't help it. I question everything. I wonder why I do that?
-
-***
- What is wrong with the way that the industry designs clothes is that they don't design clothes.
-
-A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") what the designer desires. 
-
-Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
-
-But a little thought shows that it is the cutting line that should be the afterthought. Here is a piece I defined with appropriate size and shape - with the required wiggly edges to create the pleasing 3D effect. Now I want to manufacture it and since I have decided to join the edges together with sewing and not super-glue, I need some extra fabric for the seamstress to work with - the seam allowance added to the piece to get to the cut line.
-
-But really the piece shouldn't be the starting point, either.
-
-It is analogous to designing a house by drawing a plan marking the positions of nails and 2x4s. 
-You can't build house without knowing where the nails and 2x4s go, but you don't design a house that way.
-The design of house gets turned into "where that nails and 2x4s go", not the other way around.
-
-An analogy for programmers: it is like you writing ones and zeroes and having a compiler turn it into Java. 
-Yes I know we have programs that can do that (why wouldn't we? - we are nerds), but that's not how we do programming.
-
-A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) 
-> fixme# FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
->comment Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
-
-# Introduction
-To us the world is broken into two models – “on-demand” or  “on the shelf”.
-You are either producing for your customer what they want and getting it to them quickly or you are producing to put it on a shelf in the hopes it will sell someday. 
-
-And although on-demand is often referred to as on-demand manufacturing, that is only the middle of the equation. A small but critical part of the equation.  Its just one step in the process between creation and customer – the more that is done to streamline and automate on either side the more efficient it is for everybody.  Its not just about manufacturing or the makers space its about so much more!
-
-## In the Beginning….
-
-On-demand has been around for long time. Its not new in the apparel industry, the book industry and particularly in the restaurant business, but it is changing and changing at a very rapid pace, and everything digital is driving it at light speed.  The concept and definition of on-demand is getting more and more refined, connected and end to end.  There is no question that the digital and on-line world are critical influencers and without them the progress would be difficult or impossible.
-
-Just think of restaurants, they have been serving food primarily “on demand” for a long long time. One of the first to really streamline and simply food product and service was McDonalds.  Although other had done it before, McDonalds took it to a whole new level…and took it further up and down the supply chain.    It is very important to note the words “streamline” and “up and down the supple chain” as these are two important aspects of understanding the on-demand sector and we will come back that that many times during the book.
-
-The next step was adding value or customization – Timothy’s Coffees of the world and Starbucks took it to a whole new level of speed and customization, and the customer received exactly what they wanted fast and efficiently and they paid for it.  And if Starbucks didn’t make it to your satisfaction they would make it again! 
-Speed, and value – exactly what you wanted when you wanted it….and you paid for it.
-
-What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
-
-The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[The-On-Demand-Sectors](The-On-Demand-Sectors) 
-
-We visualize the on-demand business as four equal segments of a circle.  
-
-The first quarter in the design world is the “creative” this is where the Tommy Hilfiger’s,  Ralph Lorean’s, Ann Klein’s  reside   they do the creative drawings, the pen and ink, watercolor sketches, mood boards etc. They’re the brains behind thinking differently in creating a garment in a way slightly differently  then any competitor 
-The second quadrant holds the technical geniuses of the industry. They translate the creative design into into a set of instructions that can be manufactured into the garment included in the set of instructions other grading I Someone sample the order of operations etc.
-
-The third quadrant is the best-known and that is the on-demand manufacturing Martian portion is where these instructions are sent to create one garment
-
-The third and final quadrant is the retail Space the Amazons of the world
-
-The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
-
-# FILE:[Virtual-Scanners](Virtual-Scanners) 
-
-A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
-
-Obviously the better the data base the better the results - to a point. 
-
-Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
-
-**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
-
-The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
-
-The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
-
-# FILE:[The-On-Demand-Business](The-On-Demand-Business) 
+# FILE:[Technology-Driven-Business](Technology-Driven-Business) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
 The Industrial Revolution introduced "dumb machines" that were really good at making the same thing over and over again. Machines were dumb; that's all they could do.
@@ -2139,6 +1968,104 @@ The On Demand business will advance the whole industry.
 
 
 
+
+# FILE:[Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
+>comment Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
+
+# Introduction
+To us the world is broken into two models – “on-demand” or  “on the shelf”.
+You are either producing for your customer what they want and getting it to them quickly or you are producing to put it on a shelf in the hopes it will sell someday. 
+
+And although on-demand is often referred to as on-demand manufacturing, that is only the middle of the equation. A small but critical part of the equation.  Its just one step in the process between creation and customer – the more that is done to streamline and automate on either side the more efficient it is for everybody.  Its not just about manufacturing or the makers space its about so much more!
+
+## In the Beginning….
+
+On-demand has been around for long time. Its not new in the apparel industry, the book industry and particularly in the restaurant business, but it is changing and changing at a very rapid pace, and everything digital is driving it at light speed.  The concept and definition of on-demand is getting more and more refined, connected and end to end.  There is no question that the digital and on-line world are critical influencers and without them the progress would be difficult or impossible.
+
+Just think of restaurants, they have been serving food primarily “on demand” for a long long time. One of the first to really streamline and simply food product and service was McDonalds.  Although other had done it before, McDonalds took it to a whole new level…and took it further up and down the supply chain.    It is very important to note the words “streamline” and “up and down the supple chain” as these are two important aspects of understanding the on-demand sector and we will come back that that many times during the book.
+
+The next step was adding value or customization – Timothy’s Coffees of the world and Starbucks took it to a whole new level of speed and customization, and the customer received exactly what they wanted fast and efficiently and they paid for it.  And if Starbucks didn’t make it to your satisfaction they would make it again! 
+Speed, and value – exactly what you wanted when you wanted it….and you paid for it.
+
+What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
+
+The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[The-On-Demand-Sectors](The-On-Demand-Sectors) 
+
+We visualize the on-demand business as four equal segments of a circle.  
+
+The first quarter in the design world is the “creative” this is where the Tommy Hilfiger’s,  Ralph Lorean’s, Ann Klein’s  reside   they do the creative drawings, the pen and ink, watercolor sketches, mood boards etc. They’re the brains behind thinking differently in creating a garment in a way slightly differently  then any competitor 
+The second quadrant holds the technical geniuses of the industry. They translate the creative design into into a set of instructions that can be manufactured into the garment included in the set of instructions other grading I Someone sample the order of operations etc.
+
+The third quadrant is the best-known and that is the on-demand manufacturing Martian portion is where these instructions are sent to create one garment
+
+The third and final quadrant is the retail Space the Amazons of the world
+
+The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
+
+# FILE:[Virtual-Scanners](Virtual-Scanners) 
+
+A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
+
+Obviously the better the data base the better the results - to a point. 
+
+Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
+
+**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
+
+The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
+
+The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
 
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
@@ -6419,30 +6346,49 @@ The autotote should have sensors for detecting objects in front of it as an emer
 
 
 # FILE:[Autotote-Charging](Autotote-Charging) 
-Autototes run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
+[Autototes](Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
 
 The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
 
-And the charging mechanism is a necessary part of the Autotoe design (and cost).
+And the charging mechanism is a necessary part of the Autotote design (and cost).
+
+## Avoiding unique Docking Mechanism for Charging
 
 To avoid extra cost in the autotote for a mechanism for docking to a charging station, the design is to re-use the tote docking and picking mechanism.
 
-A tote is picked up by it's lip, using the top of an H shape. To perform charging the tops of the H shape on the autotote are metallic and are the conductors for charging. A "modified tote" has conductors in its lip, so that when autotote docks as if to pick up the "charging" tote, the conductors make conduct and the autotote charges.
+A tote is picked up by it's lip, using the top of an H shape. The resting state of a tote is hanging from a fixed H shape (a hanger), and the traveling state is hanging from an H shape on the autotote.
 
-Obviously the charging tote is wired to a electricity source as so can't be moved away. It is fixed to it's hanger. 
+To perform charging the tops of the H shape on the autotote are metallic and are the conductors for charging. A modified tote, a "charging tote", has conductors in its lip, so that when autotote docks as if it is going to pick up the "charging" tote, the conductors make conduct and the autotote charges. The contacts on the front lip are wired to corresponding contacts on the back lip, and the hanger's H delivers charging power to the back, to be feed to the front, to feed the autotote. 
 
-Or the contacts on the front lip are wired to corresponding contacts on the back lip, and the hanger's H delivers charging power to the back, to be feed to the front, to feed the autotote. 
+Obviously the charging tote is wired to a electricity source as so can't be moved away. It is fixed to it's hanger. And therefore the autotote has to stay idle while it is charging.
 
-In the limit every tote could be so wired, and every every hanger could be a live charging station, so an autotote could get some recharge whenever it delivered a tote, waiting there, charging, until it needs to go elsewhere. (Compared to going to a charging station for a brief period, which might cost it more in battery consumption than it gained in charging).
+In the limit every tote could be so wired, and every every hanger could be a live charging station, so an autotote could get some recharge whenever it delivered a tote, waiting there, charging, until it needs to go elsewhere. This may reduce autotote travel significantly. It does not have to go to a charging station (and consume battery power to go there). It cannot afford to go there for just for a brief period since it which might cost it more in battery consumption than it gained in charging.
 
-An additional solution is possible. Batteries (at least LiOn batteries) are sufficiently small and light (and arguably cheap enough), for a tote to be modified so that it contains a battery.
+## Charging on-the-go
 
-Using lip contacts on the "live" static hanger, the tote could be wired so that it on battery can be charged while it hangs on the hanger, and with little electrical trickery, could charge autototes battery when picked up and in transit to another location, and/or drained for transport power instead of the autototes battery. 
 
-In the limit every tote  hanger could be a charging hanger and every tote could have a battery.
+
+The usuage time to recharge time ratio is an important design parameter. The LiPo battary on my cheap drone lasts for 5 minutes and takes two hours to charge. The means the drone spends 95% of its life idle, waiting for charging to complete. Extra batteries can improve this, but, for an autotote, this requires an automated mechanism for swapping out batteries.
+
+Instead we propose to use the one piece of mechanics we already have: the tote pickup/put down mechanism.
+
+Batteries (at least LiOn and LiPo batteries) are sufficiently small and light (and arguably cheap enough), for a tote to be modified so that it contains a battery.
+
+Using lip contacts on the "live" static hanger, the tote could be wired so that its on-board battery can be charged while it hangs on the hanger, and with little electrical trickery, could charge autototes battery when picked up and in transit to another location, and/or drained for transport power instead of the autotote's battery. 
+
+In the limit every tote hanger could be a charging hanger and every tote could have a battery.
 This would minimize the battery capacity that the autotote had to carry around (but trading it for the battery in the tote), but with the effect minimizing the out-of-use time for the autotote to be idle being charged. 
 
-In effect this is a mechanism for the autotote to swop out its battery, but without requiring an extra physical mechanism to do the swop. 
+In effect this is a mechanism for the autotote to swap out its battery, but without requiring an extra physical mechanism to do the swap.  It mitigates the effect of long charge times since totes spend 80% or more of their time hanging from a hanger. And it permits smaller batteries, since the battery-in-the-tote needs to hold little more that the energy required for the autotote to move the tote to the next station, and the battery in the autotote needs to hold little more than the energy to move, without a tote, to the next tote source.
+
+Tote Traffic Management would already be attempting to eliminate non-loaded autotote movements as much as possible,  and to minimize station-to-station distances, since both consume time and battery power. This would also minimize the necessary size of the battery, which reduces the weight of the autotote, which reduces the required size of the motor, which reduces the necessary size of the battery. So, in this case, we have beneficial feedback mechanism.
+
+The extra cost of the battery in the totes would be migrated by the reduced size battery in the autotote, and the higher utilization of the autototes, especially if the autotote operated 24x7, meaning that less autototes are required.
+
+In an non-24x7 operation, say single shift, without on-the-go-charging autototes might be required to recharge out-of-shift to avoid in-shift idle time. This means the batteries have to be big enough to last the whole shift, and therefore require big enough motors, which requires bigger batteries. This is a vicious amplification we can avoid with on-the-go charging.
+
+Depending on the economics and charging specifications of the batteries, it would be possible for only some of the totes to carry batteries and/or only some of the hangers to be charging hangers, with the Traffic Management software handling the details to keep autototes having power.
+
 
 
 # FILE:[OPM-Software-Structure](OPM-Software-Structure) 
@@ -10778,8 +10724,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct  2 20:50:57 EDT 2018. Do not edit this page.
-1. [Home](Home)  (1638 words 1 FIXME)
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 08:04:24 EDT 2018. Do not edit this page.
+1. [Home](Home)  (328 words 0 FIXME)
+1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1450 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (428 words 1 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1091 words 0 FIXME)
@@ -10797,9 +10744,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1076 words 0 FIXME)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (480 words 1 FIXME)
-## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
-1. [Strategy](Strategy)  (1282 words 0 FIXME)
-1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
+## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (2 words 1 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
@@ -10807,6 +10752,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (454 words 0 FIXME)
+## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
+1. [Strategy](Strategy)  (1282 words 0 FIXME)
+1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1347 words 1 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
@@ -10895,9 +10843,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (717 words 116 FIXME)
+1. [Contents](Contents)  (729 words 118 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (306 words 0 FIXME)
+1. [index](index)  (310 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -11030,7 +10978,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Tue Oct  2 20:50:57 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 08:04:24 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11065,6 +11013,7 @@ b.	Online
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
 1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
+1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
@@ -11156,6 +11105,7 @@ b.	Online
 1. [The-Project](The-Project)
 1. [The-RBT-System](The-RBT-System)
 1. [The-Role-Of-3D](The-Role-Of-3D)
+1. [The-Story-in-One-Page](The-Story-in-One-Page)
 1. [Traversing-a-Part](Traversing-a-Part)
 1. [Tribute-to-Michael](Tribute-to-Michael)
 1. [Types-and-Schemas](Types-and-Schemas)
@@ -11678,7 +11628,29 @@ COTTON, T-SHIRT- MANUFACTURING EXAMPLE – WTF?!?
 
 
 
-# FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
+# FILE:[Dave-Pullin](Dave-Pullin) 
+I am Dave Pullin and I am weird -- if only because I regard weird as a compliment.
+
+I come from an unbroken lineage of ancestors, many of whom were farmers, including my father, and my siblings, and everybody I knew as a child.
+
+My mother describes my childhood, not in terms of my incessant inclination to take things apart to find out how that worked, but her relief the first time I put something back together so that it worked. (If she knew what I has actually doing her relief should have been that I didn't burn the house down or electrocute myself).
+
+Then I became weird by doing something normal. I went to university and got a degree. I was the first person in my family to do; it wasn't normal.  But for the son of a farmer who didn't finish grade school and a mother who was notoriously bottom of her class, I kinda hit the ball out the park. I went to one top universities in the world - Cambridge - joined the Cavendish Laboratary - one of the Physics departments in the world, and was top of my class in Theoretical Physics. 
+
+I feel a little like Forrest Gump. 
+I didn't know the weird looking guy I met on the stairs every day as a result of our synchonized coffee habit, but I recognized his picture in the Cambridge Evening News when he won a[rize. It was a foriegn prize, so it only made the back page. It was Brian Josephson and he'd won that year's Nobel Prize for Physics. 
+
+During my time at the Cavendish, the department got 8 new Nobel prize winners. (and, ironical, none since that time!). 
+
+I met the guy in a cafeteria whose lack of control over his arms made spaghetti a really bad choice of meal. I encountered him later in life when, as IBM UK's Director of Software I had programmers working on how he would control a computer when he lost remaining small ability to move a finger. They were developing cursor control based eye movements.
+
+Stephen Hawking's predecessor as Lucasian Professor of Mathematics was, of course, Isaac Newton, so when the department boasts of the achievements of its alumni includes the discovery of Gravity, black holes, splitting the atom, and, interesting for my future career, the invention of computers - Charles Babbage.
+
+Stephen Hawking's successor as Lucasian Professor of Mathematics was another student working for the same advisor, Professor Richard Eden and I was and he formulated Super String Theory. I discovered from Richard's autobiography that Richard did not consider him to be the smartest student. Modesty forbids ...
+
+More interestingly, as physics fan, I discovered the Richard's doctorate advisers were Wiener Heisenberg (of the "uncertainty principle" and P.A.M Dirac (his eponymous equation) and he worked with the famous names of Physics (Einstein etc).
+
+> fixme, MS JDA and hating. Marketing and strategy and aquisitions, and kirby's stuff# FILE:[Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) 
 > fixme
 
 

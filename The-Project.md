@@ -103,5 +103,5 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 ***
 [Prev: Early-Adopters](Early-Adopters) \| The-Project \| [Next: Breaking-the-Chain](Breaking-the-Chain)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [The-Digital-Product](The-Digital-Product) | [The-On-Demand-Business](The-On-Demand-Business) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [The-Digital-Product](The-Digital-Product) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

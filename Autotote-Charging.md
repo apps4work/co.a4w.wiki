@@ -46,5 +46,5 @@ Depending on the economics and charging specifications of the batteries, it woul
 
 ***
 [Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autotote-Charging \| [Next: OPM-Software-Structure](OPM-Software-Structure)  
-Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index)  
+Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Autototes](Autototes) | [Contents](Contents) | [index](index)  
 
