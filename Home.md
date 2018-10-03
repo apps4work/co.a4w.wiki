@@ -1,6 +1,15 @@
+<center>
 # The On-Demand Business
 _How Apps For Work revolutionize Physical Product Development_
 
+by
+
+Dave Pullin
+
+and
+
+Kirby Best
+</center>
 ***
 
 >sidebar![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
