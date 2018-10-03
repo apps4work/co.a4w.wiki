@@ -1,7 +1,6 @@
 This is how we start [The Feedback Loop](The-Feedback-Loop) going.
 
-### tl;dr;
-Get data owners to provide data as their chosen [NVH format](Everything-is-a-NVH) such as JSON, XML or the Part Interface.
+Get data owners to provide data as their chosen NVH format such as JSON, XML or the Part Interface, in their natural schema.
 
 Get Programs (by writing them, paying for them to be written, or encouraging the programming community to write them)
 that will: 
