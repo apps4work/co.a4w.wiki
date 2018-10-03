@@ -25,7 +25,7 @@ If she wanted to be on the other side of an electric fence, she would go to very
 Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes, like the electric fence, there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
 
 ## Decision-making humans.
-Humans who are used to making decisions for other humans do not like having computers make those decisions. 
+Humans who are used to making decisions do not like having computers make those decisions. 
 
 It's important to understand how humans make decisions. 
 
