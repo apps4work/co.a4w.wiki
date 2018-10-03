@@ -107,6 +107,6 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 ***
-[Prev: Why-Java](Why-Java) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
-Referenced by  [Contents](Contents) | [index](index) | [Why-Java](Why-Java)  
+[Prev: Apps-For-Work](Apps-For-Work) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Programming-System](Programming-System)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index)  
 

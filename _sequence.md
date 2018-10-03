@@ -38,22 +38,28 @@ The-On-Demand-Sectors
 
 Chapter-2-The-Solution
 Strategy
+eco-systems
 Algorithms
 Tech-Packs,-STPs-and-Apps-For-Work
+
 The-Digital-Product
+Apps-For-Work
+Data-Files,-Programs,-Classes,-Objects
+Programming-System
+Why-Java
 The-Production-Process-diagram
 
 
 
-eco-systems
-Apps-For-Work
-Programming-System
-Why-Java
-Data-Files,-Programs,-Classes,-Objects
+
+
+
+
 Canonicalization-of-Data
-Open-Product-Licence
 
 How-To-Get-Paid
+Open-Product-Licence
+
 How-to-write-Software-To-Design-Clothes-in-3D
 Construction-Information
 How-to-fix-the-Construction-Information-Problem

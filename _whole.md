@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 15:45:29 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 17:33:34 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -95,19 +95,20 @@ Or just [read on](The-Story-in-One-Page) ...
 
 
 # FILE:[The-Story-in-One-Page](The-Story-in-One-Page) 
-This page is best one-page version of the whole story that we can write. It links to the chapters for more detail, and that each chapter starts with the best one page version of that chapter, with links the content of the chapter for detail. And the each detail page links back to big picture pages for someone who dips into the book and finds the content without a context.
+This page is the best one-page version of the whole story that we can write. It links to the chapters for more detail, and each chapter starts with the best one page version of that chapter, with links to the content of the chapter for detail. And each detail page links back to the big picture pages for someone who dips into the book and finds the content without a context.
 
 ### [The Problem](Chapter-1-The-Problem)
 
 We had a problem with automating manufacturing. Even though we used the best tools in the industry, it was nearly impossible to get them to do the automated manufacturing we wanted. 
+
 We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
 
-We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically the cost the automation.
+We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically of the cost the automation.
 
-Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem, does not mean you have to solve it. 
+Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem does not mean you have to solve it. 
 
 ### [The Opportunity](Chapter-x-The-On-Demand-Business)
-Just because there is a hole in the market, doesn't mean there is a market in the hole.
+Just because there is a hole in the market doesn't mean there is a market in the hole.
 
 Is there a market for on demand products? Is there a market for on-demand garments?
 
@@ -117,11 +118,11 @@ Are people okay with wearing the same style outfit every day? Is it okay for a w
 
 Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
 
-This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance to not being left behind.
+This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they can do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance of not being left behind.
 
 ### [The Solution](Chapter-2-The-Solution)
 
-The solution we choose is an open competitive Marketplace for tools in contrast to the current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
+The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
 
 
 
@@ -2055,87 +2056,23 @@ The third and final quadrant is the retail Space the Amazons of the world
 The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
 
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
-Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
+[The Problems](The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
 
-> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
+[Our chosen Strategy](Strategy#our-strategy) is an open, competitive Marketplace for tools. Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit, recognizing that payload that the eco-system brings is [algorithms](Algorithms).  
 
-* software, CS, Parts, Apps For Work
-* [The Solution](Apps-For-Work)
-* [the project](The-Project) 
-* [Market for algorithms, how they get paid](How-To-Get-Paid)
-* [Open Product Licence](Open-Product-Licence) (OPL)
-* [eco-systems – and what it isn’t, open source, open systems, open community](eco-systems)
-* [Introduction To the On-Demand Business! (on demand is a solution not a problem), "Business" vs "manufacturing", 
-Understanding the  three models “On the Shelf/long run” or “On-Demand” and 1-off - ecomonics of on demand](The-On-Demand-Business)
+Staring from our original thoughts on [Tech Packs](Tech-Packs,-STPs-and-Apps-For-Work) we derived our propposed manifestation of the concept of [The Digital Product](The-Digital-Product) as a defined computer entity: an [App For Work](Apps-For-Work). 
+[It is an App, and it is data; it is an Object, it is a program; and itis a file.](Data-Files,-Programs,-Classes,-Objects), that loads into [Programming System](Programming-System) - one that already widely exists and is the backbone of most Internet Servers.
 
+We picture [how this would look](The-Production-Process-diagram), 
 
+Existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer. 
 
+The marketplace we are targeting creates an interesting opportunity for 
+[a merit based way of making money](How-To-Get-Paid#the-solution)
+and we propose a way to use copyright law to protect the value of Intellect Property both as data, such a garments design specifications, and as algorithms,using our [Open Product Licence](Open-Product-Licence).
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+With a new incentive of getting paid, and with [a little help](How-to-write-Software-To-Design-Clothes-in-3D), algorithm writers will be able to get started on adding value to physical products. 
+We describe a specific example where algorithms can add-value to establish players in 3D rendering of garments, by canonicalizing [Construction Information](Construction-Information) and get a leg up on writing the [billion dollar app](The-Billion-Dollar-App). 
 # FILE:[Strategy](Strategy) 
 
 In my career, I learnt three things about [strategy](http://dilbert.com/strip/2016-12-22)
@@ -2246,6 +2183,120 @@ Our's is area strategy. We decided **not** to do a lots of things:
 Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, whereas powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
 
 >sidebar![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[eco-systems](eco-systems) 
+
+_"Let's create an eco-system in which lots of programmers invest their time in making my product line better"_ 
+
+That is much easier said than done. 
+
+_"We are open; we have an API; we have documented a file format"._ 
+
+Good things to be, to do, and to say, but not the whole story.
+
+Open-source - a magnificently powerful movement than can reasonably take credit of much of that which is the Internet and the web, and therefore seismic changes in the human experience. 
+But tell me again, why software should be free? 
+
+[Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) famously differentiates between "free" as a in "free Speech" and "free" as in "free beer", and holds that open source is the former and not the latter. The reality is that it is both. Open source is free; the appropriation of value is just a different set of tricks. (Typically charging for services and support).
+
+Much  good software is open source. Much good software is written by programmers in their spare time, without the expectation of making money out of it, or written because their projects needed it and they made it available as Open Source because "why not?". 
+Much Open Source software builds on existing open source and the contagious attribute of Open Source licences require the derivative product be open source. 
+This creates headaches for proprietary software companies but seeming not for the general open source community.
+
+But question should not be how do we "take advantage of" the Open Source community -- because they are not going to be taken advantage of. 
+They have as much right to a reasonable reward for the value that they add as anyone else.
+Actors, and artists, and inventors and designers get paid for the value of their creation, but programmers should be expected to give their value for free? 
+
+The eco-system we envisage will have a lot of open source software. The software we have invested in to start the ball rolling will be be open source. 
+We hope that the "utility" Apps for Work that are obviously necessary will be open source, even if we dont write them. We hope that the open community will make better version of the ones we do make. 
+
+But if you want to create an eco-system around your product line, you need to think about the needs of the people and companies who make up that eco-system. They are not interested in your bottom-line. They are not interested in hacking your obscure, perhaps undocumented, data formats or communication protocols. Their bottom line (whether it is dollars or nerd-points) depends on having the best bang for their buck. If you make it hard, you can expect them to be in the eco-system for your competitors, not yours. 
+If you expect your eco-system to be your differentiator in the market place, you don't understand the dynamics of eco-systems.
+If you don't care about their bottom-line, you wont have an eco-system to not care about.
+
+Apps For Work is an eco-system for everyone. One in which players succeed by being good at what they do. One of the reasons [we might succeed](Why-we-Might-Succeed) is that PAAT is a nobody. PAAT is not an established player. Apps For Work and the Part Interface aren't the property of somebody who is big who might be the competitor of somebody else.
+
+The operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of ["copy left"](https://www.gnu.org/licenses/copyleft.en.html), exploited by Open Source licences to keep people playing by the rules, to keep people playing by the [Apps for Work rules](Open-Product-Licence), so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share. This is called the [Open Product Licence](Open-Product-Licence).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -2578,260 +2629,6 @@ It's not Rocket Science. But it is Computer Science!
 
 
 
-# FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
-> fixme. could use some pictures. may be a 'diagram'.
-
-Imagine a fully automated product design and manufacturing process.
-
-A human describes what they want, and  a series of robots and machines in a process orchestrated by computers turn the concept into a physical manifestation.
-
-Draw that process on a screen.
-
-A flowchart paradigm might be a good way to draw it. A series of processes with connections. Some processes go through does diamond shaped boxes which mean a choice of flow. In programming they represent if statements with a different flow depending on some condition.
-
-The process boxes mean that the input is turned into a different output.
-
-The data flow through these processes represents the digital product. Some processes would be enhancing the digital product specification, for example by determining the structure of the product in the way that a structural engineer adds to the designers plans beams to keep the house up or a technical designer adds darts to the creative designer's output to implement the appearance she wants.
-
-In the manufacturing process the processes would be taking actions. The picture on the screen would represent a machine processing the physical product, such as sewing the dart.
-
-fixme: add pictures of flowchart
-
-A decision Diamond might represent a choice such as the decision to send the product to the buttonhole machine based on whether it has buttons. This might be a production planning decision since whether or not it has a button was known before the product started Manufacturing, or it might be a real-time decision such as which buttonhole machine is currently set up with the right thread color.
-
-Each of those boxes in the drawing represents a piece of programming possibly connected to a piece of equipment. The box has inputs and the Box has outputs: they are the digital product and may represent also physical work-in-progress for the creation of the digital product.
-
-For some boxes, there may be human input. For example the box in the design process that collects from a human wisdom on the appropriate Fabrics for this design. Another box maybe the quality assurance box which takes input in the manufacturing process from a human who decides whether the current work-in-progress meets the quality specifications. Or the input may be as simple as "yes I have done that", or "yes I approve that" for a process where the physical processor for this box is actually a human. 
-
-Imagine instead of the drawing on the screen being an after-the-fact representation of what is happening, that the act of creating the drawing is the act of constructing the development and manufacturing process, and that changing the diagram is the act of changing, or at least planning a change, to the actual development and manufacturing process.
-
-Adding a box to the diagram adds an app to the process. Connecting two boxes together define input and the output and the processing sequence for the apps.
-
-This implies a digital product. A computer readable, computer processable, representation of the object that is being worked on. The object that starts as a representation of the concept, gets enhanced step by step by processes in the design stage, and gets interpreted into physical actions to create the physical product in the manufacturing stage.
-
-And of course the digital product would be used to create the product offering that is represented at the retail stage.
-
-The boxes are apps.
-It implies a selection of apps. Apps that accept the input digital product and that recognize the relevant parts of that digital representation, and that produce new relevant parts of the digital representation that can be consumed by other apps.
-
-To make this practical it requires the apps fit together like Lego bricks not like pieces of a jigsaw puzzle. Apps that are flexible in where they fit not apps that fit in the one and only place they were designed to fit. That doesn't mean magic. You will never able to fit the app that sews they seem before the app that cuts pieces to be sewn. You will be subject to the laws of logic and physics. But you should not be subjected to random restrictions caused by Data representation issues.
-
-But nor will this require superhuman preciense. There will be Data representation issues, because history created them and imperfect foresight will continue to create them. But suppose these were just another app. If you needed to connect app A to app B but A and B were not quite compatible, then maybe you can find app C to place between to fix the problem.
-
-You'd want a vigorous Marketplace for apps that solves problems automated specification enhancements, and controlled manufacturing steps. You would want new bright ideas on how the process can be made better or make better products or products to sell better. 
-
-You would want apps that implemented a new bright idea to be dropped into your processing system faster than your competitor could drop it into his. Or least not be the one who doesn't have it.
-
-You might not like the flowchart paradigm for describing the sequence of operations in your design manufacturing process. May be some programmer comes up with a different paradigm for manipulating those processes and decisions. You might want to use several of them in the same way that a house designer looks at two-dimensional plans and three-dimensional representations and animated fly-throughs, as different ways of looking at the same proposed house.
-
-These processes are "[Apps For Work](Apps-For-Work)". 
-
-The digital product specification is also an App For Work, although you may have a harder time conceiving of a "Shirt" as an App. See [Data Vs Function](Data-vs-Function) if that worries you.
-
-"Apps For Work" that need to talk to humans do so by having a browser interface. All Apps for Work need to be able to show a human what they contain, and so are able to show themselves on a browser. Some Apps for Work will allow humans to change what they contain. 
-
-Apps for Work that need to talk to other Apps For Work (which is likely to be all of them) do so by using the [Part Interface](The-Part-Interface). The Part Interface is a very generic mechanism that allows one App For Work to ask another App For Work a question and get the answer. The same interface, look at from the other direction, allows an App For Work to provide an answer to the App For Work that is further down the process. The answer may be direct repeat the answer it got, or additions answers, or answers to questions that prior App for Work didn't know. The answers can be stored in the App For Work, or acquired of the internet or computed on the fly. _**you don't care**_. Nor does the prior or successor App. This is how Apps fit together like Lego bricks, not jigsaw puzzle pieces.
-
-Apps for Work that make Apps For Work into different Apps for Work use the "[Function Part Interface](Function-Parts-and-Apps-For-Work)". Apps For Work that orchestrate other Apps for Works are called [Apps For Works Managers](A4W-Managers). They need to be told what Apps for Work to work with, or better still find out for themselves. Apps For Work use the [Part Registration interface](Technical-details-for-A4W-registration) to announce that they are available to be worked with.
-
-"Apps For Work" are things human's manipulate, in the same that humans manipulate files or emails or MicroSD cards. A MicroSD card is actually mostly plastic and copper connections. The "meat" of a MicroSD is a silicon chip that is almost too small to see, and far too small for human fingers to manipulate or connect. Nor would normal humans know what to with it, beyond plugging it into something that knows what to do with it.
-
-The "meat" of an "App for Work" is called a "Part" which is a JVM programming Object that programmers makes and know what to do with. A "Part" can have the "plastic and connections" added to it to make it into an "App For Work". This can be done automatically using the default "plastic and connections", which take care of the housekeeping for a default display of the part and registering the Parts existence.  Except for Programmers who want to provide custom "plastic and connections", programming concentrate on the "meat": the Part.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[eco-systems](eco-systems) 
-
-_"Let's create an eco-system in which lots of programmers invest their time in making my product line better"_ 
-
-That is much easier said than done. 
-
-_"We are open; we have an API; we have documented a file format"._ 
-
-Good things to be, to do, and to say, but not the whole story.
-
-Open-source - a magnificently powerful movement than can reasonably take credit of much of that which is the Internet and the web, and therefore seismic changes in the human experience. 
-But tell me again, why software should be free? 
-
-[Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) famously differentiates between "free" as a in "free Speech" and "free" as in "free beer", and holds that open source is the former and not the latter. The reality is that it is both. Open source is free; the appropriation of value is just a different set of tricks. (Typically charging for services and support).
-
-Much  good software is open source. Much good software is written by programmers in their spare time, without the expectation of making money out of it, or written because their projects needed it and they made it available as Open Source because "why not?". 
-Much Open Source software builds on existing open source and the contagious attribute of Open Source licences require the derivative product be open source. 
-This creates headaches for proprietary software companies but seeming not for the general open source community.
-
-But question should not be how do we "take advantage of" the Open Source community -- because they are not going to be taken advantage of. 
-They have as much right to a reasonable reward for the value that they add as anyone else.
-Actors, and artists, and inventors and designers get paid for the value of their creation, but programmers should be expected to give their value for free? 
-
-The eco-system we envisage will have a lot of open source software. The software we have invested in to start the ball rolling will be be open source. 
-We hope that the "utility" Apps for Work that are obviously necessary will be open source, even if we dont write them. We hope that the open community will make better version of the ones we do make. 
-
-But if you want to create an eco-system around your product line, you need to think about the needs of the people and companies who make up that eco-system. They are not interested in your bottom-line. They are not interested in hacking your obscure, perhaps undocumented, data formats or communication protocols. Their bottom line (whether it is dollars or nerd-points) depends on having the best bang for their buck. If you make it hard, you can expect them to be in the eco-system for your competitors, not yours. 
-If you expect your eco-system to be your differentiator in the market place, you don't understand the dynamics of eco-systems.
-If you don't care about their bottom-line, you wont have an eco-system to not care about.
-
-Apps For Work is an eco-system for everyone. One in which players succeed by being good at what they do. One of the reasons [we might succeed](Why-we-Might-Succeed) is that PAAT is a nobody. PAAT is not an established player. Apps For Work and the Part Interface aren't the property of somebody who is big who might be the competitor of somebody else.
-
-The operational Apps For Work system will be mixture of open source and proprietary software, as well as open source and proprietary product data. We reuse the concept of ["copy left"](https://www.gnu.org/licenses/copyleft.en.html), exploited by Open Source licences to keep people playing by the rules, to keep people playing by the [Apps for Work rules](Open-Product-Licence), so that software and product producers can appropriate a fair share of the value they add, and we use a open market system to ensure they get no more than their fair share. This is called the [Open Product Licence](Open-Product-Licence).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Apps-For-Work](Apps-For-Work) 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
 
@@ -2865,6 +2662,114 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
+## Data files
+"Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
+
+Standard Data files rapidly become throttles on the communication between the two programs. Even if the two programs have a mutual understanding on the semantics of some data, they can't express it in the Standard Data File - and so something breaks. Usually the notion the Standard Data File is "Standard".
+
+This suggests that "data files" are not the definition of the problem, they are not a necessary or essential element of a solution, and in fact they are part of the problem.
+
+## Programs
+The problem this "two programs communicating". Because that's how work gets done. I have a program A that does part of what I need done, and Program B that does some more that I need done. In the general case I want them to work an a single "thing" so I get both A and B to do their things to it. If A and B get get on and do that completely automatically that's great, because automatic programs can always be turned in to manually controlled programs, but the reverse in not true.
+
+Note that the example of HTML files between web server and browser has evolved into program-to-program communications. Modern web application serve minimal HTML whose primary function is to hand control to a javascript program. Then the JavaScript program takes care of everything else, including dealing with vagueries and incompatibilities of browsers, servers and content.
+
+## Classes
+In Java a program is a Class, plus more classes. It might, for example, be a Class "Shirt" - that represents a shirt; most likely that Class would be a subclass of the Class SewnProduct, which might be a subclass of Class Product.
+
+## Objects
+Actually Class Shirt does not represent **a** shirt, it's represents **all possible** Shirts. To represent a particular Shirt on Object has to be instantiated. An object has it behavior defined by the Class Shirt but the facts that make it a particular shirt contained in the Object. 
+
+So when a user works with my program A to say he wants a Green Shirt, that program A creates an Object that has class Shirt and has data that says color=Green. So when I want my program B to take over and do its thing, I want it to work on my **Green Shirt** not just any shirt or the set of all possible Shirts. It is the **Object** that needs to be communicated not (just) the Class.
+
+In reality there's a lot more to being a Shirt than its color. More realistically there would not be a Class Shirt; there would be a Class SewnProduct and everything that makes an instance of SewnProduct be your shirt - it's color, it's patterns, it's buttons, and so forth would be values set in the Object instance.
+
+Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
+
+Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
 
 
 
@@ -3088,33 +2993,65 @@ Java is the best choice because
 
 
 
-# FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
-## Data files
-"Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
+# FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
+> fixme. could use some pictures. may be a 'diagram'.
 
-Standard Data files rapidly become throttles on the communication between the two programs. Even if the two programs have a mutual understanding on the semantics of some data, they can't express it in the Standard Data File - and so something breaks. Usually the notion the Standard Data File is "Standard".
+Imagine a fully automated product design and manufacturing process.
 
-This suggests that "data files" are not the definition of the problem, they are not a necessary or essential element of a solution, and in fact they are part of the problem.
+A human describes what they want, and  a series of robots and machines in a process orchestrated by computers turn the concept into a physical manifestation.
 
-## Programs
-The problem this "two programs communicating". Because that's how work gets done. I have a program A that does part of what I need done, and Program B that does some more that I need done. In the general case I want them to work an a single "thing" so I get both A and B to do their things to it. If A and B get get on and do that completely automatically that's great, because automatic programs can always be turned in to manually controlled programs, but the reverse in not true.
+Draw that process on a screen.
 
-Note that the example of HTML files between web server and browser has evolved into program-to-program communications. Modern web application serve minimal HTML whose primary function is to hand control to a javascript program. Then the JavaScript program takes care of everything else, including dealing with vagueries and incompatibilities of browsers, servers and content.
+A flowchart paradigm might be a good way to draw it. A series of processes with connections. Some processes go through does diamond shaped boxes which mean a choice of flow. In programming they represent if statements with a different flow depending on some condition.
 
-## Classes
-In Java a program is a Class, plus more classes. It might, for example, be a Class "Shirt" - that represents a shirt; most likely that Class would be a subclass of the Class SewnProduct, which might be a subclass of Class Product.
+The process boxes mean that the input is turned into a different output.
 
-## Objects
-Actually Class Shirt does not represent **a** shirt, it's represents **all possible** Shirts. To represent a particular Shirt on Object has to be instantiated. An object has it behavior defined by the Class Shirt but the facts that make it a particular shirt contained in the Object. 
+The data flow through these processes represents the digital product. Some processes would be enhancing the digital product specification, for example by determining the structure of the product in the way that a structural engineer adds to the designers plans beams to keep the house up or a technical designer adds darts to the creative designer's output to implement the appearance she wants.
 
-So when a user works with my program A to say he wants a Green Shirt, that program A creates an Object that has class Shirt and has data that says color=Green. So when I want my program B to take over and do its thing, I want it to work on my **Green Shirt** not just any shirt or the set of all possible Shirts. It is the **Object** that needs to be communicated not (just) the Class.
+In the manufacturing process the processes would be taking actions. The picture on the screen would represent a machine processing the physical product, such as sewing the dart.
 
-In reality there's a lot more to being a Shirt than its color. More realistically there would not be a Class Shirt; there would be a Class SewnProduct and everything that makes an instance of SewnProduct be your shirt - it's color, it's patterns, it's buttons, and so forth would be values set in the Object instance.
+fixme: add pictures of flowchart
 
-Therefore the goal of the Part Interface is to enable direct program-to-program communication of Objects. And the goal when the two programs are separated in space and/or time is to also to communicate Objects.
+A decision Diamond might represent a choice such as the decision to send the product to the buttonhole machine based on whether it has buttons. This might be a production planning decision since whether or not it has a button was known before the product started Manufacturing, or it might be a real-time decision such as which buttonhole machine is currently set up with the right thread color.
 
-Communicating objects through space and time is a little tricky ... so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
+Each of those boxes in the drawing represents a piece of programming possibly connected to a piece of equipment. The box has inputs and the Box has outputs: they are the digital product and may represent also physical work-in-progress for the creation of the digital product.
 
+For some boxes, there may be human input. For example the box in the design process that collects from a human wisdom on the appropriate Fabrics for this design. Another box maybe the quality assurance box which takes input in the manufacturing process from a human who decides whether the current work-in-progress meets the quality specifications. Or the input may be as simple as "yes I have done that", or "yes I approve that" for a process where the physical processor for this box is actually a human. 
+
+Imagine instead of the drawing on the screen being an after-the-fact representation of what is happening, that the act of creating the drawing is the act of constructing the development and manufacturing process, and that changing the diagram is the act of changing, or at least planning a change, to the actual development and manufacturing process.
+
+Adding a box to the diagram adds an app to the process. Connecting two boxes together define input and the output and the processing sequence for the apps.
+
+This implies a digital product. A computer readable, computer processable, representation of the object that is being worked on. The object that starts as a representation of the concept, gets enhanced step by step by processes in the design stage, and gets interpreted into physical actions to create the physical product in the manufacturing stage.
+
+And of course the digital product would be used to create the product offering that is represented at the retail stage.
+
+The boxes are apps.
+It implies a selection of apps. Apps that accept the input digital product and that recognize the relevant parts of that digital representation, and that produce new relevant parts of the digital representation that can be consumed by other apps.
+
+To make this practical it requires the apps fit together like Lego bricks not like pieces of a jigsaw puzzle. Apps that are flexible in where they fit not apps that fit in the one and only place they were designed to fit. That doesn't mean magic. You will never able to fit the app that sews they seem before the app that cuts pieces to be sewn. You will be subject to the laws of logic and physics. But you should not be subjected to random restrictions caused by Data representation issues.
+
+But nor will this require superhuman preciense. There will be Data representation issues, because history created them and imperfect foresight will continue to create them. But suppose these were just another app. If you needed to connect app A to app B but A and B were not quite compatible, then maybe you can find app C to place between to fix the problem.
+
+You'd want a vigorous Marketplace for apps that solves problems automated specification enhancements, and controlled manufacturing steps. You would want new bright ideas on how the process can be made better or make better products or products to sell better. 
+
+You would want apps that implemented a new bright idea to be dropped into your processing system faster than your competitor could drop it into his. Or least not be the one who doesn't have it.
+
+You might not like the flowchart paradigm for describing the sequence of operations in your design manufacturing process. May be some programmer comes up with a different paradigm for manipulating those processes and decisions. You might want to use several of them in the same way that a house designer looks at two-dimensional plans and three-dimensional representations and animated fly-throughs, as different ways of looking at the same proposed house.
+
+These processes are "[Apps For Work](Apps-For-Work)". 
+
+The digital product specification is also an App For Work, although you may have a harder time conceiving of a "Shirt" as an App. See [Data Vs Function](Data-vs-Function) if that worries you.
+
+"Apps For Work" that need to talk to humans do so by having a browser interface. All Apps for Work need to be able to show a human what they contain, and so are able to show themselves on a browser. Some Apps for Work will allow humans to change what they contain. 
+
+Apps for Work that need to talk to other Apps For Work (which is likely to be all of them) do so by using the [Part Interface](The-Part-Interface). The Part Interface is a very generic mechanism that allows one App For Work to ask another App For Work a question and get the answer. The same interface, look at from the other direction, allows an App For Work to provide an answer to the App For Work that is further down the process. The answer may be direct repeat the answer it got, or additions answers, or answers to questions that prior App for Work didn't know. The answers can be stored in the App For Work, or acquired of the internet or computed on the fly. _**you don't care**_. Nor does the prior or successor App. This is how Apps fit together like Lego bricks, not jigsaw puzzle pieces.
+
+Apps for Work that make Apps For Work into different Apps for Work use the "[Function Part Interface](Function-Parts-and-Apps-For-Work)". Apps For Work that orchestrate other Apps for Works are called [Apps For Works Managers](A4W-Managers). They need to be told what Apps for Work to work with, or better still find out for themselves. Apps For Work use the [Part Registration interface](Technical-details-for-A4W-registration) to announce that they are available to be worked with.
+
+"Apps For Work" are things human's manipulate, in the same that humans manipulate files or emails or MicroSD cards. A MicroSD card is actually mostly plastic and copper connections. The "meat" of a MicroSD is a silicon chip that is almost too small to see, and far too small for human fingers to manipulate or connect. Nor would normal humans know what to with it, beyond plugging it into something that knows what to do with it.
+
+The "meat" of an "App for Work" is called a "Part" which is a JVM programming Object that programmers makes and know what to do with. A "Part" can have the "plastic and connections" added to it to make it into an "App For Work". This can be done automatically using the default "plastic and connections", which take care of the housekeeping for a default display of the part and registering the Parts existence.  Except for Programmers who want to provide custom "plastic and connections", programming concentrate on the "meat": the Part.
 
 
 
@@ -3391,6 +3328,147 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
+# FILE:[How-To-Get-Paid](How-To-Get-Paid) 
+tl;dr;
+We use the fact that people expect to pay for physical products to pay for software that helps created the products.
+
+***
+
+> fixme. There is substantial repetition between this preamble (that describes the problem) and [this](Getting-Paid-for-Software). Is that good or bad? may be merge this preamble into there and point to it? DO NOT LOOSE the "Solutin" part.
+
+The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
+
+This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
+
+Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on how good a trick they have. 
+
+Originally the trick was they owned and sold the hardware and so they gave their software for free. That was the original IBM model.
+
+When lawyers intervened and decided that that was preventing the existence of a free market in software, IBM agreed that it would sell it software which created the second form of trick the Monopoly.
+
+Customers having purchased the software for effectively stock with it which became up or taking attractive business if the software was sold on a monthly license charge.
+
+Next game one-time charge software which has the unfortunate problem that it could be copied without limitation. So they added limitations such as dongles. For those who don't remember back that long ago was simply a piece of hardware that you had to have in order to run the software which ironically puts us back to square one.
+
+Then came the internet with the ability to distribute ones and zeros for free anywhere in huge quantities. Adding a dongle clearly just throw it down which if you're selling $100,000 software you are probably okay but it destroys the value of the internet as a wide distribution mechanism. 
+
+Then came advertising funded. We sold software for free in exchange for our ability to annoy the hell out of our customers. 
+
+Then came malware we gave our software for free in exchange for your personal information. I'm thinking of viruses and Facebook.
+
+The currently fashionable means of appropriating money is software-as-a-service which is really just I've got your data and if you want to keep using it you have to keep paying me.
+
+And there's a whole bunch of other tricks all of which are rather annoying. 
+
+## The Solution
+The marketplace we are targeting creates an interesting opportunity for a merit based way of making money.
+
+Firstly it is assumes that you will be making money not just taking money. It's actually not difficult to make useful valuable software that is worth money the problem is appropriating some of that value so that you get a return on your investment. 
+
+So we are referring specifically to software that adds value to the design and specification of a physical product. Rather like the idea of a dongle we are going to tie appropriation of value of software to a physical thing except that the physical thing is not only actually useful it's actually the only thing that the customer wants.
+
+The customer doesn't want your software the customer doesn't even want the designer that yourself for produces. the customer wants the dress or whatever it is that you're software has helped her create.
+
+Not only is the dress ultimately the only thing of value the customer wants the customer actually value is it and does not expect it to be free. She is willing to pay money for it and expect to pay money for it.
+
+So our way of you appropriating money for your software has these few steps.
+
+During the course of going from the idea of a physical product 2 the physical manifestation any software that is involved in that process becomes part of an audit Trail. That software my also include in the audit Trail the identity of people who are involved in that process. Think for example of some software that assists a creative designer to capture her creation the audit Trail can maintain the fact that the creative software was used but also the fact that that particular designer contributed her expertise.
+
+Secondly for any given piece of software we suppose the existence of some data that isn't required in the purchase or customisation process but is required for the physical manifestation of the product. Search data is liable to be unique 4 any given piece of software but the general example would be a visualization of a dress is different from the instructions for how to Cut & Sew the dress. The visualization May well be used in the retail purchasers decision process the instructions are only required for the manufacturing process. So assume that the latter are capped in a Secure Vault associated with the product that's being visualized but not accessible to the customer or anybody sneaky software.
+
+At some point you hope a retail customer will decide to buy a product into which your software has added value. At that point there is a Control process that takes the money and distributes it not only to The Entity that's going to manufacture the dress but also to each of the software contributors or there named operating in the process of creating the dress.
+
+The price of the product offered at a retail platform is the sum of the price ask for by each of the contributing elements including the retail platform itself the manufacturer all the software all of the operators of that software including both their costs and their desired profit share. Conceptually this could be as simple as thearithmetic some of dollar values or of percentages of the retail price, or as complications set of rules that it's programmers are capable of coming up with.
+
+
+When combined with suitable open retail platforms such as those that would allow arbitrary software to offer alterations enhancements and changes to the product, so that it can run your software and offer and improved product at an enhanced price, this puts the direct value of the software directory in front of the person who should most value it and who can decide if the value is worth what is being offered.
+
+This strikes me as the most direct free market in software that could be made. You show the customer what you are software did how much you want for what it did and she decides whether it's worth it. 
+Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have. It doesn't guarantee you an income from your software but it gives you an opportunity to sell it.
+
+In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
 
@@ -3468,147 +3546,6 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 	[tl;dr; you cant break our locks, or help people break our locks (even if they are breakable) ]
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[How-To-Get-Paid](How-To-Get-Paid) 
-tl;dr;
-We use the fact that people expect to pay for physical products to pay for software that helps created the products.
-
-***
-
-> fixme. There is substantial repetition between this preamble (that describes the problem) and [this](Getting-Paid-for-Software). Is that good or bad? may be merge this preamble into there and point to it? DO NOT LOOSE the "Solutin" part.
-
-The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
-
-This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
-
-Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on how good a trick they have. 
-
-Originally the trick was they owned and sold the hardware and so they gave their software for free. That was the original IBM model.
-
-When lawyers intervened and decided that that was preventing the existence of a free market in software, IBM agreed that it would sell it software which created the second form of trick the Monopoly.
-
-Customers having purchased the software for effectively stock with it which became up or taking attractive business if the software was sold on a monthly license charge.
-
-Next game one-time charge software which has the unfortunate problem that it could be copied without limitation. So they added limitations such as dongles. For those who don't remember back that long ago was simply a piece of hardware that you had to have in order to run the software which ironically puts us back to square one.
-
-Then came the internet with the ability to distribute ones and zeros for free anywhere in huge quantities. Adding a dongle clearly just throw it down which if you're selling $100,000 software you are probably okay but it destroys the value of the internet as a wide distribution mechanism. 
-
-Then came advertising funded. We sold software for free in exchange for our ability to annoy the hell out of our customers. 
-
-Then came malware we gave our software for free in exchange for your personal information. I'm thinking of viruses and Facebook.
-
-The currently fashionable means of appropriating money is software-as-a-service which is really just I've got your data and if you want to keep using it you have to keep paying me.
-
-And there's a whole bunch of other tricks all of which are rather annoying. 
-
-## The Solution
-The marketplace we are targeting creates an interesting opportunity for a merit based way of making money.
-
-Firstly it is assumes that you will be making money not just taking money. It's actually not difficult to make useful valuable software that is worth money the problem is appropriating some of that value so that you get a return on your investment. 
-
-So we are referring specifically to software that adds value to the design and specification of a physical product. Rather like the idea of a dongle we are going to tie appropriation of value of software to a physical thing except that the physical thing is not only actually useful it's actually the only thing that the customer wants.
-
-The customer doesn't want your software the customer doesn't even want the designer that yourself for produces. the customer wants the dress or whatever it is that you're software has helped her create.
-
-Not only is the dress ultimately the only thing of value the customer wants the customer actually value is it and does not expect it to be free. She is willing to pay money for it and expect to pay money for it.
-
-So our way of you appropriating money for your software has these few steps.
-
-During the course of going from the idea of a physical product 2 the physical manifestation any software that is involved in that process becomes part of an audit Trail. That software my also include in the audit Trail the identity of people who are involved in that process. Think for example of some software that assists a creative designer to capture her creation the audit Trail can maintain the fact that the creative software was used but also the fact that that particular designer contributed her expertise.
-
-Secondly for any given piece of software we suppose the existence of some data that isn't required in the purchase or customisation process but is required for the physical manifestation of the product. Search data is liable to be unique 4 any given piece of software but the general example would be a visualization of a dress is different from the instructions for how to Cut & Sew the dress. The visualization May well be used in the retail purchasers decision process the instructions are only required for the manufacturing process. So assume that the latter are capped in a Secure Vault associated with the product that's being visualized but not accessible to the customer or anybody sneaky software.
-
-At some point you hope a retail customer will decide to buy a product into which your software has added value. At that point there is a Control process that takes the money and distributes it not only to The Entity that's going to manufacture the dress but also to each of the software contributors or there named operating in the process of creating the dress.
-
-The price of the product offered at a retail platform is the sum of the price ask for by each of the contributing elements including the retail platform itself the manufacturer all the software all of the operators of that software including both their costs and their desired profit share. Conceptually this could be as simple as thearithmetic some of dollar values or of percentages of the retail price, or as complications set of rules that it's programmers are capable of coming up with.
-
-
-When combined with suitable open retail platforms such as those that would allow arbitrary software to offer alterations enhancements and changes to the product, so that it can run your software and offer and improved product at an enhanced price, this puts the direct value of the software directory in front of the person who should most value it and who can decide if the value is worth what is being offered.
-
-This strikes me as the most direct free market in software that could be made. You show the customer what you are software did how much you want for what it did and she decides whether it's worth it. 
-Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have. It doesn't guarantee you an income from your software but it gives you an opportunity to sell it.
-
-In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
 
 
 
@@ -3799,7 +3736,7 @@ The obvious answer is that the technical pattern designer tells her. Obvious yes
 
 In typical garment making someone that further down the line is going to have to figure out how the pieces go together, and mostly they figure it out because they "just know".
 
-_"That's a sleeve. It gets so into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
+_"That's a sleeve. It gets sewn into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
 
 This is all very well for people to do, but it's a bit hard for robots to do. It's also a bit hard for people to do if they are given patterns that aren't normal patterns. 
 
@@ -3807,7 +3744,7 @@ Being a programmer I typically pick an example that illustrates the extreme of a
 
 An example that offends people less is the project that we did for the Boston Symphony Orchestra. This was a set of fine-looking evening wear - long dresses and Tails. That's dresses for the women and Tails for the men, mostly.
 
-Except that the patterns designed by gaBi something (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
+Except that the patterns designed by gaBi Asfour (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
 
 The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
 
@@ -3816,7 +3753,7 @@ No seamstress was capable of picking out the pieces of the BSO uniform using "I 
 The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for Labrador dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
 
 The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes[^2], and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
->{^2}:
+>sidebar[^2]:
 >There is a pragmatic trick we call "20x20" to narrow the scope of a grand vision to be something that is practical.
 >
 >The goal of the OnPointManufacturing factory is to be able to make "anything" given the Digital Product Specification.
@@ -3910,8 +3847,6 @@ The problem is starting. [How do we get the egg into the chicken?](Getting-Start
 
 
 # FILE:[Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) 
-> fixme
-
 Having solved the Construction Information problem we are left with "how to get started".
 
 Programmers will recognize this as the bootstrap problem.
@@ -3949,15 +3884,14 @@ A designer who uses one of those programs will, whether it is her goal or not, c
 
 When a designer creates a brand new design from scratch (ie, in real life, never), she has the option of starting with a garment (may be the Mother Dress, or owns derived from it, or ones derived from those, etc) that already has a ton of the hard done for her.
 
-> fixme side bar
+> sidebar
+>
+>Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
+>She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the >waistline he liked and a belt.
+>So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
+>and created Kirby's Lab Coat, "from Scratch". 
+>That's how real life works.
 
-Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
-She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the waistline he liked and a belt.
-So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
-and created Kirby's Lab Coat, "from Scratch". 
-That's how real life works.
-
-> fixme end side bar
 
 And so we can bootstrap "Construction Information" into all garments.
 
@@ -4955,6 +4889,9 @@ The Iris Report included two virtual scanners, the main one that was the basis f
 The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
 
 # FILE:[Potential-Factory-Apps](Potential-Factory-Apps) 
+
+> fixme. change laundry list into whole sentences, with explanations. Kirby
+
 Factory – 
 * Production Planning
 * Order Scheduling
@@ -5024,6 +4961,8 @@ Factory –
 
 
 # FILE:[Potential-Industry-Apps](Potential-Industry-Apps) 
+> fixme. change laundry list into whole sentences, with explanations. Kirby
+
 Industry – 
 * Marketplace/Maker’s Space App (posting for trends, styles, news, how to’s, intel, what else?  Is this what Eloise, or whatever, should be?)
 * Color - Pantone Color Finder
@@ -10849,7 +10788,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 15:11:51 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 15:45:29 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10890,7 +10829,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
-1. [Construction-Information](Construction-Information)  (1270 words 2 FIXME)
+1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (779 words 1 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (746 words 3 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
@@ -11103,7 +11042,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 15:11:51 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 15:45:29 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

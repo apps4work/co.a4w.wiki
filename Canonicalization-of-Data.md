@@ -194,6 +194,6 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 ***
-[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| Canonicalization-of-Data \| [Next: Open-Product-Licence](Open-Product-Licence)  
-Referenced by  [Contents](Contents) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [index](index) | [The-Project](The-Project)  
+[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| Canonicalization-of-Data \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
+Referenced by  [Contents](Contents) | [index](index) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  
 

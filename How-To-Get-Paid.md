@@ -140,6 +140,6 @@ In our view of an open system of product specifications you don't need to own an
 
 
 ***
-[Prev: Open-Product-Licence](Open-Product-Licence) \| How-To-Get-Paid \| [Next: How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [The-Project](The-Project)  
+[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [The-Project](The-Project)  
 

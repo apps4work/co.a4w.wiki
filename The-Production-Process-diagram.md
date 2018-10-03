@@ -139,6 +139,6 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 ***
-[Prev: The-Digital-Product](The-Digital-Product) \| The-Production-Process-diagram \| [Next: eco-systems](eco-systems)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [The-Digital-Product](The-Digital-Product)  
+[Prev: Why-Java](Why-Java) \| The-Production-Process-diagram \| [Next: Canonicalization-of-Data](Canonicalization-of-Data)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Why-Java](Why-Java)  
 
