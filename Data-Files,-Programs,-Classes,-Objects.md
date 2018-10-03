@@ -1,5 +1,3 @@
-# Data Files, Programs, Classes, Objects 
-
 ## Data files
 "Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
 
