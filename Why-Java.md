@@ -1,7 +1,7 @@
 
 The programming language is an "implementation decision"? No!
 
-Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM. A Bleeding Edge trendy languages such as [Scala](https://www.scala-lang.org/) compiles to the JVM and Scala objects and Java objects can be used interchangeably.
+Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM. A Bleeding Edge trendy language such as [Scala](https://www.scala-lang.org/) compiles to the JVM and Scala objects and Java objects can be used interchangeably.
 
 So there is an implementation decision to choice among those languages, but it is not a choice among "any langanguare that is compilable to the JVM" .. it is programs that **are** compiled to the JVM.
 
