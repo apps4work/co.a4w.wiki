@@ -1,4 +1,3 @@
-# Types and Schemas
 ### tl;dr; 
 NVH's on their own aren't enough to modularize the semantics of the data. We need to describe semantics from the  "leaves" (tends to be tend to be called "types") , to  the whole tree (which tends to be called "Schemas") **and** all the way from leaves to the whole tree.
 
