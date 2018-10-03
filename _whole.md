@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 15:11:51 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 15:45:29 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -3765,30 +3765,29 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 
 # FILE:[Construction-Information](Construction-Information) 
-> fixme dictation garbling
 
+## Making Clothes for Programmers[^1]
 
-## Making Clothes for Programmers
-(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
-Making clothes for programmers is much the same as making clothes for normal people).
+>sidebar[^1]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+>Making clothes for programmers is much the same as making clothes for normal people).
 
 Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
 I once led a team of people who involved in making nuclear submarines. It's basically the same process: you cut up steel into pieces and then you weld them back together again.
 
 If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
 
-And if you are a mathematician you would have to be happy with the statement "imagine that a woman was a sphere". 
+And if you are a mathematician you would be happy with the statement "imagine that a woman was a sphere". 
 So let's imagine that a woman is a naked sphere and our job, Mister programmer, is to put clothes on her.
 
 If you are a programmer reading this then you are asking the most obvious question "Why would we do that?"
 
-The problem is that the only material we have make to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman. On the other hand if you cut out a segment of the circle. (That's like cutting a slice of pizza out of a pizza for you technical people) and then join the pizza together along the cut lines, you have to bend the pizza into a cone in order to get the join to work.
+The problem is that the only material we have to make clothes out of is two dimensional and she isn't. We can cut a flat circle but the circle doesn't fit the woman, not even a spherical woman. On the other hand if you cut out a segment of the circle. That's like cutting a slice of pizza out of a pizza for you technical people and then join the pizza together along the cut lines, you have to bend the pizza into a cone - a 3D shape - in order to get the join to work.
 
 Your pizza, made into a cone, will fit the woman who is a sphere the better than your flat cloth. Not much better; it would fit better if she were cone shaped.
 
-If you cut your pizza with a wavy line and join the wavy lines together you can change exactly how the pizza fits the woman. 
+If you cut your pizza with a wavy line and join the wavy lines together you can change how the pizza fits the woman. 
 
-For example if you make the cuts so that they are convex to the piece of pizza that you're removed, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
+For example if you make the cuts so that they are convex to the piece of pizza that you are removing, then the join the cut edges you make a cone that is more rounded. This is particularly useful if you happen to be fitting to something that is a rounded cone shape.
 
 tl;dr; we we cut pieces of cloth and join them back together again because we can turn to the 2D cloth into 3D shapes that fit the target 3D shape. 
 
@@ -3812,11 +3811,23 @@ Except that the patterns designed by gaBi something (a man who would appeal to p
 
 The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
 
-No seamstress was capable of picking out the pieces of the BSO foxtrot uniform using "I just know".
+No seamstress was capable of picking out the pieces of the BSO uniform using "I just know".
 
-The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
+The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for Labrador dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
 
-The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes (but see [20x20](20x20)), and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
+The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes[^2], and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
+>{^2}:
+>There is a pragmatic trick we call "20x20" to narrow the scope of a grand vision to be something that is practical.
+>
+>The goal of the OnPointManufacturing factory is to be able to make "anything" given the Digital Product Specification.
+>That's fine for a goal but we need to get started; to narrow "anything" down to something practical, 
+>without losing the essence of what we are doing.
+>
+>The first "20" refers to the number of "operations". The second "20" referred to material - fabric and other parts.
+>
+>So instead of seeking to make "anything" we define a set of 20 operations, that can be composed into the process for making a garment, out of a stock of 20 fabrics and parts. 
+>Of course the key is select fabrics, parts, and especially operations that are useful for composing a large number of garments. 
+>Not infinity, not just 400 (that's not how operations get combined), but some very large number.
 
 But there is no way that it be economic for a unit of one, to train a seamstress in the particular pattern of which she will only ever make one.
 
@@ -3824,41 +3835,16 @@ Instead the On Demand Manufactory (did I just make a new word?) makes clothes by
 
 She won't even make one, she will make some part of a pattern along with other sewers in the factory making other parts of the pattern until the sum of the parts is the Garment. 
 
-Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translate the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
+Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translates the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
 
 Therefore it is essential to digitize the instructions for constructing the Garment out of the pieces.
+For decades we've had the Colossus of the numerically controlled cutter and it has been fed with 2D patterns but the process beyond cutting is just something done with cheap labor. 
 
->fixme: ungarble this: 
-For the kids we've had the Colossus of the numerically controlled and it has been fed with visual patterns but the process Beyond cutting is just something done with cheap labor. 
+No matter whether the labor is cheap, and it has no need to be, the process of manufacturing On Demand products has to be as automatically as the process of cutting them.
 
-No matter whether the labor is cheap, and it has no need to be, the process of manufacturing on the end products has to be as automatically as the process of cutting them.
+Even if human hands are deemed to be better than robot hands at the construction of an individual seam those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
 
-Even if human hands are deemed to be better than robot hands at the construction of an individual seem those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
-
-So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): set of distinct machines optimizes to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): a set of distinct machines optimized to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
 # FILE:[How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) 
 > fixme
 
@@ -10863,7 +10849,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:55:33 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 15:11:51 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10899,9 +10885,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
-1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
-1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)
-1. [Everything-is-a-NVH](Everything-is-a-NVH)  (226 words 1 FIXME)
+1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (705 words 0 FIXME)
+1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1634 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
@@ -10969,7 +10954,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  (220 words 0 FIXME)
 1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  (735 words 0 FIXME)
 1. [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)  (269 words 0 FIXME)
-1. [Types-and-Schemas](Types-and-Schemas)  (778 words 0 FIXME)
+1. [Types-and-Schemas](Types-and-Schemas)  (774 words 0 FIXME)
 1. [ValueTypes](ValueTypes)  (669 words 2 FIXME)
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
 ## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (26 words 1 FIXME)
@@ -10983,9 +10968,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (735 words 119 FIXME)
+1. [Contents](Contents)  (729 words 118 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (312 words 0 FIXME)
+1. [index](index)  (310 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -11118,7 +11103,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 14:55:33 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 15:11:51 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11169,7 +11154,6 @@ b.	Online
 1. [Economics-of-Robots](Economics-of-Robots)
 1. [Economics-of-Software](Economics-of-Software)
 1. [eco-systems](eco-systems)
-1. [Everything-is-a-NVH](Everything-is-a-NVH)
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)
 1. [Exception-Handling](Exception-Handling)
 1. [Extending-Parts](Extending-Parts)
