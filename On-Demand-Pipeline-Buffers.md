@@ -1,4 +1,4 @@
-On linear pipeline it is only possible (or at least only practical) to have buffers between operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
+On linear pipeline it is only possible (or at least only practical) to have buffers _between_ operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
 
 The advantage of a dedicated input queue for an operator is
 1. No matter what happens to the rest of the system there is work available for that operator to do, at least until the queue is depleted.
