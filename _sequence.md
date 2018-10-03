@@ -30,7 +30,7 @@ On-Demand-is-not-for-Everything
 
 Introduction-To-The-On-Demand-Business
 The-On-Demand-Sectors
-Virtual-Scanners
+
 
 
 
@@ -70,6 +70,7 @@ Everything-is-a-NVH
 Chapter-4-Apps-For-Work-in-the-Garment-Industry
 The-Garment-Industry
 The-Role-Of-3D
+Virtual-Scanners
 
 Potential-Factory-Apps
 Potential-Industry-Apps

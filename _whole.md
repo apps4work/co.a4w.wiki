@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 12:49:28 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 13:46:53 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -2053,20 +2053,6 @@ The third and final quadrant is the retail Space the Amazons of the world
 
 The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
 
-# FILE:[Virtual-Scanners](Virtual-Scanners) 
-
-A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
-
-Obviously the better the data base the better the results - to a point. 
-
-Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
-
-**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
-
-The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
-
-The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
-
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 Having formulated the problem, and envisaged [what it would look like if we solved it](The-Production-Process-diagram),  [The Solution](Apps-For-Work) almost falls out.
 
@@ -2243,7 +2229,20 @@ A strategy that depends on secrecy of the strategy is inherently vulnerable. The
 
 When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it's future victims (at least smart ones) knew exactly what trap they were walking into, but could do nothing about it. Worse, doing things that leant against the Microsoft strategy actually hurt them, but had no effect in preventing the establishment of the monopoly, or on the log term negative effects. Their choice was to loose in the short run *and* loose in the wrong run, or just loose in the long run.
 
-Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, and powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
+## Our Strategy
+
+Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
+
+Our's is area strategy. We decided **not** to do a lots of things:
+
+1. NOT to attempt to capture the On Demand Garment Opportunity as unique new end-to-end provider.
+1. NOT to make the OnPointManufacturing Factories the unique provider on On Demand Garment Manufacturing.
+1. NOT to invest in competing against, displacing or purchasing any established Garment tools supplier.
+1. NOT to invest in algorithms or tools in the Creative/Technical/Retail segments, other than demonstrations or "prime-the-pump".
+1. NOT to invest in algorithms or tools in the Manufacturing segment, other than the required for our OnPointManufacturing Factories.
+1. NOT to charge for, or seek profit from, interfaces or specifications or licences or programming that we invest in to define the solution or demonstrations or "prime-the-pump".
+
+Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, whereas powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
 
 >sidebar![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
 
@@ -2726,6 +2725,81 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
+
+## Open Product License (“OPL”)
+
+This is my pseudo-legalistic brain dump on what should be in the OPL. 
+
+SHOULD/MUST/MAY are meant in the sense defined in RFC 2119 (https://www.ietf.org/rfc/rfc2119.txt) [and cross referencing might be a good idea)
+
+See https://www.gnu.org/licenses/gpl.html. This is the granddaddy of copyleft licenses. I think we are more likely to be successful if we are as similar to that as possible, or, where we are necessarily different, be 100% clear on the difference and why.
+
+note 
+1) it is copyrighted!
+2) it is “chatty” vs legalistic
+3) it expresses intent [my IBM corporate lawyers eschewed expressions of intent in legal documents. I like them – it seems more likely that your intent will be achieved if you say what it is.
+4) we need to understand the case law around these licenses
+5) we should consider the use of  “or any later version” (Para 14 ibid)
+
+### Draft OPL
+#### Preamble
+[tl;dr; everyone can benefit from sharing “product information”. we use copyright to get the law on the side of getting everyone to play by the rules so that each entity appropriates the appropriate benefit from what they do. ]
+
+
+whereas
+PAAT, its collaborators, contributors [etc] “PAAT” is the “owner” of copyright/IP in the A4W/Parts interface (“Works”)
+Note: “Works” are “owned” by multiple contributors, (Paat, Gerber, HS, Rammi, MIT, ABC co, etc) [ie that should be our goal] and therefore this license  is also a mutual license/obligation among and between the contributors.
+
+whereas 
+such “Works” enable a program to create, read , modify, add to, an object “A4W” which is a programmatic container for descriptions of (things!).
+
+And, in particular, without limitation, an instance of A4W   contains zero or more objects (“Attribution(s)”) which programmically describe ownership claims on content in the A4W.
+
+“PAAT” licenses  YOU to use “Works” provided that
+
+1. YOU MUST not create, read , modify, add to, an “A4W”, in any way other than by the use of “Works”
+
+2. YOU MUST not [mess with] Attributions.
+         Mess with: change delete, conceal, prevent access to, detach, falsify, counterfeit, mis-attribute, corrupt --- etc
+  
+ 	[tl;dr; what comes in in an A4W goes out in a A4W ]
+
+3. YOU MUST honor the terms and limitations imposed by, and expressed within, Attributions of STPs you or your tool use (modify, etc).
+        [including (just for emphasis) a prohibition on manufacturing or supplying as a physical product
+       and/or a quantity. [I envisage a rule (1) This A4W is not permitted to be manufactured or fulfilled (meaning payment is required before it can be (2) This A4W has been approved (paid for) for a Quantity of 1 (only) manufactured by XYZ. Inc.(only)]
+
+4. YOU MUST NOT use information acquired from an A4W in any way unless permitted by the associated Attributions, including for example – unless the A4W attribution say that the material is public domain (or something like that!, which it normally would *not*) – you cannot use the information outside of the scope A4W. Example: you cant copy the pattern information (product design) out of an A4W and print it as a blueprint and make things using the blueprint.
+
+	[tl;dr; what comes in in an A4W does not go anywhere else ]
+
+5. YOU MUST  not construct a tool that enables a third party (eg a user directing your tool or a program directing your  tool or your tool operating autonomously) to do things that would be a breach if you did them.
+
+	[tl;dr; if you aren't permitted to do it, you cant make a tool that does it, or helps anyone do it ]
+
+6. YOU MAY include “attribution(s)” in A4W's created by you or your tools, provided they are in good faith.
+
+	[tl;dr; you can claim credit for use of your tool ]
+
+7. YOU MAY (SHOULD?) include “attribution(s)” in A4W's modified by you or your tools, provided they are in good faith, including limiting the claims to the modifications and additions.
+
+	[tl;dr; you can claim credit for use of your tool – but only for the bit that it did]
+
+8. YOU MAY (SHOULD?) include “attribution(s)” in A4W's created or modifed to your tools, operated at the behest of a person to claim that person's right in the IP created by them and put in the A4W.
+
+	[tl;dr; you can help people claim credit for what they did ]
+
+9.You SHOULD (are encouraged to?) mark A4W's that you /your tool creates/modifies with “Derived Works Permitted” and encourage users who operate the your tool to do so.
+
+[tl;dr; you get benefit from people providing STPS, sso you should allow peope to get benefit from the STPs you create and/or your modifications ]
+
+10. This should apply regardless of whether therefore exist any mechanism to prevent, or police, breach, or whether mechanisms that exist are “effective”.
+
+	[tl;dr; it is not legal do illegal stuff just because we can't stop you ]
+
+11. You MUST not (nor may any tool you make) circumvent or attempt to circumvent any mechanisms that protect the integrity of Attributions.
+
+	[tl;dr; you cant break our locks, or help people break our locks (even if they are breakable) ]
+
 
 
 
@@ -4856,6 +4930,20 @@ And what's the point of personalizing a garment design in a world that has only 
 
 
 
+
+# FILE:[Virtual-Scanners](Virtual-Scanners) 
+
+A very simple definition of a virtual scanner is a computer program that takes minimal input such as age, height, weight from an Iris Project participant and compares it to a data base of thousands of previously scanned subjects.  It choses the closest match and returns those measurements from the data base subject to be used to compare and chose the closest pattern that would fit the participant.
+
+Obviously the better the data base the better the results - to a point. 
+
+Customer input is the other factor and it becomes a balance between accuracy and convenience.  Measuring a human body with a tape measure seems simple enough but in reality even the best tailors have difficulty and most measurements are fraught with errors. Therefore limiting customer input is critically important.
+
+**The ultimate for an online retailer is for the customer to put in the least number of inputs and get the highest possible accuracy rate back. Make it as frictionless as possible.**
+
+The Iris Report included two virtual scanners, the main one that was the basis for the report is from Human Solutions.  Human Solutions is a well established company in the Fashion world with a long history of working with and developing scanners and design software.
+
+The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
 
 # FILE:[Potential-Factory-Apps](Potential-Factory-Apps) 
 Factory – 
@@ -10724,7 +10812,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 12:27:37 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 12:49:28 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10744,7 +10832,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (480 words 1 FIXME)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1076 words 0 FIXME)
 ## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (0 words 0 FIXME)
-1. [Technology-Driven-Business](Technology-Driven-Business)  (1 words  FIXME)
+1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  (1854 words 0 FIXME)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
@@ -10842,7 +10930,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (722 words 117 FIXME)
+1. [Contents](Contents)  (723 words 117 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
 1. [index](index)  (310 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
@@ -10978,7 +11066,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 12:27:37 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 12:49:28 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11088,7 +11176,7 @@ b.	Online
 1. [Strategy](Strategy)
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)
-1. [Technology-Driven-Business](Technology-Driven-Business)
+1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)
 1. [The-Big-Problem](The-Big-Problem)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
 1. [The-Digital-Product](The-Digital-Product)

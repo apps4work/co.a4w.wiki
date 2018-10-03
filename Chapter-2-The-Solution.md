@@ -81,6 +81,6 @@ Understanding the  three models “On the Shelf/long run” or “On-Demand” a
 
 
 ***
-[Prev: Virtual-Scanners](Virtual-Scanners) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
-Referenced by  [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Virtual-Scanners](Virtual-Scanners)  
+[Prev: The-On-Demand-Sectors](The-On-Demand-Sectors) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
+Referenced by  [Contents](Contents) | [index](index) | [The-On-Demand-Sectors](The-On-Demand-Sectors) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 
