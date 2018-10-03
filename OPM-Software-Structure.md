@@ -101,6 +101,6 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 ***
-[Prev: Autotote-Factory-Initialization](Autotote-Factory-Initialization) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Autotote-Factory-Initialization](Autotote-Factory-Initialization) | [Contents](Contents) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
+[Prev: Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Contents](Contents) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Part-Interface](The-Part-Interface) | [Why-Java](Why-Java)  
 

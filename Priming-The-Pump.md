@@ -105,6 +105,6 @@ Our solution involves multiple steps:
 
 
 ***
-[Prev: Breaking-the-Chain](Breaking-the-Chain) \| Priming-The-Pump \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
+[Prev: The-Feedback-Loop](The-Feedback-Loop) \| Priming-The-Pump \| [Next: Breaking-the-Chain](Breaking-the-Chain)  
 Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop)  
 

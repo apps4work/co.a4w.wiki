@@ -90,6 +90,6 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 ***
-[Prev: The-Feedback-Loop](The-Feedback-Loop) \| Breaking-the-Chain \| [Next: Priming-The-Pump](Priming-The-Pump)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Construction-Information](Construction-Information) | [Contents](Contents) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop)  
+[Prev: Priming-The-Pump](Priming-The-Pump) \| Breaking-the-Chain \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Construction-Information](Construction-Information) | [Contents](Contents) | [index](index) | [Priming-The-Pump](Priming-The-Pump)  
 

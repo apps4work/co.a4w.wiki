@@ -71,9 +71,11 @@ Chapter-3-The-Project
 Network-Effect
 Early-Adopters
 The-Feedback-Loop
+Priming-The-Pump
+
 Breaking-the-Chain
 
-Priming-The-Pump
+
 
 Why-we-Might-Succeed
 
@@ -99,6 +101,12 @@ Humans-in-Automation
 Conveyor-Problems
 Conveyor-Mistakes
 Ideal-Conveyor-Based-On-Demand-Factory
+
+
+OPM-Software-Structure
+OPM-Ingestion-Process
+Order-Consolidation
+
 Autototes
 AutoTote-Traffic-Management
 Autototes-Technical-Design
@@ -110,10 +118,6 @@ Autotote-Prototype-3
 Autotote-Sensor-Challenges
 Autotote-Charging
 Autotote-Factory-Initialization
-
-OPM-Software-Structure
-OPM-Ingestion-Process
-Order-Consolidation
 
 Chapter-x-On-Demand-in-the-Book-Industry
 Evolution-of-the-Book-Industry

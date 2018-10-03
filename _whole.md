@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 17:43:08 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 18:18:19 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -4012,20 +4012,12 @@ May be we are all in the Information processing business.
 
 
 # FILE:[Chapter-3-The-Project](Chapter-3-The-Project) 
-The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
+The solution wont make itself. Its needs  this project to get it done. It is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
-At its core it depends on the [network effect](Network-Effect), and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+At its core it depends on the [network effect](Network-Effect), and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Having [Early Adopters](Early-Adopters) make data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products, which creates a [Feedback Loop](The-Feedback-Loop).
 
-> FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
-* paat, network effect, open programming, technology schematic, ref to techy definiton appendix, the Part Interface explained in crayons.
-* why we might succeed (vs estblaished players ...)
-* what we did before (LSI, ...)
-* [what has happened before – revolutions, self interest, – like this - PC, Apps for phones, if they can make money they will come.
- how it is not magic , and not trivial, and not just “what’s being done”
- hard but doable, established/reliable but not boring and old. ](Why-we-Might-Succeed)
-
-![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
+>sidebar![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
 
 
 
@@ -4132,7 +4124,7 @@ Or that essentially no invention is required. It has all been done. It is [estab
 # FILE:[Early-Adopters](Early-Adopters) 
 Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in several classes:
 
-1. If primary beneficiary of any enhancement to the product development process is the consumer of the product, then the  first beneficiary in the supply chain are those who design, develop and manufacture those products. In the garment industry, these are the "Brands". The incumbents in the industry have the most to benefit from the application of better algorithms to make better products or make product better, and they have a wealth of data, which is fodder of algorithms. [The Project](The-Project) is aimed at those Early Adopters.
+1. If primary beneficiary of any enhancement to the product development process is the consumer of the product, then the  first beneficiary in the supply chain are those who design, develop and manufacture those products. In the garment industry, these are the "Brands". The incumbents in the industry have the most to benefit from the application of better algorithms to make better products or make product better, and they have a wealth of data, which is fodder of algorithms. [The Feedback Loop](The-Feedback-Loop) is aimed at those Early Adopters.
 
 2. The software and tools suppliers to the Brands. The incumbents have an incentive to facilitate their customers access to new algorithms and to improve the [integration of their toolsets which each other and with new algorithms](Breaking-The-Chain).
 
@@ -4296,102 +4288,10 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
-# FILE:[Breaking-the-Chain](Breaking-the-Chain) 
-Established software companies, including those in the Garment industry, often have a plethora of software products. Often they are the result of acquisitions. 
-
-Frequently there is little integration between different software products. They are owned by the same parent company. They're in the same sales book. Therefore they work together ☺️
-
-This is not necessarily a problem because each tends to be a stand-alone product use to aid a human in some part of the computer aided design/ computer aided manufacturing system.
-
-If data needs to be transferred between software components it is typically the job of a human to request the export of a file from one component and the import of that file into the next component. This is often the hand-off between one human and the next in the workflow. "Automation" is when they use a shared file system rather than sneaker-net.
-
-This is not good enough for real automation. At best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [Construction Information](Construction-Information).
-
-The `Part Interface` and the [Apps for Work](Apps-For-Work) system is designed to solve to this problem. It enables existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to work together in the development process of a single product.
-
-The result of doing this is always a program written in a [language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages), that implements a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface).
-
-There are several ways to adapt existing programs and data to `Apps For Work` depending on the circumstances.
-
-1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is most likely to be true if the existing program is purely a GUI program a human to create and edit data. 
-(It is not likely to sufficient for an existing program that can usefully run without human intervention.)
-The automation would place data into the existing program's datastore and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java provided the existing program's datastore is accessible and understandable to a Java program. (An example where this would *not* be true is where the datastore is a 1980's binary export block structure defined only by C header files - in case a C program interfacing to JNI like would be easier to write).
-
-1. It is easiest to do an existing program if the existing software is written in Java, but that is not a requirement. The adapter would be a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface).
-
-2. Next easiest is  [any language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages). Recompiling an existing product written in a language that is compilable to the JVM is one solution but may not be practical it all cases.
-
-3. The solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic.  For the case of functionality of existing programs that are written in other languages Java has the facility called the JNI the Java native interface that enables Java programs to connect two for example C programs. 
-
-> Fixme draw this in pictures.
-
-In all cases your objective is to present information at the [Part Interface](The-Part-Interface) and to consume information from the [Part Interface](The-Part-Interface).
-
-This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Everything-is-a-NVH).
-
-We use Java (JVM languages) because they are [portable](A4W-is-a-Portable-Object). Often porgrams written in other languages are not, and that reason, and other reasons, you may prefer a program structure in which the existing program is executed in a server, and referenced by a A4W that is local, portable facade. The function of the existing (non-GUI) program then appears to be 'local' and 'portable'.  Additional reasons for you to chose this structure, other than non-portable language implementations, are security of data and/or programs, and performance. YOu can construct this structure using [Remote Parts](Remote-Parts-and-Remote-Functions) where you write a Part that runs in your server and generate a stub that appears as the client portable object, or you can write your own client Part (in a JVM language) that communicates to your server back-end in using any protocol you wish. This might be appropriate if your programs have an existing interface such a RESTful interface.
-
-This does not solve all problems. It leaves the schema problem. The adapters provide the red boxes in the diagram: see [Priming The Pump](Priming-The-Pump)
-
-![Prime The Pump](images/prime-the-pump.png)
-
-The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. The easiest schema for existing to to created in is the natural schema of the existing data. It has one, even if it only known to the programmers who write code using it. Such programmer given the job of producing the data as an NVH would most likely, and definitely most easily, would produce the NVH is the existing data's natural schema. That schema would not, except for the odd coincidence, match any other existing schema.
-
-Consider for example the schema of things that are close to Primitives. For example a 2D Point. A point can be represented as a pair of coordinates or it can be represented as an object with a x value and a y value. Those are two different schemas for a point. but it's a relatively simple thing to make software that doesn't care which one it gets or to make software that transforms from one to the other once we have everything labeled as a type. So the possibilities are the whole world agrees on a singles game of four point, or agrees on several of them and software takes care of the differences.
-
-It's also possible that we will have a great event at the high level. For example that a sewn product contains a part called polygons which contains the geometry of the product. Again transforming between knowing the difference is such as the name of the entity there's a straightforward problem we can give to software Humans can't make up their own mind. Or more likely if accidents create differences.
-
-A vendor with existing software and data mites be able to transform there internal schema into a schema that is agreed by other people. But more likely he will use fragments of agreed schema, and in the worst case create the data in his own unique schema. 
-
-This makes the problem easier to solve even though it doesn't solve the complete problem. Data analysis in order to discern a schema is an algorithm worth writing or rather improving upon the algorithms that already do it is a worthy goal for programmers.
-
-Similarly once data is described in schemas the problem of determining the differences and similarities between schemas is a good programming task, and then the transformation between schemas becomes relatively straightforward.
-
-You'll note that there is a continuing strategy here of making problems into computable problems, making it easier and more valuable to solve those problems and then looking to the programming Community to solve them. August 8th that programming Community includes the existing software product vendors as well as the open source community, and hopefully a new community that is built upon the open source Community but provides a income source to them.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Priming-The-Pump](Priming-The-Pump) 
-This is how we start [The Project](The-Project) going.
+This is how we start [The Feedback Loop](The-Feedback-Loop) going.
 
-### tl;dr;
-Get data owners to provide data as their chosen [NVH format](Everything-is-a-NVH).
+Get data owners to provide data as their chosen NVH format such as JSON, XML or the Part Interface, in their natural schema.
 
 Get Programs (by writing them, paying for them to be written, or encouraging the programming community to write them)
 that will: 
@@ -4455,6 +4355,97 @@ Our solution involves multiple steps:
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Breaking-the-Chain](Breaking-the-Chain) 
+Established software companies, including those in the Garment industry, often have a plethora of software products. Often they are the result of acquisitions. 
+
+Frequently there is little integration between different software products. They are owned by the same parent company. They're in the same sales book. Therefore they work together ☺️
+
+This is not necessarily a problem because each tends to be a stand-alone product use to aid a human in some part of the computer aided design/ computer aided manufacturing system.
+
+If data needs to be transferred between software components it is typically the job of a human to request the export of a file from one component and the import of that file into the next component. This is often the hand-off between one human and the next in the workflow. "Automation" is when they use a shared file system rather than sneaker-net.
+
+This is not good enough for real automation. At best it is using a human for something that a human does not need to do. At worst data is lost in the process. See [Construction Information](Construction-Information).
+
+The `Part Interface` and the [Apps for Work](Apps-For-Work) system is designed to solve to this problem. It enables existing software to be adapted two automated processing, as well as new software to add value to the process, and, in particular, for new and old software to work together in the development process of a single product.
+
+The result of doing this is always a program written in a [language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages), that implements a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface).
+
+There are several ways to adapt existing programs and data to `Apps For Work` depending on the circumstances.
+
+1. It may be sufficient to interface to the existing data, rather than the existing program that manipulates it. This is most likely to be true if the existing program is purely a GUI program a human to create and edit data. 
+(It is not likely to sufficient for an existing program that can usefully run without human intervention.)
+The automation would place data into the existing program's datastore and retrieve data from it, but the existing program would be invoked and used by the human as it always has been.  In this case, the adapter program can be written in Java provided the existing program's datastore is accessible and understandable to a Java program. (An example where this would *not* be true is where the datastore is a 1980's binary export block structure defined only by C header files - in case a C program interfacing to JNI like would be easier to write).
+
+1. It is easiest to do an existing program if the existing software is written in Java, but that is not a requirement. The adapter would be a `Class` that `implements co.a4w.api.Part`. see [The Part Interface](The-Part-Interface).
+
+2. Next easiest is  [any language that compiles to the JVM](https://en.wikipedia.org/wiki/List_of_JVM_languages). Recompiling an existing product written in a language that is compilable to the JVM is one solution but may not be practical it all cases.
+
+3. The solution for other languages is to write an adapter in Java that represents the information from a data source that may only be accessible from for example C or Visual Basic.  For the case of functionality of existing programs that are written in other languages Java has the facility called the JNI the Java native interface that enables Java programs to connect two for example C programs. 
+
+> Fixme draw this in pictures.
+
+In all cases your objective is to present information at the [Part Interface](The-Part-Interface) and to consume information from the [Part Interface](The-Part-Interface).
+
+This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Everything-is-a-NVH).
+
+We use Java (JVM languages) because they are [portable](A4W-is-a-Portable-Object). Often porgrams written in other languages are not, and that reason, and other reasons, you may prefer a program structure in which the existing program is executed in a server, and referenced by a A4W that is local, portable facade. The function of the existing (non-GUI) program then appears to be 'local' and 'portable'.  Additional reasons for you to chose this structure, other than non-portable language implementations, are security of data and/or programs, and performance. YOu can construct this structure using [Remote Parts](Remote-Parts-and-Remote-Functions) where you write a Part that runs in your server and generate a stub that appears as the client portable object, or you can write your own client Part (in a JVM language) that communicates to your server back-end in using any protocol you wish. This might be appropriate if your programs have an existing interface such a RESTful interface.
+
+This does not solve all problems. It leaves the schema problem. The adapters provide the red boxes in the diagram: see [Priming The Pump](Priming-The-Pump)
+
+![Prime The Pump](images/prime-the-pump.png)
+
+The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. The easiest schema for existing to to created in is the natural schema of the existing data. It has one, even if it only known to the programmers who write code using it. Such programmer given the job of producing the data as an NVH would most likely, and definitely most easily, would produce the NVH is the existing data's natural schema. That schema would not, except for the odd coincidence, match any other existing schema.
+
+Consider for example the schema of things that are close to Primitives. For example a 2D Point. A point can be represented as a pair of coordinates or it can be represented as an object with a x value and a y value. Those are two different schemas for a point. but it's a relatively simple thing to make software that doesn't care which one it gets or to make software that transforms from one to the other once we have everything labeled as a type. So the possibilities are the whole world agrees on a singles game of four point, or agrees on several of them and software takes care of the differences.
+
+It's also possible that we will have a great event at the high level. For example that a sewn product contains a part called polygons which contains the geometry of the product. Again transforming between knowing the difference is such as the name of the entity there's a straightforward problem we can give to software Humans can't make up their own mind. Or more likely if accidents create differences.
+
+A vendor with existing software and data mites be able to transform there internal schema into a schema that is agreed by other people. But more likely he will use fragments of agreed schema, and in the worst case create the data in his own unique schema. 
+
+This makes the problem easier to solve even though it doesn't solve the complete problem. Data analysis in order to discern a schema is an algorithm worth writing or rather improving upon the algorithms that already do it is a worthy goal for programmers.
+
+Similarly once data is described in schemas the problem of determining the differences and similarities between schemas is a good programming task, and then the transformation between schemas becomes relatively straightforward.
+
+You'll note that there is a continuing strategy here of making problems into computable problems, making it easier and more valuable to solve those problems and then looking to the programming Community to solve them. August 8th that programming Community includes the existing software product vendors as well as the open source community, and hopefully a new community that is built upon the open source Community but provides a income source to them.
 
 
 
@@ -5343,7 +5334,7 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 # FILE:[On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 
-On linear pipeline it is only possible (or at least only practical) to have buffers between operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
+On linear pipeline it is only possible (or at least only practical) to have buffers _between_ operations. The output from operation b can be stored in a buffer that is the input queue for operation c. In the RBT system it is practical, (and may be cheaper) to have a buffer that is shared by all operations. The Recirculator can "hold on to" a work item in its buffer until it is ready to be sent to an operation.
 
 The advantage of a dedicated input queue for an operator is
 1. No matter what happens to the rest of the system there is work available for that operator to do, at least until the queue is depleted.
@@ -5462,6 +5453,8 @@ The physical implementation of buffer using conveyor system leaves much to be de
 
 # FILE:[On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) 
 A manufacturing production line is a pipe: a series of operations done in a particular order.
+
+>fixme draw diagrams
 
  a>b>c>d>e  _(fixme: draw nicely)_
 
@@ -5606,9 +5599,9 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 # FILE:[Humans-in-Automation](Humans-in-Automation) 
-> fixme, orphan page
-
 > To err is human. To really screw things up requires a computer.
+
+> But to really really screw things up, requires a computer and a human.
 
 Anyone engaged in automation needs to understand the role of humans.
 
@@ -5621,25 +5614,25 @@ In some cases this means they're doing their level best to screw it up.
 
 It's not their fault. It's not their job to understand the automation technology. An example: the PLC sends totes on a conveyor belt and diverts it at branches in the conveyor  at places known as Diverts. The PLC's definitive knowledge of what tote is where is rather limited. It only knows for certain where at tote is where there are automatic barcode readers.
 
-At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but which tote it is. Since conveyors work fairly predictably so the PLC determines which tote broke the beam knowing the speed of the conveyor and the order and time that it sent the tote. 
+At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but _not_ which tote it is. Conveyors work fairly predictably so the PLC determines which tote broke the beam by knowing the speed of the conveyor and the order and time that it sent the tote. 
 
-So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it next hits the next bean either it wont know what tote it is or it will believe that is a different tote and may send it to the wrong place. 
+So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it hits the next bean either the PLC wont know which tote it is, or it will believe that is a different tote, and may send it to the wrong place. 
 
-My dog learn tthat she could have the house door openned for her if she jumped up at the window next to my desk.
+My dog learn that she could have the house door opened for her if she jumped up at the window next to my desk.
 She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed this act would the dog god open the door when she got there. Of course this was really due to the time it took me to get from my desk to the door. But the ritual dance was a fixed part of her behavior. 
 
 If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through to otherside. She had learned that it hurts to push yourself through an other places, but not at those places. 
 
-Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
+Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes, like the electric fence, there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
 
 ## Decision-making humans.
-Humans who are used to making decisions for other humans do not like having computers make those decisions. 
+Humans who are used to making decisions do not like having computers make those decisions. 
 
 It's important to understand how humans make decisions. 
 
 > He shot an arrow into the air where it lands he does not care 
 
-... But he will declare that wherever it lands was the target he was aiming for.
+... But he will declare that wherever it lands as being the target he was aiming for.
 
 The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
 
@@ -5662,12 +5655,13 @@ They will be insulted at the suggestion that a business decision is never as a r
 
 In studying the volume of sales of titles for very low volume titles, one might observe a certain title that sold one copy every month for the last 12 months. Someone would argue therefore that you could have safely predicted the sales of that volume after the third month. And therefore we could have safely printed 9 copies after the third months and have them sell over the next 9 months. 
 
-> fixme sidebar
-> In analysis the sales of books right down to the level a particular title selling (or not) in a particular store on a particular day, you get to an event frequency that is so small it could be neglected - treated a zero - in most other circumstances. I came across a model that did neglect it. It didn't work very well for the book industry.
-
-They would not look at the number of titles that sold one copy for each N months and then didn't. I observed (using actual statistics) that there was absolutely no predictive value in historical sales for low volume titles. I showed (using "equations") that the most effective treatment of the sales of low volume titles was _as if_ they were random events. Of course the idea that an important event - the most important event - in your business should be treated as if you knew nothing about it and should be treated like a coin toss in an anathema. It is insulting. It is also correct.
-
-Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry. It is an exact number that requires an infinite number of digits to be expressed precisely. It is known to millions of digits, and all the digits are knowable. They never change.  However if you didn't have the computing power to compute and you had to guess the trillionth digit, your best strategy is to randomly guess any digit from 0 to 9.  More interestingly, if you had to chance to gamble on getting right, you should accept any odds better than 9 to 1. That would be the correct business strategy. You would treat the answer as a random number even though is absolutely fixed and knowable. However the equivalent situation to a business person is not acceptable.
+>sidebar
+> In analysis the sales of books right down to the level a particular title selling (or not) in a particular store on a particular day, you get to an event frequency that is so small it could be neglected - >treated a zero - in most other circumstances. I came across a model that did neglect it. It didn't work very well for the book industry.>
+>
+>They would not look at the number of titles that sold one copy for each N months and then didn't. I observed (using actual statistics) that there was absolutely no predictive value in historical sales for low >volume titles.
+>I showed (using "equations") that the most effective treatment of the sales of low volume titles was _as if_ they were random events. Of course the idea that an important event - the most >important event - in your business should be treated as if you knew nothing about it and should be treated like a coin toss in an anathema. It is insulting. It is also correct.
+>
+>Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry. It is an exact number that requires an infinite number of digits to be expressed precisely. It is known to millions of digits, and all the digits are knowable. They never change.  However if you didn't have the computing power to compute and you had to guess the trillionth digit, your best strategy is to randomly guess any digit from 0 to 9.  More interestingly, if you had to chance to gamble on getting right, you should accept any odds better than 9 to 1. That would be the correct business strategy. You would treat the answer as a random number even though is absolutely fixed and knowable. However the equivalent situation to a business person is not acceptable.
 
 ## How Automation Software Engineers should deal with humans
 ### Humans in the factory
@@ -5719,7 +5713,7 @@ Consider for example Pi (3.14159... ) is a fixed property of euclidean geometry.
 
 
 # FILE:[Conveyor-Problems](Conveyor-Problems) 
-Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
+Conveyor belts, as means to flexibly move WIP among production operations, leaves a lot to be desired.
 
 1. They aren't scaled for the problem.
 
@@ -5796,11 +5790,8 @@ As it turned out, there was always a reason. Some special case, or some problem 
 At best it is a very tedious job; at worst it as reliable as a human.
 And it causes "creeping manualization".
 
-> fixme sidebar
-
-"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require the entire process to be manually.
-
-> fixme end sidebar
+>sidebar
+>"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates >the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require >the entire process to be manually.
 
 So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. 
@@ -5982,6 +5973,342 @@ It includes at least one operation that has no operator: the one that receives t
 
 The physical topology might not have to be the same as the logical topology - the spider legs might be bent, or non-uniformly spaced, to accommodate big equipment, such as cutter, or squeeze in sewing machines or meet OSHA requirements. 
 One could even that could more than one spider body, with one leg shared, so that work can be more widely shared, or more efficently partitioned.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[OPM-Software-Structure](OPM-Software-Structure) 
+
+The core of the software that runs the OPM factory manufacturing operation is this:
+```
+SELECT destination_code
+FROM
+     [tables that describe the state of the factory]
+WHERE barcode=barcode_just_read
+ and  [rules-for-what-is-allowed]
+ORDER BY
+      [a expression for the priority for what is best
+            to do next if there is a choice]
+LIMIT 1
+```
+
+You will notice that the Factory logic is written in SQL, and, apart from a whole bunch of housekeeping, comes down to a single statement.
+That statement is executed when a tote passes under the Brain Barcode reader and the barcode is reported to the PLC, which reports it to the server, and asks "where shall I send this Tote?".
+
+The server then has up to 1 second to respond with a destination code, that PLC will use to route the tote to a destination position in the factory - typically a sewing machine. 
+
+Our destination codes are simple minded. A destination code of 321 means "take the third exit(3), then take the second exit(2) turning right(1).
+
+
+But I'm getting ahead of myself.
+
+The factory is run by a Server. (Actually a small server farm for redundancy and backup).
+One of the jobs of the Server is to give the humans the illusion that they are running the Factory, but they aren't. The server is running the factory.
+
+The server has Agents all over the factory that are its eyes and its hands. 
+
+All agents are in a poll loop reporting to the Server what has happened (possibly including 'nothing') and asking the Server what to do next (which might be 'nothing').
+
+* Where the agent is acting for the server to control a human, or a projected display to provide information to a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server. 
+
+* Where the agent is acting for the server to control program that has no API but a GUI intended for a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server, and handshaking with an AutoHotKey program that  observes and controls the GUI.
+
+* Where the agent is acting for the server to control the Allen-Bradley PLC, the agent is a Java daemon  running in the server that chats through a JNI interface to a C program that chats to a device driver written in C that chats with the PLC using an Allen-Bradley private protocol.
+
+* Where the agent is acting for the server to control the Zund Cutter, the agent is a Java daemon that chats using HPGL over TCP/IP to the cutter.
+
+In all cases the agents activity is canonicalized to to "this happened; what shall I do now?". We use the power of Java to act as the Traffic cop that can talk to anything it needs.
+
+Therefore the operation of the Server in response to an Agent Poll is
+
+1. Record what happened in its 'state of the factory'
+2. Decide what to do next by interogating the now current state of the factory.
+3. Record the decision of what to do next, into the state of the factory so that appropriate agent will know what to do in due course.
+4. Construct, from the State of The Factory, the instructions for the agent that asked, for it to do what the server wants done next by that agent.
+
+All of the four steps are  writing to or reading from the Server's record of the State of The Factory.
+
+The server may, at times, have to be rebooted, or the application software may get restarted, but the physical Factory cannot be re-booted. We don't have the luxury of switching it off and switching it on again. Even if the power goes down, the pieces of cloth that are in totes, perhaps partially sewn, and totes on the conveyors, and will still be in their positions after the power outage, or a server reboot or an application restart. We don't scrap the work-in-progress nor send them all back to their starting positions, un-sewing the seams and joining back the pieces into a whole roll.
+
+Therefore it is obvious that the Server's state of the Factory is maintained in non-volatile storage.
+
+As the SQL statement at the beginning of this section makes clear, the database engine's native functionality is incredibly powerful in executing the operational decisions for the factory, with great flexibility and real-time optimization.
+
+An early version of this software used Java to walk through the processing of an Agent poll. It rapidly became obvious that the Java code was almost exclusively marshaling and unmarshaling of java variables into SQL values. Therefore we moved the entire processing into a SQL Procedure, which executes the 4 steps enumerated above. 
+
+And so the entire manufacturing operation software is described by this:
+
+> fixme: draw a picture.
+
+However, this is the process for manufacturing garments. Before we can do that we have [to work out what we should manufacturer](OPM-Ingestion-Process), which is where [Apps For Work](Apps-For-Work) quite literally come into the process.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[OPM-Ingestion-Process](OPM-Ingestion-Process) 
+The purpose of the [OnPointManfacturing Factory](On-Demand-Manufacturing-Factory) is to manufacturer garments represented as a [Digital Product](The-Digital-Product), and more specifically the file format we call an [App-For-Work](Apps-For-Work).
+
+The content of the A4W that is delivered to an On Demand Factory should not be specific to the particular factory it is delivered to. The ingestion process is the set of steps translating from what the product should be into how this particular product should manufactured using the specific supplies, tools and people available to this factory.
+
+While no two factories will be identical (even identical factories aren't identical the moment they take on workload), we should expect that the types of operations performed in the ingestion process would be similar, and typically be composed out of existing programming, possibly with factory-specific parameter values. This programming is in the form of Apps For Works functions.
+
+The OPM Ingestion process starts with as instance of an [Apps For Work Manager](A4W-Managers) subclassed to notice registering Apps-For-Work and push them through the Ingestion Process, which means successively applying [Apps-For-Work Functions(Function-Parts-and-Apps-For-Work), in a sequence specified using [Part piping](Function-Part-Piping)  to add content to the A4W that is needed to manufacture the garment in this particular factory at this time.
+
+These functions are currently OPM specific functions, but this in the place in the process where third party Apps4Work functions would get inserted.
+
+For example, imagine that a Garment carries the semantic for a Part within the garment that "This part is a collar". Collars can either be made on a Collar machine, or can be sewn from parts. A given factory instance may or may not have a collar machine, and one collar machine might require different instructions from another collar machine. An enterprising App programmer might create an A4W that decomposes the "Collar" into the pieces and seams that are reuired to make the collar; another might construct the specific instructions to operate a specific type of collar machine.
+
+These Apps would be executed in the ingestion process driven by OPM's [Apps For Work Manager](A4W-Managers).
+
+In the current implementation of the [OPM factory's software](OPM-Software-Structure), in which the operation control of the manufacturing is performed by SQL programming, the end of the OPM managers ingestion process is to pass the JSON of the final A4W to SQL. The JSON represents a complete but static (unchangeable) representation of the garment to be manufactured.
+
+The general information flow in OPM is
+
+1. Do house-keeping for the new orders. (Record that they exist, due dates, etc.)
+
+2. Manu Explosion. An Manu is the unit of manufacturing. It represents that pieces that will go into one tote at the beginning of the manufacturing process (after cutting). The degenerate case is that a manu is equal to a item for sale that the customer purchased in an order, but the general case is that she ordered several different items, in various quantities, and for items that may be composed of several garments (eg. a pants suit is a jacket and pants), that are composed out of several fabrics (which, obviously, can't be cut out the same roll of cloth, and therefore will initially go into a different totes). The manu explosion "explodes" the order into all of the manus required.
+
+3. Product Specification translation. This translates the external specification of the product into internal specification of the product. The target specification is  whatever is called for by OPM designers and the tools that they used internally from whatever external designers used. In the origins of OPM this required human intervention for a class of product, which creates data needed for production and data for the translation process (which happens without human intervention). The purpose of Apps4Work is, from the manufacturing point of view, to eliminate this manual intervention.
+
+3. Operations compilation. Each manu is attached a list of operations that must be performed sequentially on this particular manu for manufacturing. This defines the particular type of machine and/operator that is required to perform the operation and variable parameters for that operation that are specific to this manu. It does not define the specific machine or operator since that will be chosen in real time, just in time.
+
+4. Pre-manufacturing testing. When the manufacturing process involves the used of software tools that are opaque (have no API at all, including none that can interrogate the tool) the system is forced into brute-force testing by running the step in advance to check for success. Failure of pre-manufacturing testing allows the manu to be put aside while waiting for the humans, and other production to continue.
+
+3. Manufacturing Planning. Given the set of all Manus that have not started manufacturing, the server plans that relative priority for manufacturing them. The prioritization is:
+
+    1. [Order Completion controller](Order-Consolidation). This is special prioritization overriding all other considerations, including manual override, in certain circumstances to prevent the factory deadlocking.
+
+    2. Manual override. This permits the humans who think they know better than the automatic planning to act on their gut. This usually screws things up which prevents further occurrences.
+
+    1. Promised Completion Date/Time.  For the On Demand Business this is always the number one priority. If the system isn't delivering product on or before the committed time, it isn't an On Demand Business. But there are two important additional considerations that prevents the prioritization being simply FIFO and allow other prioritazatin considerations to show throught.
+
+        1. The promised Completion Date/Time can be (and almost invariably will be) quantized. For example, shipment trucks leave the Factory at fixed intervals. All packages leaving the Factory on the same truck are shipped at the same time (Well Duh!), so differences in the promised date/time for two orders that result in the orders being shipped on the same truck are irrelevant. Therefore the promised date/times can be quantized to the times that shipment trucks leave.
+
+        2.On Demand Factory can [base-load](Base Loading On Demand Manufacturing). This results in some proportion of the throughput of the factory having promised date/times that are longer out than "now".
+
+    2. Fabric. It consumes less cloth and less cutting machine time if multiple manus are cut at once. Since I have [yet](On-Demand-Printing-of-Fabric) to find a way to cut blue pieces and red pieces out of the same roll of cloth, we group together manus with same fabric requirement. 
+
+    3. Order. Keeping manus from the same customer order together, other things being equal, reduces likelihood that the [Order Completion controller](Order-Consolidation) will take command.
+
+    4. order group. (which is in effect the unquantized promised date/time). This keeps manus of orders from the same group together, other things being equal.
+
+4. Realtime Manufacturing control. This is, in essence, [this SQL statement](OPM-Software-Structure). But hidden in the details of that statement, primarily in `[a expression for the priority for what is best to do next if there is a choice]` is dynamic scheduling of the factory's work load. The reasons for doing this are:
+    1. The availability of equipment and operators.
+    2. Optimization of the sequence of operations performed by a machine, in particular, a thread change or other change in operation parameters for the machine that requires set up time, decreases that throughput of the machine and operator. Therefore, other things being equal, it is better to process operations require the same thread or same value of the setup parameter.
+    3. Bottleneck management. The business requirement is to operate the factory as efficiently as possible, and human instinct is to observe idles resources and feed them work to do. As usual, human instinct is wrong. You cannot increase the throughput of the factory by feeding work appropriate to underutilized resources. All that does is increase the backlog behind the bottle-necked resources. All focus on increasing the throughput should be on relieving the bottleneck. If possible re-deploy the underutilized resource to help with the bottleneck operations. Given knowledge of the flexibility of the resources this can be done automatically. Though humans, given control, usually deadlock the factory.
+    3. Adherence to manufacturing priority. The optimization of work through cutting is largely based on fabric type. Some of the optimization through sewing is based on thread color. Often manus with the same fabric have different threads, especially when thread is used as highlighting, or used to attach contrasting items like buttons or trim. And manus with the same fabric and same thread do not necessary have the same manufacturing priority (eg promised date). And even if all those factors match, they may belong to different orders, and should be completed one order before the other to limit [factory deadlocks](Order-Consolidation).
+
+The difficultly in performing Realtime Manufacturing control in the current, conveyor based, OPM factory is that the PLC doesn't ask the right question. 
+The PLC sees at a tote and asks "what shall I do with this tote?". A better question would be "which of the totes that are waiting for operations shall I send to where?". A simple minded server response might to the question asked by the PLC might send a low priority tote to the bottle-necked resource and be forced to send the next tote, which might be high priority and require the same resource to the wait list.
+
+It is obvious that an [autotote](Autototes) implementation would not have that problem. The server would know that it has a crowd of autototes waiting for work, and would send the one that it chose to the workstation that it chose. The PLC can't do that because it can only see the one tote that just passed under the reader and it can only route that one tote.
+
+But programming can fix this, not unlike how programming turns "pull" protocols into "push" protocols.
+
+The server maintains a list of the manus, and the totes they are in, that are "in play". 
+It determines among them the importance of getting their work done. It has operational parameters which are the number of totes that it can keep on the conveyors without deadlocking or crashing (the extreme limit) and without degrading performance (the practical limit) and without starving the machines (the lower limit). 
+It identifies the totes up to the practical limit that are the highest priority. 
+Lower priority totes are not dispatched to do work, but are side lined. 
+Before the total number of totes gets to the deadlock limit it discards low priority totes send them to the inactive tote store. 
+It tracks high priority totes in case they get lost (humans!), or otherwise stuck in the system. 
+It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Completion) to prevent deadlock.
+This may cause a flood of low priority manus to come in also, but they not will be dispatched for work, and likely will be sent straight to the inactive queue.
+
+Before the number of totes that are in play falls below to operation minimum, the system calls for the next higher priority totes to be released from the inactive store.
+In the current OPM implementation the entry to and exit from the inactive store requires human intervention and is therefore error prone. 
+(By definition, since the system is calling for action when it cant keep the totes in a mechanically controlled state).
+Typical human failure modes are
+1. Not doing the action when called for.
+2. Removing the wrong tote
+3. Replacing the wrong.
+4. Unable to find the right tote.
+
+The first is mitigated by alerting the humans, with an escalation path, and then, of necessity, handling the cascading overload of the system which will in due course, at its limit,  stop all production. That will be noticed.
+
+The second is mitigated by sending the totes to a unique place and stopping them there. 
+And it is corrected by the system noticing the absence of a high priority tote.
+
+The third is fail-safe. A lower priority that is placed on the system, will to back to the active store.
+
+The system can provide only limited help for the fourth human failure mode. 
+It can report to the human where the tote was last seen and last sent to. 
+This helps especially if it was not sent the inactive store. 
+But the inactive store is necessarily human organized and cannot be seen by the system.
+The system can assist the organization, by for example, instructing the human to put inactive totes in named piles and to retrieve the whole of the pile by name, using the fail safe behavior.
+
+
+It considers
+
+
+> fixme. more?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Order-Consolidation](Order-Consolidation) 
+
+[Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
+
+I have a fairly deep education is physics, a slim education in law, and some in economics, but I can't find any law of physics, law, or economics that says "Order Consolidation must be done by Humans".
+
+But there is a law (or there should be) "Don't ignore the advice of people who have been doing something successfully for years and not got fired". .... at least not until you have figured out what they are talking about.
+
+So, naturally, I ignored his advice. I twisted Kirby's arm to build a conveyor system capable of doing automated order consolidation.  
+I also built an emulator of the conveyor system so that I could find out whether it worked. And I did find out. And it didn't work.
+
+Unfortunately Kirby didn't wait for emulator before building the real thing. 
+(And, anyway, he wanted an emulator that would show CGI of the working system; 
+I wanted an emulator that would do math and prove something.)
+
+My emulator deadlocked soon after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
+
+## Deadlocking
+![deadlock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbimCwysYL20VFu2voqcN6L-iNk59-k-NnC0q6ZUmKprigY8lb)
+A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
+give precedence to cars that are already on the roundabout over those trying to enter. 
+
+One of Bill Barnes skills is designing conveyor systems that don't deadlock. Obviously that simple brain deadlock is handled like a roundabout. But the complex interconnecting conveyors create far more, and more subtle, opportunities for deadlock, all of which are prevented by Bill's design and [Michael's](Tribute-to-Michael) PLC programming. (Thank you, Bill and Michael).
+
+## So Why did it deadlock?
+The core problem is that the totes aren't independent of each other. As far as Bill's engineering and Michael's programming is concerned each tote is independent and should flow around the conveyors to their server-determined destinations without deadlocking, or crashing.
+
+But totes are part of an order, and an order isn't complete until all of the parts are complete.
+
+The problem was Order Consolidation: accumulating all the totes that make up an order, before sending the order, the whole order, and nothing but the order, to shipping.
+My clever automated order consolidation deadlocked the factory.
+
+Except that it didn't, but it looked like it did.
+
+It looked like the problem was in order consolidation. It looked like we had bungled the calculation of the number of totes we needed to store that were for incomplete orders. 
+From which I deduced a few things:
+
+1. Almost any problem in the factory can be apparently solved by getting more totes.
+
+1. Whenever the factory operations staff are calling for more totes, they usually aren't solving the problem.
+
+1. The reason that _"Order Consolidation is always done by Humans"_ is that humans don't have a hard limit on the number of totes that they can store. They can always find a nook or cranny to stuff another tote in. Whereas the automated system had a hard limit. It can store N totes; it can't handle N+1.
+
+1. The one problem that getting more totes does not solve, is actually finishing and shipping orders. More totes just increases the amount of unfinished orders. With an automated work dispatching system the system produce more and more incomplete orders for ever ... just like my emulator did when I gave it an infinite supply of totes.
+
+I have noticed a pattern of behavior of the factory operations staff: They look at problems. They study problems. They try to figure what is causing the problem. This is not always the right thing to do.
+
+An example:
+> fixme sidebar the example
+
+Totes that were on the brain and supposed to be diverted on to a rib, were either not being diverted or crashing into another tote and blocking the conveyor. The staff studied the divert device in detail. They looked for obstructions preventing the smooth flow of the totes. They found everything apparently operating as it should. They were baffled.
+
+I looked at the problem differently. There were two totes crashing into each other (and jamming the flow) because there were two totes close enough to crash into each other (Well Duh!). Being too close together would prevent the divert accurately sending the right tote down the rib. It can't see the difference between two totes.
+
+So I why are the two totes too close together, or more usefully, what mechanism is supposed to keep them apart. So I look back in the process to find a problem that is causing the symptom. The staff's natural inclination is to intensely study the symptom.  The preceding process is the bar-code reader, but it can't function on totes that are too close together. A closely following tote can hide in the laser-shadow of the tote in front. There is a failure mode in conveyor systems called "Mule Training" where an unlimited number of totes can successively hide in the shadow of the one in front.
+
+So the bar-code reader wasn't the cause of the problem, it was a victim of it. 
+So I look back in the process to find the mechanism that keeps the totes apart for the benefit if the bar-code reader. This is an accumulator that is controlled by the PLC to release totes at no less that a certain fixed interval so that the reader can see each tote as a distinct bar-code. It was letting two totes go together. So it was the problem? No, it was letting totes go because the waiting tote got hit by an incoming tote. The meant the accumulator behind the wait point was not working correctly, which turned out to be because it had a stuck mechanical part that was not stopping the totes when it should.
+
+> fixme end side bar
+
+So instead of looking the failure in the Order Consolidation process, I looked back up the factory process to find what is giving order consolidation a hard time. 
+And I found the real problem.  
+And like all problems the answer is completely obvious, once you have found it.
+
+> fixme sidebar. I once lost my wristwatch. I found it six months later in the weeds by a gate, most likely having been knocked off by the lead-line of one of the handful of horses I regular lead through that gate. Of course my wife asks "Why didn't you look there first?"
+> end sidebar
+
+And the problem is that orders obey the rule of pipeline. "What goes in, is what comes out", or in this case, what does not go in, does not come out. What was not coming out is "completed orders", and that was because completed orders weren't going in.
+
+Picture this, for example. We have a backlog of orders some of which contain garments in different colors (different fabrics), say Blue and Red. The cutting is most efficient in fabric utilization if it does lots of same fabric together. The cutter throughput is better if it avoids fabric changes (mounting a different roll of fabric takes time). Sewing machines throughput is better if we avoid thread changes.
+So all the factory throughput optimizations favor keeping doing blues and delaying reds until later. Even "promised dates" don't break the optimization if they are all the same.
+So the manufacturing part of factory works at maxmimum speed spitting out blue garments into order consolidation, who is getting drowned in blue garments while  hoping that some day someone will send a red garment so that it can finish an order.
+
+Therefore the factory planner (software!) has sometimes to put aside some or all its optimization in favor of scheduling work simply to finish orders.
+
+The [Order Consolation Controller in the OPM Ingestion Process](OPM-Ingestion-Process) monitors plans predicting how many incomplete orders are "in play", and, when necessary alerts the plan, overriding all other considerations including human direction, in order to prevent Order Consolidation being overwhelmed and the factory deadlocking. 
+
+And so we actually ship orders.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -6454,343 +6781,6 @@ There are plenty of opportunities for new algorithms. For example the definition
 The process for storing incoming packages it could be as simple as take it from the incoming point and put it somewhere. The process for retrieving them is go get it from wherever you put it and take it to the processing area. The intermediate placement positions are irrelevant as long as the system remembers. And the system can remember a lot more complicated or arbitrary placements then a system that requires humans to fetch them.
 
 In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
-# FILE:[OPM-Software-Structure](OPM-Software-Structure) 
-> fixme: YES I intend that his level of technical gorp be in the main body of the book.
- 
-The core of the software that runs the OPM factory manufacturing operation is this:
-```
-SELECT destination_code
-FROM
-     [tables that describe the state of the factory]
-WHERE barcode=barcode_just_read
- and  [rules-for-what-is-allowed]
-ORDER BY
-      [a expression for the priority for what is best
-            to do next if there is a choice]
-LIMIT 1
-```
-
-You will notice that the Factory logic is written in SQL, and, apart from a whole bunch of housekeeping, comes down to a single statement.
-That statement is executed when a tote passes under the Brain Barcode reader and the barcode is reported to the PLC, which reports it to the server, and asks "where shall I send this Tote?".
-
-The server then has up to 1 second to respond with a destination code, that PLC will use to route the tote to a destination position in the factory - typically a sewing machine. 
-
-Our destination codes are simple minded. A destination code of 321 means "take the third exit(3), then take the second exit(2) turning right(1).
-
-
-But I'm getting ahead of myself.
-
-The factory is run by a Server. (Actually a small server farm for redundancy and backup).
-One of the jobs of the Server is to give the humans the illusion that they are running the Factory, but they aren't. The server is running the factory.
-
-The server has Agents all over the factory that are its eyes and its hands. 
-
-All agents are in a poll loop reporting to the Server what has happened (possibly including 'nothing') and asking the Server what to do next (which might be 'nothing').
-
-* Where the agent is acting for the server to control a human, or a projected display to provide information to a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server. 
-
-* Where the agent is acting for the server to control program that has no API but a GUI intended for a human, the agent is a Javascript program running in a browser in a SetTimer/Ajax loop reporting to the server, and handshaking with an AutoHotKey program that  observes and controls the GUI.
-
-* Where the agent is acting for the server to control the Allen-Bradley PLC, the agent is a Java daemon  running in the server that chats through a JNI interface to a C program that chats to a device driver written in C that chats with the PLC using an Allen-Bradley private protocol.
-
-* Where the agent is acting for the server to control the Zund Cutter, the agent is a Java daemon that chats using HPGL over TCP/IP to the cutter.
-
-In all cases the agents activity is canonicalized to to "this happened; what shall I do now?". We use the power of Java to act as the Traffic cop that can talk to anything it needs.
-
-Therefore the operation of the Server in response to an Agent Poll is
-
-1. Record what happened in its 'state of the factory'
-2. Decide what to do next by interogating the now current state of the factory.
-3. Record the decision of what to do next, into the state of the factory so that appropriate agent will know what to do in due course.
-4. Construct, from the State of The Factory, the instructions for the agent that asked, for it to do what the server wants done next by that agent.
-
-All of the four steps are  writing to or reading from the Server's record of the State of The Factory.
-
-The server may, at times, have to be rebooted, or the application software may get restarted, but the physical Factory cannot be re-booted. We don't have the luxury of switching it off and switching it on again. Even if the power goes down, the pieces of cloth that are in totes, perhaps partially sewn, and totes on the conveyors, and will still be in their positions after the power outage, or a server reboot or an application restart. We don't scrap the work-in-progress nor send them all back to their starting positions, un-sewing the seams and joining back the pieces into a whole roll.
-
-Therefore it is obvious that the Server's state of the Factory is maintained in non-volatile storage.
-
-As the SQL statement at the beginning of this section makes clear, the database engine's native functionality is incredibly powerful in executing the operational decisions for the factory, with great flexibility and real-time optimization.
-
-An early version of this software used Java to walk through the processing of an Agent poll. It rapidly became obvious that the Java code was almost exclusively marshaling and unmarshaling of java variables into SQL values. Therefore we moved the entire processing into a SQL Procedure, which executes the 4 steps enumerated above. 
-
-And so the entire manufacturing operation software is described by this:
-
-> fixme: draw a picture.
-
-However, this is the process for manufacturing garments. Before we can do that we have [to work out what we should manufacturer](OPM-Ingestion-Process), which is where [Apps For Work](Apps-For-Work) quite literally come into the process.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[OPM-Ingestion-Process](OPM-Ingestion-Process) 
-The purpose of the [OnPointManfacturing Factory](On-Demand-Manufacturing-Factory) is to manufacturer garments represented as a [Digital Product](The-Digital-Product), and more specifically the file format we call an [App-For-Work](Apps-For-Work).
-
-The content of the A4W that is delivered to an On Demand Factory should not be specific to the particular factory it is delivered to. The ingestion process is the set of steps translating from what the product should be into how this particular product should manufactured using the specific supplies, tools and people available to this factory.
-
-While no two factories will be identical (even identical factories aren't identical the moment they take on workload), we should expect that the types of operations performed in the ingestion process would be similar, and typically be composed out of existing programming, possibly with factory-specific parameter values. This programming is in the form of Apps For Works functions.
-
-The OPM Ingestion process starts with as instance of an [Apps For Work Manager](A4W-Managers) subclassed to notice registering Apps-For-Work and push them through the Ingestion Process, which means successively applying [Apps-For-Work Functions(Function-Parts-and-Apps-For-Work), in a sequence specified using [Part piping](Function-Part-Piping)  to add content to the A4W that is needed to manufacture the garment in this particular factory at this time.
-
-These functions are currently OPM specific functions, but this in the place in the process where third party Apps4Work functions would get inserted.
-
-For example, imagine that a Garment carries the semantic for a Part within the garment that "This part is a collar". Collars can either be made on a Collar machine, or can be sewn from parts. A given factory instance may or may not have a collar machine, and one collar machine might require different instructions from another collar machine. An enterprising App programmer might create an A4W that decomposes the "Collar" into the pieces and seams that are reuired to make the collar; another might construct the specific instructions to operate a specific type of collar machine.
-
-These Apps would be executed in the ingestion process driven by OPM's [Apps For Work Manager](A4W-Managers).
-
-In the current implementation of the [OPM factory's software](OPM-Software-Structure), in which the operation control of the manufacturing is performed by SQL programming, the end of the OPM managers ingestion process is to pass the JSON of the final A4W to SQL. The JSON represents a complete but static (unchangeable) representation of the garment to be manufactured.
-
-The general information flow in OPM is
-
-1. Do house-keeping for the new orders. (Record that they exist, due dates, etc.)
-
-2. Manu Explosion. An Manu is the unit of manufacturing. It represents that pieces that will go into one tote at the beginning of the manufacturing process (after cutting). The degenerate case is that a manu is equal to a item for sale that the customer purchased in an order, but the general case is that she ordered several different items, in various quantities, and for items that may be composed of several garments (eg. a pants suit is a jacket and pants), that are composed out of several fabrics (which, obviously, can't be cut out the same roll of cloth, and therefore will initially go into a different totes). The manu explosion "explodes" the order into all of the manus required.
-
-3. Product Specification translation. This translates the external specification of the product into internal specification of the product. The target specification is  whatever is called for by OPM designers and the tools that they used internally from whatever external designers used. In the origins of OPM this required human intervention for a class of product, which creates data needed for production and data for the translation process (which happens without human intervention). The purpose of Apps4Work is, from the manufacturing point of view, to eliminate this manual intervention.
-
-3. Operations compilation. Each manu is attached a list of operations that must be performed sequentially on this particular manu for manufacturing. This defines the particular type of machine and/operator that is required to perform the operation and variable parameters for that operation that are specific to this manu. It does not define the specific machine or operator since that will be chosen in real time, just in time.
-
-4. Pre-manufacturing testing. When the manufacturing process involves the used of software tools that are opaque (have no API at all, including none that can interrogate the tool) the system is forced into brute-force testing by running the step in advance to check for success. Failure of pre-manufacturing testing allows the manu to be put aside while waiting for the humans, and other production to continue.
-
-3. Manufacturing Planning. Given the set of all Manus that have not started manufacturing, the server plans that relative priority for manufacturing them. The prioritization is:
-
-    1. [Order Completion controller](Order-Consolidation). This is special prioritization overriding all other considerations, including manual override, in certain circumstances to prevent the factory deadlocking.
-
-    2. Manual override. This permits the humans who think they know better than the automatic planning to act on their gut. This usually screws things up which prevents further occurrences.
-
-    1. Promised Completion Date/Time.  For the On Demand Business this is always the number one priority. If the system isn't delivering product on or before the committed time, it isn't an On Demand Business. But there are two important additional considerations that prevents the prioritization being simply FIFO and allow other prioritazatin considerations to show throught.
-
-        1. The promised Completion Date/Time can be (and almost invariably will be) quantized. For example, shipment trucks leave the Factory at fixed intervals. All packages leaving the Factory on the same truck are shipped at the same time (Well Duh!), so differences in the promised date/time for two orders that result in the orders being shipped on the same truck are irrelevant. Therefore the promised date/times can be quantized to the times that shipment trucks leave.
-
-        2.On Demand Factory can [base-load](Base Loading On Demand Manufacturing). This results in some proportion of the throughput of the factory having promised date/times that are longer out than "now".
-
-    2. Fabric. It consumes less cloth and less cutting machine time if multiple manus are cut at once. Since I have [yet](On-Demand-Printing-of-Fabric) to find a way to cut blue pieces and red pieces out of the same roll of cloth, we group together manus with same fabric requirement. 
-
-    3. Order. Keeping manus from the same customer order together, other things being equal, reduces likelihood that the [Order Completion controller](Order-Consolidation) will take command.
-
-    4. order group. (which is in effect the unquantized promised date/time). This keeps manus of orders from the same group together, other things being equal.
-
-4. Realtime Manufacturing control. This is, in essence, [this SQL statement](OPM-Software-Structure). But hidden in the details of that statement, primarily in `[a expression for the priority for what is best to do next if there is a choice]` is dynamic scheduling of the factory's work load. The reasons for doing this are:
-    1. The availability of equipment and operators.
-    2. Optimization of the sequence of operations performed by a machine, in particular, a thread change or other change in operation parameters for the machine that requires set up time, decreases that throughput of the machine and operator. Therefore, other things being equal, it is better to process operations require the same thread or same value of the setup parameter.
-    3. Bottleneck management. The business requirement is to operate the factory as efficiently as possible, and human instinct is to observe idles resources and feed them work to do. As usual, human instinct is wrong. You cannot increase the throughput of the factory by feeding work appropriate to underutilized resources. All that does is increase the backlog behind the bottle-necked resources. All focus on increasing the throughput should be on relieving the bottleneck. If possible re-deploy the underutilized resource to help with the bottleneck operations. Given knowledge of the flexibility of the resources this can be done automatically. Though humans, given control, usually deadlock the factory.
-    3. Adherence to manufacturing priority. The optimization of work through cutting is largely based on fabric type. Some of the optimization through sewing is based on thread color. Often manus with the same fabric have different threads, especially when thread is used as highlighting, or used to attach contrasting items like buttons or trim. And manus with the same fabric and same thread do not necessary have the same manufacturing priority (eg promised date). And even if all those factors match, they may belong to different orders, and should be completed one order before the other to limit [factory deadlocks](Order-Consolidation).
-
-The difficultly in performing Realtime Manufacturing control in the current, conveyor based, OPM factory is that the PLC doesn't ask the right question. 
-The PLC sees at a tote and asks "what shall I do with this tote?". A better question would be "which of the totes that are waiting for operations shall I send to where?". A simple minded server response might to the question asked by the PLC might send a low priority tote to the bottle-necked resource and be forced to send the next tote, which might be high priority and require the same resource to the wait list.
-
-It is obvious that an [autotote](Autototes) implementation would not have that problem. The server would know that it has a crowd of autototes waiting for work, and would send the one that it chose to the workstation that it chose. The PLC can't do that because it can only see the one tote that just passed under the reader and it can only route that one tote.
-
-But programming can fix this, not unlike how programming turns "pull" protocols into "push" protocols.
-
-The server maintains a list of the manus, and the totes they are in, that are "in play". 
-It determines among them the importance of getting their work done. It has operational parameters which are the number of totes that it can keep on the conveyors without deadlocking or crashing (the extreme limit) and without degrading performance (the practical limit) and without starving the machines (the lower limit). 
-It identifies the totes up to the practical limit that are the highest priority. 
-Lower priority totes are not dispatched to do work, but are side lined. 
-Before the total number of totes gets to the deadlock limit it discards low priority totes send them to the inactive tote store. 
-It tracks high priority totes in case they get lost (humans!), or otherwise stuck in the system. 
-It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Completion) to prevent deadlock.
-This may cause a flood of low priority manus to come in also, but they not will be dispatched for work, and likely will be sent straight to the inactive queue.
-
-Before the number of totes that are in play falls below to operation minimum, the system calls for the next higher priority totes to be released from the inactive store.
-In the current OPM implementation the entry to and exit from the inactive store requires human intervention and is therefore error prone. 
-(By definition, since the system is calling for action when it cant keep the totes in a mechanically controlled state).
-Typical human failure modes are
-1. Not doing the action when called for.
-2. Removing the wrong tote
-3. Replacing the wrong.
-4. Unable to find the right tote.
-
-The first is mitigated by alerting the humans, with an escalation path, and then, of necessity, handling the cascading overload of the system which will in due course, at its limit,  stop all production. That will be noticed.
-
-The second is mitigated by sending the totes to a unique place and stopping them there. 
-And it is corrected by the system noticing the absence of a high priority tote.
-
-The third is fail-safe. A lower priority that is placed on the system, will to back to the active store.
-
-The system can provide only limited help for the fourth human failure mode. 
-It can report to the human where the tote was last seen and last sent to. 
-This helps especially if it was not sent the inactive store. 
-But the inactive store is necessarily human organized and cannot be seen by the system.
-The system can assist the organization, by for example, instructing the human to put inactive totes in named piles and to retrieve the whole of the pile by name, using the fail safe behavior.
-
-
-It considers
-
-
-> fixme. more?
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Order-Consolidation](Order-Consolidation) 
-
-[Bill Barnes](Bill-Barnes), the veteran of the Ingram and LSI conveyor system, and the honcho for OPM's hardware engineering told me, emphatically, that "Order Consolidation is always done by Humans".
-
-I have a fairly deep education is physics, a slim education in law, and some in economics, but I can't find any law of physics, law, or economics that says "Order Consolidation must be done by Humans".
-
-But there is a law (or there should be) "Don't ignore the advice of people who have been doing something successfully for years and not got fired". .... at least not until you have figured out what they are talking about.
-
-So, naturally, I ignored his advice. I twisted Kirby's arm to build a conveyor system capable of doing automated order consolidation.  
-I also built an emulator of the conveyor system so that I could find out whether it worked. And I did find out. And it didn't work.
-
-Unfortunately Kirby didn't wait for emulator before building the real thing. 
-(And, anyway, he wanted an emulator that would show CGI of the working system; 
-I wanted an emulator that would do math and prove something.)
-
-My emulator deadlocked soon after I first ran it, which was just a few days before the real system deadlocked for in exactly the same way.
-
-## Deadlocking
-![deadlock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbimCwysYL20VFu2voqcN6L-iNk59-k-NnC0q6ZUmKprigY8lb)
-A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
-give precedence to cars that are already on the roundabout over those trying to enter. 
-
-One of Bill Barnes skills is designing conveyor systems that don't deadlock. Obviously that simple brain deadlock is handled like a roundabout. But the complex interconnecting conveyors create far more, and more subtle, opportunities for deadlock, all of which are prevented by Bill's design and [Michael's](Tribute-to-Michael) PLC programming. (Thank you, Bill and Michael).
-
-## So Why did it deadlock?
-The core problem is that the totes aren't independent of each other. As far as Bill's engineering and Michael's programming is concerned each tote is independent and should flow around the conveyors to their server-determined destinations without deadlocking, or crashing.
-
-But totes are part of an order, and an order isn't complete until all of the parts are complete.
-
-The problem was Order Consolidation: accumulating all the totes that make up an order, before sending the order, the whole order, and nothing but the order, to shipping.
-My clever automated order consolidation deadlocked the factory.
-
-Except that it didn't, but it looked like it did.
-
-It looked like the problem was in order consolidation. It looked like we had bungled the calculation of the number of totes we needed to store that were for incomplete orders. 
-From which I deduced a few things:
-
-1. Almost any problem in the factory can be apparently solved by getting more totes.
-
-1. Whenever the factory operations staff are calling for more totes, they usually aren't solving the problem.
-
-1. The reason that _"Order Consolidation is always done by Humans"_ is that humans don't have a hard limit on the number of totes that they can store. They can always find a nook or cranny to stuff another tote in. Whereas the automated system had a hard limit. It can store N totes; it can't handle N+1.
-
-1. The one problem that getting more totes does not solve, is actually finishing and shipping orders. More totes just increases the amount of unfinished orders. With an automated work dispatching system the system produce more and more incomplete orders for ever ... just like my emulator did when I gave it an infinite supply of totes.
-
-I have noticed a pattern of behavior of the factory operations staff: They look at problems. They study problems. They try to figure what is causing the problem. This is not always the right thing to do.
-
-An example:
-> fixme sidebar the example
-
-Totes that were on the brain and supposed to be diverted on to a rib, were either not being diverted or crashing into another tote and blocking the conveyor. The staff studied the divert device in detail. They looked for obstructions preventing the smooth flow of the totes. They found everything apparently operating as it should. They were baffled.
-
-I looked at the problem differently. There were two totes crashing into each other (and jamming the flow) because there were two totes close enough to crash into each other (Well Duh!). Being too close together would prevent the divert accurately sending the right tote down the rib. It can't see the difference between two totes.
-
-So I why are the two totes too close together, or more usefully, what mechanism is supposed to keep them apart. So I look back in the process to find a problem that is causing the symptom. The staff's natural inclination is to intensely study the symptom.  The preceding process is the bar-code reader, but it can't function on totes that are too close together. A closely following tote can hide in the laser-shadow of the tote in front. There is a failure mode in conveyor systems called "Mule Training" where an unlimited number of totes can successively hide in the shadow of the one in front.
-
-So the bar-code reader wasn't the cause of the problem, it was a victim of it. 
-So I look back in the process to find the mechanism that keeps the totes apart for the benefit if the bar-code reader. This is an accumulator that is controlled by the PLC to release totes at no less that a certain fixed interval so that the reader can see each tote as a distinct bar-code. It was letting two totes go together. So it was the problem? No, it was letting totes go because the waiting tote got hit by an incoming tote. The meant the accumulator behind the wait point was not working correctly, which turned out to be because it had a stuck mechanical part that was not stopping the totes when it should.
-
-> fixme end side bar
-
-So instead of looking the failure in the Order Consolidation process, I looked back up the factory process to find what is giving order consolidation a hard time. 
-And I found the real problem.  
-And like all problems the answer is completely obvious, once you have found it.
-
-> fixme sidebar. I once lost my wristwatch. I found it six months later in the weeds by a gate, most likely having been knocked off by the lead-line of one of the handful of horses I regular lead through that gate. Of course my wife asks "Why didn't you look there first?"
-> end sidebar
-
-And the problem is that orders obey the rule of pipeline. "What goes in, is what comes out", or in this case, what does not go in, does not come out. What was not coming out is "completed orders", and that was because completed orders weren't going in.
-
-Picture this, for example. We have a backlog of orders some of which contain garments in different colors (different fabrics), say Blue and Red. The cutting is most efficient in fabric utilization if it does lots of same fabric together. The cutter throughput is better if it avoids fabric changes (mounting a different roll of fabric takes time). Sewing machines throughput is better if we avoid thread changes.
-So all the factory throughput optimizations favor keeping doing blues and delaying reds until later. Even "promised dates" don't break the optimization if they are all the same.
-So the manufacturing part of factory works at maxmimum speed spitting out blue garments into order consolidation, who is getting drowned in blue garments while  hoping that some day someone will send a red garment so that it can finish an order.
-
-Therefore the factory planner (software!) has sometimes to put aside some or all its optimization in favor of scheduling work simply to finish orders.
-
-The [Order Consolation Controller in the OPM Ingestion Process](OPM-Ingestion-Process) monitors plans predicting how many incomplete orders are "in play", and, when necessary alerts the plan, overriding all other considerations including human direction, in order to prevent Order Consolidation being overwhelmed and the factory deadlocking. 
-
-And so we actually ship orders.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) 
 > fixme add summary of this chapter
 
@@ -10786,7 +10776,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 17:33:34 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 17:43:09 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10833,11 +10823,11 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (186 words 1 FIXME)
 1. [Network-Effect](Network-Effect)  (391 words 0 FIXME)
-1. [Early-Adopters](Early-Adopters)  (469 words 1 FIXME)
-1. [The-Project](The-Project)  (316 words 0 FIXME)
+1. [Early-Adopters](Early-Adopters)  (472 words 0 FIXME)
+1. [The-Feedback-Loop](The-Feedback-Loop)  (313 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
 1. [Priming-The-Pump](Priming-The-Pump)  (288 words 0 FIXME)
-1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1238 words 1 FIXME)
+1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1237 words 0 FIXME)
 ## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  (21 words 1 FIXME)
 1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
 1. [The-Role-Of-3D](The-Role-Of-3D)  (221 words 1 FIXME)
@@ -11040,7 +11030,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 17:33:34 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 17:43:09 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11154,6 +11144,7 @@ b.	Online
 1. [The-Big-Problem](The-Big-Problem)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
 1. [The-Digital-Product](The-Digital-Product)
+1. [The-Feedback-Loop](The-Feedback-Loop)
 1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
@@ -11164,7 +11155,6 @@ b.	Online
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)
 1. [The-Picking-Problem](The-Picking-Problem)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
-1. [The-Project](The-Project)
 1. [The-RBT-System](The-RBT-System)
 1. [The-Role-Of-3D](The-Role-Of-3D)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)
