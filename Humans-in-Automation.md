@@ -13,9 +13,9 @@ In some cases this means they're doing their level best to screw it up.
 
 It's not their fault. It's not their job to understand the automation technology. An example: the PLC sends totes on a conveyor belt and diverts it at branches in the conveyor  at places known as Diverts. The PLC's definitive knowledge of what tote is where is rather limited. It only knows for certain where at tote is where there are automatic barcode readers.
 
-At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but which tote it is. Since conveyors work fairly predictably so the PLC determines which tote broke the beam knowing the speed of the conveyor and the order and time that it sent the tote. 
+At other locations there are IR beams that are broken by a tote passing, which inform the PLC that there is a tote but _not_ which tote it is. Conveyors work fairly predictably so the PLC determines which tote broke the beam by knowing the speed of the conveyor and the order and time that it sent the tote. 
 
-So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it next hits the next bean either it wont know what tote it is or it will believe that is a different tote and may send it to the wrong place. 
+So when a human decides to pick a tote off the conveyor belt study it's content for a few seconds and then put it back she has destroyed the plc's knowledge of where that tote is. When it hits the next bean either the PLC wont know which tote it is, or it will believe that is a different tote, and may send it to the wrong place. 
 
 My dog learn that she could have the house door opened for her if she jumped up at the window next to my desk.
 She also learnt that it only worked if she danced a little circle on her path between the window and the door. Without the circle the door would not be opened by the time she got there. Only if she performed this act would the dog god open the door when she got there. Of course this was really due to the time it took me to get from my desk to the door. But the ritual dance was a fixed part of her behavior. 
