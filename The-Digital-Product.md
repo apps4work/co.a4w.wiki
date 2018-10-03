@@ -12,7 +12,9 @@ These are fictions in the mind of programs. Everything in computing is fictitiou
 
 These are very useful fictions. They create a world view for users who are unconcerned about and don't know about the realities that are underneath them. They are really fictions in the mind of people, deliberately placed there by cunning programmers.
 
-Suppose an A4W is the fiction that there exists a digital product. The part interface is the programming mechanics that enable programmers to create that fiction.
+We suppose the existence of a thing that is "the digital product". We have called it the STP, but now we call it an A4W (App For Work).
+
+An A4W is the fiction that there exists a digital product. The `Part interface` is the programming mechanics that enable programmers to create that fiction.
 
 You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^1]
 
