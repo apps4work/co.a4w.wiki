@@ -32,7 +32,7 @@ As it turned out, there was always a reason. Some special case, or some problem 
 At best it is a very tedious job; at worst it as reliable as a human.
 And it causes "creeping manualization".
 
-> fixme sidebar
+>sidebar
 >"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates >the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require >the entire process to be manually.
 
 So the rules that we should have followed are
