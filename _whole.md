@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 14:29:35 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 14:37:39 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -2554,6 +2554,114 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+# FILE:[Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) 
+
+We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
+
+The collection of information that connects to the CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) - is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email,  or a zip file of computer files that can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
+
+So the Zip file of files about one product was our starting of the digital definition of the input to automated manufacturing.
+
+This is where we went perversely wrong. We thought we were doing automation just like everyone else in the industry was doing automation, but we were wrong. Everyone is automating the traditional manufacturing industry - which acutely cost-focused, very low-cost (by using low cost labor), and optimized to long run manufacturing. Very large quantities of identical products. We were automating On Demand Products. On Demand Products are quantity-of-one products. On Demand Products sell on their uniqueness and immediacy - What the customer wants, how they want them, when they want them. On Demand Product manufacturing competes a long run manufacturing not on cost but on value.
+
+But On demand Products require that the "Tech Pack" be handled entirely by computers without help from humans. The help is not affordable, and should be unnecessary. We envisaged that the Tech Pack Pack zip file would contain exactly as it does now, but, in addition,  sufficient information to identify its parts without human intervention. The zip file must contain some form of "directory" and there must be some convention where the directory is to be found. We call such a zip file a "Super Tech Pack". It might contain, for example, an ASTM DXF file of the pattern pieces, and the directory would identify the file and that is was an ASTM dxf. It might contain a JPEG picturing the fabric, and a JPEG of the final product, and the directory which was which.
+
+We observed that the kind of information and the possible formats of the information is very board and varied, and increasingly so over time. We observed that data formats such as the DXF was a constraint of the information that can be contained. We observed that any need to include information that was pre-planned would present a problem. Therefore the directory itself - which just another data file - will itself become a constraint. Therefore we determine that the directory should be a Program, rather than a data file. The directory would a be program that knew where things were kept and what format they were in and could mediate between the content and the program that consumes the content. We called such a tech pack a Smart Tech Pack (STP) reflecting that fact that it had "smarts" in it.
+
+Being a ZIP file that contains data and programming isn't good enough. A program is no use unless it can be run. Given that we are trying to automate the entire process we don't want the process of installing or running a program to be manual, or at least no more manual that desired human intervention for control.
+
+There is a model of a complex computer system into which programs can be introduced and become operation trivially easily: Apps on a Smart Phone. A lay person can find (from the Play Store or iTunes) an App, choose it, install it, grant permissions and run it, and it has been done more a quarter trillion times. (Google reporting, for example of the order 100 billion App downloads per year). A lay person doesn't know what is happening and may think that a App is something trivial and a Smart phone a simple computer system. If is not. It is a complex operation of a sophiscated program on a powerful and complicated computer.  It is easy to have an "App for it" because it has been made easy.
+
+Our goal is to make it as easy as that for Apps for work and as it is for Apps on your phone, and therefore adopted the term _**"Apps For Work"**_ to convey that notion.
+
+Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
+
+**You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Algorithms](Algorithms) 
 
 Consider these two numbers, stored in a computer, (let's pretend computers use decimal; and, techies, tolerate my slight simplification):
@@ -3312,24 +3420,23 @@ So our fundamental vision of the automated Factory is not the science fiction bl
 
 I am going to solve this problem in the way that mathematicians solve problems:
 
-> Assume the problem is solved
+```
+Assume the problem is solved
+```
 
-For programmers, this is actually how you write recursive solutions to problems.
-> fixme me side bar
-
-Trivial example. How to write a function F(n) to calculate N factorial.
-1. _Assume that I have function F(n) to calculate N factorial_.
-2. How can I use that? I can calculate N factorial as N*F(N-1).
-3. Ergo: my function is  F(int N){return N*(N-1);}
-4. Now the edge cases: how do I get started and how do I stop. In the case starting is not a problem, but stopping is.
-5. F(int N){return if(N<=1) return 1; else return N*(N-1);}
-6. job done.
-
-> end side bar
-
-For those who think this a joke, it isn't. In math is it "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
+For programmers, this is actually how you write recursive solutions to problems.[^1]
+>sidebar[^1]: 
+>### Trivial example of solving a problem by assuming that you have solved it.
+>How to write a function F(n) to calculate N factorial.
+>1. _Assume that I have function F(n) to calculate N factorial_.
+>2. How can I use that? I can calculate N factorial as N*F(N-1).
+>3. Ergo: my function is  F(int N){return N*(N-1);}
+>4. Now the edge cases: how do I get started and how do I stop. In the case starting is not a problem, but stopping is.
+>5. F(int N){return if(N<=1) return 1; else return N*(N-1);}
+>6. job done.
 
 
+For those who think this a joke, it isn't. In math it is "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
 
 So, suppose the problem is solved. Every garment specification contains not only the geometry of the pieces but also the construction information. So it can be drawn in 3D or made into a garment without any additional information - without any human intervention.
 
@@ -6480,6 +6587,35 @@ Depending on the economics and charging specifications of the batteries, it woul
 
 
 
+# FILE:[Autotote-Factory-Initialization](Autotote-Factory-Initialization) 
+An essential element of the objective of the autotote is that it is cheap, which goes hand-in-hand with it being a high volume product.
+
+
+For the auto tote to be a high volume product the deployment of autototes in a factory has to be as simple as possible.
+
+An autotote has mechanisms that can be used to do this. It knows where it is in the factory it knows when it's about to bump into something and it can locate a Target point if it's near it. 
+
+Initially it may know where it is, but it does not know where the factory is or where the targets are. The expensive, hard, way to get that information is for a human to configure it. The cheaper way is to let the autotote use the mechanisms it has to discover the factory layout and the targets.
+
+The infrastructure necessary in a factory to deploy is enough pies in the sky to cover the space, and targets each defined by the small laser beam.
+
+The next problem is providing the system with enough information to be able to route the autototes across the factory, without hit obstacles, and to any defined target.
+
+This can be done by a discovery process. A single Autotote in a special discovery mode can use the existing Hardware to create a map of the factory. 
+
+Left alone and prevented from escaping the factory the discovery Auto toad would move around the factory essentially at random, and probably rather slowly, encountering and mapping out areas that it can't go, and spotting and remembering the position of targets. 
+
+The PIs in the Sky would spot the discovery Autotote and align their sections of the factory using the points where the autototes appears in more than one PI in the Sky's view.
+
+The results of the discovery would be a map that could be presented to a user who would label the targets. She might also declare zones that are physically open to the autototes to be forbidden, and perhaps give hints tohe traffic management about where autototes ought and ought not to go.
+
+Customisation of the system should be limited to the process that says when and where a tote should be taken.
+
+There are plenty of opportunities for new algorithms. For example the definition of a distribution center is that it takes in packages remixes them and send them out. 
+
+The process for storing incoming packages it could be as simple as take it from the incoming point and put it somewhere. The process for retrieving them is go get it from wherever you put it and take it to the processing area. The intermediate placement positions are irrelevant as long as the system remembers. And the system can remember a lot more complicated or arbitrary placements then a system that requires humans to fetch them.
+
+In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
 # FILE:[OPM-Software-Structure](OPM-Software-Structure) 
 > fixme: YES I intend that his level of technical gorp be in the main body of the book.
  
@@ -10813,7 +10949,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 13:46:53 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:36:50 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10832,7 +10968,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (480 words 1 FIXME)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1076 words 0 FIXME)
-## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (0 words 0 FIXME)
+## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (2 words 1 FIXME)
 1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  (1854 words 0 FIXME)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
@@ -10841,8 +10977,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
 1. [Strategy](Strategy)  (1466 words 0 FIXME)
+1. [The-Digital-Product](The-Digital-Product)  (1358 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [The-Digital-Product](The-Digital-Product)  (1347 words 1 FIXME)
+1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (857 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
@@ -10850,7 +10987,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1270 words 2 FIXME)
-1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (774 words 2 FIXME)
+1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (779 words 1 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (746 words 3 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (186 words 1 FIXME)
@@ -10891,6 +11028,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
 1. [Autotote-Charging](Autotote-Charging)  (878 words 0 FIXME)
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 1. [OPM-Software-Structure](OPM-Software-Structure)  (866 words 2 FIXME)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
 1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
@@ -10931,9 +11069,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (723 words 117 FIXME)
+1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (310 words 0 FIXME)
+1. [index](index)  (314 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10943,7 +11081,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Matthews-Take](Matthews-Take)  (2455 words 0 FIXME)
 1. [Dave-Pullin](Dave-Pullin)  (478 words 0 FIXME)
 ## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  (2 words 1 FIXME)
-1. [History-of-the-name](History-of-the-name)  (857 words 0 FIXME)
+1. [History-of-the-name](History-of-the-name)  (1 words  FIXME)
 1. [Value-Proposition](Value-Proposition)  (658 words 0 FIXME)
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)  (3795 words 1 FIXME)
 1. [FAQs-Big-Picture](FAQs-Big-Picture)  (750 words 0 FIXME)
@@ -11067,7 +11205,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 13:46:53 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 14:36:50 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11076,6 +11214,7 @@ b.	Online
 1. [Appendix](Appendix)
 1. [Apps-For-Work](Apps-For-Work)
 1. [Autotote-Charging](Autotote-Charging)
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
 1. [Autotote-Prototype-1](Autotote-Prototype-1)
 1. [Autotote-Prototype-2](Autotote-Prototype-2)
 1. [Autotote-Prototype-3](Autotote-Prototype-3)
@@ -11178,6 +11317,7 @@ b.	Online
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)
 1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)
+1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)
 1. [The-Big-Problem](The-Big-Problem)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
 1. [The-Digital-Product](The-Digital-Product)
@@ -11764,7 +11904,6 @@ More interestingly, as physics fan, I discovered the Richard's doctorate adviser
 
 
 
-# FILE:[History-of-the-name](History-of-the-name) 
 # FILE:[Value-Proposition](Value-Proposition) 
 
 More than 35 years ago Autodesk developed and introduced what was considered a ‘new’ file extension

@@ -40,8 +40,7 @@ Chapter-2-The-Solution
 Strategy
 The-Digital-Product
 The-Production-Process-diagram
-
-
+Tech-Packs,-STPs-and-Apps-For-Work
 
 Algorithms
 eco-systems
@@ -99,6 +98,7 @@ Autotote-Prototype-3
 Autotote-Prototype-3
 Autotote-Sensor-Challenges
 Autotote-Charging
+Autotote-Factory-Initialization
 
 OPM-Software-Structure
 OPM-Ingestion-Process
@@ -163,7 +163,6 @@ Dave-Pullin
 
 Chapter-of-stuff-that-needs-to-find-a-place
 
-History-of-the-name
 Value-Proposition
 Frequently-Asked-Questions
 FAQs-Big-Picture

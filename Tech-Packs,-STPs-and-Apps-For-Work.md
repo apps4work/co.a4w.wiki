@@ -107,6 +107,6 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 ***
-[Prev: Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) \| History-of-the-name \| [Next: Value-Proposition](Value-Proposition)  
-Referenced by  [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) | [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [index](index) | [Network-Effect](Network-Effect)  
+[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| Tech-Packs,-STPs-and-Apps-For-Work \| [Next: Algorithms](Algorithms)  
+Referenced by  [Contents](Contents) | [index](index) | [The-Production-Process-diagram](The-Production-Process-diagram)  
 

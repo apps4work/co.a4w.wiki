@@ -73,6 +73,6 @@ understanding of our mission and the .STP by reviewing our FAQ’s and Technical
 
 
 ***
-[Prev: History-of-the-name](History-of-the-name) \| Value-Proposition \| [Next: Frequently-Asked-Questions](Frequently-Asked-Questions)  
-Referenced by  [Contents](Contents) | [History-of-the-name](History-of-the-name) | [index](index) | [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  
+[Prev: Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) \| Value-Proposition \| [Next: Frequently-Asked-Questions](Frequently-Asked-Questions)  
+Referenced by  [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) | [Contents](Contents) | [index](index)  
 
