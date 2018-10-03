@@ -8,13 +8,15 @@ and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - 
 
 At the core the problem is that the industry isn't doing Automated Manufacturing right, in spite of much talk about [The Digital Product](The-Digital-Product); it isn't addressing [the right problem](The-Big-Problem) the right way; 
 
-And the industry is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table) because it focused on cost and not on value. It optimizes it's supply-chain, rather than supplying what the customer wants.
+It is an industry that thinks in terms of the "first round" of technology introduction - [the hardware mindset](Hardware-mindset) - and has yet to grasp the software revolution.
 
-It is an industry that thinks in terms of the "first round" of technology introduction - the hardware mindset - and has yet to grasp the software revolution.
+Software is different. It has [different economics](Economics-of-Software) in that it scales better than anything else while its development costs suffer from vicious dis-economies of scale.
 
-Software is different. It has [different economics](Economics-of-Software) in that it value scales better than anything else while is development costs suffer from vicious dis-econimies of scale.
+The absence of software centric systems approach means industry is [way behind in its product development process](We-Can-Do-Better). 
+It optimizes it's supply-chain, rather than supplying what the customer wants.
+It conceals [value in the supply chain](Value-in-the-Supply-Chain), and as a result the industry is [leaving money on the table and consumers unsatisfied](Leaving-Money-on-the-Table).
 
-And software has it's problems too. We have an inefficient, unsociable, awful  [utilization of programming talent](Utilization-of-Programming-Talent), 
+But software has it's problems too. We have an inefficient, unsociable, awful  [utilization of programming talent](Utilization-of-Programming-Talent), 
 and [terrible tricks for software value appropriation](Getting-Paid-for-Software).
 
 And 
