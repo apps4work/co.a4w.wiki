@@ -31,7 +31,7 @@ But that still wasn't the big problem. That was when I learnt that "Documented D
 
 Why is that a cardinality problem? Why don't other users of cutters with laser pickers have the same problem? Because their markers are used over and over again, thousands of times, manufacturing the same parts (typically not cloth parts) and so they can afford to create -- by hand if necessary -- a unique file to drive the laser.
 
-We use a Marker once; it has to be created automatically, and to have the matching laser-control file created automatically, and the cutter and laser files furnish correctly and in sync to the devices. We do this every few minutes. Long Run manufacturers that use the Laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
+We use a Marker once. It has to be created automatically; to have the matching laser-control file created automatically; and to furnish the cutter and laser files correctly and in sync to the devices. We do this over and over again, every few minutes. Long-Run manufacturers that use the laser picker do it very rarely - typically when they reconfigure their manufacturing production line.
 
 
 
