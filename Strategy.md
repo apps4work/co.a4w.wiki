@@ -93,7 +93,7 @@ When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it
 
 ## Our Strategy
 
-Our strategy is an open competitive Marketplace for tools.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
+Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
 
 Our's is area strategy. We decided **not** to do a lots of things:
 
@@ -104,7 +104,7 @@ Our's is area strategy. We decided **not** to do a lots of things:
 1. NOT to invest in algorithms or tools in the Manufacturing segment, other than the required for our OnPointManufacturing Factories.
 1. NOT to charge for, or seek profit from, interfaces or specifications or licences or programming that we invest in to define the solution or demonstrations or "prime-the-pump".
 
-Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, and powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
+Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, whereas powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
 
 >sidebar![great plan](https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg)
 
