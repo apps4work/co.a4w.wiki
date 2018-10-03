@@ -20,7 +20,7 @@ and [terrible tricks for software value appropriation](Getting-Paid-for-Software
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-And solving problems creates new problem: [The Incumbent Dilemma](The-Incumbent-Dilemma)
+And solving these problems creates a new problem: [The Incumbent Dilemma](The-Incumbent-Dilemma)
 
 
 
