@@ -11,7 +11,7 @@ There are good commercial reasons for this 'size blindness': the size of the She
 
 >Sidebar
 >
->###Cell Size Matters
+>### Cell Size Matters
 >If you guess - sorry, forecast - a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
 >If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
 >
