@@ -41,12 +41,12 @@ The only job of a part is to maintain that association, which includes rememberi
 * ValueTypes should exist in thousands.  null, boolean, number, string, list, map get us started, but point, line, polyline, ...,  garment, machine, helicopter, ...
 
 
-###Geometry related `ValueType`s
+### Geometry related `ValueType`s
 
 Valuetypes.
 
 
-### See [Technical Characteristics of `ValueType` objects](Technical-Characteristics-of-ValueType-objects)
+See [Technical Characteristics of `ValueType` objects](Technical-Characteristics-of-ValueType-objects)
 
 
 
