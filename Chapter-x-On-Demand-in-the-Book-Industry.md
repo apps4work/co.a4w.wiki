@@ -6,5 +6,5 @@
 
 ***
 [Prev: Order-Consolidation](Order-Consolidation) \| Chapter-x-On-Demand-in-the-Book-Industry \| [Next: Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  
-Referenced by  [Contents](Contents) | [index](index) | [Order-Consolidation](Order-Consolidation) | [Technology-Driven-Business](Technology-Driven-Business)  
+Referenced by  [Contents](Contents) | [index](index) | [Order-Consolidation](Order-Consolidation) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  
 
