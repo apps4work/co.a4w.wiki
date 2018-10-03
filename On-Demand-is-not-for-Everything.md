@@ -1,6 +1,6 @@
 ### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
 
-
+You should recognize that:
 * Cable TV didn't replace broadcast TV.
 * Websites didn't replace Cable TV.
 * You-Tube videos have not, and will not, replace the movie industry, or TV content development.
