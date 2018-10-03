@@ -3,7 +3,7 @@ The solution wont make itself. Its needs  this project to get it done. It is a c
 At its core it depends on the [network effect](Network-Effect), and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Having [Early Adopters](Early-Adopters) make data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products, which creates a [Feedback Loop](The-Feedback-Loop).
 
 
-![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
+>sidebar![the project](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw)
 
 
 
