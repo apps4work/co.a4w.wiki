@@ -42,7 +42,7 @@ Is the American Consumer patient and willing to put off gratification to a futur
 
 Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
 
-Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments.
+Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
 
 ### [The Solution](Chapter-2-The-Solution)
 
