@@ -91,6 +91,8 @@ A strategy that depends on secrecy of the strategy is inherently vulnerable. The
 
 When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it's future victims (at least smart ones) knew exactly what trap they were walking into, but could do nothing about it. Worse, doing things that leant against the Microsoft strategy actually hurt them, but had no effect in preventing the establishment of the monopoly, or on the log term negative effects. Their choice was to loose in the short run *and* loose in the wrong run, or just loose in the long run.
 
+## Our Strategy
+
 Our strategy is an open competitive Marketplace for tools.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
 
 Our's is area strategy. We decided **not** to do a lots of things:
