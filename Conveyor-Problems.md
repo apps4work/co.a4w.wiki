@@ -1,4 +1,4 @@
-Conveyor belts as means to flexibly move WIP among production operations leaves a lot to be desired.
+Conveyor belts, as means to flexibly move WIP among production operations, leaves a lot to be desired.
 
 1. They aren't scaled for the problem.
 
