@@ -38,11 +38,13 @@ The-On-Demand-Sectors
 
 Chapter-2-The-Solution
 Strategy
+Algorithms
+Tech-Packs,-STPs-and-Apps-For-Work
 The-Digital-Product
 The-Production-Process-diagram
-Tech-Packs,-STPs-and-Apps-For-Work
 
-Algorithms
+
+
 eco-systems
 Apps-For-Work
 Programming-System

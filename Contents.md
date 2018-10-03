@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:42:18 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:55:33 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -26,14 +26,14 @@
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
 1. [Strategy](Strategy)  (1466 words 0 FIXME)
+1. [Algorithms](Algorithms)  (849 words 0 FIXME)
+1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (859 words 0 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1358 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (857 words 0 FIXME)
-1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
-1. [Why-Java](Why-Java)  (488 words 1 FIXME)
+1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)
 1. [Everything-is-a-NVH](Everything-is-a-NVH)  (226 words 1 FIXME)

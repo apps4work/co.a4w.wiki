@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 14:42:17 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 14:55:32 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -2273,6 +2273,170 @@ Our strategy has potential dis-benefits to the established Garment Industry tool
 
 
 
+# FILE:[Algorithms](Algorithms) 
+
+Consider these two numbers, stored in a computer, (let's pretend computers use decimal; and, techies, tolerate my slight simplification):
+```
+  1000000
+  0000001
+```
+
+Which one represents a million, and which one represents 1?
+
+The answer is "it depends". It depends on the computer you are using. 
+Banks typically use computers for the first number is a Million.
+PCs and phones use computers for which first number is 1 and the second is a one Million.
+
+THis is why when you use your phone to transfer $1, your bank's computer often confuses the request and transfers a $1,000,000 instead.
+
+**No it doesn't!**
+
+***
+There are so called "little Endian" computers and "Big Endian" computers.
+Back in the day this was a big problem (ironically, in the transfer of data from IBM PCs to IBM Mainframes). 
+
+It is no longer a problem. Not because either "little Endian" computers or "Big Endian" computers have been abolished.
+
+Instead when a number is transferred between computers the numbers are, in effect, labelled "little Endian" or "Big Endian" and some tiny little program will swop the order of the bytes so the recipient program does not get confused.
+
+That little program is an "algorithm" - a very simple algorithm, but a very important one. You will notice that it is a useless algorithm unless it is provided with input: the number, it's endianness label, and the endianness of the recipient; and it's output must be used by the recipient, instead of the original number; and to do anything at all it must get control. (Execute!).
+
+Imagine you had to do that manually. Not the swapping of the bytes, but telling a computer that the output file you retrieved from the LIttle Endian computer, needs to be operated on by the byte-swap-algorithm get it ready for the Big Endian computer. There was a day, you would have had to do that. But you don't want to be involved. You want the whole thing taken care of by programs talking to programs. Then, and only then, is the problem no longer a problem.
+
+***
+
+FaceBook, Cambridge Analytica, and the Russians, have Machine Learning algorithms. These are more complicated algorithms. They also require input (stolen personal information); they produce output (placing and content of provocative ads) that must be used; and we have to be stupid enough to give them control.
+
+***
+An algorithm might be as simple as swapping the Human Solutions representation of a pattern piece [which represents the Cut lines as polygon a certain distance (seam-allowance) outside of the piece to a Gerber representation of the piece [which represents the seams as a polygon a certain distance (seam-allowance) inside of the cut lines.
+Of course we could just agree that one or the other is right, but that isn't going to happen, at least not for every possible set of alternatives, or we could just fix it with an algorithm.
+
+As long as we have a system that allows that (even that rather simple) algorithm to get its input, the piece polygon  and the label (HS or Gerber) and what the recipient expects; that causes the recipient to use the output; and it gets control in the work flow, it is far more practical to solve the problem with a program, that to reach a universal agreement of a single form of everything.
+
+***
+A Machine Learning Algorithm might be applied to discovering better products. 
+Target is renowned for it's "Big Data" ability, to shake out nuggets from it's sales and demographic data, to "target" customers with surgical precision. It is slightly less well known that they are a major apparel design and manufacturing operation. 
+Given canonicalised product specification, such as all the dresses designed, manufactured and sold by Target, and the corresponding sales and demographic data, Machine Learning Algorithms should come up with predictions on dress designs that would be prefered by the customers and therefore sell better.
+
+> if the idea that an algorithm can design dresses seems impossible to you, remember that it's just a bunch of numbers. As long it is semantically sensible numbers (not just a bunch of 1s and 0s), discovering correlations between the numbers that present dress and the number that represent sales is no different from using numbers to influence elections.
+
+***
+
+Automation is all about Algorithms. Simple or complex algorithms. It is about using software to replace tedious human actions, or actions that require the processing of too much data, too fast, and too much precision for a human to handle.
+
+Creating an automated system is about connecting algorithms together. Programs talking to Programs. Whether the algorithms are fixing historical accidents (like endians and Seam allowance), or future accidents (Version 2 of something), or enabling a granularity of control - as needed by On Demand Manufacturing - or producing product designs and specifications that can be customized to customer requirements with surgical precision, to create higher value products, it is all about algorithms and our ability to efficiently and effective deploy them, and the ability of algorithm creators to appropriate their share of the value created.
+
+
+
+
+# FILE:[Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) 
+
+We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
+
+The collection of information that connects to the CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) - is traditionally called a "Tech Pack" and consists of anything from a pile of paper to a set of computer files that can be sent in email,  or a zip file of computer files that can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
+
+So the Zip file of files about one product was our starting of the digital definition of the input to automated manufacturing.
+
+This is where we went perversely wrong. We thought we were doing automation just like everyone else in the industry was doing automation, but we were wrong. Everyone is automating the traditional manufacturing industry - which acutely cost-focused, very low-cost (by using low cost labor), and optimized to long run manufacturing. Very large quantities of identical products. We were automating On Demand Products. On Demand Products are quantity-of-one products. On Demand Products sell on their uniqueness and immediacy - What the customer wants, how they want them, when they want them. On Demand Product manufacturing competes a long run manufacturing not on cost but on value.
+
+But On Demand Products require that the "Tech Pack" be handled entirely by computers without help from humans. The help is not affordable, and should be unnecessary. We envisaged that the Tech Pack Pack zip file would contain exactly as it does now, but, in addition,  sufficient information to identify its parts without human intervention. The zip file must contain some form of "directory" and there must be some convention where the directory is to be found. We call such a zip file a "Super Tech Pack". It might contain, for example, an ASTM DXF file of the pattern pieces, and the directory would identify the file and that is was an ASTM dxf. It might contain a JPEG picturing the fabric, and a JPEG of the final product, and the directory which was which.
+
+We observed that the kind of information and the possible formats of the information is very board and varied, and would increase over time. We observed that data formats such as the DXF have been a constraint of the information that can be contained. We observed that any need to include information that was pre-planned would present a problem. Therefore the directory itself - which just another data file - will itself become a constraint. Therefore we determined that the directory should be a Program, rather than a data file. The directory would be a program that knew where things were kept and what format they were in and could mediate between the content and the program that consumes the content. We called such a tech pack a Smart Tech Pack (STP) reflecting that fact that it had "smarts" in it.
+
+Being a ZIP file that contains data and programming isn't good enough. A program is no use unless it can be run. Given that we are trying to automate the entire process we don't want the process of installing or running a program to be manual, or at least no more manual that desired human intervention for control.
+
+There is a model of a complex computer system into which programs can be introduced and become operation trivially easily: Apps on a Smart Phone. A lay person can find (from the Play Store or iTunes) an App, choose it, install it, grant permissions and run it, and it has been done more a quarter trillion times. (Google reporting, for example of the order 100 billion App downloads per year). A lay person doesn't know what is happening and may think that a App is something trivial and a Smart phone a simple computer system. If is not. It is a complex operation of a sophiscated program on a powerful and complicated computer.  It is easy to have an "App for it" because it has been made easy.
+
+Our goal is to make it as easy as that for Apps for work and as it is for Apps on your phone, and therefore adopted the term _**"Apps For Work"**_ to convey that notion.
+
+Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a [network effect](Network-Effect). And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
+
+**You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[The-Digital-Product](The-Digital-Product) 
 ## The Digital Product - Stranger than Fact.
 
@@ -2550,170 +2714,6 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
-
-
-
-
-# FILE:[Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) 
-
-We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
-
-The collection of information that connects to the CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) - is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email,  or a zip file of computer files that can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
-
-So the Zip file of files about one product was our starting of the digital definition of the input to automated manufacturing.
-
-This is where we went perversely wrong. We thought we were doing automation just like everyone else in the industry was doing automation, but we were wrong. Everyone is automating the traditional manufacturing industry - which acutely cost-focused, very low-cost (by using low cost labor), and optimized to long run manufacturing. Very large quantities of identical products. We were automating On Demand Products. On Demand Products are quantity-of-one products. On Demand Products sell on their uniqueness and immediacy - What the customer wants, how they want them, when they want them. On Demand Product manufacturing competes a long run manufacturing not on cost but on value.
-
-But On demand Products require that the "Tech Pack" be handled entirely by computers without help from humans. The help is not affordable, and should be unnecessary. We envisaged that the Tech Pack Pack zip file would contain exactly as it does now, but, in addition,  sufficient information to identify its parts without human intervention. The zip file must contain some form of "directory" and there must be some convention where the directory is to be found. We call such a zip file a "Super Tech Pack". It might contain, for example, an ASTM DXF file of the pattern pieces, and the directory would identify the file and that is was an ASTM dxf. It might contain a JPEG picturing the fabric, and a JPEG of the final product, and the directory which was which.
-
-We observed that the kind of information and the possible formats of the information is very board and varied, and increasingly so over time. We observed that data formats such as the DXF was a constraint of the information that can be contained. We observed that any need to include information that was pre-planned would present a problem. Therefore the directory itself - which just another data file - will itself become a constraint. Therefore we determine that the directory should be a Program, rather than a data file. The directory would a be program that knew where things were kept and what format they were in and could mediate between the content and the program that consumes the content. We called such a tech pack a Smart Tech Pack (STP) reflecting that fact that it had "smarts" in it.
-
-Being a ZIP file that contains data and programming isn't good enough. A program is no use unless it can be run. Given that we are trying to automate the entire process we don't want the process of installing or running a program to be manual, or at least no more manual that desired human intervention for control.
-
-There is a model of a complex computer system into which programs can be introduced and become operation trivially easily: Apps on a Smart Phone. A lay person can find (from the Play Store or iTunes) an App, choose it, install it, grant permissions and run it, and it has been done more a quarter trillion times. (Google reporting, for example of the order 100 billion App downloads per year). A lay person doesn't know what is happening and may think that a App is something trivial and a Smart phone a simple computer system. If is not. It is a complex operation of a sophiscated program on a powerful and complicated computer.  It is easy to have an "App for it" because it has been made easy.
-
-Our goal is to make it as easy as that for Apps for work and as it is for Apps on your phone, and therefore adopted the term _**"Apps For Work"**_ to convey that notion.
-
-Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
-
-**You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Algorithms](Algorithms) 
-
-Consider these two numbers, stored in a computer, (let's pretend computers use decimal; and, techies, tolerate my slight simplification):
-```
-  1000000
-  0000001
-```
-
-Which one represents a million, and which one represents 1?
-
-The answer is "it depends". It depends on the computer you are using. 
-Banks typically use computers for the first number is a Million.
-PCs and phones use computers for which first number is 1 and the second is a one Million.
-
-THis is why when you use your phone to transfer $1, your bank's computer often confuses the request and transfers a $1,000,000 instead.
-
-**No it doesn't!**
-
-***
-There are so called "little Endian" computers and "Big Endian" computers.
-Back in the day this was a big problem (ironically, in the transfer of data from IBM PCs to IBM Mainframes). 
-
-It is no longer a problem. Not because either "little Endian" computers or "Big Endian" computers have been abolished.
-
-Instead when a number is transferred between computers the numbers are, in effect, labelled "little Endian" or "Big Endian" and some tiny little program will swop the order of the bytes so the recipient program does not get confused.
-
-That little program is an "algorithm" - a very simple algorithm, but a very important one. You will notice that it is a useless algorithm unless it is provided with input: the number, it's endianness label, and the endianness of the recipient; and it's output must be used by the recipient, instead of the original number; and to do anything at all it must get control. (Execute!).
-
-Imagine you had to do that manually. Not the swapping of the bytes, but telling a computer that the output file you retrieved from the LIttle Endian computer, needs to be operated on by the byte-swap-algorithm get it ready for the Big Endian computer. There was a day, you would have had to do that. But you don't want to be involved. You want the whole thing taken care of by programs talking to programs. Then, and only then, is the problem no longer a problem.
-
-***
-
-FaceBook, Cambridge Analytica, and the Russians, have Machine Learning algorithms. These are more complicated algorithms. They also require input (stolen personal information); they produce output (placing and content of provocative ads) that must be used; and we have to be stupid enough to give them control.
-
-***
-An algorithm might be as simple as swapping the Human Solutions representation of a pattern piece [which represents the Cut lines as polygon a certain distance (seam-allowance) outside of the piece to a Gerber representation of the piece [which represents the seams as a polygon a certain distance (seam-allowance) inside of the cut lines.
-Of course we could just agree that one or the other is right, but that isn't going to happen, at least not for every possible set of alternatives, or we could just fix it with an algorithm.
-
-As long as we have a system that allows that (even that rather simple) algorithm to get its input, the piece polygon  and the label (HS or Gerber) and what the recipient expects; that causes the recipient to use the output; and it gets control in the work flow, it is far more practical to solve the problem with a program, that to reach a universal agreement of a single form of everything.
-
-***
-A Machine Learning Algorithm might be applied to discovering better products. 
-Target is renowned for it's "Big Data" ability, to shake out nuggets from it's sales and demographic data, to "target" customers with surgical precision. It is slightly less well known that they are a major apparel design and manufacturing operation. 
-Given canonicalised product specification, such as all the dresses designed, manufactured and sold by Target, and the corresponding sales and demographic data, Machine Learning Algorithms should come up with predictions on dress designs that would be prefered by the customers and therefore sell better.
-
-> if the idea that an algorithm can design dresses seems impossible to you, remember that it's just a bunch of numbers. As long it is semantically sensible numbers (not just a bunch of 1s and 0s), discovering correlations between the numbers that present dress and the number that represent sales is no different from using numbers to influence elections.
-
-***
-
-Automation is all about Algorithms. Simple or complex algorithms. It is about using software to replace tedious human actions, or actions that require the processing of too much data, too fast, and too much precision for a human to handle.
-
-Creating an automated system is about connecting algorithms together. Programs talking to Programs. Whether the algorithms are fixing historical accidents (like endians and Seam allowance), or future accidents (Version 2 of something), or enabling a granularity of control - as needed by On Demand Manufacturing - or producing product designs and specifications that can be customized to customer requirements with surgical precision, to create higher value products, it is all about algorithms and our ability to efficiently and effective deploy them, and the ability of algorithm creators to appropriate their share of the value created.
 
 
 
@@ -3052,9 +3052,7 @@ Note that getting data into and out of programming, and getting control to the p
 
 The programming language is an "implementation decision"? No!
 
-Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM.
-
-> fixme. we dont actually know if nonJava will work. insert result of Will's testing
+Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM. A Bleeding Edge trendy languages such as [Scala](https://www.scala-lang.org/) compiles to the JVM and Scala objects and Java objects can be used interchangeably.
 
 So there is an implementation decision to choice among those languages, but it is not a choice among "any langanguare that is compilable to the JVM" .. it is programs that **are** compiled to the JVM.
 
@@ -10949,7 +10947,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:41:00 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:42:18 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10985,6 +10983,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (488 words 1 FIXME)
+1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
+1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)
+1. [Everything-is-a-NVH](Everything-is-a-NVH)  (226 words 1 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
@@ -10999,9 +11000,6 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
 1. [Priming-The-Pump](Priming-The-Pump)  (288 words 0 FIXME)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1238 words 1 FIXME)
-1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
-1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)
-1. [Everything-is-a-NVH](Everything-is-a-NVH)  (226 words 1 FIXME)
 ## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  (21 words 1 FIXME)
 1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
 1. [The-Role-Of-3D](The-Role-Of-3D)  (221 words 1 FIXME)
@@ -11204,7 +11202,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 14:41:00 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 14:42:18 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

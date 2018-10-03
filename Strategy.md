@@ -136,6 +136,6 @@ Our strategy has potential dis-benefits to the established Garment Industry tool
 
 
 ***
-[Prev: Chapter-2-The-Solution](Chapter-2-The-Solution) \| Strategy \| [Next: The-Digital-Product](The-Digital-Product)  
+[Prev: Chapter-2-The-Solution](Chapter-2-The-Solution) \| Strategy \| [Next: Algorithms](Algorithms)  
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
 

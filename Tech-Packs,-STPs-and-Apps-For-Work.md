@@ -107,6 +107,6 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 ***
-[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| Tech-Packs,-STPs-and-Apps-For-Work \| [Next: Algorithms](Algorithms)  
-Referenced by  [Contents](Contents) | [index](index) | [The-Production-Process-diagram](The-Production-Process-diagram)  
+[Prev: Algorithms](Algorithms) \| Tech-Packs,-STPs-and-Apps-For-Work \| [Next: The-Digital-Product](The-Digital-Product)  
+Referenced by  [Algorithms](Algorithms) | [Contents](Contents) | [index](index)  
 
