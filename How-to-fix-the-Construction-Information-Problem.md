@@ -2,24 +2,23 @@
 
 I am going to solve this problem in the way that mathematicians solve problems:
 
-> Assume the problem is solved
+```
+Assume the problem is solved
+```
 
-For programmers, this is actually how you write recursive solutions to problems.
-> fixme me side bar
-
-Trivial example. How to write a function F(n) to calculate N factorial.
-1. _Assume that I have function F(n) to calculate N factorial_.
-2. How can I use that? I can calculate N factorial as N*F(N-1).
-3. Ergo: my function is  F(int N){return N*(N-1);}
-4. Now the edge cases: how do I get started and how do I stop. In the case starting is not a problem, but stopping is.
-5. F(int N){return if(N<=1) return 1; else return N*(N-1);}
-6. job done.
-
-> end side bar
-
-For those who think this a joke, it isn't. In math is it "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
+For programmers, this is actually how you write recursive solutions to problems.[^1]
+>sidebar[^1]: 
+>### Trivial example of sovling a problme by assuming that you have solved it.
+>How to write a function F(n) to calculate N factorial.
+>1. _Assume that I have function F(n) to calculate N factorial_.
+>2. How can I use that? I can calculate N factorial as N*F(N-1).
+>3. Ergo: my function is  F(int N){return N*(N-1);}
+>4. Now the edge cases: how do I get started and how do I stop. In the case starting is not a problem, but stopping is.
+>5. F(int N){return if(N<=1) return 1; else return N*(N-1);}
+>6. job done.
 
 
+For those who think this a joke, it isn't. In math it is "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
 
 So, suppose the problem is solved. Every garment specification contains not only the geometry of the pieces but also the construction information. So it can be drawn in 3D or made into a garment without any additional information - without any human intervention.
 
