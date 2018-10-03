@@ -1,5 +1,7 @@
 > To err is human. To really screw things up requires a computer.
 
+> But really really screw things up, requires a computer and a human.
+
 Anyone engaged in automation needs to understand the role of humans.
 
 ## Humans in the Factory
