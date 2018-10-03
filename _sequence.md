@@ -44,8 +44,11 @@ Tech-Packs,-STPs-and-Apps-For-Work
 
 Algorithms
 eco-systems
-Open-Product-Licence
 Apps-For-Work
+Programming-System
+Why-Java
+Open-Product-Licence
+
 How-To-Get-Paid
 How-to-write-Software-To-Design-Clothes-in-3D
 Construction-Information
@@ -59,9 +62,9 @@ Network-Effect
 Early-Adopters
 The-Project
 Breaking-the-Chain
-Programming-System
+
 Priming-The-Pump
-Why-Java
+
 Why-we-Might-Succeed
 Data-Files,-Programs,-Classes,-Objects
 Canonicalization-of-Data

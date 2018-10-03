@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 14:37:39 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 14:41:00 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -2832,6 +2832,264 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+# FILE:[Apps-For-Work](Apps-For-Work) 
+You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
+
+Our technical objective is for third-party programming (which means any programmer) to be able to fill "gaps" (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be "dropped into " a system as easily as adding a App to a phone. "Apps for Work" to get work done just like Apps for phones get play done.
+
+A technical approach is first to get "data" in to "programming space". This means that a programmer can spend his efforts on doing something useful with the data, and not on locating/accessing/acquiring the data. It means that the [ROI](Economics-of-Software) on that effort can be very much greater because the data available to work on is much greater. It means that "third party programming" could be widely available in a market, rather than necessarily custom provided for a narrow circumstance; it could mean custom programming for a narrow circumstance without cost of education or programming for details of the data used. "Third Party" does not necessarily mean "another company"; it could mean "another dept" or "someone who doesn't have a decade of learning a legacy or specialized data system".
+
+_get "data" in to "programming space"_ means getting "data" to be available a single API, which means a single program execution environment, for which we choose the JVM, because "run anywhere". That limits the programming language to languages compilable to JVM byte code, of which Java is the principle language, but there are dozens of others.
+
+We call this API the _**[Part Interface](The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
+[An A4W file](An-A4W-file) is a file containing such a program.
+
+The intention of the [Part Interface](The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be 
+
+The next problem is to get "data" (created/changed/added by "program") to flow in the next part of the process. Since we have decided that all data is available "through the one API", the "output data" must be available through the same API. We do this by an "Object Wrapper".   The data is provided to a program as a Part Object. That programmer uses that data and changes and adds to it and presents that result as a Part object.  We say the program "wraps" the input Part object (or objects) to present the output as a Part Object. Clearly this can be repeated over and over again with different programs providing successive layers of "wrapping".
+
+Part Wrapping also solves the third problem. A program must "get control" in order to do anything. An automated work flow process means a series of programs getting control successively to work on the data.  A particular work flow process comes about because humans make decisions: someone decides that to use program A, and then program B and then program C.  Programs may also make decisions; perhaps B decides that it is really B1 then B2.  A human may make a decision for a single instance or for instances in general. For example, a human (perhaps a consumer) may choose her Dress Part ("myDress"), and then ask the Thinnerizer program to apply itself to myDress, and now myDress is thinnerised. Or The design dept may decide that Make3Dpicture (program) is always applied after FinalizeDesign (program) and before SignoffDesign (program).
+
+Human decisions are implemented using a program (a user agent program). That program manipulates functions (classes) that work on Parts (classes). The consumer who wants her dressed thinnerized asks the agent program to perform   "new ThinnerizerWrapper(mydress) ". The design depts asks its user agent program  to perform new Signoff(new Make3Dpicture(finalized_design_part)).
+
+btw
+These programs might be rigid in what order things must be done, for two reasons.
+1. It is logically impossible. For example it might be impossible to do "C" after "A" without first doing "B" because B generates information that C requires,
+2. It is accidentally impossible because of implementation decisions. For example, the output of A contains all the information that C needs, but C only accepts that information in the form that B outputs it.
+The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.
+
+Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Programming-System](Programming-System) 
+![Big Picture Schematic](images/big_picture_schematic.jpg)
+
+1. Product data exists in all sorts of files such as DXF, OBJ, JPG. The normal way to send a bunch of files is to collect them into a ZIP file.
+
+2. A program that tries to understand the semantics of those files, needs help to know what's what, for example a directory. But instead of a directory we have a Program P included in the ZIP that knows what's-what. That program makes the content of the zip part available to other programs using a standard interface, the `Part interface`. 
+
+3. "What's What" is two questions. "what is the 'final_product' picture?" means which file is it (answer "/images/p12543_final.jpg") and "What kind of thing is it?" (answer a "jpeg picture"). The `Part Interface` exposes the "what kind of things is it?" by streching the notion is Schema, or Types. Everying is "Typed".
+
+3. There's a standard format for a ZIP file that's and arbitrary collection of files, plus some well defined files including a Program. The format is a WAR (Web ARchive). 
+
+3. A WAR file is a file so you can do things with it that you can do with files, like copy, and delete, or attach it to an email, or download or upload to a webpage (ie a server). It is our "interchange file".
+
+4. There's a particular, very common, type of server, a Web Application Server (WAS), to which you can upload a WAR. When you upload and delpoy the WAR, the WAS runs it's programs in a Java Virtual Machine (JVM).
+
+5. We have defined a simple, built-in way, of a program that is a `Part` to register it's existence within a WAS (if the owner of the WAS permits it, which means the owner made the WAS "Part Aware". Once one Part has found another Part they can talk to each other (ie one Part can find out what data the other Part has) using the `Part Interface`.
+
+6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
+
+7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Why-Java](Why-Java) 
+
+The programming language is an "implementation decision"? No!
+
+Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM.
+
+> fixme. we dont actually know if nonJava will work. insert result of Will's testing
+
+So there is an implementation decision to choice among those languages, but it is not a choice among "any langanguare that is compilable to the JVM" .. it is programs that **are** compiled to the JVM.
+
+The practical reality is that Java is the chosen language for Apps For Work, and it is not an implementation decision. 
+
+The reason for this is that the problem is to get programs to talk to programs, because it is programs that produce data, it is programs consume data, and it  is programs that add-value to data. 
+
+The value that program adds might be coming of out of the head of human, but it is a program that stores that value into data.
+
+The consumer of the data might be a human looking at a visual representation of what the data means, but it is a program that deciphers the data into a that visual representation.
+
+Humans do not look at, write, or change 1s and 0s. Programs do.
+
+It is not a datafile, available for a program to parse into data that it can work with, because that creates two problems and solves none. Making it "available" and "parsing". Making it available introduces humans to the process. I don't want to have to "make available" the data to a program. It's the program's job to get it. And if a program has chosen to serialize the data, and, in doing so, imposes on another program the need to deserialize it (parse it), I - as the human using this system - don't care. That's the programs' job.
+
+So Java is the language for Apps For Work and the Part Interface is how the language is used communicate the data, and Schemas are how programs understand the data to the extent that their understanding isn't hardwired.
+
+Java is the best choice because
+
+1. Java is [portable](A4W-is-a-Portable-Object). Billions of systems can run the JVM. Any that does not can be made to do so easily, or if not they need to be euthanized.
+
+2. Java is a powerful "traffic cop", meaning that it connects to anything. It communicates natively over TCP/IP, and through the JNI to other programming environments. (See, for example, the OPM Software Structure](OPM-Software-Structure). This means that where the "real" data and/or algorithm is not in Java, a java language adapter can be written so that is "appears to" in the JVM, hiding the complexity for all other programs.
+
+3. Java is now so firmly established in the programming industry that it isn't going away. Java, along with Javascript and SQL, are most common programming languages, meaning that skills are available (though not necessarily cheap).
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
 
@@ -2908,121 +3166,6 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 11. You MUST not (nor may any tool you make) circumvent or attempt to circumvent any mechanisms that protect the integrity of Attributions.
 
 	[tl;dr; you cant break our locks, or help people break our locks (even if they are breakable) ]
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Apps-For-Work](Apps-For-Work) 
-You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
-
-Our technical objective is for third-party programming (which means any programmer) to be able to fill "gaps" (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be "dropped into " a system as easily as adding a App to a phone. "Apps for Work" to get work done just like Apps for phones get play done.
-
-A technical approach is first to get "data" in to "programming space". This means that a programmer can spend his efforts on doing something useful with the data, and not on locating/accessing/acquiring the data. It means that the [ROI](Economics-of-Software) on that effort can be very much greater because the data available to work on is much greater. It means that "third party programming" could be widely available in a market, rather than necessarily custom provided for a narrow circumstance; it could mean custom programming for a narrow circumstance without cost of education or programming for details of the data used. "Third Party" does not necessarily mean "another company"; it could mean "another dept" or "someone who doesn't have a decade of learning a legacy or specialized data system".
-
-_get "data" in to "programming space"_ means getting "data" to be available a single API, which means a single program execution environment, for which we choose the JVM, because "run anywhere". That limits the programming language to languages compilable to JVM byte code, of which Java is the principle language, but there are dozens of others.
-
-We call this API the _**[Part Interface](The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
-[An A4W file](An-A4W-file) is a file containing such a program.
-
-The intention of the [Part Interface](The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be 
-
-The next problem is to get "data" (created/changed/added by "program") to flow in the next part of the process. Since we have decided that all data is available "through the one API", the "output data" must be available through the same API. We do this by an "Object Wrapper".   The data is provided to a program as a Part Object. That programmer uses that data and changes and adds to it and presents that result as a Part object.  We say the program "wraps" the input Part object (or objects) to present the output as a Part Object. Clearly this can be repeated over and over again with different programs providing successive layers of "wrapping".
-
-Part Wrapping also solves the third problem. A program must "get control" in order to do anything. An automated work flow process means a series of programs getting control successively to work on the data.  A particular work flow process comes about because humans make decisions: someone decides that to use program A, and then program B and then program C.  Programs may also make decisions; perhaps B decides that it is really B1 then B2.  A human may make a decision for a single instance or for instances in general. For example, a human (perhaps a consumer) may choose her Dress Part ("myDress"), and then ask the Thinnerizer program to apply itself to myDress, and now myDress is thinnerised. Or The design dept may decide that Make3Dpicture (program) is always applied after FinalizeDesign (program) and before SignoffDesign (program).
-
-Human decisions are implemented using a program (a user agent program). That program manipulates functions (classes) that work on Parts (classes). The consumer who wants her dressed thinnerized asks the agent program to perform   "new ThinnerizerWrapper(mydress) ". The design depts asks its user agent program  to perform new Signoff(new Make3Dpicture(finalized_design_part)).
-
-btw
-These programs might be rigid in what order things must be done, for two reasons.
-1. It is logically impossible. For example it might be impossible to do "C" after "A" without first doing "B" because B generates information that C requires,
-2. It is accidentally impossible because of implementation decisions. For example, the output of A contains all the information that C needs, but C only accepts that information in the form that B outputs it.
-The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.
-
-Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
-
-	
-
-
-
-
 
 
 
@@ -4024,107 +4167,6 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
-# FILE:[Programming-System](Programming-System) 
-![Big Picture Schematic](images/big_picture_schematic.jpg)
-
-1. Product data exists in all sorts of files such as DXF, OBJ, JPG. The normal way to send a bunch of files is to collect them into a ZIP file.
-
-2. A program that tries to understand the semantics of those files, needs help to know what's what, for example a directory. But instead of a directory we have a Program P included in the ZIP that knows what's-what. That program makes the content of the zip part available to other programs using a standard interface, the `Part interface`. 
-
-3. "What's What" is two questions. "what is the 'final_product' picture?" means which file is it (answer "/images/p12543_final.jpg") and "What kind of thing is it?" (answer a "jpeg picture"). The `Part Interface` exposes the "what kind of things is it?" by streching the notion is Schema, or Types. Everying is "Typed".
-
-3. There's a standard format for a ZIP file that's and arbitrary collection of files, plus some well defined files including a Program. The format is a WAR (Web ARchive). 
-
-3. A WAR file is a file so you can do things with it that you can do with files, like copy, and delete, or attach it to an email, or download or upload to a webpage (ie a server). It is our "interchange file".
-
-4. There's a particular, very common, type of server, a Web Application Server (WAS), to which you can upload a WAR. When you upload and delpoy the WAR, the WAS runs it's programs in a Java Virtual Machine (JVM).
-
-5. We have defined a simple, built-in way, of a program that is a `Part` to register it's existence within a WAS (if the owner of the WAS permits it, which means the owner made the WAS "Part Aware". Once one Part has found another Part they can talk to each other (ie one Part can find out what data the other Part has) using the `Part Interface`.
-
-6. One of the requirements some Parts have is to talk to humans. Humans use browsers. Parts in WARs running is WAS can be asked to show itself in HTML, or, more generally, as JSON. This means it sends it's data hierarchy (NVH) to he browser and some javascript programming interacts with the user to show and, possibly, change the JSON.
-
-7. We provide default mechanisms for handling the JSON. We add "schema/type" (T) to the JSON, and our default javascript (TBroker.js) divides up the Type-JSON according to the Type and passes it to Type-specific handlers (Thandlers) written in javascript, default versions of which we provide, but also we provide a plug-in mechanisms so that existing useful Javascript libraries can be used to handle Types.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Priming-The-Pump](Priming-The-Pump) 
 This is how we start [The Project](The-Project) going.
 
@@ -4221,48 +4263,6 @@ Our solution involves multiple steps:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Why-Java](Why-Java) 
-
-The programming language is an "implementation decision"? No!
-
-Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM.
-
-> fixme. we dont actually know if nonJava will work. insert result of Will's testing
-
-So there is an implementation decision to choice among those languages, but it is not a choice among "any langanguare that is compilable to the JVM" .. it is programs that **are** compiled to the JVM.
-
-The practical reality is that Java is the chosen language for Apps For Work, and it is not an implementation decision. 
-
-The reason for this is that the problem is to get programs to talk to programs, because it is programs that produce data, it is programs consume data, and it  is programs that add-value to data. 
-
-The value that program adds might be coming of out of the head of human, but it is a program that stores that value into data.
-
-The consumer of the data might be a human looking at a visual representation of what the data means, but it is a program that deciphers the data into a that visual representation.
-
-Humans do not look at, write, or change 1s and 0s. Programs do.
-
-It is not a datafile, available for a program to parse into data that it can work with, because that creates two problems and solves none. Making it "available" and "parsing". Making it available introduces humans to the process. I don't want to have to "make available" the data to a program. It's the program's job to get it. And if a program has chosen to serialize the data, and, in doing so, imposes on another program the need to deserialize it (parse it), I - as the human using this system - don't care. That's the programs' job.
-
-So Java is the language for Apps For Work and the Part Interface is how the language is used communicate the data, and Schemas are how programs understand the data to the extent that their understanding isn't hardwired.
-
-Java is the best choice because
-
-1. Java is [portable](A4W-is-a-Portable-Object). Billions of systems can run the JVM. Any that does not can be made to do so easily, or if not they need to be euthanized.
-
-2. Java is a powerful "traffic cop", meaning that it connects to anything. It communicates natively over TCP/IP, and through the JNI to other programming environments. (See, for example, the OPM Software Structure](OPM-Software-Structure). This means that where the "real" data and/or algorithm is not in Java, a java language adapter can be written so that is "appears to" in the JVM, hiding the complexity for all other programs.
-
-3. Java is now so firmly established in the programming industry that it isn't going away. Java, along with Javascript and SQL, are most common programming languages, meaning that skills are available (though not necessarily cheap).
 
 
 
@@ -10949,7 +10949,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:36:50 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:37:40 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -11071,7 +11071,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Appendix](Appendix)  (21 words 0 FIXME)
 1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (314 words 0 FIXME)
+1. [index](index)  (312 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -11081,7 +11081,6 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Matthews-Take](Matthews-Take)  (2455 words 0 FIXME)
 1. [Dave-Pullin](Dave-Pullin)  (478 words 0 FIXME)
 ## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  (2 words 1 FIXME)
-1. [History-of-the-name](History-of-the-name)  (1 words  FIXME)
 1. [Value-Proposition](Value-Proposition)  (658 words 0 FIXME)
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)  (3795 words 1 FIXME)
 1. [FAQs-Big-Picture](FAQs-Big-Picture)  (750 words 0 FIXME)
@@ -11205,7 +11204,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 14:36:50 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 14:37:40 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11271,7 +11270,6 @@ b.	Online
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)
 1. [Glossary](Glossary)
 1. [Hardware-mindset](Hardware-mindset)
-1. [History-of-the-name](History-of-the-name)
 1. [Home](Home)
 1. [How-Software-Works](How-Software-Works)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)

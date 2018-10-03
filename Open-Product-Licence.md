@@ -157,6 +157,6 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 
 ***
-[Prev: eco-systems](eco-systems) \| Open-Product-Licence \| [Next: Apps-For-Work](Apps-For-Work)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index)  
+[Prev: Why-Java](Why-Java) \| Open-Product-Licence \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
+Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index) | [Why-Java](Why-Java)  
 

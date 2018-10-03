@@ -100,6 +100,6 @@
 
 
 ***
-[Prev: Breaking-the-Chain](Breaking-the-Chain) \| Programming-System \| [Next: Priming-The-Pump](Priming-The-Pump)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [FAQs-Big-Picture](FAQs-Big-Picture) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index) | [Network-Effect](Network-Effect) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
+[Prev: Apps-For-Work](Apps-For-Work) \| Programming-System \| [Next: Why-Java](Why-Java)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [FAQs-Big-Picture](FAQs-Big-Picture) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index) | [Network-Effect](Network-Effect) | [The-Project](The-Project) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
 

@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:37:40 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:41:00 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -31,8 +31,10 @@
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (857 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
-1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
+1. [Programming-System](Programming-System)  (451 words 0 FIXME)
+1. [Why-Java](Why-Java)  (488 words 1 FIXME)
+1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1270 words 2 FIXME)
@@ -44,9 +46,7 @@
 1. [Early-Adopters](Early-Adopters)  (469 words 1 FIXME)
 1. [The-Project](The-Project)  (316 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
-1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Priming-The-Pump](Priming-The-Pump)  (288 words 0 FIXME)
-1. [Why-Java](Why-Java)  (488 words 1 FIXME)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1238 words 1 FIXME)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)

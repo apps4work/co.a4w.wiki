@@ -106,6 +106,6 @@ Our solution involves multiple steps:
 
 
 ***
-[Prev: Programming-System](Programming-System) \| Priming-The-Pump \| [Next: Why-Java](Why-Java)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Programming-System](Programming-System) | [The-Project](The-Project)  
+[Prev: Breaking-the-Chain](Breaking-the-Chain) \| Priming-The-Pump \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Project](The-Project)  
 
