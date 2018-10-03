@@ -1,6 +1,5 @@
-fixme: editing, context, refs. (is the Amazon reference relevant?)
 
-## The business of Amazon is scale
+It has been said that the business of Amazon is "scale", and has been pretty successful at doing that.
 For the sake of argument let's assume that that statement is correct.
 
 The entity that has the best scaling parameters of anything in existence is software. The cost of running a program once and the cost of running it n times is the same. It has zero incremental cost. Even for , perhaps especially for, very large n.
