@@ -12,7 +12,7 @@ These are fictions in the mind of programs. Everything in computing is fictitiou
 
 These are very useful fictions. They create a world view for users who are unconcerned about and don't know about the realities that are underneath them. They are really fictions in the mind of people, deliberately placed there by cunning programmers.
 
-An app for work is the fiction that there exists a digital product. The part interface is the programming mechanics that enable programmers to create that fiction.
+Suppose an A4W is the fiction that there exists a digital product. The part interface is the programming mechanics that enable programmers to create that fiction.
 
 You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^1]
 
@@ -24,7 +24,7 @@ You might be aware that you can print your document by draging it and dropping i
 >
 > The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
 
-If an App For Work is the fiction that there exists a digital product, what is an actual digital product? It is of course anything the App For Work it to be.
+If an A4W is the fiction that there exists a digital product, what is an actual digital product? It is of course anything the A4W it to be.
 
 Is it a set of traditional files .... Some dxf files, a bill of material, and obj and an MTL file, and some control information Expressed in XML? Yes, it could be, as long as it also includes a part interface program that represents all of those things in the parts interface, so that a program consuming that digital product doesn't care about or need to know about the way this particular digital product is composed in ones and zeros.
 
@@ -42,19 +42,19 @@ It sounds like Part Interface is a piece of magic that allows any program to tal
 
 It is not. And it's not Magic. The magic, if there is any, is that we can write programs in the future to fix problems that we did not foresee just as we can write programs now that fix problems we have now.
 
-Just as it is a reasonable proposition that we can represent any conceivable product as a JSON structure, we can equally represent any conceivable product at the Part Interface. The only difference is that the part interface being a programming interface allows a program to do something that's not just using JSON. It includes for example the possibility that we forgot something that should be expressed in JSON. And so we have to create JSON2. A program will then receive JSON2 and have the problem of dealing with it. If there ever exists JSON2, it has to be a _program_ that deals with it. The part interface and the App for Work structure enables a program to deal with it. It does not write the program. It does not actually deal with the problem; it only creates a place where the problem can be dealt with in a reasonably practical and pragmatic fashion.
+Just as it is a reasonable proposition that we can represent any conceivable product as a JSON structure, we can equally represent any conceivable product at the Part Interface. The only difference is that the part interface being a programming interface allows a program to do something that's not just using JSON. It includes for example the possibility that we forgot something that should be expressed in JSON. And so we have to create JSON2. A program will then receive JSON2 and have the problem of dealing with it. If there ever exists JSON2, it has to be a _program_ that deals with it. The part interface and the A4W structure enables a program to deal with it. It does not write the program. It does not actually deal with the problem; it only creates a place where the problem can be dealt with in a reasonably practical and pragmatic fashion.
 
 This is how we have come to deal with evolving data formats in the Internet. Web applications on servers and web browsers have the problem evolving versions of the capabilities of the browser and the data formats that web applications use to talk to browsers. The approach of "stop the internet"  while everybody converts from version 1 to version 2 does not work.  Browsers and servers have to live with the fact that there are new and old browsers and servers that have to work together. The problem is fixed with programs. For example a server may provide a Javascript program that detects the capability of the browser and operates differently for an old browser. Or the browser has programming that it determines it is working with an old server and makes accommodation for it. It's always a _program_ that has to solve the problem. So if we can't foresee the problem, we can foresee the solution. The solution is to make a place for the program that fixes the problem. 
 
-In the Apps for Work world you might expect in the future to have an App for Work that is run by the [A4W Manager](A4W Manager) when it receives an A4W so that it has an opportunity to upgrade it's representation of some data.
+In the Apps for Work world you might expect in the future to have an A4W that is run by the [A4W Manager](A4W-Manager) when it receives an A4W so that it has an opportunity to upgrade it's representation of some data.
 
-More specifically one should expect A4Ws that handle [schema](Types-and-Schemas) differences. I have one app for work that is expecting the old schema or maybe just the schema used by some part of the industry but I have a subject A4W that produces its data according to a different schema. So there would be a Schema Transformer A4W that would fix the differences. More likely that would be a Schema Broker A4W that will figure out what transform is needed and find and run the A4W that performs the appropriate transform.
+More specifically one should expect A4Ws that handle [schema](Types-and-Schemas) differences. I have one A4W that is expecting the old schema or maybe just the schema used by some part of the industry but I have a subject A4W that produces its data according to a different schema. So there would be a Schema Transformer A4W that would fix the differences. More likely that would be a Schema Broker A4W that will figure out what transform is needed and find and run the A4W that performs the appropriate transform.
 
 These things become possible because the `Part Interface` creates the fiction that there exists such a thing as a digital product who's actual reality is hitting behind the part interface, and so programs can be written that perform operations on such data without caring about the complexities of the realities of the product digital representation.
 
 It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
 
-It's not Rocket Science, It's Computer Science!
+It's not Rocket Science. But it is Computer Science!
 
 
 
