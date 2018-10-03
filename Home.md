@@ -10,7 +10,7 @@ _How Apps For Work revolutionize Physical Product Development_
 
 This is an On Demand Business book so we intend to deliver _What you want, How you Want it, When you want it_.
 
-You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, wipe the page on your e-book, or use a manual page turner for the dead tree edition.
+You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, swipe the page on your e-book, or use a manual page turner for the dead tree edition.
 
 Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. 
 It is at [http://apps4work.info/book](http://apps4work.info/book). 
@@ -27,7 +27,7 @@ Or just [read on](The-Story-in-One-Page) ...
 >![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
 >
 >***
->![dave and kirby](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+>![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
 
 
