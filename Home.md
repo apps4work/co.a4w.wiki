@@ -5,11 +5,11 @@ _How Apps For Work revolutionize Physical Product Development_
 
 by
 
-Dave Pullin
+[Dave Pullin](Dave-Pullin)
 
 and
 
-Kirby Best
+[Kirby Best](Kirby-Best)
 
 
 ![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
