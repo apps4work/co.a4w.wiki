@@ -68,41 +68,16 @@ Instead the On Demand Manufactory (did I just make a new word?) makes clothes by
 
 She won't even make one, she will make some part of a pattern along with other sewers in the factory making other parts of the pattern until the sum of the parts is the Garment. 
 
-Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translate the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
+Programmers will recognize this as "compiling". Programmers write programs in "High Level Languages" which express the intent of the programmer. A compiler is software that translates the intent of the programmer in to the specific "primitive" instructions that the computer hardware knows how to execute. 
 
 Therefore it is essential to digitize the instructions for constructing the Garment out of the pieces.
+For decades we've had the Colossus of the numerically controlled cutter and it has been fed with 2D patterns but the process beyond cutting is just something done with cheap labor. 
 
->fixme: ungarble this: 
-For the kids we've had the Colossus of the numerically controlled and it has been fed with visual patterns but the process Beyond cutting is just something done with cheap labor. 
+No matter whether the labor is cheap, and it has no need to be, the process of manufacturing On Demand products has to be as automatically as the process of cutting them.
 
-No matter whether the labor is cheap, and it has no need to be, the process of manufacturing on the end products has to be as automatically as the process of cutting them.
+Even if human hands are deemed to be better than robot hands at the construction of an individual seam those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
 
-Even if human hands are deemed to be better than robot hands at the construction of an individual seem those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
-
-So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): set of distinct machines optimizes to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): a set of distinct machines optimized to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
 
 ***
 [Prev: How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) \| Construction-Information \| [Next: How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  
