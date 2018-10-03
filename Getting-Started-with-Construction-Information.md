@@ -37,15 +37,14 @@ A designer who uses one of those programs will, whether it is her goal or not, c
 
 When a designer creates a brand new design from scratch (ie, in real life, never), she has the option of starting with a garment (may be the Mother Dress, or owns derived from it, or ones derived from those, etc) that already has a ton of the hard done for her.
 
-> fixme side bar
+> sidebar
+>
+>Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
+>She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the >waistline he liked and a belt.
+>So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
+>and created Kirby's Lab Coat, "from Scratch". 
+>That's how real life works.
 
-Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
-She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the waistline he liked and a belt.
-So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
-and created Kirby's Lab Coat, "from Scratch". 
-That's how real life works.
-
-> fixme end side bar
 
 And so we can bootstrap "Construction Information" into all garments.
 
