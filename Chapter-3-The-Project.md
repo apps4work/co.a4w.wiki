@@ -1,6 +1,6 @@
 The solution wont make itself. Its needs  [the project](The-Project) to get it done, it is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
-At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+At its core it depends on the [network effect](Network-Effect), and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
 > FIXME: replace this with a prose paragraph summarizing the chapter, with quick-links for the reader-in-a-hurry
 
