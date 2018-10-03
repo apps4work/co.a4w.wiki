@@ -14,17 +14,17 @@ These are very useful fictions. They create a world view for users who are uncon
 
 An app for work is the fiction that there exists a digital product. The part interface is the programming mechanics that enable programmers to create that fiction.
 
-You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?
+You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^1]
 
-One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
+[:1] One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
 
-You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.
+  You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.
 
-But you can drag the video you took on your phone and drop it on the YouTube icon and publish your video to potentially millions of people. Publishing a video on YouTube is not a big deal. 
+  But you can drag the video you took on your phone and drop it on the YouTube icon and publish your video to potentially millions of people. Publishing a video on YouTube is not a big deal. 
 
-The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
+  The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
 
-> Fixme. May be "Big deals" are a distraction in this flow.
+
 
 If an app for work is that fiction that there exists a digital product what is an actual digital product? It is of course anything the app for wants it to be.
 
