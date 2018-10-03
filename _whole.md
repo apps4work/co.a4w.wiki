@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 14:55:32 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 15:11:51 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -3052,7 +3052,7 @@ Note that getting data into and out of programming, and getting control to the p
 
 The programming language is an "implementation decision"? No!
 
-Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM. A Bleeding Edge trendy languages such as [Scala](https://www.scala-lang.org/) compiles to the JVM and Scala objects and Java objects can be used interchangeably.
+Well, technically yes, because there are many languages that compiled to JVM bytecodes, and our requirement is that programs run on the JVM. A Bleeding Edge trendy language such as [Scala](https://www.scala-lang.org/) compiles to the JVM and Scala objects and Java objects can be used interchangeably.
 
 So there is an implementation decision to choice among those languages, but it is not a choice among "any langanguare that is compilable to the JVM" .. it is programs that **are** compiled to the JVM.
 
@@ -3089,8 +3089,6 @@ Java is the best choice because
 
 
 # FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
-# Data Files, Programs, Classes, Objects 
-
 ## Data files
 "Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
 
@@ -3220,7 +3218,63 @@ The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonica
 In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
 
 ### 'Objects'
-The term `Object` is intentionally vague. It's merit is that it can represent "anything". It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
+The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
+
+>sidebar[^1]:
+>    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
+>    ```
+>    The Multiverse
+>      /Our_universe
+>        /The_milky_way   **Type="Galaxy"**
+>           /our_sun
+>             /earth
+>               /usa
+>                  /com
+>                     /mydomain
+>                        /myserver
+>                          /myapplication  **Type="web application"**
+>                            /my_garment_collection
+>                              /my_shirt   **Type="sewn Product"**
+>                                /left_sleeve
+>                                   /patterns
+>                                      /polygon
+>                                          /line
+>                                             /point
+>                                                /x   **Type="coordinate"**
+>                                                   /digits **Type="number"**
+>                                                      /3
+>                                                         /1 **Type="bit"**
+>    ```
+>    Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy
+>    ```
+>    The Multiverse
+>      /Our_universe
+>        /The_milky_way   **Type="Galaxy"**
+>           /our_sun
+>             /earth
+>               /usa
+>                  /com
+>                     /mydomain
+>    ```
+>    ```                 
+>                        /myFILEserver **Type="file server"**
+>                          /myapplication  **Type="file folder"**
+>                            /my_garment_collection **="zip file"**
+>                              /my_shirt   **Type="folder in zip file"**
+>                                /left_sleeve  **Type="folder in zip file"**
+>                                   /patterns    **Type="dxf file in zip file"**
+>                                      /polygon    **Type="AutoCAD format Section"**
+>    ```
+>    ```
+>                                          /line
+>                                             /point
+>                                                /x   **Type="coordinate"**
+>                                                   /digits **Type="number"**
+>                                                      /3
+>                                                         /1 **Type="bit"**
+>    ```
+>    None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
+
 
 Programming systems have many different realizations of `Object`, but many (most? all?) can be canonicalized as a Name/Value Hierarchy. That is to say an Object consists of a series of Named Values, where some of the Values are themselves Objects.
 
@@ -3256,143 +3310,6 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Everything-is-a-NVH](Everything-is-a-NVH) 
-> FIXME should be a sidebar
-
-A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
-```
-The Multiverse
-  /Our_universe
-    /The_milky_way   **Type="Galaxy"**
-       /our_sun
-         /earth
-           /usa
-              /com
-                 /mydomain
-                    /myserver
-                      /myapplication  **Type="web application"**
-                        /my_garment_collection
-                          /my_shirt   **Type="sewn Product"**
-                            /left_sleeve
-                               /patterns
-                                  /polygon
-                                      /line
-                                         /point
-                                            /x   **Type="coordinate"**
-                                               /digits **Type="number"**
-                                                  /3
-                                                     /1 **Type="bit"**
-```
-Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy
-```
-The Multiverse
-  /Our_universe
-    /The_milky_way   **Type="Galaxy"**
-       /our_sun
-         /earth
-           /usa
-              /com
-                 /mydomain
-```
-```                 
-                    /myFILEserver **Type="file server"**
-                      /myapplication  **Type="file folder"**
-                        /my_garment_collection **="zip file"**
-                          /my_shirt   **Type="folder in zip file"**
-                            /left_sleeve  **Type="folder in zip file"**
-                               /patterns    **Type="dxf file in zip file"**
-                                  /polygon    **Type="AutoCAD format Section"**
-```
-```
-                                      /line
-                                         /point
-                                            /x   **Type="coordinate"**
-                                               /digits **Type="number"**
-                                                  /3
-                                                     /1 **Type="bit"**
-```
-None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
 
 
 
@@ -9535,7 +9452,6 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 # FILE:[Types-and-Schemas](Types-and-Schemas) 
-# Types and Schemas
 ### tl;dr; 
 NVH's on their own aren't enough to modularize the semantics of the data. We need to describe semantics from the  "leaves" (tends to be tend to be called "types") , to  the whole tree (which tends to be called "Schemas") **and** all the way from leaves to the whole tree.
 
@@ -9691,12 +9607,12 @@ The only job of a part is to maintain that association, which includes rememberi
 * ValueTypes should exist in thousands.  null, boolean, number, string, list, map get us started, but point, line, polyline, ...,  garment, machine, helicopter, ...
 
 
-###Geometry related `ValueType`s
+### Geometry related `ValueType`s
 
 Valuetypes.
 
 
-### See [Technical Characteristics of `ValueType` objects](Technical-Characteristics-of-ValueType-objects)
+See [Technical Characteristics of `ValueType` objects](Technical-Characteristics-of-ValueType-objects)
 
 
 
@@ -10947,7 +10863,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:42:18 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 14:55:33 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10975,14 +10891,14 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
 1. [Strategy](Strategy)  (1466 words 0 FIXME)
+1. [Algorithms](Algorithms)  (849 words 0 FIXME)
+1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (859 words 0 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1358 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (857 words 0 FIXME)
-1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
-1. [Why-Java](Why-Java)  (488 words 1 FIXME)
+1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (711 words 0 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1360 words 0 FIXME)
 1. [Everything-is-a-NVH](Everything-is-a-NVH)  (226 words 1 FIXME)
@@ -11202,7 +11118,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 14:42:18 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 14:55:33 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

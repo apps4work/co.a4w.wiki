@@ -157,6 +157,6 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 
 ***
-[Prev: Everything-is-a-NVH](Everything-is-a-NVH) \| Open-Product-Licence \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [Everything-is-a-NVH](Everything-is-a-NVH) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index)  
+[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| Open-Product-Licence \| [Next: How-To-Get-Paid](How-To-Get-Paid)  
+Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index)  
 

@@ -107,5 +107,5 @@ Our solution involves multiple steps:
 
 ***
 [Prev: Breaking-the-Chain](Breaking-the-Chain) \| Priming-The-Pump \| [Next: Why-we-Might-Succeed](Why-we-Might-Succeed)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [Everything-is-a-NVH](Everything-is-a-NVH) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Project](The-Project)  
+Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Project](The-Project)  
 

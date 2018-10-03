@@ -51,7 +51,6 @@ Programming-System
 Why-Java
 Data-Files,-Programs,-Classes,-Objects
 Canonicalization-of-Data
-Everything-is-a-NVH
 Open-Product-Licence
 
 How-To-Get-Paid
