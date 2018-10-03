@@ -91,7 +91,16 @@ A strategy that depends on secrecy of the strategy is inherently vulnerable. The
 
 When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it's future victims (at least smart ones) knew exactly what trap they were walking into, but could do nothing about it. Worse, doing things that leant against the Microsoft strategy actually hurt them, but had no effect in preventing the establishment of the monopoly, or on the log term negative effects. Their choice was to loose in the short run *and* loose in the wrong run, or just loose in the long run.
 
-Our strategy is an open competitive Marketplace for tools in contrast to the current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
+Our strategy is an open competitive Marketplace for tools.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
+
+Our's is area strategy. We decided **not** to do a lots of things:
+
+1. NOT to attempt to capture the On Demand Garment Opportunity as unique new end-to-end provider.
+1. NOT to make the OnPointManufacturing Factories the unique provider on On Demand Garment Manufacturing.
+1. NOT to invest in competing against, displacing or purchasing any established Garment tools supplier.
+1. NOT to invest in algorithms or tools in the Creative/Technical/Retail segments, other than demonstrations or "prime-the-pump".
+1. NOT to invest in algorithms or tools in the Manufacturing segment, other than the required for our OnPointManufacturing Factories.
+1. NOT to charge for, or seek profit from, interfaces or specifications or licences or programming that we invest in to define the solution or demonstrations or "prime-the-pump".
 
 Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a [dilemma](The-Incumbent-Dilemma). However our solution offers them the best way out of the dilemma, and powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
 
