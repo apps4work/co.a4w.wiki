@@ -1,5 +1,4 @@
-> fixme: YES I intend that his level of technical gorp be in the main body of the book.
- 
+
 The core of the software that runs the OPM factory manufacturing operation is this:
 ```
 SELECT destination_code
