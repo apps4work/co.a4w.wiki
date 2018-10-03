@@ -23,7 +23,7 @@ IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way
 The-Incumbent-Dilemma
 
 Chapter-x-The-On-Demand-Business
-Technology-Driven-Business
+Technology-Driven-Opportunity
 Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
