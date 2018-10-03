@@ -40,7 +40,7 @@ Being a programmer I typically pick an example that illustrates the extreme of a
 
 An example that offends people less is the project that we did for the Boston Symphony Orchestra. This was a set of fine-looking evening wear - long dresses and Tails. That's dresses for the women and Tails for the men, mostly.
 
-Except that the patterns designed by gaBi something (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
+Except that the patterns designed by gaBi Asfour (a man who would appeal to programmers because his first name is camel cased) took into account the practical issues of sitting in an orchestra under bright lights for hours on end engaged in a relatively strenuous activity. 
 
 The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
 
@@ -49,7 +49,7 @@ No seamstress was capable of picking out the pieces of the BSO uniform using "I 
 The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for Labrador dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
 
 The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes[^2], and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
->{^2}:
+>sidebar[^2]:
 >There is a pragmatic trick we call "20x20" to narrow the scope of a grand vision to be something that is practical.
 >
 >The goal of the OnPointManufacturing factory is to be able to make "anything" given the Digital Product Specification.
