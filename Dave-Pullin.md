@@ -17,4 +17,6 @@ Stephen Hawking's predecessor as Lucasian Professor of Mathematics was, of cours
 
 Stephen Hawking's successor as Lucasian Professor of Mathematics was another student working for the same advisor, Professor Richard Eden and I was and he formulated Super String Theory. I discovered from Richard's autobiography that Richard did not consider him to be the smartest student. Modesty forbids ...
 
-More interestingly, as physics fan, I discovered the Richard's doctorate advisers were Wiener Heissenberg (of the "uncertainty princinple" and P.A.M Dirac (his eponumous equation) and he worked with the famous names of Physics (Einstein etc).
+More interestingly, as physics fan, I discovered the Richard's doctorate advisers were Wiener Heisenberg (of the "uncertainty principle" and P.A.M Dirac (his eponymous equation) and he worked with the famous names of Physics (Einstein etc).
+
+> fixme, MS JDA and hating. Marketing and strategy and aquisitions, and kirby's stuff
