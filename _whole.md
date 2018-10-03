@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 13:46:53 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 14:29:35 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -1633,6 +1633,7 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 # FILE:[Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) 
+> fixme
 # FILE:[Technology-Driven-Opportunity](Technology-Driven-Opportunity) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
@@ -2272,6 +2273,147 @@ Our strategy has potential dis-benefits to the established Garment Industry tool
 
 
 
+# FILE:[The-Digital-Product](The-Digital-Product) 
+## The Digital Product - Stranger than Fact.
+
+Nowadays everybody knows how to do computing. Everybody knows how to click on a button with a mouse and make a window open. They understand that a window can be partially obscured if  another window is on top of it.
+
+The problem with all this understanding and knowledge is that it is complete fiction.
+
+There is no button to click with a mouse and a mouse can't click anything. And the window on the screen does not exist and cannot be obscured by another window that also doesn't exist.
+
+There are just dots on the screen that are changed by a program.
+
+These are fictions in the mind of programs. Everything in computing is fictitious. Even ones and zeros. At one time in the ancient history of computing a 0 was a hole in a punch card that hadn't been made and a one was a piece of paper that wasn't in a roll of paper tape.
+
+These are very useful fictions. They create a world view for users who are unconcerned about and don't know about the realities that are underneath them. They are really fictions in the mind of people, deliberately placed there by cunning programmers.
+
+We suppose the existence of a thing that is "the digital product". We have called it the STP, but now we call it an A4W (App For Work).
+
+An A4W is the fiction that there exists a digital product. The `Part interface` is the programming mechanics that enable programmers to create that fiction.
+
+You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^1]
+
+>sidebar[^1]: One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
+>
+>You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.
+>
+>But you can drag the video you took on your phone and drop it on the YouTube icon and publish your video to potentially millions of people. Publishing a video on YouTube is not a big deal. 
+>
+> The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
+
+If an A4W is the fiction that there exists a digital product, what is an actual digital product? It is of course anything the A4W wants it to be.
+
+Is it a set of traditional files .... Some dxf files, a bill of material, and obj and an MTL file, and some control information Expressed in XML? Yes, it could be, as long as it also includes a part interface program that represents all of those things in the parts interface, so that a program consuming that digital product doesn't care about or need to know about the way this particular digital product is composed in ones and zeros.
+
+Is it a product completely expressed in JSON? It could be as long as it includes a part interface program that reads the JSON and presents it at the part interface.
+
+Is the real data in a SQL database? Yes it could be as long as there's a program in the a4w that exposes the real data at the part interface.
+
+Is it solely a program, where the only data is a URL and access information to PLM that exposes a RESTful interface to provide the information about a product? Yes, as long as the program presents the answer at the part interface, no one cares.
+
+Is it a program that husbands a bunch of standard data files in formats defined by committees over 5 years delivering an answer 4 years after it was needed and obsolete the day it was written? Probably not but it could be. Probably not because it's simply not practical to define those formats. By having a program instead of the formats we don't need the formats; we don't need the five years of committee. We can handle the inherent obsolescence of data formats.
+
+Is the Part Interface magic?
+
+It sounds like Part Interface is a piece of magic that allows any program to talk to any their program. It sounds like it is the [Babel fish](https://en.wikipedia.org/wiki/Babel_fish_(The_Hitchhiker%27s_Guide_to_the_Galaxy)). It sounds like science fiction. It sounds like it is the ultimate solution to obsolescence. 
+
+It is not. And it's not Magic. The magic, if there is any, is that we can write programs in the future to fix problems that we did not foresee just as we can write programs now that fix problems we have now.
+
+Just as it is a reasonable proposition that we can represent any conceivable product as a JSON structure, we can equally represent any conceivable product at the Part Interface. The only difference is that the part interface being a programming interface allows a program to do something that's not just using JSON. It includes for example the possibility that we forgot something that should be expressed in JSON. And so we have to create JSON2. A program will then receive JSON2 and have the problem of dealing with it. If there ever exists JSON2, it has to be a _program_ that deals with it. The part interface and the A4W structure enables a program to deal with it. It does not write the program. It does not actually deal with the problem; it only creates a place where the problem can be dealt with in a reasonably practical and pragmatic fashion.
+
+This is how we have come to deal with evolving data formats in the Internet. Web applications on servers and web browsers have the problem evolving versions of the capabilities of the browser and the data formats that web applications use to talk to browsers. The approach of "stop the internet"  while everybody converts from version 1 to version 2 does not work.  Browsers and servers have to live with the fact that there are new and old browsers and servers that have to work together. The problem is fixed with programs. For example a server may provide a Javascript program that detects the capability of the browser and operates differently for an old browser. Or the browser has programming that it determines it is working with an old server and makes accommodation for it. It's always a _program_ that has to solve the problem. So if we can't foresee the problem, we can foresee the solution. The solution is to make a place for the program that fixes the problem. 
+
+In the Apps for Work world you might expect in the future to have an A4W that is run by the [A4W Manager](A4W-Manager) when it receives an A4W so that it has an opportunity to upgrade it's representation of some data.
+
+More specifically one should expect A4Ws that handle [schema](Types-and-Schemas) differences. I have one A4W that is expecting the old schema or maybe just the schema used by some part of the industry but I have a subject A4W that produces its data according to a different schema. So there would be a Schema Transformer A4W that would fix the differences. More likely that would be a Schema Broker A4W that will figure out what transform is needed and find and run the A4W that performs the appropriate transform.
+
+These things become possible because the `Part Interface` creates the fiction that there exists such a thing as a digital product who's actual reality is hitting behind the part interface, and so programs can be written that perform operations on such data without caring about the complexities of the realities of the product digital representation.
+
+It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
+
+It's not Rocket Science. But it is Computer Science!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[The-Production-Process-diagram](The-Production-Process-diagram) 
 > fixme. could use some pictures. may be a 'diagram'.
 
@@ -2331,147 +2473,6 @@ Apps for Work that make Apps For Work into different Apps for Work use the "[Fun
 "Apps For Work" are things human's manipulate, in the same that humans manipulate files or emails or MicroSD cards. A MicroSD card is actually mostly plastic and copper connections. The "meat" of a MicroSD is a silicon chip that is almost too small to see, and far too small for human fingers to manipulate or connect. Nor would normal humans know what to with it, beyond plugging it into something that knows what to do with it.
 
 The "meat" of an "App for Work" is called a "Part" which is a JVM programming Object that programmers makes and know what to do with. A "Part" can have the "plastic and connections" added to it to make it into an "App For Work". This can be done automatically using the default "plastic and connections", which take care of the housekeeping for a default display of the part and registering the Parts existence.  Except for Programmers who want to provide custom "plastic and connections", programming concentrate on the "meat": the Part.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[The-Digital-Product](The-Digital-Product) 
-## The Digital Product - Stranger than Fact.
-
-Nowadays everybody knows how to do computing. Everybody knows how to click on a button with a mouse and make a window open. They understand that a window can be partially obscured if  another window is on top of it.
-
-The problem with all this understanding and knowledge is that it is complete fiction.
-
-There is no button to click with a mouse and a mouse can't click anything. And the window on the screen does not exist and cannot be obscured by another window that also doesn't exist.
-
-There are just dots on the screen that are changed by a program.
-
-These are fictions in the mind of programs. Everything in computing is fictitious. Even ones and zeros. At one time in the ancient history of computing a 0 was a hole in a punch card that hadn't been made and a one was a piece of paper that wasn't in a roll of paper tape.
-
-These are very useful fictions. They create a world view for users who are unconcerned about and don't know about the realities that are underneath them. They are really fictions in the mind of people, deliberately placed there by cunning programmers.
-
-An app for work is the fiction that there exists a digital product. The part interface is the programming mechanics that enable programmers to create that fiction.
-
-You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?
-
-One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
-
-You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.
-
-But you can drag the video you took on your phone and drop it on the YouTube icon and publish your video to potentially millions of people. Publishing a video on YouTube is not a big deal. 
-
-The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
-
-> Fixme. May be "Big deals" are a distraction in this flow.
-
-If an app for work is that fiction that there exists a digital product what is an actual digital product? It is of course anything the app for wants it to be.
-
-Is it a set of traditional files .... Some dxf files, a bill of material, and obj and an MTL file, and some control information Expressed in XML? Yes, it could be, as long as it also includes a part interface program that represents all of those things in the parts interface, so that a program consuming that digital product doesn't care about or need to know about the way this particular digital product is composed in ones and zeros.
-
-Is it a product completely expressed in Json? It could be as long as it includes a part interface program that reads the Json and presents it at the part interface.
-
-Is the real data in a SQL database? Yes it could be as long as there's a program in the a4w that exposes the real data at the part interface.
-
-Is it solely a program, where the only data is a URL and access information to PLM that exposes a RESTful interface to provide the information about a product? Yes, as long as the program presents the answer at the part interface, no one cares.
-
-Is it a program that husbands a bunch of standard data files in formats defined by committees over 5 years delivering an answer 4 years after it was needed and obsolete the day it was written? Probably not but it could be. Probably not because it's simply not practical to define those formats. By having a program instead of the formats we don't need the formats; we don't need the five years of committee. We can handle the inherent obsolescence of data formats.
-
-Is the part interface magic?
-
-It sounds like Part Interface is a piece of magic that allows any program to talk to any their program. It sounds like it is the [Babel fish](https://en.wikipedia.org/wiki/Babel_fish_(The_Hitchhiker%27s_Guide_to_the_Galaxy)). It sounds like science fiction. It sounds like it is the ultimate solution to obsolescence. 
-
-It is not. And it's not Magic. The magic, if there is any, is that we can write programs in the future to fix problems that we did not foresee just as we can write programs now that fix problems we have now.
-
-Just as it is a reasonable proposition that we can represent any conceivable product as a Json structure, we can equally represent any conceivable product at the Part Interface. The only difference is that the part interface being a programming interface allows a program to do something that's not just using Json. It includes for example the possibility that we forgot something that should be expressed in Json. And so we have to create Json2. A program will then receive Json2 and have the problem of dealing with it. If there ever exists Json2, it has to be a _program_ that deals with it. The part interface and the App for Work structure enables a program to deal with it. It does not write the program. It does not actually deal with the problem; it only creates a place where the problem can be dealt with in a reasonably practical and pragmatic fashion.
-
-This is how we have come to deal with evolving data formats in the Internet. Web applications on servers and web browsers have the problem evolving versions of the capabilities of the browser and the data formats that web applications use to talk to browsers. The approach of "stop the internet"  while everybody converts from version 1 to version 2 does not work.  Browsers and servers have to live with the fact that there are new and old browsers and servers that have to work together. The problem is fixed with programs. For example a server may provide a Javascript program that detects the capability of the browser and operates differently for an old browser. Or the browser has programming that it determines it is working with an old server and makes accommodation for it. It's always a _program_ that has to solve the problem. So if we can't foresee the problem, we can foresee the solution. The solution is to make a place for the program that fixes the problem. 
-
-In the Apps for Work world you might expect in the future to have an App for Work that is run by the [A4W Manager](A4W Manager) when it receives an A4W so that it has an opportunity to upgrade it's representation of some data.
-
-More specifically one should expect A4Ws that handle [schema](Types-and-Schemas) differences. I have one app for work that is expecting the old schema or maybe just the schema used by some part of the industry but I have a subject A4W that produces its data according to a different schema. So there would be a Schema Transformer A4W that would fix the differences. More likely that would be a Schema Broker A4W that will figure out what transform is needed and find and run the A4W that performs the appropriate transform.
-
-These things become possible because the `Part Interface` creates the fiction that there exists such a thing as a digital product who's actual reality is hitting behind the part interface, and so programs can be written that perform operations on such data without caring about the complexities of the realities of the product digital representation.
-
-It is not the solution to all problems,  it is an organization of data and programming that allows problems to be solved in practice.
-
-It's not Rocket Science, It's Computer Science!
 
 
 
@@ -10812,7 +10813,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 12:49:28 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 13:46:53 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1449 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10838,14 +10839,13 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
-1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (109 words 1 FIXME)
-1. [Strategy](Strategy)  (1282 words 0 FIXME)
+1. [Strategy](Strategy)  (1466 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1347 words 1 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
-1. [Open-Product-Licence](Open-Product-Licence)  (15 words 1 FIXME)
+1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
@@ -10868,6 +10868,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  (21 words 1 FIXME)
 1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
 1. [The-Role-Of-3D](The-Role-Of-3D)  (221 words 1 FIXME)
+1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
 1. [Potential-Factory-Apps](Potential-Factory-Apps)  (188 words 0 FIXME)
 1. [Potential-Industry-Apps](Potential-Industry-Apps)  (387 words 0 FIXME)
 ## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)  (21 words 1 FIXME)
@@ -11066,7 +11067,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 12:49:28 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 13:46:53 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11764,113 +11765,6 @@ More interestingly, as physics fan, I discovered the Richard's doctorate adviser
 
 
 # FILE:[History-of-the-name](History-of-the-name) 
-
-We started by worrying about automated manufacturing. It is obvious that automated manufacturing requires a completely digital, computer processable, definition of the thing that needs to be manufactured.
-
-The collection of information that connects to the CAD to CAM in CAD-CAM - that is sent from the "design" (as in CAD) process to the manufacturer (as in CAM) - is traditionally called a "Tech Pack" and consists of anything from a pile of paper to set of computer files that can be sent in email,  or a zip file of computer files that can be sent in an email - particularly when you need to distinguish files about one product from the files of another product - one zip file per product.
-
-So the Zip file of files about one product was our starting of the digital definition of the input to automated manufacturing.
-
-This is where we went perversely wrong. We thought we were doing automation just like everyone else in the industry was doing automation, but we were wrong. Everyone is automating the traditional manufacturing industry - which acutely cost-focused, very low-cost (by using low cost labor), and optimized to long run manufacturing. Very large quantities of identical products. We were automating On Demand Products. On Demand Products are quantity-of-one products. On Demand Products sell on their uniqueness and immediacy - What the customer wants, how they want them, when they want them. On Demand Product manufacturing competes a long run manufacturing not on cost but on value.
-
-But On demand Products require that the "Tech Pack" be handled entirely by computers without help from humans. The help is not affordable, and should be unnecessary. We envisaged that the Tech Pack Pack zip file would contain exactly as it does now, but, in addition,  sufficient information to identify its parts without human intervention. The zip file must contain some form of "directory" and there must be some convention where the directory is to be found. We call such a zip file a "Super Tech Pack". It might contain, for example, an ASTM DXF file of the pattern pieces, and the directory would identify the file and that is was an ASTM dxf. It might contain a JPEG picturing the fabric, and a JPEG of the final product, and the directory which was which.
-
-We observed that the kind of information and the possible formats of the information is very board and varied, and increasingly so over time. We observed that data formats such as the DXF was a constraint of the information that can be contained. We observed that any need to include information that was pre-planned would present a problem. Therefore the directory itself - which just another data file - will itself become a constraint. Therefore we determine that the directory should be a Program, rather than a data file. The directory would a be program that knew where things were kept and what format they were in and could mediate between the content and the program that consumes the content. We called such a tech pack a Smart Tech Pack (STP) reflecting that fact that it had "smarts" in it.
-
-Being a ZIP file that contains data and programming isn't good enough. A program is no use unless it can be run. Given that we are trying to automate the entire process we don't want the process of installing or running a program to be manual, or at least no more manual that desired human intervention for control.
-
-There is a model of a complex computer system into which programs can be introduced and become operation trivially easily: Apps on a Smart Phone. A lay person can find (from the Play Store or iTunes) an App, choose it, install it, grant permissions and run it, and it has been done more a quarter trillion times. (Google reporting, for example of the order 100 billion App downloads per year). A lay person doesn't know what is happening and may think that a App is something trivial and a Smart phone a simple computer system. If is not. It is a complex operation of a sophiscated program on a powerful and complicated computer.  It is easy to have an "App for it" because it has been made easy.
-
-Our goal is to make it as easy as that for Apps for work and as it is for Apps on your phone, and therefore adopted the term _**"Apps For Work"**_ to convey that notion.
-
-Those readers who have been on this journey with us for a while, and have heard the term STP, should understand that the success of this venture depends generating a network effect. And that means getting the message effectively and efficiently to a wide audience. While you have an inherent interest in the topic, and we get to spend an appreciable time explaining what this is about, there are many many others for whom we may only get a sound-bite with which to communicate our message. Our chosen sound bite is 
-
-**You can have "Apps For Work for your work computers as easily as you can have Apps for your phone."**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Value-Proposition](Value-Proposition) 
 
 More than 35 years ago Autodesk developed and introduced what was considered a ‘new’ file extension

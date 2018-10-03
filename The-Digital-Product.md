@@ -140,6 +140,6 @@ It's not Rocket Science. But it is Computer Science!
 
 
 ***
-[Prev: The-Production-Process-diagram](The-Production-Process-diagram) \| The-Digital-Product \| [Next: Algorithms](Algorithms)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [The-Production-Process-diagram](The-Production-Process-diagram) | [The-Project](The-Project)  
+[Prev: Strategy](Strategy) \| The-Digital-Product \| [Next: The-Production-Process-diagram](The-Production-Process-diagram)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Strategy](Strategy) | [The-Project](The-Project)  
 

@@ -38,10 +38,11 @@ The-On-Demand-Sectors
 
 Chapter-2-The-Solution
 Strategy
+The-Digital-Product
 The-Production-Process-diagram
 
 
-The-Digital-Product
+
 Algorithms
 eco-systems
 Open-Product-Licence
