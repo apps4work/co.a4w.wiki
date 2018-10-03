@@ -1,5 +1,7 @@
 A manufacturing production line is a pipe: a series of operations done in a particular order.
 
+>fixme draw diagrams
+
  a>b>c>d>e  _(fixme: draw nicely)_
 
 In long run manufacturing the production line is set up at the beginning of a long run
