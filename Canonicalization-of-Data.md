@@ -22,6 +22,60 @@ In spite of the intense desire of SQL fans, not all data fits comfortably in tab
 The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
 
 >[^1]:
+>    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
+>    ```
+>    The Multiverse
+>      /Our_universe
+>        /The_milky_way   **Type="Galaxy"**
+>           /our_sun
+>             /earth
+>               /usa
+>                  /com
+>                     /mydomain
+>                        /myserver
+>                          /myapplication  **Type="web application"**
+>                            /my_garment_collection
+>                              /my_shirt   **Type="sewn Product"**
+>                                /left_sleeve
+>                                   /patterns
+>                                      /polygon
+>                                          /line
+>                                             /point
+>                                                /x   **Type="coordinate"**
+>                                                   /digits **Type="number"**
+>                                                      /3
+>                                                         /1 **Type="bit"**
+>    ```
+>    Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy
+>    ```
+>    The Multiverse
+>      /Our_universe
+>        /The_milky_way   **Type="Galaxy"**
+>           /our_sun
+>             /earth
+>               /usa
+>                  /com
+>                     /mydomain
+>    ```
+>    ```                 
+>                        /myFILEserver **Type="file server"**
+>                          /myapplication  **Type="file folder"**
+>                            /my_garment_collection **="zip file"**
+>                              /my_shirt   **Type="folder in zip file"**
+>                                /left_sleeve  **Type="folder in zip file"**
+>                                   /patterns    **Type="dxf file in zip file"**
+>                                      /polygon    **Type="AutoCAD format Section"**
+>    ```
+>    ```
+>                                          /line
+>                                             /point
+>                                                /x   **Type="coordinate"**
+>                                                   /digits **Type="number"**
+>                                                      /3
+>                                                         /1 **Type="bit"**
+>    ```
+>    None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
+
 
 Programming systems have many different realizations of `Object`, but many (most? all?) can be canonicalized as a Name/Value Hierarchy. That is to say an Object consists of a series of Named Values, where some of the Values are themselves Objects.
 
