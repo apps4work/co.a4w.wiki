@@ -1,5 +1,3 @@
-> fixme
-
 Having solved the Construction Information problem we are left with "how to get started".
 
 Programmers will recognize this as the bootstrap problem.
