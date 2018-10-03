@@ -22,7 +22,7 @@ She also learnt that it only worked if she danced a little circle on her path be
 
 If she wanted to be on the other side of an electric fence, she would go to very particular places along the fence line in order to push her way through to otherside. She had learned that it hurts to push yourself through an other places, but not at those places. 
 
-Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes like the electric fence there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
+Dogs learn superstitions, and so do humans. The humans in the factory will notice certain patterns of the machinery that your programming is controlling, and will act accordingly to those superstitions. Sometimes, like the electric fence, there's a good reason for doing it and sometimes like the circle on the way to the door it's unconnected to the reality. 
 
 ## Decision-making humans.
 Humans who are used to making decisions for other humans do not like having computers make those decisions. 
@@ -31,7 +31,7 @@ It's important to understand how humans make decisions.
 
 > He shot an arrow into the air where it lands he does not care 
 
-... But he will declare that wherever it lands was the target he was aiming for.
+... But he will declare that wherever it lands as being the target he was aiming for.
 
 The first and most important role for humans making decision is to avoid making it clear what it is they are trying to do. That means they can declare whatever happens as a success. 
 
