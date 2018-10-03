@@ -24,7 +24,7 @@ You might be aware that you can print your document by draging it and dropping i
 >
 > The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
 
-If an A4W is the fiction that there exists a digital product, what is an actual digital product? It is of course anything the A4W it to be.
+If an A4W is the fiction that there exists a digital product, what is an actual digital product? It is of course anything the A4W wants it to be.
 
 Is it a set of traditional files .... Some dxf files, a bill of material, and obj and an MTL file, and some control information Expressed in XML? Yes, it could be, as long as it also includes a part interface program that represents all of those things in the parts interface, so that a program consuming that digital product doesn't care about or need to know about the way this particular digital product is composed in ones and zeros.
 
