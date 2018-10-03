@@ -65,17 +65,16 @@ May be it can succeed like the web?
 
 ***
 
-> fixme: side bar anecdote
-
-My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
-While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
-The dealer charge $100/hour for its employees time. 
-
-I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. $25's worth of employee time to find a number to sell a part overpriced at $5. 
-
-Why could I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!
-
-Fixed the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
+>sidebar
+>My Skid steer lost a lug nut, and it's auxiliary hydraulics failed. 
+>While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
+>The dealer charge $100/hour for its employees time. 
+>
+>I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. $25's worth of employee time to find a number to sell a part overpriced at $5. 
+>
+>Why couldn't I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!
+>
+>Fixing the hydraulics cost $825. $800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
 
 
 ***
