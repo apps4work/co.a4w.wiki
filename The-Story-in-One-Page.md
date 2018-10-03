@@ -21,7 +21,7 @@ Are people okay with wearing the same style outfit every day? Is it okay for a w
 
 Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
 
-This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they can do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance to not being left behind.
+This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they can do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance of not being left behind.
 
 ### [The Solution](Chapter-2-The-Solution)
 
