@@ -44,9 +44,9 @@ Except that the patterns designed by gaBi something (a man who would appeal to p
 
 The patterns called for high performance mesh material to be used anywhere that looking smart was less important than venting sweat. 
 
-No seamstress was capable of picking out the pieces of the BSO foxtrot uniform using "I just know".
+No seamstress was capable of picking out the pieces of the BSO uniform using "I just know".
 
-The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
+The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not back on coats for Labrador dogs). A design based on a conventional full length coat was enhanced by the designer to create a more elegant look, which involve replacing a single easily recognized "front" with a set of strips. Conceptually she cut the front into strips in order to create a more 3D shape. It would be a tough job for a sewer to figure how which pieces were to be sewn back together.
 
 The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes (but see [20x20](20x20)), and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
 
