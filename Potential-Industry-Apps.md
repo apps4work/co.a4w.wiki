@@ -1,4 +1,4 @@
-> fixme. change laundry list into whole sentences, withy explanations. Kirby
+> fixme. change laundry list into whole sentences, with explanations. Kirby
 
 Industry – 
 * Marketplace/Maker’s Space App (posting for trends, styles, news, how to’s, intel, what else?  Is this what Eloise, or whatever, should be?)
