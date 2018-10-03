@@ -32,7 +32,7 @@ The obvious answer is that the technical pattern designer tells her. Obvious yes
 
 In typical garment making someone that further down the line is going to have to figure out how the pieces go together, and mostly they figure it out because they "just know".
 
-_"That's a sleeve. It gets so into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
+_"That's a sleeve. It gets sewn into the armhole. And that's the two pieces that when sewn together will make an armhole, that the sleeve is sewn into."_
 
 This is all very well for people to do, but it's a bit hard for robots to do. It's also a bit hard for people to do if they are given patterns that aren't normal patterns. 
 
