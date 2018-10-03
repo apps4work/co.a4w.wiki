@@ -125,7 +125,6 @@ Lightning-Source-–-Ingram-Content
 Misunderstanding-Book-Returns
 
 Chapter-x-The-Part-Interface
-The-Part-Interface
 The-Part-Interface---Overview
 The-Part-Interface---Principles
 Traversing-a-Part

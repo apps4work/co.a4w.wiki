@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 18:30:19 EDT 2018. Do not edit it
+Whole file automatically generated on Wed Oct  3 18:31:08 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -7111,7 +7111,6 @@ That does not, of itself, make it able to be programmed to understand any data b
 
 
 
-# FILE:[The-Part-Interface](The-Part-Interface) 
 # FILE:[The-Part-Interface---Overview](The-Part-Interface---Overview) 
 This is the necessary and sufficient interface to make an Object be a
 Part.You should not write dependencies on any Part supporting any interface
@@ -10594,7 +10593,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 18:18:19 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 18:30:19 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10680,8 +10679,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1524 words 2 FIXME)
-## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (257 words 1 FIXME)
-1. [The-Part-Interface](The-Part-Interface)  (101 words 0 FIXME)
+## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (339 words 0 FIXME)
+1. [The-Part-Interface](The-Part-Interface)  (1 words  FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (696 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
@@ -10702,8 +10701,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Types-and-Schemas](Types-and-Schemas)  (774 words 0 FIXME)
 1. [ValueTypes](ValueTypes)  (669 words 2 FIXME)
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
-## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (26 words 1 FIXME)
-1. [An-A4W-file](An-A4W-file)  (648 words 1 FIXME)
+## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (625 words 0 FIXME)
 1. [Data-vs-Function](Data-vs-Function)  (541 words 0 FIXME)
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1079 words 0 FIXME)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)  (227 words 2 FIXME)
@@ -10713,9 +10711,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (729 words 118 FIXME)
+1. [Contents](Contents)  (722 words 117 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (310 words 0 FIXME)
+1. [index](index)  (308 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10848,12 +10846,11 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 18:18:19 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 18:30:19 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
 1. [Algorithms](Algorithms)
-1. [An-A4W-file](An-A4W-file)
 1. [Appendix](Appendix)
 1. [Apps-For-Work](Apps-For-Work)
 1. [Autotote-Charging](Autotote-Charging)

@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Wed Oct  3 18:30:19 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 18:31:08 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -115,7 +115,6 @@
 1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
-1. [The-Part-Interface](The-Part-Interface)
 1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)

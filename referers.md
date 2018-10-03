@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Wed Oct  3 18:30:22 EDT 2018. Do not edit it
+> This page is automatically built on Wed Oct  3 18:31:11 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Data-vs-Function](Data-vs-Function) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -69,7 +69,7 @@ Referenced by  [Autotote-Factory-Initialization](Autotote-Factory-Initialization
 ## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) 
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Story-in-One-Page](The-Story-in-One-Page) 
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) 
-Referenced by  [Contents](Contents) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Types-and-Schemas](Types-and-Schemas) | [Why-Java](Why-Java) 
+Referenced by  [Contents](Contents) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Types-and-Schemas](Types-and-Schemas) | [Why-Java](Why-Java) 
 ## [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
 Referenced by  [A4W-Managers](A4W-Managers) | [Chapter-x-Conclusion](Chapter-x-Conclusion) | [Contents](Contents) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 ## [Construction-Information](Construction-Information) 
@@ -232,14 +232,12 @@ Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-
 Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [Strategy](Strategy) | [The-Part-Interface](The-Part-Interface) 
 ## [The-On-Demand-Sectors](The-On-Demand-Sectors) 
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) 
-## [The-Part-Interface](The-Part-Interface) 
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Production-Process-diagram](The-Production-Process-diagram) 
 ## [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
 Referenced by  [Contents](Contents) | [index](index) | [Mutability-of-Parts](Mutability-of-Parts) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 ## [The-Part-Interface---Details](The-Part-Interface---Details) 
 Referenced by  [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [index](index) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [ValueTypes](ValueTypes) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ## [The-Part-Interface---Overview](The-Part-Interface---Overview) 
-Referenced by  [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Principles](The-Part-Interface---Principles) 
+Referenced by  [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Principles](The-Part-Interface---Principles) 
 ## [The-Part-Interface---Principles](The-Part-Interface---Principles) 
 Referenced by  [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [index](index) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [Traversing-a-Part](Traversing-a-Part) 
 ## [The-Picking-Problem](The-Picking-Problem) 
