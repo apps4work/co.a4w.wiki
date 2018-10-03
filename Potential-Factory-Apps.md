@@ -1,3 +1,6 @@
+
+> fixme. change laundry list into whole sentences, withy explanations. Kirby
+
 Factory – 
 * Production Planning
 * Order Scheduling
