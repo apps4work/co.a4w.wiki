@@ -8,7 +8,7 @@ Assume the problem is solved
 
 For programmers, this is actually how you write recursive solutions to problems.[^1]
 >sidebar[^1]: 
->### Trivial example of sovling a problme by assuming that you have solved it.
+>### Trivial example of solving a problem by assuming that you have solved it.
 >How to write a function F(n) to calculate N factorial.
 >1. _Assume that I have function F(n) to calculate N factorial_.
 >2. How can I use that? I can calculate N factorial as N*F(N-1).
