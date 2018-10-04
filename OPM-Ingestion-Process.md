@@ -63,7 +63,7 @@ It identifies the totes up to the practical limit that are the highest priority.
 Lower priority totes are not dispatched to do work, but are side lined. 
 Before the total number of totes gets to the deadlock limit it discards low priority totes send them to the inactive tote store. 
 It tracks high priority totes in case they get lost (humans!), or otherwise stuck in the system. 
-It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Completion) to prevent deadlock.
+It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Consolidation) to prevent deadlock.
 This may cause a flood of low priority manus to come in also, but they not will be dispatched for work, and likely will be sent straight to the inactive queue.
 
 Before the number of totes that are in play falls below to operation minimum, the system calls for the next higher priority totes to be released from the inactive store.
