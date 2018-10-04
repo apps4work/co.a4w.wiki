@@ -1,6 +1,8 @@
 tl;dr;
 We use the fact that people expect to pay for physical products to pay for software that helps created the products.
 
+***
+
 The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
 
 This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
@@ -37,87 +39,6 @@ This strikes me as the most direct free market in software that could be made. Y
 Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have. It doesn't guarantee you an income from your software but it gives you an opportunity to sell it.
 
 In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ***
 [Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
