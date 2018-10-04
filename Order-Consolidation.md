@@ -16,7 +16,7 @@ My emulator deadlocked soon after I first ran it, which was just a few days befo
 
 ## Deadlocking
 ![deadlock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbimCwysYL20VFu2voqcN6L-iNk59-k-NnC0q6ZUmKprigY8lb)
-A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
+A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
 give precedence to cars that are already on the roundabout over those trying to enter. 
 
 One of Bill Barnes skills is designing conveyor systems that don't deadlock. Obviously that simple brain deadlock is handled like a roundabout. But the complex interconnecting conveyors create far more, and more subtle, opportunities for deadlock, all of which are prevented by Bill's design and [Michael's](Michael-Johnson) PLC programming. (Thank you, Bill and Michael).
