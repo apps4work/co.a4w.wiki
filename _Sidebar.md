@@ -1,5 +1,5 @@
-##Readung this book
-Is easier to read if you go to [http://apps4work.info/book](http://apps4work.info/book)
+## Reading this book
+is easier to read if you go to [http://apps4work.info/book](http://apps4work.info/book)
 
 > Authors and editor please note: This is a draft for a book in a form that can be automatically manipulated.
 Stuff that looks like this is typically commentary to you and not the reader!
