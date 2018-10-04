@@ -1,7 +1,7 @@
 
-## Making Clothes for Programmers[^1]
+## Making Clothes for Programmers[^Shortening]
 
->sidebar[^1]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+>sidebar[^Shortening]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
 >Making clothes for programmers is much the same as making clothes for normal people).
 
 Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
