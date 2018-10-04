@@ -1,33 +1,13 @@
 tl;dr;
 We use the fact that people expect to pay for physical products to pay for software that helps created the products.
 
-***
-
-> fixme. There is substantial repetition between this preamble (that describes the problem) and [this](Getting-Paid-for-Software). Is that good or bad? may be merge this preamble into there and point to it? DO NOT LOOSE the "Solutin" part.
-
 The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
 
 This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
 
-Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on how good a trick they have. 
+Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on [how good a trick they have](Getting-Paid-for-Software). 
 
-Originally the trick was they owned and sold the hardware and so they gave their software for free. That was the original IBM model.
-
-When lawyers intervened and decided that that was preventing the existence of a free market in software, IBM agreed that it would sell it software which created the second form of trick the Monopoly.
-
-Customers having purchased the software for effectively stock with it which became up or taking attractive business if the software was sold on a monthly license charge.
-
-Next game one-time charge software which has the unfortunate problem that it could be copied without limitation. So they added limitations such as dongles. For those who don't remember back that long ago was simply a piece of hardware that you had to have in order to run the software which ironically puts us back to square one.
-
-Then came the internet with the ability to distribute ones and zeros for free anywhere in huge quantities. Adding a dongle clearly just throw it down which if you're selling $100,000 software you are probably okay but it destroys the value of the internet as a wide distribution mechanism. 
-
-Then came advertising funded. We sold software for free in exchange for our ability to annoy the hell out of our customers. 
-
-Then came malware we gave our software for free in exchange for your personal information. I'm thinking of viruses and Facebook.
-
-The currently fashionable means of appropriating money is software-as-a-service which is really just I've got your data and if you want to keep using it you have to keep paying me.
-
-And there's a whole bunch of other tricks all of which are rather annoying. 
+ 
 
 ## The Solution
 The marketplace we are targeting creates an interesting opportunity for a merit based way of making money.
