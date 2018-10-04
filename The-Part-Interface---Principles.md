@@ -20,7 +20,7 @@ This is enable the Parts interface to be used a practical real, live, programmin
 
 >Client programs (Objects that use the `Part interface`) have the means to find out what a `Part` is capable of doing so that they can treat it intelligently. This is defined by the ValueType.
 
-There is a well defined way of dealing with all the content of a part. see [Tranversing a Part](Tranversing-a-Part)
+There is a well defined way of dealing with all the content of a part. see [Traversing a Part](Traversing-a-Part)
 
 
 ### The Third design Principle is that
