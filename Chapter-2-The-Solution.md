@@ -10,11 +10,11 @@ We picture [how this would look](The-Production-Process-diagram),
 
 Existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer. 
 
-The marketplace we are targeting enables us to use the fact that people expect to pay for physical products to [pay for software](How-To-Get-Paid#the-solution) that helps created the products.
+The marketplace we are targeting enables us to use the fact that people expect to pay for physical products to [pay for software](How-To-Get-Paid) that helps created the products.
 
 We use copyright law to protect the value of Intellect Property both as data, such a garments design specifications, and as algorithms,using our [Open Product Licence](Open-Product-Licence).
 
-With a new incentive of getting paid, and with [a little help](How-to-write-Software-To-Design-Clothes-in-3D), algorithm writers will be able to get started on adding value to physical products. 
+With a new incentive of getting paid, and some hints such as [How to write Software To Design Clothes in 3D](How-to-write-Software-To-Design-Clothes-in-3D), algorithm writers will be able to get started on adding value to physical products. 
 We describe a specific example where algorithms can add-value to establish players in 3D rendering of garments, by canonicalizing [Construction Information](Construction-Information) and get a leg up on writing the [billion dollar app](The-Billion-Dollar-App). 
 
 ***
