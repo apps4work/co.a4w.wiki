@@ -5,7 +5,7 @@ I have made and tested three prototypes
 2. [Prototype 2](Autotote-Prototype-2) had motors and computer and was intended to actually operate under manual control or computer control.
 2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.
 
-Someof the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
+Some of the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
 
 
 
