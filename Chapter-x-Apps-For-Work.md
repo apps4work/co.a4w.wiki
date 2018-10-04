@@ -9,7 +9,7 @@ The important things that humans do with an A4W are
 
 2. "Open" it. Which means, just as it does for a Spreadsheet or Word document or a DXF file, put it into a programming environment where a program works on the "file" and, typically, presents a representation of it ("shows it") and perhaps let's you change it. The natural programming environment of an A4W is a server, and "putting an App For Work" into that environment is analogous to, as simple as, and almost identical to, putting a App on a phone: 
 
-     1. You go to a place - [The Work Store](The_Work_Store) (analogous to Play Store).
+     1. You go to a place - [The Work Store](The-Work-Store) (analogous to Play Store).
      2. You review available Apps and choose one to "Install"
      3. You give it permissions and it runs.
 
