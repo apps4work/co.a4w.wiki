@@ -99,8 +99,3 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
-
-***
-[Prev: Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) \| OPM-Software-Structure \| [Next: OPM-Ingestion-Process](OPM-Ingestion-Process)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [_book](_book) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Why-Java](Why-Java)  
-

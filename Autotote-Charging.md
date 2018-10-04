@@ -43,8 +43,3 @@ Depending on the economics and charging specifications of the batteries, it woul
 
 
 
-
-***
-[Prev: Autototes-Motor-Design](Autototes-Motor-Design) \| Autotote-Charging \| [Next: Autotote-Factory-Initialization](Autotote-Factory-Initialization)  
-Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autototes-Motor-Design](Autototes-Motor-Design) | [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
-

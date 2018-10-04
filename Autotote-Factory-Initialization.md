@@ -26,8 +26,3 @@ There are plenty of opportunities for new algorithms. For example the definition
 The process for storing incoming packages it could be as simple as take it from the incoming point and put it somewhere. The process for retrieving them is go get it from wherever you put it and take it to the processing area. The intermediate placement positions are irrelevant as long as the system remembers. And the system can remember a lot more complicated or arbitrary placements then a system that requires humans to fetch them.
 
 In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
-
-***
-[Prev: Autotote-Charging](Autotote-Charging) \| Autotote-Factory-Initialization \| [Next: Chapter-x-Conclusion](Chapter-x-Conclusion)  
-Referenced by  [Autotote-Charging](Autotote-Charging) | [_book](_book) | [Contents](Contents) | [index](index)  
-

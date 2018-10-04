@@ -103,8 +103,3 @@ pieces that make up the garment.
 
 
 
-
-***
-[Prev: FAQs-Smart-Programming](FAQs-Smart-Programming) \| FAQs-Technical-Questions \| [Next: Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  
-Referenced by  [_book](_book) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [Frequently-Asked-Questions](Frequently-Asked-Questions) | [index](index) | [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  
-

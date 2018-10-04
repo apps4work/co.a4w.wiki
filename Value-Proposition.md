@@ -71,8 +71,3 @@ understanding of our mission and the .STP by reviewing our FAQ’s and Technical
 
 
 
-
-***
-[Prev: Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) \| Value-Proposition \| [Next: Frequently-Asked-Questions](Frequently-Asked-Questions)  
-Referenced by  [_book](_book) | [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place) | [Contents](Contents) | [index](index)  
-

@@ -68,8 +68,3 @@ Concluding Arguments – which are …? Call to action?
 
 
 
-
-***
-[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-x-Conclusion \| [Next: none]  
-Referenced by  [Appendix](Appendix) | [Autotote-Factory-Initialization](Autotote-Factory-Initialization) | [_book](_book) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [index](index)  
-

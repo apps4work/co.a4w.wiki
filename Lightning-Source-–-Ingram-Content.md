@@ -62,8 +62,3 @@ In addition to the sales and fulfillment argument, the dramatic reduction of was
 
 
 
-
-***
-[Prev: Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) \| Lightning-Source-–-Ingram-Content \| [Next: Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  
-Referenced by  [_book](_book) | [Contents](Contents) | [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry) | [index](index)  
-

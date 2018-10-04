@@ -19,8 +19,3 @@ Stephen Hawking's successor as Lucasian Professor of Mathematics was another stu
 
 More interestingly, as physics fan, I discovered the Richard's doctorate advisers were Wiener Heisenberg (of the "uncertainty principle" and P.A.M Dirac (his eponymous equation) and he worked with the famous names of Physics (Einstein etc).
 
-
-***
-[Prev: Matthews-Take](Matthews-Take) \| Dave-Pullin \| [Next: Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  
-Referenced by  [_book](_book) | [Contents](Contents) | [Home](Home) | [index](index) | [Matthews-Take](Matthews-Take)  
-

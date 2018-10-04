@@ -71,8 +71,3 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 
-
-***
-[Prev: Chapter-x-Conclusion](Chapter-x-Conclusion) \| Appendix \| [Next: Contents](Contents)  
-Referenced by  [_book](_book) | [Chapter-x-Conclusion](Chapter-x-Conclusion) | [Contents](Contents) | [index](index)  
-

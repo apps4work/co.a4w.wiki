@@ -134,8 +134,3 @@
 
 
 
-
-***
-[Prev: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) \| The-Garment-Industry \| [Next: The-Role-Of-3D](The-Role-Of-3D)  
-Referenced by  [_book](_book) | [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
-

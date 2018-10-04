@@ -16,8 +16,3 @@ The problems with all existing implementations of AGVs are:
 
 1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
 
-
-***
-[Prev: Chapter-x-Autototes](Chapter-x-Autototes) \| AGV-Problems \| [Next: Autototes-Requirements](Autototes-Requirements)  
-Referenced by  [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
-

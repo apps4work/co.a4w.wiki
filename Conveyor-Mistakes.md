@@ -186,8 +186,3 @@ that reduces the development cost it simplifies the software it broadens their a
 
 
 
-
-***
-[Prev: Conveyor-Problems](Conveyor-Problems) \| Conveyor-Mistakes \| [Next: Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  
-Referenced by  [_book](_book) | [Contents](Contents) | [Conveyor-Problems](Conveyor-Problems) | [Hardware-mindset](Hardware-mindset) | [How-Software-Works](How-Software-Works) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index)  
-

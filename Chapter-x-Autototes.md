@@ -86,8 +86,3 @@ That would include just telling the device to go to sleep where it is, until the
 
 
 
-
-***
-[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-x-Autototes \| [Next: AGV-Problems](AGV-Problems)  
-Referenced by  [Autotote-Charging](Autotote-Charging) | [Autototes-Technical-Design](Autototes-Technical-Design) | [_book](_book) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [OPM-Ingestion-Process](OPM-Ingestion-Process)  
-

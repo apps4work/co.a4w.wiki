@@ -17,8 +17,3 @@ As seen in the picture the physical structure with 3.7kg payload sags a little, 
 
 
 
-
-***
-[Prev: Autotote-Prototypes](Autotote-Prototypes) \| Autotote-Prototype-1 \| [Next: Autotote-Prototype-2](Autotote-Prototype-2)  
-Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [_book](_book) | [Contents](Contents) | [index](index)  
-

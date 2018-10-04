@@ -40,8 +40,3 @@ The obvious implementation is  WIP (a tote and it's contents) carried by an Auto
 
 
 
-
-***
-[Prev: Humans-in-Automation](Humans-in-Automation) \| Conveyor-Problems \| [Next: Conveyor-Mistakes](Conveyor-Mistakes)  
-Referenced by  [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [Humans-in-Automation](Humans-in-Automation) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index)  
-

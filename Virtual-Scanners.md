@@ -11,8 +11,3 @@ The Iris Report included two virtual scanners, the main one that was the basis f
 
 The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
 
-
-***
-[Prev: The-Role-Of-3D](The-Role-Of-3D) \| Virtual-Scanners \| [Next: Potential-Factory-Apps](Potential-Factory-Apps)  
-Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [The-Role-Of-3D](The-Role-Of-3D)  
-

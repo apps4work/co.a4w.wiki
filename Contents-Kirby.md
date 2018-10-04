@@ -104,8 +104,3 @@ b.	Online
 
 
 
-
-***
-[Prev: Contents](Contents) \| Contents-Kirby \| [Next: index](index)  
-Referenced by  [_book](_book) | [Contents](Contents) | [index](index)  
-
