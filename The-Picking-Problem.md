@@ -13,7 +13,7 @@ In On-Demand manufacturing, we never do the same thing twice. The Marker is made
 Therefore, our picking must be done by something that knows which pieces are where - specifically which piece of which garment is where on the table.
 
 This is an obvious task for a robot, but we could not find a suitable robot at the time 
-(See [Levels of Automation](Levels-of-Automation)). Fortunately, we were not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process, identifying the pieces to be picked up, in a specified order, in defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser-Controlled Angel".
+(See [Levels of Automation](Levels-of-Automation) ). Fortunately, we were not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process, identifying the pieces to be picked up, in a specified order, in defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser-Controlled Angel".
 
 We bought the laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
  
