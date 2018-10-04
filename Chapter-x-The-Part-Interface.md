@@ -10,7 +10,7 @@ The implementer of the `Part interface` is responsible for where it is and for p
 
 A client using the `Part interface` does not have to worry about the number format or the name format or the location all of the data.
 
-A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](An-A4W-File) which is used by real people.
+A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](Chapter-x-Apps-For-Work) which is used by real people.
 
 It is specifically a Java Object. See [Why Java](Why-Java), and also an [example for how non-java programs are used in this environment](OPM-Software-Structure).
 
