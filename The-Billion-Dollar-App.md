@@ -1,7 +1,7 @@
 
 Consider this problem (and bear with me if this makes no sense to you):
 
-> Create an algorithm that given an fine-grained irregular polyhedron, and a large grain more regular polyhedron obeying certain specified geometric rules, such as [bilateral symmetry](Attractive-Math), adjusts the latter such that the latter encloses the former, maintaining those rules as invariants.
+> Create an algorithm that given an fine-grained irregular polyhedron, and a large grain more regular polyhedron obeying certain specified geometric rules, such as bilateral symmetry, adjusts the latter such that the latter encloses the former, maintaining those rules as invariants.
 
 That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, or just to show off on Reddit r/DataIsBeautiful. It is harder that solving Tic-Tac-Toe and easier than an algorithm that beats Grand-masters at Chess (which is old-hat). It is quite soluble for a good programmer who knows his geometry.
 
