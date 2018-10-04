@@ -86,5 +86,5 @@ The important things that humans do with an A4W are
 
 ***
 [Prev: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) \| Chapter-x-Apps-For-Work \| [Next: Data-vs-Function](Data-vs-Function)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) | [The-Part-Interface](The-Part-Interface) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) | [The-Part-Interface](The-Part-Interface) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

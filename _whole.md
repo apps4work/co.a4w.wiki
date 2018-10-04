@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 14:50:56 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 15:00:10 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -4098,7 +4098,8 @@ This project is based on an *act of faith*: that, in the open source programming
 
 In order that this feedback loop works as a Network effect, as much data as possible must be available for "your" program to use, and as many programs as possible use be able to use "your" data.
 
-We are specifically aiming at *[Physical Product Design and Specification](The-Digital-Product)* data, and therefore at programs that add-value to the creation of physical products, anywhere from their conception, through design and manufacturing to their use as a products. Our initial focus is on [the On Demand Business](The-On-Demand-Business), the *[Garment Industry](http://paatintl.com/partners.html)* which has lots of opportunity for Smart Software to add value as the industry moves towards product digitization and [automation of manufacturing](https://www.youtube.com/watch?v=JNwzj2o-yS4)
+We are specifically aiming at *[Physical Product Design and Specification](The-Digital-Product)* data, and therefore at programs that add-value to the creation of physical products, anywhere from their conception, through design and manufacturing to their use as a products. Our initial focus is for the On Demand Business is the *[Garment Industry](http://paatintl.com/partners.html)* which has lots of opportunity for Smart Software to add value as the industry moves towards product digitization and 
+[automation of manufacturing](https://www.youtube.com/watch?v=JNwzj2o-yS4)
 
 This make this happen, we need 
 1. the data as [canonical as possible](Canonicalization-of-Data)
@@ -5781,7 +5782,7 @@ My general observation about the design is that by looking at it from the hardwa
 
 This may have made economic sense thirty years ago. 
 It does not make sense today, and definitely not for an On Demand Manufacturing Factory.
-This is why I highlight [Hardware Mindset](Hardware-Mindset) in the Garment Industry.
+This is why I highlight [Hardware Mindset](Hardware-mindset) in the Garment Industry.
 
 Just for fun, I designed the [Ideal Conveyor Based On Demand Factory](Ideal-Conveyor-Based-On-Demand-Factory) using the lessons learnt from the first one. (Even though [Autototes](Chapter-x-Autototes) are obviously  a better solution.)
 
@@ -6059,7 +6060,7 @@ It identifies the totes up to the practical limit that are the highest priority.
 Lower priority totes are not dispatched to do work, but are side lined. 
 Before the total number of totes gets to the deadlock limit it discards low priority totes send them to the inactive tote store. 
 It tracks high priority totes in case they get lost (humans!), or otherwise stuck in the system. 
-It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Completion) to prevent deadlock.
+It also closes entry of new work into the system to prevent overload or deadlock, but will open entry if a high priority manu is stuck behind the gate, as might happen to honor human designated priorities or for [Order Completion](Order-Consolidation) to prevent deadlock.
 This may cause a flood of low priority manus to come in also, but they not will be dispatched for work, and likely will be sent straight to the inactive queue.
 
 Before the number of totes that are in play falls below to operation minimum, the system calls for the next higher priority totes to be released from the inactive store.
@@ -6477,7 +6478,7 @@ The implementer of the `Part interface` is responsible for where it is and for p
 
 A client using the `Part interface` does not have to worry about the number format or the name format or the location all of the data.
 
-A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](An-A4W-File) which is used by real people.
+A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs, in contrast to an [A4W file](Chapter-x-Apps-For-Work) which is used by real people.
 
 It is specifically a Java Object. See [Why Java](Why-Java), and also an [example for how non-java programs are used in this environment](OPM-Software-Structure).
 
@@ -9093,7 +9094,7 @@ The important things that humans do with an A4W are
 
 2. "Open" it. Which means, just as it does for a Spreadsheet or Word document or a DXF file, put it into a programming environment where a program works on the "file" and, typically, presents a representation of it ("shows it") and perhaps let's you change it. The natural programming environment of an A4W is a server, and "putting an App For Work" into that environment is analogous to, as simple as, and almost identical to, putting a App on a phone: 
 
-     1. You go to a place - [The Work Store](The_Work_Store) (analogous to Play Store).
+     1. You go to a place - [The Work Store](The-Work-Store) (analogous to Play Store).
      2. You review available Apps and choose one to "Install"
      3. You give it permissions and it runs.
 
@@ -9210,7 +9211,7 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 
 
 # FILE:[A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
-# An Application For Work (A4W, [formerly The STP](History-of-the-name) is a "Portable Object".
+# An Application For Work ("A4W") is a "Portable Object".
 
 ## It is an "Object" in the Computer Science meaning of the word.
 Computers only deal with 1's and 0's, but Computer Scientists combine 1's and 0's to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1's and 0's, as what they call "an object".  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as "an object".
@@ -9429,7 +9430,7 @@ An A4W is a Part stored in a file, in a standard file format (WAR), than can be 
         The expected response is a URL for the part
    3. others (fixme)
 
-3. Registering the A4W in the Server's A4W Registry  (which is available if the server is [A4W Aware](Making-a-Server-A4W-aware)) so that the Part is available to other Part's in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See [Technical details](Technical-details-for-A4W-registration)
+3. Registering the A4W in the Server's A4W Registry  (which is available if the server is A4W Aware so that the Part is available to other Part's in the Server. An A4W that does not do this is only accessible as a service via the http requests listed above. See [Technical details](Technical-details-for-A4W-registration)
 
 These behaviors are automatically added to a Part when an A4W is created by `CreateA4W`. These are default behavoirs but an A4W can provide its own implementation of them.
 
@@ -10500,7 +10501,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 13:58:16 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 14:50:56 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10754,7 +10755,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 13:58:16 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 14:50:56 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
