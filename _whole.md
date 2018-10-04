@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 12:41:58 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 12:50:17 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -168,7 +168,7 @@ We describe how early adopters are making contributions to the creation of the n
 
 There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
-or [general purpose](The-Project), 
+or [general purpose](Priming-The-Pump), 
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
@@ -276,7 +276,7 @@ Prior to this, I had written Kirby's website that accepted customer orders, orga
 
 So I had already automated customer-order through to entry of the production system, but from then on it was humans following instructions.
 
-Now we had a fancy top-of-the-line high-speed numerically-controlled cutter, and the guy with scissors was out of a job, (or so we thought). And we had a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to give the cutter the instructions as what to cut, like I had for the person with the scissors; and to give the laser the instructions to drive the picking. Of course the numerically-controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
+Now we had a fancy top-of-the-line high-speed numerically-controlled cutter, and the guy with scissors was out of a job, (or so we thought). And we had a fancy laser for the [pick problem](The-Picking-Problem).  Kirb just needed me to give the cutter the instructions as what to cut, like I had for the person with the scissors; and to give the laser the instructions to drive the picking. Of course the numerically-controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
 
 And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - just needed to know where to send totes.
 
@@ -340,7 +340,7 @@ In On-Demand manufacturing, we never do the same thing twice. The Marker is made
 Therefore, our picking must be done by something that knows which pieces are where - specifically which piece of which garment is where on the table.
 
 This is an obvious task for a robot, but we could not find a suitable robot at the time 
-(See [Levels of Automation](Levels-of-Automation)). Fortunately, we were not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process, identifying the pieces to be picked up, in a specified order, in defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser-Controlled Angel".
+(See [Levels of Automation](Levels-of-Automation) ). Fortunately, we were not unique in having this type of picking requirement. We bought a laser device that would direct a human through the picking process, identifying the pieces to be picked up, in a specified order, in defined groups of pieces. The lady who operates this is named Angel, so we say that picking is done by a "Laser-Controlled Angel".
 
 We bought the laser from the same company as the cutter, so I didn't expect the data to control the laser to be any issue.
  
@@ -859,7 +859,7 @@ In this information world, we can do better. In the On-Demand Business we can co
 
 Consider this problem (and bear with me if this makes no sense to you):
 
-> Create an algorithm that given an fine-grained irregular polyhedron, and a large grain more regular polyhedron obeying certain specified geometric rules, such as [bilateral symmetry](Attractive-Math), adjusts the latter such that the latter encloses the former, maintaining those rules as invariants.
+> Create an algorithm that given an fine-grained irregular polyhedron, and a large grain more regular polyhedron obeying certain specified geometric rules, such as bilateral symmetry, adjusts the latter such that the latter encloses the former, maintaining those rules as invariants.
 
 That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, or just to show off on Reddit r/DataIsBeautiful. It is harder that solving Tic-Tac-Toe and easier than an algorithm that beats Grand-masters at Chess (which is old-hat). It is quite soluble for a good programmer who knows his geometry.
 
@@ -888,8 +888,8 @@ I have been assured, by professionals in the garment industry, who are absolutel
 an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
 
 >sidebar
->
->BTW if you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
+>## Attractive Math, Bi-lateral Symmetry, etc.
+>If you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
 >
 >A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans >are much more predictable than that.
 >
@@ -10528,7 +10528,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 12:39:50 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 12:41:59 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10781,7 +10781,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 12:39:50 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 12:41:59 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

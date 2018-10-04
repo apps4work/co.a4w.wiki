@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Thu Oct  4 12:42:01 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 12:50:21 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Data-vs-Function](Data-vs-Function) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -205,7 +205,7 @@ Referenced by  [Contents](Contents) | [Early-Adopters](Early-Adopters) | [index]
 ## [Potential-Industry-Apps](Potential-Industry-Apps) 
 Referenced by  [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Contents](Contents) | [index](index) | [Potential-Factory-Apps](Potential-Factory-Apps) 
 ## [Priming-The-Pump](Priming-The-Pump) 
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop) | [Types-and-Schemas](Types-and-Schemas) 
+Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Types-and-Schemas](Types-and-Schemas) 
 ## [Programming-System](Programming-System) 
 Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [Economics-of-Software](Economics-of-Software) | [FAQs-Big-Picture](FAQs-Big-Picture) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index) | [Network-Effect](Network-Effect) | [The-Feedback-Loop](The-Feedback-Loop) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions) 
@@ -251,7 +251,7 @@ Referenced by  [Contents](Contents) | [index](index) | [Levels-of-Automation](Le
 ## [The-Role-Of-3D](The-Role-Of-3D) 
 Referenced by  [Contents](Contents) | [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [The-Garment-Industry](The-Garment-Industry) | [The-Picking-Problem](The-Picking-Problem) | [Virtual-Scanners](Virtual-Scanners) 
 ## [The-Story-in-One-Page](The-Story-in-One-Page) 
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Home](Home) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [The-Garment-Industry](The-Garment-Industry) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [Home](Home) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [The-Garment-Industry](The-Garment-Industry) | [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 ## [Traversing-a-Part](Traversing-a-Part) 
 Referenced by  [Contents](Contents) | [index](index) | [Mutability-of-Parts](Mutability-of-Parts) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [Writing-a-Part](Writing-a-Part) 
 ## [Tribute-to-Michael](Tribute-to-Michael) 

@@ -40,7 +40,7 @@ find_links () {
    SOURCE=$1
    #echo "## [$1]($1) " >> ${LINKS_FILE}
 
-	regex='\]\((\S*)\)'
+	regex='\]\((\S?)\)'
 	INFO "regex: $regex"
 
 	 while IFS='[' read -ra ADDR; do
