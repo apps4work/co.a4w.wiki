@@ -1,8 +1,4 @@
-> fixme . This requires a version of OPL that is readable by normal people.
-
-## Open Product License (“OPL”)
-
-This is my pseudo-legalistic brain dump on what should be in the OPL. 
+This is my pseudo-legalistic brain dump on what should be in the Open Product License (“OPL”). 
 
 SHOULD/MUST/MAY are meant in the sense defined in RFC 2119 (https://www.ietf.org/rfc/rfc2119.txt) [and cross referencing might be a good idea)
 
@@ -38,7 +34,7 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
   
  	[tl;dr; what comes in in an A4W goes out in a A4W ]
 
-3. YOU MUST honor the terms and limitations imposed by, and expressed within, Attributions of STPs you or your tool use (modify, etc).
+3. YOU MUST honor the terms and limitations imposed by, and expressed within, Attributions of A4Ws you or your tool use (modify, etc).
         [including (just for emphasis) a prohibition on manufacturing or supplying as a physical product
        and/or a quantity. [I envisage a rule (1) This A4W is not permitted to be manufactured or fulfilled (meaning payment is required before it can be (2) This A4W has been approved (paid for) for a Quantity of 1 (only) manufactured by XYZ. Inc.(only)]
 
@@ -64,7 +60,7 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 9.You SHOULD (are encouraged to?) mark A4W's that you /your tool creates/modifies with “Derived Works Permitted” and encourage users who operate the your tool to do so.
 
-[tl;dr; you get benefit from people providing STPS, sso you should allow peope to get benefit from the STPs you create and/or your modifications ]
+[tl;dr; you get benefit from people providing A4Ws, sso you should allow people to get benefit from the A4Ws you create and/or your modifications ]
 
 10. This should apply regardless of whether therefore exist any mechanism to prevent, or police, breach, or whether mechanisms that exist are “effective”.
 

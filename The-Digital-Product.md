@@ -1,4 +1,4 @@
-## The Digital Product - Stranger than Fact.
+__Stranger than Fact__
 
 Nowadays everybody knows how to do computing. Everybody knows how to click on a button with a mouse and make a window open. They understand that a window can be partially obscured if  another window is on top of it.
 

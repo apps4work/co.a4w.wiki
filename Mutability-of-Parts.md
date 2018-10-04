@@ -1,4 +1,4 @@
-## Can a Part be changed?
+_Can a Part be changed?_
 
 The `Part interface` includes methods that change the information stored in a Part.
 
