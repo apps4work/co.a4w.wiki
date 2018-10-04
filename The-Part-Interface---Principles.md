@@ -1,5 +1,5 @@
-### The Part Interface - Principles
-This page describes *why* the Part Interface is what it is.
+
+This is *why* the Part Interface is what it is.
 
 The `Part interface` is how programs deal with the Object content that's in an STP. Programs do not deal with an STP directly, other than being the object of `SaveAsSTP` and `OpenSTP`.
 
