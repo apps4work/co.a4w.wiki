@@ -122,7 +122,7 @@ My general observation about the design is that by looking at it from the hardwa
 
 This may have made economic sense thirty years ago. 
 It does not make sense today, and definitely not for an On Demand Manufacturing Factory.
-This is why I highlight [Hardware Mindset](Hardware-Mindset) in the Garment Industry.
+This is why I highlight [Hardware Mindset](Hardware-mindset) in the Garment Industry.
 
 Just for fun, I designed the [Ideal Conveyor Based On Demand Factory](Ideal-Conveyor-Based-On-Demand-Factory) using the lessons learnt from the first one. (Even though [Autototes](Chapter-x-Autototes) are obviously  a better solution.)
 
