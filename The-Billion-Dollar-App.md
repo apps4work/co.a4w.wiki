@@ -5,8 +5,10 @@ Consider this problem (and bear with me if this makes no sense to you):
 
 That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, or just to show off on Reddit r/DataIsBeautiful. It is harder that solving Tic-Tac-Toe and easier than an algorithm that beats Grand-masters at Chess (which is old-hat). It is quite soluble for a good programmer who knows his geometry.
 
-Consider this problem: 
+Consider this problem:
+>
 > Fit a dress pattern to a specific woman to make her look as attractive as possible.
+>
 
 That's a dream for many women, and a nightmare for the garment industry.
 
