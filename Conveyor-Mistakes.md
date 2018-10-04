@@ -33,7 +33,8 @@ At best it is a very tedious job; at worst it as reliable as a human.
 And it causes "creeping manualization".
 
 >sidebar
->"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates >the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require >the entire process to be manually.
+>"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates >the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require
+>the entire process to be manually.
 
 So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. 
