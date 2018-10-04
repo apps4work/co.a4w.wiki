@@ -44,7 +44,7 @@ But the program can be manifested as file which makes did easy for people and sy
 
 Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
 
-Our solution is not Magic. It does not instantly make any program be able to speak to any other program.  
+Our solution is not magic. It does not instantly make any program be able to speak to any other program.
 In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
 This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
 

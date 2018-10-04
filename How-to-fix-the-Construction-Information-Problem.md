@@ -4,8 +4,8 @@ I am going to solve this problem in the way that mathematicians solve problems:
 Assume the problem is solved
 ```
 
-For programmers, this is actually how you write recursive solutions to problems.[^1]
->sidebar[^1]: 
+For programmers, this is actually how you write recursive solutions to problems.[^Trivial]
+>sidebar[^Trivial]: 
 >### Trivial example of solving a problem by assuming that you have solved it.
 >How to write a function F(n) to calculate N factorial.
 >1. _Assume that I have function F(n) to calculate N factorial_.
