@@ -45,6 +45,6 @@ Depending on the economics and charging specifications of the batteries, it woul
 
 
 ***
-[Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autotote-Charging \| [Next: Autotote-Factory-Initialization](Autotote-Factory-Initialization)  
-Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Autototes](Autototes) | [Contents](Contents) | [index](index)  
+[Prev: Autototes-Motor-Design](Autototes-Motor-Design) \| Autotote-Charging \| [Next: Autotote-Factory-Initialization](Autotote-Factory-Initialization)  
+Referenced by  [Autotote-Prototypes](Autotote-Prototypes) | [Autototes-Motor-Design](Autototes-Motor-Design) | [Contents](Contents) | [index](index)  
 

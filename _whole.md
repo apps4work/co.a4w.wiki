@@ -1,4 +1,4 @@
-Whole file automatically generated on Wed Oct  3 18:31:08 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 08:15:27 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -797,22 +797,24 @@ The Apparel Industry acts as if their customers' size and shape can be described
 
 There are good commercial reasons for this 'size blindness': the size of the Shelf (or rack or warehouse), and, somewhat, the manufacturing run length. More sizes means more inventory, more working capital, more risk, more errors in forecasting, more discounting, higher production costs, and lower net margins.
 
-> Fixme Sidebar
+>Sidebar
+>
+>### Cell Size Matters
+>If you guess - sorry, forecast - a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
+>If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
+>
+>If you divide the population into smaller cells, say men who buy blue caps, your error bar is a larger percentage of your smaller cell. 
+>For example it might be 5% of the 500 men - which is 25 (which is less that 30!), but there two of them - so the total error is 50. 
+>The more cells there are, the smaller population in each cell, the bigger the total error is. 
+>
+>In the garment industry "Error bar" is spelled "remainders" or "markdown" or "lost margin".
+>
+>But it is worse than that. 
+>One side of the "error bar"  is how many you had left over, which translates into  markdowns,. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
+>Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather making sure you can sell that you produce, (like [books]>(Misunderstanding-Book-Returns)) More, smaller, cells, means bigger error bars, which means more over-production, which means more markdowns.
 
-Cell Size Matters: If you guess - sorry, forecast - a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
-If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
 
-If you divide the population into smaller cells, say men who buy blue caps, your error bar is a larger percentage of your smaller cell. For example it might be 5% of the 500 men - which is 25 (which is less that 30!), but there two of them - so the total error is 50. The more cells there are, the smaller population in each cell, the bigger the total error is. 
-
-In the garment industry "Error bar" is spelled "remainders" or "markdown" or "lost margin".
-
-But it is worse than that. 
-One side of the "error bar"  is how many you had left over, which translates into  markdowns,. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
-Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather making sure you can sell that you produce, (like [books](Misunderstanding-Book-Returns)) More, smaller, cells, means bigger error bars, which means more over-production, which means more markdowns.
-
-> fixme end sidebar
-
-But Size Matters
+## But Size Matters
 
 Anecdotal evidence from discussions with ladies is clear that that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did it, it would only be if the discount was sufficient was pay for the cost and/or effort to alter the clothes to make them fit. They are not going to _wear_ clothes that don't fit. 
 But  reality is worse. 
@@ -830,15 +832,6 @@ Is possible to start a business based on the principle that your product will be
 
 The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
 And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain)
-
-
-
-
-
-
-
-
-
 # FILE:[Value-in-the-Supply-Chain](Value-in-the-Supply-Chain) 
 I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
 
@@ -6325,462 +6318,6 @@ And so we actually ship orders.
 
 
 
-# FILE:[Autototes](Autototes) 
-Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
-
-The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
-That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
-
-The problems with all existing implementations of AGVs are:
-
-1. They aren't scaled for our problem. They carry 100 times the payload that we need, and their intended product development is that the next version will carry 1000 times more payload than we need.
-
-2. They are either very high tech devices that deliver the payload to a position with high accuracy, or they are low precision that expect a human intervention at the beginning and end of their journey. Typically they are intended operate in a highly dynamic environments and have sensors and smart software to let them do it.
-
-
-
-1. While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts & sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.
-
-1. They are expected to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost is high. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
-
-1. Because they are expensive there would be only a few in the factory. 
-
-1. Having only a few, mean they would be points of failure, if not single points of failure. Because they are expensive, having a few spare AGVs in case one breaks would be uneconomic.  This means they have to be very reliable; which makes them more expensive.
-
-1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
-
-1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.
-
-So we envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
->sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
-> A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
-
-1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
-
-1. It is built out of commodity parts. For example, an on-board computer like a Raspberry Pi - which starts at $5. Motors might be the in-wheel motors used in [electric skateboards](https://www.youtube.com/watch?v=hLWSiO-JQjg), which may also be the source of battery technology. In general, it should ride upon the rapidly developing consumer technology, (see new the [competitor](https://youtu.be/ELVJSqdO25Q?t=49) to the top electric skateboard, at a quarter the price). THis is analogous to the development of RAID disks.
-
-2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
-
-1. It can pick up and put down its payload (the tote) without human intervention. This allows for fully automated processes such as:
-    1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
-    2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
-    1. Connecting to another tote handling system, such as existing conveyors
-    2. In General being able to fully automate operations that are unworthy of human time.
-
-The high level technical design is [here](Autototes-Technical-Design)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[AutoTote-Traffic-Management](AutoTote-Traffic-Management) 
-
-There's an interesting exercise for programmers: how to route autototes across the factory floor?
-
-The trivial solution of just let them go in a straight line from where they are to where they need to be, with local collision avoidance, is intuitively wrong.  This was the traffic management system in the Place De Concorde in Paris when I first drove there in 1976. A dozen roads opening on to a large open area, and every driver driving in a straightline to their target exit. It's produced the expected result. Chaos and deadlock.
-
-The most likely best answer is, ironically, to invent "conveyors", or "roads", so that the autototes travel in a disciplined fashion, analogously to how drivers are supposed to drive cars, but with the benefit of global knowledge and control. More like driver-less cars could be. Unlike conveyors the "virtual conveyors" could be reconfigured as needed, as do things that real conveyors can't (such as cross in 2D), and could do some of the tricks that driver-less-car-only roads will be able to, such a prepare a gap in traffic so that an autotote can cross the flow, with no slowing down and minimal clearances.
-
-Should be a fun algorithm to develop for a programmer wishing to get started on driver-less car operations.
-
-
-
-# FILE:[Autototes-Technical-Design](Autototes-Technical-Design) 
-The [Autotote](Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
-In modern hardware technology that means the hardware does not perform 'logic' operations using relays, levers, or interlocks, or similar mechanical devices if the logic can be handed to the software to perform.
-On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes (sensors) of software.
-
-Our design assumption is that an autotote's on board computer will be a [Raspberry Pi (RPi) ](https://en.wikipedia.org/wiki/Raspberry_Pi) or equivalent, (although an alternative might be an [Arduino](https://www.arduino.cc/) with a greater dependency of on a central server for logic and data).
-
-
-The Connection characteristics of the RPi conveniently define the respective responsibilities of the software and hardware.
-
-|Layers|
-|:---:|
-|Software|
-|Raspberry PI with GPIO Pins, Motor HATs and ADCs|
-|Hardware|
-
-The hardware provides a chassis, with wheels, motors that controlled to perform moving and turning, with power (battery and charging mechanism), mechanics that can be composed into the pick up and put down operations, the mount, power (5.5V) and connections to the RPi, and sensors sufficient for the  RPi logic to deduce the instructions for the hardware.
-
-RPi software can read 0 vs 3.5V-5.5V as 0/1 on the GPIO pins, and similarly set them. Motor HATs translate GPIO settings into [PWM](https://www.arduino.cc/en/Tutorial/PWM) voltages (eg -12V to +12v) and ADCs convert 
-input of 0 - 5.5V to a binary value (0-255 or 0-[65535](https://en.wikipedia.org/wiki/65,535)).
-
-There is  a wide range of sensors available for the RPi, and they are remarkably cheap. Typically of the order of $2, quantity of 1, retail, for example, for a sensor that measures distance 10cm-2m with and accuracy of 2cm.
-But for example a light sensor is $2 for 20, and a laser diode $2/10. A (stationary) LIDAR is $30.
-
-So, for example, the parts cost of placing 10 laser/detectors to monitor movement of mechanical arms to pick up and put down the tote would be $3.
-
-
-## Hardware
-
-1. *Frame, Wheels*, steering, for stability and movement
-1. Tote *pickup*/attachment mechanics
-1. *Motors *for movement, steering, pickup
-1. *sensors *- position, movement, near something, at somewhere,
-   pressure (eg tote present), ~weight (tote has content) ~distance (from
-   something), battery voltage
-1. *power* - battery, charging mechanism/hookup - power wiring to
-   motors, steering, sensors, computer
-1. Computer case, *mount*, wiring,  switches
-
-## Software
-
-1.  *Network* communications
-1.  *where* am I?   [*globally*: eg  at X,Y near sue's desk, at not X1,
-   Y1 near jane's desk]  Informs Server [can compute from own sensors] or
-   told by server (building senses it's robot)
-1.  where are other things [ data from server]
-1.  Where should I *go* [instruction from server] [eg goto  X1,Y1 near
-   jane's desk]
-1.  *Path* to get there [locally computed or server instructions]
-
- ## *Movement* loop:
-
-1.   move wheels/steering
-1.   is something in way? report, replan, startover
-1.   where am I?
-1.   am I there?    [eg at X1,Y1 near jane's desk]
-1.   , else loop
-
-## *Picking* up loop
-
-1.   move wheels/steering/ pickup mechanism
-1.   where am I ? [local sensors]
-1.   am I there?   [eg at desk top]
-1. , else loop
-1.  have I picked up a tote, does it have [no] content as expected
-
-## *Monitoring*
-1. check battery, other sensors, report, 
-1. go to charging station as required, 
-1. go for maintenance,
-1. Positioning support, eg, beaconing its id
-
-## *Server*
-1. Positioning support,  reading building-level sensors, to find robots position/id,  
-1. keep "map" up to date, inform robots.
-1. connect factory knowledge to tote movement, instruct robots
-1. calculate paths, positions, hold points,
-1. Resolve exceptions
-1. Queue priority, tote storage
-
-## *General requirements*
-1.     Passive pickup/dropoff points:
-    1. cheap and low tech
-    1. preferably not powered (no motors), definitely not smart.(no computer, no network). .
-    1. easy to install. eg hook on wall/desk. Shiny sticker to locate it.
-1. tote - standard totes.
-1. robot. commodity parts. "cheap" but expect to be most of the cost.
-1. building. cheap to kit out. "plug and play" (sticker on wall, not cut wire in concrete).
-
-Nowe take a laugh at my [prototypes](Autotote-Prototypes) designed to prove that I can't do anything mechanical.
-
-
-
-# FILE:[Autotote-Prototypes](Autotote-Prototypes) 
-
-I have made and tested three prototypes
-
-1. [Prototype 1](Autotote-Prototype-1) was to test mechanical ideas for the design.
-2. [Prototype 2](Autotote-Prototype-2) had motors and computer and was intended to actually operate under manual control or computer control.
-2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.
-
-Someof the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
-
-
-# FILE:[Autotote-Prototype-1](Autotote-Prototype-1) 
-# Prototype 1
-The purpose of the first prototype was
-
-1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
-
-2. To test the tricycle configuration for the wheels, with a single drive & steering wheel, and two passive wheels, an with the wheels approximately in the footprint of the tote. Robots experts poo-poo tricycle designs, because they are less stable than four wheels designs, and so tip over in difficult terrain. But we don't have difficult terrain; we have fairly smooth, horizontal, level, concrete factory floor. Concentrating the active behavior into a single wheel should have cost benefits, and in particular is far less demanding on the wheel infrastructure to travel in a straight line (which is the tote's most frequent activity) than a pair of active wheels (plus one or two dolly wheels) that must be turn in _exact_ consistency to move in a straight line. It seems obvious to me that we should design the activity that is most common to be the easiest activity for the device to perform.
-
-3. To test whether a tote can be held by it's lip. THe industry standard totes have ~0.5 inch plastic lip at the top on all four sides. The prototype is holding the tote with two steel prongs under the lip on the short side. The tote in the picture is full of papers and weights ~3.7 Kg, and is considerably heavier than a tote loaded with a garment working-in-progress.
-
-4. To see if I could assemble something out of bits of the factory conveyor system and I could find in the factory!
-
-![](images/autotote_prototype1.jpg)
-
-The test result was positive. A tote, fully loaded, would hang on a static hanger consisting of a steel H with the top of the H in the tote's lip. The prototype autotote could pick up the tote on to its own H (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
-
-As seen in the picture the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
-
-
-
-# FILE:[Autotote-Prototype-2](Autotote-Prototype-2) 
-# Prototype 2
-The second prototype was physically constructed by a pro. The design is my fault.
-The purpose of this prototype was
-
-1. To test a tote pick up mechanism. THis was a steel H shape, with the top of the H fitting the lip of the tote. The H was attached to a screw thread (from a 3D printer) such that a motor turning the screw moved the H up and down. Note the thread in 36 inches long, even the movement necessary to pick and put down the tote is ~ 1 inch. BUt the long thread, which introduces minimal extra cost, would allow the auto tote to hang the tote at a range of heights, such a set of hangers on a wall.
-
-2. To move and turn the tricycle configuration using real wheels, motors attached to the single active wheel, using battery powered motors. The wheels we standard "robot wheels". The motors were commodity geared motors (small fast reversible electric motors geared to whatever RPM required, available as a single unit for less that $20. The turn mechanism was a single motor, very low RPM, turn the "fork" that held the rive wheel. The Drive wheel was power by a pair of quite low RPM motors driving a single axle. The pairing worked (in the sense that they did not bind - I feared that that inevitable variations in speed or start up would cause one moptors to bind the otyher - by they didn't).
-
-3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi) and therefore have the device operate standalone, and so use as a development/test vehicle for smarter programming.
-
-
-![](images/autotote_prototype2.jpg)
-
-The test result was negative.
-
-1. The motors were not capable of moving the wheels under the required load. This is either under-powered motors or over-demanding load. That load was unnecessarily high problem because the autotote was build in steel and was heavier than I intended.
-
-2. The steering mechanism worked - in the sense that the motor could turn the steeering wheel, and the steering wheel steered the autotote.
-
-3. The pickup mechanism failed. The weight on the screw causes the nylon screw thread to bind, and heat and melt.
-
-I was unable find commodity motors to upgrade the power. I discovered the viscous feedback loop in the design process. Bigger motors and heavier and they consume higher currents (the next level motor I could find was 10-100 times increase in current, and 10 times the weight); higher currents require bigger batteries which weight more (the prototype use LiOn batteries, which are light), heavier batteries (possibly lead-acid batteries which are heavy) requires bigger motors. This suggests that find the right sized motor and corresponding battery is a critical design issue.
-
-Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
-
-
-
-
-# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
-# Prototype 3
-
-The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
-
-1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
-
-2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
-
-3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up. The picture shows a pair of cones that are reflective on the inside, that concentrate an incoming laser signal to a light detector at the center of the cone, as sensor that determines whether the autototes is aiming at the left side or right side of the a target laser. It shows a optical mouse attached at floor level as a sensor of movement relative to the floor.
-
-
-![](images/autotote_prototype3.jpg)
-
-The test result was not totally successful.
-
-1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
-
-2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
-
-2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
-
-
-I concluded from this third prototype that it's time to get some real hardware experts involved.
-
-
-
-
-
-
-
-
-# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
-# Prototype 3
-
-The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
-
-1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
-
-2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
-
-3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up. The picture shows a pair of cones that are reflective on the inside, that concentrate an incoming laser signal to a light detector at the center of the cone, as sensor that determines whether the autototes is aiming at the left side or right side of the a target laser. It shows a optical mouse attached at floor level as a sensor of movement relative to the floor.
-
-
-![](images/autotote_prototype3.jpg)
-
-The test result was not totally successful.
-
-1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
-
-2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
-
-2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
-
-
-I concluded from this third prototype that it's time to get some real hardware experts involved.
-
-
-
-
-
-
-
-
-# FILE:[Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) 
-The autotote sensor needs are
-
-1. To know where it is in the factory. The autototes's job is to go from A (where it is)  to B (where the tote needs to be picked up from or taken to) so The Factory Positioning System (FPS) is to tell it where A and B are in the factory 2D space, and to know where it can and cannot travel to get from A to B. Knowledge can be distributed between the server and the autotote in many ways. The server might only tell the auto where B is, or it may give explicit instructions at the level of "start Motor 2", or some immediate level of abstraction. This does not matter from the point of view if the information required from the sensors.
-
-2. The autotote needs to know where it is relative to nearby objects. In driving a car, the GPS system tells you which city you are in, which road you are on, which junction you are approaching, but it does not have sufficent accuracy to tell you how to turn the corner without hitting the curb, nor sufficient information to tell you how to avoid hitting the pedestrian crossing the road. Therefore I assume the autotote needs sensors to provide local knowledge accurate enough to miss a fixed obstacle, to "dock" with target, and to avoid hitting a moving object, that cannot be provided by the mechanism that tells it where it is in the factory. I assume that fixed objects (like columns and table and targets) will be known (eg to the server) having been discovered or programmed at initialization. I assume the autototes and the server will know about the presence of other autototes and control interactions, so that a collision would be only result from a malfunction or a bug in the programming. I assume the only other moving object is a human, or human controlled device (a vacuum cleaner), and that the role of the autotoe is to detect it, stop, and wait for it to get out of the way. I also assume that the design speed of the autotote is 60 ft/min which means collisions with humans would not cause injury, and which under OSHA rules means it does not need sensors. (Compare with conveyors which have  speeds of 80-100 ft/min but take longer routes).
-
-3. It needs to manage docking, pick up and put down of a tote. This means spotting the hanger in 3D, but probably broken into a 2D spotting (all hangars would have a marker at a fixed height), and a 1D vertical spotting.
-
-4. It needs sensors to measure the health of itself, such as battery charge status.
-
-5. A wide variety of inessential, but useful if affordable, sensors are possible to enable the autototes to confirm that it is operating correctly. For example an RFID reader to check the identity of a tote that it is holding, or a pressure sense to check the it is holding a tote, or to check the weight of the contents.
-
-At the time of the prototype "internal GPS systems" were not adequate to needs so the DYI FPS system used an IR LED on the top of each autotote, switched by the RPi to flash the Autotote's identifier, and spotted RPi's with IR camera's ($30 add on) in the factory ceiling (A Pi in the Sky). Multiple PIs in the Sky collaborate to cover the factory area, and communicate with each other and/or the server to distribute the location information.
-
-Docking was design as a [class II](http://www.lasersafetyfacts.com/laserclasses.html), or safer, laser at each docking point (so hangers require power by not intelligence or communications), and the autotote has a horizontally bi-lateral sensor pair that concentrated the laser light into one of two sensor light sensor groups (several light sensors wired in parallel for each sensor, wired in a bridge configuration with the other group, and an ambient light sensor for scaling), to determine which side of the target laser the autotote was pointing, with the control logic using the autotote's single wheel steering perpendicular to the direction of travel to adjust the autototes direction, and, when necessary perform a horizontal scan for the target. 
-
-The same or another at the target height of the hanger, using a vertically bilateral sensor pair, attached to the H, and the autototes vertical movement to scan for and hone in on the right height.
-
-Depending on the functionality and reliability of the motors other sensors may be required. A stepper motor might be used to turn the steer wheel, or a sensor may detct the position of the wheel, or just critical positions, such as "straight" and "ninety degrees left/right of straight".  Stepper motors are more expensive, more complicated, and have them selves to be calibrated. A fixed sensor that "sees" the wheel is at the center of the autotote may be more reliable and/or cheaper.
-
-In general there is a design tradeoff between precision mechanics and sensors. Given high precision mechanics, the control software could order the mechanics to "go 10 feet straight forward" and rely on the accuracy of the 10ft and the "straight", but in general there will be an error in both the distance and the length. Alternatively the control software can turn on motor(s) that it expects to achieve approximately the effect of "go 10 feet straight forward" and then change the setting in accordance with feedback from sensors, until the sensors say that the desired position is achieved.
-With cheap sensors and expensive mechanics, the latter would seem likely to be the better economics.
-
-The autotote should have sensors for detecting objects in front of it as an emergency protection, and might have auxiliary sensors for confirmation. For example, a pressure sensor under the tote enables the software to confirm that it has picked up a tote, or put down a tote, and give it an approximation of the weight of the content. This would enable it to detect exceptions, such as dropping the tote, an expected tote not being there, and if the content is grossly incorrect.
-
-
-# FILE:[Autotote-Charging](Autotote-Charging) 
-[Autototes](Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
-
-The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
-
-And the charging mechanism is a necessary part of the Autotote design (and cost).
-
-## Avoiding unique Docking Mechanism for Charging
-
-To avoid extra cost in the autotote for a mechanism for docking to a charging station, the design is to re-use the tote docking and picking mechanism.
-
-A tote is picked up by it's lip, using the top of an H shape. The resting state of a tote is hanging from a fixed H shape (a hanger), and the traveling state is hanging from an H shape on the autotote.
-
-To perform charging the tops of the H shape on the autotote are metallic and are the conductors for charging. A modified tote, a "charging tote", has conductors in its lip, so that when autotote docks as if it is going to pick up the "charging" tote, the conductors make conduct and the autotote charges. The contacts on the front lip are wired to corresponding contacts on the back lip, and the hanger's H delivers charging power to the back, to be feed to the front, to feed the autotote. 
-
-Obviously the charging tote is wired to a electricity source as so can't be moved away. It is fixed to it's hanger. And therefore the autotote has to stay idle while it is charging.
-
-In the limit every tote could be so wired, and every every hanger could be a live charging station, so an autotote could get some recharge whenever it delivered a tote, waiting there, charging, until it needs to go elsewhere. This may reduce autotote travel significantly. It does not have to go to a charging station (and consume battery power to go there). It cannot afford to go there for just for a brief period since it which might cost it more in battery consumption than it gained in charging.
-
-## Charging on-the-go
-
-
-
-The usuage time to recharge time ratio is an important design parameter. The LiPo battary on my cheap drone lasts for 5 minutes and takes two hours to charge. The means the drone spends 95% of its life idle, waiting for charging to complete. Extra batteries can improve this, but, for an autotote, this requires an automated mechanism for swapping out batteries.
-
-Instead we propose to use the one piece of mechanics we already have: the tote pickup/put down mechanism.
-
-Batteries (at least LiOn and LiPo batteries) are sufficiently small and light (and arguably cheap enough), for a tote to be modified so that it contains a battery.
-
-Using lip contacts on the "live" static hanger, the tote could be wired so that its on-board battery can be charged while it hangs on the hanger, and with little electrical trickery, could charge autototes battery when picked up and in transit to another location, and/or drained for transport power instead of the autotote's battery. 
-
-In the limit every tote hanger could be a charging hanger and every tote could have a battery.
-This would minimize the battery capacity that the autotote had to carry around (but trading it for the battery in the tote), but with the effect minimizing the out-of-use time for the autotote to be idle being charged. 
-
-In effect this is a mechanism for the autotote to swap out its battery, but without requiring an extra physical mechanism to do the swap.  It mitigates the effect of long charge times since totes spend 80% or more of their time hanging from a hanger. And it permits smaller batteries, since the battery-in-the-tote needs to hold little more that the energy required for the autotote to move the tote to the next station, and the battery in the autotote needs to hold little more than the energy to move, without a tote, to the next tote source.
-
-Tote Traffic Management would already be attempting to eliminate non-loaded autotote movements as much as possible,  and to minimize station-to-station distances, since both consume time and battery power. This would also minimize the necessary size of the battery, which reduces the weight of the autotote, which reduces the required size of the motor, which reduces the necessary size of the battery. So, in this case, we have beneficial feedback mechanism.
-
-The extra cost of the battery in the totes would be migrated by the reduced size battery in the autotote, and the higher utilization of the autototes, especially if the autotote operated 24x7, meaning that less autototes are required.
-
-In an non-24x7 operation, say single shift, without on-the-go-charging autototes might be required to recharge out-of-shift to avoid in-shift idle time. This means the batteries have to be big enough to last the whole shift, and therefore require big enough motors, which requires bigger batteries. This is a vicious amplification we can avoid with on-the-go charging.
-
-Depending on the economics and charging specifications of the batteries, it would be possible for only some of the totes to carry batteries and/or only some of the hangers to be charging hangers, with the Traffic Management software handling the details to keep autototes having power.
-
-
-
-# FILE:[Autotote-Factory-Initialization](Autotote-Factory-Initialization) 
-An essential element of the objective of the autotote is that it is cheap, which goes hand-in-hand with it being a high volume product.
-
-
-For the auto tote to be a high volume product the deployment of autototes in a factory has to be as simple as possible.
-
-An autotote has mechanisms that can be used to do this. It knows where it is in the factory it knows when it's about to bump into something and it can locate a Target point if it's near it. 
-
-Initially it may know where it is, but it does not know where the factory is or where the targets are. The expensive, hard, way to get that information is for a human to configure it. The cheaper way is to let the autotote use the mechanisms it has to discover the factory layout and the targets.
-
-The infrastructure necessary in a factory to deploy is enough pies in the sky to cover the space, and targets each defined by the small laser beam.
-
-The next problem is providing the system with enough information to be able to route the autototes across the factory, without hit obstacles, and to any defined target.
-
-This can be done by a discovery process. A single Autotote in a special discovery mode can use the existing Hardware to create a map of the factory. 
-
-Left alone and prevented from escaping the factory the discovery Auto toad would move around the factory essentially at random, and probably rather slowly, encountering and mapping out areas that it can't go, and spotting and remembering the position of targets. 
-
-The PIs in the Sky would spot the discovery Autotote and align their sections of the factory using the points where the autototes appears in more than one PI in the Sky's view.
-
-The results of the discovery would be a map that could be presented to a user who would label the targets. She might also declare zones that are physically open to the autototes to be forbidden, and perhaps give hints tohe traffic management about where autototes ought and ought not to go.
-
-Customisation of the system should be limited to the process that says when and where a tote should be taken.
-
-There are plenty of opportunities for new algorithms. For example the definition of a distribution center is that it takes in packages remixes them and send them out. 
-
-The process for storing incoming packages it could be as simple as take it from the incoming point and put it somewhere. The process for retrieving them is go get it from wherever you put it and take it to the processing area. The intermediate placement positions are irrelevant as long as the system remembers. And the system can remember a lot more complicated or arbitrary placements then a system that requires humans to fetch them.
-
-In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
 # FILE:[Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) 
 > fixme add summary of this chapter
 
@@ -10447,6 +9984,490 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+# FILE:[Chapter-x-Autototes](Chapter-x-Autototes) 
+Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
+
+The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
+That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
+
+The problems with all existing implementations of AGVs are:
+
+1. They aren't scaled for our problem. They carry 100 times the payload that we need, and their intended product development is that the next version will carry 1000 times more payload than we need.
+
+2. They are either very high tech devices that deliver the payload to a position with high accuracy, or they are low precision that expect a human intervention at the beginning and end of their journey. Typically they are intended operate in a highly dynamic environments and have sensors and smart software to let them do it.
+
+
+
+1. While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts & sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.
+
+1. They are expected to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost is high. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
+
+1. Because they are expensive there would be only a few in the factory. 
+
+1. Having only a few, mean they would be points of failure, if not single points of failure. Because they are expensive, having a few spare AGVs in case one breaks would be uneconomic.  This means they have to be very reliable; which makes them more expensive.
+
+1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
+
+1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.
+
+So we envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
+>sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
+> A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
+
+1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
+
+1. It is built out of commodity parts. For example, an on-board computer like a Raspberry Pi - which starts at $5. Motors might be the in-wheel motors used in [electric skateboards](https://www.youtube.com/watch?v=hLWSiO-JQjg), which may also be the source of battery technology. In general, it should ride upon the rapidly developing consumer technology, (see new the [competitor](https://youtu.be/ELVJSqdO25Q?t=49) to the top electric skateboard, at a quarter the price). THis is analogous to the development of RAID disks.
+
+2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
+
+1. It can pick up and put down its payload (the tote) without human intervention. This allows for fully automated processes such as:
+    1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
+    2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
+    1. Connecting to another tote handling system, such as existing conveyors
+    2. In General being able to fully automate operations that are unworthy of human time.
+
+The high level technical design is [here](Autototes-Technical-Design)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[AutoTote-Traffic-Management](AutoTote-Traffic-Management) 
+
+There's an interesting exercise for programmers: how to route autototes across the factory floor?
+
+The trivial solution of just let them go in a straight line from where they are to where they need to be, with local collision avoidance, is intuitively wrong.  This was the traffic management system in the Place De Concorde in Paris when I first drove there in 1976. A dozen roads opening on to a large open area, and every driver driving in a straightline to their target exit. It's produced the expected result. Chaos and deadlock.
+
+The most likely best answer is, ironically, to invent "conveyors", or "roads", so that the autototes travel in a disciplined fashion, analogously to how drivers are supposed to drive cars, but with the benefit of global knowledge and control. More like driver-less cars could be. Unlike conveyors the "virtual conveyors" could be reconfigured as needed, as do things that real conveyors can't (such as cross in 2D), and could do some of the tricks that driver-less-car-only roads will be able to, such a prepare a gap in traffic so that an autotote can cross the flow, with no slowing down and minimal clearances.
+
+Should be a fun algorithm to develop for a programmer wishing to get started on driver-less car operations.
+
+
+
+# FILE:[Autototes-Technical-Design](Autototes-Technical-Design) 
+The [Autotote](Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
+In modern hardware technology that means the hardware does not perform 'logic' operations using relays, levers, or interlocks, or similar mechanical devices if the logic can be handed to the software to perform.
+On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes (sensors) of software.
+
+Our design assumption is that an autotote's on board computer will be a [Raspberry Pi (RPi) ](https://en.wikipedia.org/wiki/Raspberry_Pi) or equivalent, (although an alternative might be an [Arduino](https://www.arduino.cc/) with a greater dependency of on a central server for logic and data).
+
+
+The Connection characteristics of the RPi conveniently define the respective responsibilities of the software and hardware.
+
+|Layers|
+|:---:|
+|Software|
+|Raspberry PI with GPIO Pins, Motor HATs and ADCs|
+|Hardware|
+
+The hardware provides a chassis, with wheels, motors that controlled to perform moving and turning, with power (battery and charging mechanism), mechanics that can be composed into the pick up and put down operations, the mount, power (5.5V) and connections to the RPi, and sensors sufficient for the  RPi logic to deduce the instructions for the hardware.
+
+RPi software can read 0 vs 3.5V-5.5V as 0/1 on the GPIO pins, and similarly set them. Motor HATs translate GPIO settings into [PWM](https://www.arduino.cc/en/Tutorial/PWM) voltages (eg -12V to +12v) and ADCs convert 
+input of 0 - 5.5V to a binary value (0-255 or 0-[65535](https://en.wikipedia.org/wiki/65,535)).
+
+There is  a wide range of sensors available for the RPi, and they are remarkably cheap. Typically of the order of $2, quantity of 1, retail, for example, for a sensor that measures distance 10cm-2m with and accuracy of 2cm.
+But for example a light sensor is $2 for 20, and a laser diode $2/10. A (stationary) LIDAR is $30.
+
+So, for example, the parts cost of placing 10 laser/detectors to monitor movement of mechanical arms to pick up and put down the tote would be $3.
+
+
+## Hardware
+
+1. *Frame, Wheels*, steering, for stability and movement
+1. Tote *pickup*/attachment mechanics
+1. *Motors *for movement, steering, pickup
+1. *sensors *- position, movement, near something, at somewhere,
+   pressure (eg tote present), ~weight (tote has content) ~distance (from
+   something), battery voltage
+1. *power* - battery, charging mechanism/hookup - power wiring to
+   motors, steering, sensors, computer
+1. Computer case, *mount*, wiring,  switches
+
+## Software
+
+1.  *Network* communications
+1.  *where* am I?   [*globally*: eg  at X,Y near sue's desk, at not X1,
+   Y1 near jane's desk]  Informs Server [can compute from own sensors] or
+   told by server (building senses it's robot)
+1.  where are other things [ data from server]
+1.  Where should I *go* [instruction from server] [eg goto  X1,Y1 near
+   jane's desk]
+1.  *Path* to get there [locally computed or server instructions]
+
+ ## *Movement* loop:
+
+1.   move wheels/steering
+1.   is something in way? report, replan, startover
+1.   where am I?
+1.   am I there?    [eg at X1,Y1 near jane's desk]
+1.   , else loop
+
+## *Picking* up loop
+
+1.   move wheels/steering/ pickup mechanism
+1.   where am I ? [local sensors]
+1.   am I there?   [eg at desk top]
+1. , else loop
+1.  have I picked up a tote, does it have [no] content as expected
+
+## *Monitoring*
+1. check battery, other sensors, report, 
+1. go to charging station as required, 
+1. go for maintenance,
+1. Positioning support, eg, beaconing its id
+
+## *Server*
+1. Positioning support,  reading building-level sensors, to find robots position/id,  
+1. keep "map" up to date, inform robots.
+1. connect factory knowledge to tote movement, instruct robots
+1. calculate paths, positions, hold points,
+1. Resolve exceptions
+1. Queue priority, tote storage
+
+## *General requirements*
+1.     Passive pickup/dropoff points:
+    1. cheap and low tech
+    1. preferably not powered (no motors), definitely not smart.(no computer, no network). .
+    1. easy to install. eg hook on wall/desk. Shiny sticker to locate it.
+1. tote - standard totes.
+1. robot. commodity parts. "cheap" but expect to be most of the cost.
+1. building. cheap to kit out. "plug and play" (sticker on wall, not cut wire in concrete).
+
+Nowe take a laugh at my [prototypes](Autotote-Prototypes) designed to prove that I can't do anything mechanical.
+
+
+
+# FILE:[Autotote-Prototypes](Autotote-Prototypes) 
+
+I have made and tested three prototypes
+
+1. [Prototype 1](Autotote-Prototype-1) was to test mechanical ideas for the design.
+2. [Prototype 2](Autotote-Prototype-2) had motors and computer and was intended to actually operate under manual control or computer control.
+2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.
+
+Someof the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
+
+
+# FILE:[Autotote-Prototype-1](Autotote-Prototype-1) 
+# Prototype 1
+The purpose of the first prototype was
+
+1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
+
+2. To test the tricycle configuration for the wheels, with a single drive & steering wheel, and two passive wheels, an with the wheels approximately in the footprint of the tote. Robots experts poo-poo tricycle designs, because they are less stable than four wheels designs, and so tip over in difficult terrain. But we don't have difficult terrain; we have fairly smooth, horizontal, level, concrete factory floor. Concentrating the active behavior into a single wheel should have cost benefits, and in particular is far less demanding on the wheel infrastructure to travel in a straight line (which is the tote's most frequent activity) than a pair of active wheels (plus one or two dolly wheels) that must be turn in _exact_ consistency to move in a straight line. It seems obvious to me that we should design the activity that is most common to be the easiest activity for the device to perform.
+
+3. To test whether a tote can be held by it's lip. THe industry standard totes have ~0.5 inch plastic lip at the top on all four sides. The prototype is holding the tote with two steel prongs under the lip on the short side. The tote in the picture is full of papers and weights ~3.7 Kg, and is considerably heavier than a tote loaded with a garment working-in-progress.
+
+4. To see if I could assemble something out of bits of the factory conveyor system and I could find in the factory!
+
+![](images/autotote_prototype1.jpg)
+
+The test result was positive. A tote, fully loaded, would hang on a static hanger consisting of a steel H with the top of the H in the tote's lip. The prototype autotote could pick up the tote on to its own H (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
+
+As seen in the picture the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
+
+
+
+# FILE:[Autotote-Prototype-2](Autotote-Prototype-2) 
+# Prototype 2
+The second prototype was physically constructed by a pro. The design is my fault.
+The purpose of this prototype was
+
+1. To test a tote pick up mechanism. THis was a steel H shape, with the top of the H fitting the lip of the tote. The H was attached to a screw thread (from a 3D printer) such that a motor turning the screw moved the H up and down. Note the thread in 36 inches long, even the movement necessary to pick and put down the tote is ~ 1 inch. BUt the long thread, which introduces minimal extra cost, would allow the auto tote to hang the tote at a range of heights, such a set of hangers on a wall.
+
+2. To move and turn the tricycle configuration using real wheels, motors attached to the single active wheel, using battery powered motors. The wheels we standard "robot wheels". The motors were commodity geared motors (small fast reversible electric motors geared to whatever RPM required, available as a single unit for less that $20. The turn mechanism was a single motor, very low RPM, turn the "fork" that held the rive wheel. The Drive wheel was power by a pair of quite low RPM motors driving a single axle. The pairing worked (in the sense that they did not bind - I feared that that inevitable variations in speed or start up would cause one moptors to bind the otyher - by they didn't).
+
+3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi) and therefore have the device operate standalone, and so use as a development/test vehicle for smarter programming.
+
+
+![](images/autotote_prototype2.jpg)
+
+The test result was negative.
+
+1. The motors were not capable of moving the wheels under the required load. This is either under-powered motors or over-demanding load. That load was unnecessarily high problem because the autotote was build in steel and was heavier than I intended.
+
+2. The steering mechanism worked - in the sense that the motor could turn the steeering wheel, and the steering wheel steered the autotote.
+
+3. The pickup mechanism failed. The weight on the screw causes the nylon screw thread to bind, and heat and melt.
+
+I was unable find commodity motors to upgrade the power. I discovered the viscous feedback loop in the design process. Bigger motors and heavier and they consume higher currents (the next level motor I could find was 10-100 times increase in current, and 10 times the weight); higher currents require bigger batteries which weight more (the prototype use LiOn batteries, which are light), heavier batteries (possibly lead-acid batteries which are heavy) requires bigger motors. This suggests that find the right sized motor and corresponding battery is a critical design issue.
+
+Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
+
+
+
+
+# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
+# Prototype 3
+
+The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
+
+1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
+
+2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
+
+3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up. The picture shows a pair of cones that are reflective on the inside, that concentrate an incoming laser signal to a light detector at the center of the cone, as sensor that determines whether the autototes is aiming at the left side or right side of the a target laser. It shows a optical mouse attached at floor level as a sensor of movement relative to the floor.
+
+
+![](images/autotote_prototype3.jpg)
+
+The test result was not totally successful.
+
+1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
+
+2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
+
+2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
+
+
+I concluded from this third prototype that it's time to get some real hardware experts involved.
+
+
+
+
+
+
+
+
+# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
+# Prototype 3
+
+The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
+
+1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
+
+2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
+
+3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up. The picture shows a pair of cones that are reflective on the inside, that concentrate an incoming laser signal to a light detector at the center of the cone, as sensor that determines whether the autototes is aiming at the left side or right side of the a target laser. It shows a optical mouse attached at floor level as a sensor of movement relative to the floor.
+
+
+![](images/autotote_prototype3.jpg)
+
+The test result was not totally successful.
+
+1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
+
+2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
+
+2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
+
+
+I concluded from this third prototype that it's time to get some real hardware experts involved.
+
+
+
+
+
+
+
+
+# FILE:[Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) 
+The autotote sensor needs are
+
+1. To know where it is in the factory. The autototes's job is to go from A (where it is)  to B (where the tote needs to be picked up from or taken to) so The Factory Positioning System (FPS) is to tell it where A and B are in the factory 2D space, and to know where it can and cannot travel to get from A to B. Knowledge can be distributed between the server and the autotote in many ways. The server might only tell the auto where B is, or it may give explicit instructions at the level of "start Motor 2", or some immediate level of abstraction. This does not matter from the point of view if the information required from the sensors.
+
+2. The autotote needs to know where it is relative to nearby objects. In driving a car, the GPS system tells you which city you are in, which road you are on, which junction you are approaching, but it does not have sufficent accuracy to tell you how to turn the corner without hitting the curb, nor sufficient information to tell you how to avoid hitting the pedestrian crossing the road. Therefore I assume the autotote needs sensors to provide local knowledge accurate enough to miss a fixed obstacle, to "dock" with target, and to avoid hitting a moving object, that cannot be provided by the mechanism that tells it where it is in the factory. I assume that fixed objects (like columns and table and targets) will be known (eg to the server) having been discovered or programmed at initialization. I assume the autototes and the server will know about the presence of other autototes and control interactions, so that a collision would be only result from a malfunction or a bug in the programming. I assume the only other moving object is a human, or human controlled device (a vacuum cleaner), and that the role of the autotoe is to detect it, stop, and wait for it to get out of the way. I also assume that the design speed of the autotote is 60 ft/min which means collisions with humans would not cause injury, and which under OSHA rules means it does not need sensors. (Compare with conveyors which have  speeds of 80-100 ft/min but take longer routes).
+
+3. It needs to manage docking, pick up and put down of a tote. This means spotting the hanger in 3D, but probably broken into a 2D spotting (all hangars would have a marker at a fixed height), and a 1D vertical spotting.
+
+4. It needs sensors to measure the health of itself, such as battery charge status.
+
+5. A wide variety of inessential, but useful if affordable, sensors are possible to enable the autototes to confirm that it is operating correctly. For example an RFID reader to check the identity of a tote that it is holding, or a pressure sense to check the it is holding a tote, or to check the weight of the contents.
+
+At the time of the prototype "internal GPS systems" were not adequate to needs so the DYI FPS system used an IR LED on the top of each autotote, switched by the RPi to flash the Autotote's identifier, and spotted RPi's with IR camera's ($30 add on) in the factory ceiling (A Pi in the Sky). Multiple PIs in the Sky collaborate to cover the factory area, and communicate with each other and/or the server to distribute the location information.
+
+Docking was design as a [class II](http://www.lasersafetyfacts.com/laserclasses.html), or safer, laser at each docking point (so hangers require power by not intelligence or communications), and the autotote has a horizontally bi-lateral sensor pair that concentrated the laser light into one of two sensor light sensor groups (several light sensors wired in parallel for each sensor, wired in a bridge configuration with the other group, and an ambient light sensor for scaling), to determine which side of the target laser the autotote was pointing, with the control logic using the autotote's single wheel steering perpendicular to the direction of travel to adjust the autototes direction, and, when necessary perform a horizontal scan for the target. 
+
+The same or another at the target height of the hanger, using a vertically bilateral sensor pair, attached to the H, and the autototes vertical movement to scan for and hone in on the right height.
+
+Depending on the functionality and reliability of the motors other sensors may be required. A stepper motor might be used to turn the steer wheel, or a sensor may detct the position of the wheel, or just critical positions, such as "straight" and "ninety degrees left/right of straight".  Stepper motors are more expensive, more complicated, and have them selves to be calibrated. A fixed sensor that "sees" the wheel is at the center of the autotote may be more reliable and/or cheaper.
+
+In general there is a design tradeoff between precision mechanics and sensors. Given high precision mechanics, the control software could order the mechanics to "go 10 feet straight forward" and rely on the accuracy of the 10ft and the "straight", but in general there will be an error in both the distance and the length. Alternatively the control software can turn on motor(s) that it expects to achieve approximately the effect of "go 10 feet straight forward" and then change the setting in accordance with feedback from sensors, until the sensors say that the desired position is achieved.
+With cheap sensors and expensive mechanics, the latter would seem likely to be the better economics.
+
+The autotote should have sensors for detecting objects in front of it as an emergency protection, and might have auxiliary sensors for confirmation. For example, a pressure sensor under the tote enables the software to confirm that it has picked up a tote, or put down a tote, and give it an approximation of the weight of the content. This would enable it to detect exceptions, such as dropping the tote, an expected tote not being there, and if the content is grossly incorrect.
+
+
+# FILE:[Autototes-Motor-Design](Autototes-Motor-Design) 
+THe autotote's critical design parameter is cost. Motors are a significant part of the cost, and of the weight. The motor that are used, the more weight the drive motor has to carry, and the bigger the battery it requires (and so the bigger the drive motor).
+
+It has three requires for movement:
+1. Drive
+2. Steer
+3. Lift (the vertical movement of the tote pickup mechanism), which is also uses the drive and steer to position in the autotote the horizontal plane  to dock on the tote).
+
+## Single Motor Design
+Therefore the autotote design has only one motor. 
+The critical idea is that **we only need to do one of these motions at a time**. 
+At the speed the autotote moves we can afford to stop the drive wheel in order to point the steering in a different direction. The docking mechanism positions the the autotote the horizontal plane by a series of movements of either steering or drive, and then will lift without steering or driving.
+
+In general, the single motor design is a motor (reversible, speed controllable), and three solenoids or other computer operated electro-mechanical devices that enable the onboard computer to control which of three rotations the motor is driving. Effectively three computer operated clutches.
+
+One design for achieving the single motor design is the Tricycle.
+
+## Tricycle Design
+Tricycles suffer from in stability on rough terrain, but we don't have rough terrain.
+
+The advantages are:
+
+1. A single wheel can be used for driving and steering. With the other two wheels being passive. This _might_ complicate the mechanics, but it creates the opportunity for a single cleanly component that does the two jobs.
+
+2. It does not require precisely synchronized (stepper) motors, with exact matching wheels, and grip, in order to go in a straight line. A tricycle goes in a straight line by pointing the steering/drive wheel in the straight direction and driving the drive wheel. It requires no ongoing precise synchronization. Most of the life of an Autotote is spent going in a straight line. It does not make sense to use a design for which the most common action is "hard".
+
+3. The tricycle drive/steering wheel can be turned to 90 degrees from straight. In that position the driving the wheel move the autotote perpendicular to normal traval direction. This is the action required for positioning the autotote accurately for docking on a tote. (it works best if the steering/drive wheel is at the end of the autotote with the tote hanger/lift. This is the opposite end to that used in the prototypes).
+
+# FILE:[Autotote-Charging](Autotote-Charging) 
+[Autototes](Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
+
+The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
+
+And the charging mechanism is a necessary part of the Autotote design (and cost).
+
+## Avoiding unique Docking Mechanism for Charging
+
+To avoid extra cost in the autotote for a mechanism for docking to a charging station, the design is to re-use the tote docking and picking mechanism.
+
+A tote is picked up by it's lip, using the top of an H shape. The resting state of a tote is hanging from a fixed H shape (a hanger), and the traveling state is hanging from an H shape on the autotote.
+
+To perform charging the tops of the H shape on the autotote are metallic and are the conductors for charging. A modified tote, a "charging tote", has conductors in its lip, so that when autotote docks as if it is going to pick up the "charging" tote, the conductors make conduct and the autotote charges. The contacts on the front lip are wired to corresponding contacts on the back lip, and the hanger's H delivers charging power to the back, to be feed to the front, to feed the autotote. 
+
+Obviously the charging tote is wired to a electricity source as so can't be moved away. It is fixed to it's hanger. And therefore the autotote has to stay idle while it is charging.
+
+In the limit every tote could be so wired, and every every hanger could be a live charging station, so an autotote could get some recharge whenever it delivered a tote, waiting there, charging, until it needs to go elsewhere. This may reduce autotote travel significantly. It does not have to go to a charging station (and consume battery power to go there). It cannot afford to go there for just for a brief period since it which might cost it more in battery consumption than it gained in charging.
+
+## Charging on-the-go
+
+
+
+The usuage time to recharge time ratio is an important design parameter. The LiPo battary on my cheap drone lasts for 5 minutes and takes two hours to charge. The means the drone spends 95% of its life idle, waiting for charging to complete. Extra batteries can improve this, but, for an autotote, this requires an automated mechanism for swapping out batteries.
+
+Instead we propose to use the one piece of mechanics we already have: the tote pickup/put down mechanism.
+
+Batteries (at least LiOn and LiPo batteries) are sufficiently small and light (and arguably cheap enough), for a tote to be modified so that it contains a battery.
+
+Using lip contacts on the "live" static hanger, the tote could be wired so that its on-board battery can be charged while it hangs on the hanger, and with little electrical trickery, could charge autototes battery when picked up and in transit to another location, and/or drained for transport power instead of the autotote's battery. 
+
+In the limit every tote hanger could be a charging hanger and every tote could have a battery.
+This would minimize the battery capacity that the autotote had to carry around (but trading it for the battery in the tote), but with the effect minimizing the out-of-use time for the autotote to be idle being charged. 
+
+In effect this is a mechanism for the autotote to swap out its battery, but without requiring an extra physical mechanism to do the swap.  It mitigates the effect of long charge times since totes spend 80% or more of their time hanging from a hanger. And it permits smaller batteries, since the battery-in-the-tote needs to hold little more that the energy required for the autotote to move the tote to the next station, and the battery in the autotote needs to hold little more than the energy to move, without a tote, to the next tote source.
+
+Tote Traffic Management would already be attempting to eliminate non-loaded autotote movements as much as possible,  and to minimize station-to-station distances, since both consume time and battery power. This would also minimize the necessary size of the battery, which reduces the weight of the autotote, which reduces the required size of the motor, which reduces the necessary size of the battery. So, in this case, we have beneficial feedback mechanism.
+
+The extra cost of the battery in the totes would be migrated by the reduced size battery in the autotote, and the higher utilization of the autototes, especially if the autotote operated 24x7, meaning that less autototes are required.
+
+In an non-24x7 operation, say single shift, without on-the-go-charging autototes might be required to recharge out-of-shift to avoid in-shift idle time. This means the batteries have to be big enough to last the whole shift, and therefore require big enough motors, which requires bigger batteries. This is a vicious amplification we can avoid with on-the-go charging.
+
+Depending on the economics and charging specifications of the batteries, it would be possible for only some of the totes to carry batteries and/or only some of the hangers to be charging hangers, with the Traffic Management software handling the details to keep autototes having power.
+
+
+
+# FILE:[Autotote-Factory-Initialization](Autotote-Factory-Initialization) 
+An essential element of the objective of the autotote is that it is cheap, which goes hand-in-hand with it being a high volume product.
+
+
+For the auto tote to be a high volume product the deployment of autototes in a factory has to be as simple as possible.
+
+An autotote has mechanisms that can be used to do this. It knows where it is in the factory it knows when it's about to bump into something and it can locate a Target point if it's near it. 
+
+Initially it may know where it is, but it does not know where the factory is or where the targets are. The expensive, hard, way to get that information is for a human to configure it. The cheaper way is to let the autotote use the mechanisms it has to discover the factory layout and the targets.
+
+The infrastructure necessary in a factory to deploy is enough pies in the sky to cover the space, and targets each defined by the small laser beam.
+
+The next problem is providing the system with enough information to be able to route the autototes across the factory, without hit obstacles, and to any defined target.
+
+This can be done by a discovery process. A single Autotote in a special discovery mode can use the existing Hardware to create a map of the factory. 
+
+Left alone and prevented from escaping the factory the discovery Auto toad would move around the factory essentially at random, and probably rather slowly, encountering and mapping out areas that it can't go, and spotting and remembering the position of targets. 
+
+The PIs in the Sky would spot the discovery Autotote and align their sections of the factory using the points where the autototes appears in more than one PI in the Sky's view.
+
+The results of the discovery would be a map that could be presented to a user who would label the targets. She might also declare zones that are physically open to the autototes to be forbidden, and perhaps give hints tohe traffic management about where autototes ought and ought not to go.
+
+Customisation of the system should be limited to the process that says when and where a tote should be taken.
+
+There are plenty of opportunities for new algorithms. For example the definition of a distribution center is that it takes in packages remixes them and send them out. 
+
+The process for storing incoming packages it could be as simple as take it from the incoming point and put it somewhere. The process for retrieving them is go get it from wherever you put it and take it to the processing area. The intermediate placement positions are irrelevant as long as the system remembers. And the system can remember a lot more complicated or arbitrary placements then a system that requires humans to fetch them.
+
+In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
 # FILE:[Chapter-x-Conclusion](Chapter-x-Conclusion) 
 Concluding Arguments – which are …? Call to action?
 
@@ -10593,7 +10614,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 18:30:19 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 18:31:08 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10680,7 +10701,6 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1524 words 2 FIXME)
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (339 words 0 FIXME)
-1. [The-Part-Interface](The-Part-Interface)  (1 words  FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (696 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
@@ -10711,9 +10731,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (722 words 117 FIXME)
+1. [Contents](Contents)  (717 words 116 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (308 words 0 FIXME)
+1. [index](index)  (306 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10846,7 +10866,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 18:30:19 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Wed Oct  3 18:31:08 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10963,7 +10983,6 @@ b.	Online
 1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
-1. [The-Part-Interface](The-Part-Interface)
 1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)

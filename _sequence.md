@@ -107,17 +107,7 @@ OPM-Software-Structure
 OPM-Ingestion-Process
 Order-Consolidation
 
-Autototes
-AutoTote-Traffic-Management
-Autototes-Technical-Design
-Autotote-Prototypes
-Autotote-Prototype-1
-Autotote-Prototype-2
-Autotote-Prototype-3
-Autotote-Prototype-3
-Autotote-Sensor-Challenges
-Autotote-Charging
-Autotote-Factory-Initialization
+
 
 Chapter-x-On-Demand-in-the-Book-Industry
 Evolution-of-the-Book-Industry
@@ -155,6 +145,20 @@ Making-an-A4W-a-service
 Technical-details-for-A4W-registration
 A4W-Managers
 co-a4w-create-A4wCreator
+
+Chapter-x-Autototes
+
+AutoTote-Traffic-Management
+Autototes-Technical-Design
+Autotote-Prototypes
+Autotote-Prototype-1
+Autotote-Prototype-2
+Autotote-Prototype-3
+Autotote-Prototype-3
+Autotote-Sensor-Challenges
+Autototes-Motor-Design
+Autotote-Charging
+Autotote-Factory-Initialization
 
 
 Chapter-x-Conclusion

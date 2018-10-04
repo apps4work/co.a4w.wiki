@@ -93,5 +93,5 @@ Nowe take a laugh at my [prototypes](Autotote-Prototypes) designed to prove that
 
 ***
 [Prev: AutoTote-Traffic-Management](AutoTote-Traffic-Management) \| Autototes-Technical-Design \| [Next: Autotote-Prototypes](Autotote-Prototypes)  
-Referenced by  [Autototes](Autototes) | [AutoTote-Traffic-Management](AutoTote-Traffic-Management) | [Contents](Contents) | [How-Software-Works](How-Software-Works) | [index](index)  
+Referenced by  [AutoTote-Traffic-Management](AutoTote-Traffic-Management) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [How-Software-Works](How-Software-Works) | [index](index)  
 

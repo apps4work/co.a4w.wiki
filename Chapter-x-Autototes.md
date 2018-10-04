@@ -124,6 +124,6 @@ The high level technical design is [here](Autototes-Technical-Design)
 
 
 ***
-[Prev: Order-Consolidation](Order-Consolidation) \| Autototes \| [Next: AutoTote-Traffic-Management](AutoTote-Traffic-Management)  
-Referenced by  [Autotote-Charging](Autotote-Charging) | [Autototes-Technical-Design](Autototes-Technical-Design) | [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [Conveyor-Problems](Conveyor-Problems) | [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) | [index](index) | [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Order-Consolidation](Order-Consolidation)  
+[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-x-Autototes \| [Next: AutoTote-Traffic-Management](AutoTote-Traffic-Management)  
+Referenced by  [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [Conveyor-Problems](Conveyor-Problems) | [index](index)  
 

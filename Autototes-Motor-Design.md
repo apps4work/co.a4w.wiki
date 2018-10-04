@@ -25,3 +25,8 @@ The advantages are:
 
 3. The tricycle drive/steering wheel can be turned to 90 degrees from straight. In that position the driving the wheel move the autotote perpendicular to normal traval direction. This is the action required for positioning the autotote accurately for docking on a tote. (it works best if the steering/drive wheel is at the end of the autotote with the tote hanger/lift. This is the opposite end to that used in the prototypes).
 
+
+***
+[Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autototes-Motor-Design \| [Next: Autotote-Charging](Autotote-Charging)  
+Referenced by  [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index)  
+

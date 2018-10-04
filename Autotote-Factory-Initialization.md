@@ -28,6 +28,6 @@ The process for storing incoming packages it could be as simple as take it from 
 In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
 
 ***
-[Prev: Autotote-Charging](Autotote-Charging) \| Autotote-Factory-Initialization \| [Next: Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)  
+[Prev: Autotote-Charging](Autotote-Charging) \| Autotote-Factory-Initialization \| [Next: Chapter-x-Conclusion](Chapter-x-Conclusion)  
 Referenced by  [Autotote-Charging](Autotote-Charging) | [Contents](Contents) | [index](index)  
 

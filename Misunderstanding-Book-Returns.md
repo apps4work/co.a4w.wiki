@@ -92,5 +92,5 @@ Homework: how does this relate to the Garment Industry?
 
 ***
 [Prev: Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) \| Misunderstanding-Book-Returns \| [Next: Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  
-Referenced by  [Contents](Contents) | [index](index) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
+Referenced by  [Contents](Contents) | [index](index) | [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
 
