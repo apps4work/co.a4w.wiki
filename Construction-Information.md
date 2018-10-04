@@ -78,3 +78,8 @@ No matter whether the labor is cheap, and it has no need to be, the process of m
 Even if human hands are deemed to be better than robot hands at the construction of an individual seam those human hands need to be able to do it in order to sew together pieces for a garment on which that seamstress has never being a trained.
 
 So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): a set of distinct machines optimized to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
+
+***
+[Prev: How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) \| Construction-Information \| [Next: How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  
+Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [We-Can-Do-Better](We-Can-Do-Better)  
+

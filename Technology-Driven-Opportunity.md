@@ -134,3 +134,8 @@ Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Bu
 
 
 
+
+***
+[Prev: Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) \| Technology-Driven-Opportunity \| [Next: Making-the-On-Demand-Business](Making-the-On-Demand-Business)  
+Referenced by  [_book](_book) | [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  
+

@@ -92,3 +92,8 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
+
+***
+[Prev: The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) \| The-Part-Interface---Details \| [Next: Writing-a-Mutable-Part](Writing-a-Mutable-Part)  
+Referenced by  [_book](_book) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [index](index) | [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) | [The-Part-Interface---Principles](The-Part-Interface---Principles)  
+

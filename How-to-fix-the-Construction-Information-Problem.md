@@ -59,3 +59,8 @@ The problem is starting. [How do we get the egg into the chicken?](Getting-Start
 
 
 
+
+***
+[Prev: Construction-Information](Construction-Information) \| How-to-fix-the-Construction-Information-Problem \| [Next: Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  
+Referenced by  [_book](_book) | [Construction-Information](Construction-Information) | [Contents](Contents) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [The-Role-Of-3D](The-Role-Of-3D)  
+

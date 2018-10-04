@@ -42,3 +42,8 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
+
+***
+[Prev: Economics-of-Robots](Economics-of-Robots) \| IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way \| [Next: The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Economics-of-Robots](Economics-of-Robots) | [index](index) | [The-Role-Of-3D](The-Role-Of-3D)  
+

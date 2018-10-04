@@ -62,3 +62,8 @@ The On Demand business will advance the whole industry.
 
 
 
+
+***
+[Prev: On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) \| On-Demand-is-not-for-Everything \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
+Referenced by  [_book](_book) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
+

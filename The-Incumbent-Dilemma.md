@@ -91,3 +91,8 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
+
+***
+[Prev: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) \| The-Incumbent-Dilemma \| [Next: Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [Strategy](Strategy) | [The-Part-Interface](The-Part-Interface)  
+

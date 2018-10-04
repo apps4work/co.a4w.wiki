@@ -53,3 +53,8 @@ Creating an automated system is about connecting algorithms together. Programs t
 
 
 
+
+***
+[Prev: eco-systems](eco-systems) \| Algorithms \| [Next: Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  
+Referenced by  [_book](_book) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [eco-systems](eco-systems) | [index](index)  
+

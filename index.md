@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Thu Oct  4 17:33:31 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 17:48:16 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -13,7 +13,6 @@
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
-1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)
 1. [Data-vs-Function](Data-vs-Function)

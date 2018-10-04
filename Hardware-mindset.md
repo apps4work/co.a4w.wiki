@@ -98,3 +98,8 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
+
+***
+[Prev: How-Software-Works](How-Software-Works) \| Hardware-mindset \| [Next: We-Can-Do-Better](We-Can-Do-Better)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Conveyor-Mistakes](Conveyor-Mistakes) | [How-Software-Works](How-Software-Works) | [index](index)  
+

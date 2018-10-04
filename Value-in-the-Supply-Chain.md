@@ -22,3 +22,8 @@ In this information world, we can do better. In the On-Demand Business we can co
 
 
 
+
+***
+[Prev: Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) \| Value-in-the-Supply-Chain \| [Next: The-Billion-Dollar-App](The-Billion-Dollar-App)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  
+

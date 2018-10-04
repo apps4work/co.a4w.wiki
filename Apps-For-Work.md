@@ -112,3 +112,8 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
+
+***
+[Prev: The-Digital-Product](The-Digital-Product) \| Apps-For-Work \| [Next: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  
+Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [Economics-of-Software](Economics-of-Software) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Digital-Product](The-Digital-Product) | [The-Part-Interface](The-Part-Interface) | [The-Production-Process-diagram](The-Production-Process-diagram)  
+

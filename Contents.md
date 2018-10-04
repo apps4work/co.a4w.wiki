@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 17:33:31 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 17:48:16 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -71,12 +71,11 @@
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
 ## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (625 words 0 FIXME)
 1. [Data-vs-Function](Data-vs-Function)  (541 words 0 FIXME)
-1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1076 words 0 FIXME)
+1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1066 words 0 FIXME)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)  (227 words 2 FIXME)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)  (223 words 1 FIXME)
-1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (805 words 3 FIXME)
+1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (140 words 0 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
-1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
 
 ***
 [Prev: none] \| Contents \| [Next: none]  

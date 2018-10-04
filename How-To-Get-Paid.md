@@ -38,3 +38,8 @@ This strikes me as the most direct free market in software that could be made. Y
 Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have. It doesn't guarantee you an income from your software but it gives you an opportunity to sell it.
 
 In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
+
+***
+[Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [_book](_book) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop)  
+

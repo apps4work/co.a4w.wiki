@@ -68,3 +68,8 @@ At its core it depends on the [network effect](Network-Effect), and in particula
 
 
 
+
+***
+[Prev: Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) \| Chapter-3-The-Project \| [Next: Network-Effect](Network-Effect)  
+Referenced by  [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) | [_book](_book) | [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+

@@ -1,11 +1,13 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Thu Oct  4 17:33:33 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 17:48:18 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
 1. [_full_sequence](_full_sequence)
 
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
+
+1. [More-Details-about-A4W-registration](More-Details-about-A4W-registration)
 
 1. [Part-Interface-Javadoc](Part-Interface-Javadoc)
 
@@ -45,6 +47,7 @@
 1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
 1. [Chapter-x-People](Chapter-x-People)
+1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Contents-Kirby](Contents-Kirby)
 1. [Contents](Contents)
 1. [Converting-Measurements](Converting-Measurements)
@@ -73,6 +76,7 @@
 1. [Matthews-Take](Matthews-Take)
 1. [Michael-Johnson](Michael-Johnson)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
+1. [More-Details-about-A4W-registration](More-Details-about-A4W-registration)
 1. [Nicole-Woodis](Nicole-Woodis)
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)

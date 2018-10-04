@@ -124,3 +124,8 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
+***
+[Prev: The-Part-Interface---Overview](The-Part-Interface---Overview) \| The-Part-Interface---Principles \| [Next: Traversing-a-Part](Traversing-a-Part)  
+Referenced by  [_book](_book) | [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [index](index) | [The-Part-Interface---Overview](The-Part-Interface---Overview)  
+

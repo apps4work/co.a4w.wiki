@@ -151,3 +151,8 @@ icon:{"_valueType":"java.awt.Img"
 
 
 
+
+***
+[Prev: Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) \| JSON-and-the-Parts-Interface \| [Next: Exception-Handling](Exception-Handling)  
+Referenced by  [_book](_book) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [FAQs-Technical-Questions](FAQs-Technical-Questions) | [index](index) | [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  
+

@@ -105,3 +105,8 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 
+
+***
+[Prev: Algorithms](Algorithms) \| Tech-Packs,-STPs-and-Apps-For-Work \| [Next: The-Digital-Product](The-Digital-Product)  
+Referenced by  [Algorithms](Algorithms) | [_book](_book) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Network-Effect](Network-Effect)  
+

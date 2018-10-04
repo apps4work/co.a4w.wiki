@@ -134,3 +134,8 @@ are also permitted)
 
 
 
+
+***
+[Prev: Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) \| The-Part-Interface---Overview \| [Next: The-Part-Interface---Principles](The-Part-Interface---Principles)  
+Referenced by  [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) | [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface)  
+

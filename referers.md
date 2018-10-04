@@ -1,9 +1,9 @@
 # Referers 
-> This page is automatically built on Thu Oct  4 17:33:33 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 17:48:18 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Data-vs-Function](Data-vs-Function) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
-Referenced by  [_book](_book) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram) 
+Referenced by  [_book](_book) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram) 
 ## [A4W-Technical-Structure](A4W-Technical-Structure) 
 Referenced by  [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) | [Contents](Contents) | [index](index) | [Making-an-A4W-a-service](Making-an-A4W-a-service) 
 ## [Algorithms](Algorithms) 
@@ -28,8 +28,6 @@ Referenced by  [A4W-Managers](A4W-Managers) | [Apps-For-Work](Apps-For-Work) | [
 Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Making-the-On-Demand-Business](Making-the-On-Demand-Business) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Story-in-One-Page](The-Story-in-One-Page) 
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) 
 Referenced by  [_book](_book) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Contents](Contents) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Types-and-Schemas](Types-and-Schemas) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
-## [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
-Referenced by  [A4W-Managers](A4W-Managers) | [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Chapter-x-Conclusion](Chapter-x-Conclusion) | [Contents](Contents) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 ## [Construction-Information](Construction-Information) 
 Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [We-Can-Do-Better](We-Can-Do-Better) 
 ## [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
@@ -103,7 +101,7 @@ Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Con
 ## [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects) 
 Referenced by  [_book](_book) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Contents](Contents) | [index](index) | [ValueTypes](ValueTypes) 
 ## [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
-Referenced by  [A4W-Managers](A4W-Managers) | [_book](_book) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [implementation-notes](implementation-notes) | [index](index) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [The-Production-Process-diagram](The-Production-Process-diagram) 
+Referenced by  [A4W-Managers](A4W-Managers) | [_book](_book) | [Contents](Contents) | [implementation-notes](implementation-notes) | [index](index) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [The-Production-Process-diagram](The-Production-Process-diagram) 
 ## [Technology-Driven-Opportunity](Technology-Driven-Opportunity) 
 Referenced by  [_book](_book) | [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [Making-the-On-Demand-Business](Making-the-On-Demand-Business) | [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
 ## [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) 

@@ -66,3 +66,8 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
+***
+[Prev: Technology-Driven-Opportunity](Technology-Driven-Opportunity) \| Making-the-On-Demand-Business \| [Next: On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  
+Referenced by  [_book](_book) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  
+

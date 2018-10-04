@@ -98,3 +98,8 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
+
+***
+[Prev: A4W-Technical-Structure](A4W-Technical-Structure) \| Making-an-A4W-a-service \| [Next: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
+Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [_book](_book) | [Contents](Contents) | [index](index)  
+

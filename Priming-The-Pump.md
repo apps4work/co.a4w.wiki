@@ -103,3 +103,8 @@ Our solution involves multiple steps:
 
 
 
+
+***
+[Prev: The-Feedback-Loop](The-Feedback-Loop) \| Priming-The-Pump \| [Next: Breaking-the-Chain](Breaking-the-Chain)  
+Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+

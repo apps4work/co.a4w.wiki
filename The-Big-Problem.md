@@ -70,3 +70,8 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 
+
+***
+[Prev: The-Picking-Problem](The-Picking-Problem) \| The-Big-Problem \| [Next: How-Software-Works](How-Software-Works)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [Our-Small-Problem](Our-Small-Problem) | [The-Picking-Problem](The-Picking-Problem)  
+
