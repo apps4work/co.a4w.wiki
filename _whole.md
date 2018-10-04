@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 13:43:10 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 13:58:16 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -2538,7 +2538,8 @@ Just as it is a reasonable proposition that we can represent any conceivable pro
 
 This is how we have come to deal with evolving data formats in the Internet. Web applications on servers and web browsers have the problem evolving versions of the capabilities of the browser and the data formats that web applications use to talk to browsers. The approach of "stop the internet"  while everybody converts from version 1 to version 2 does not work.  Browsers and servers have to live with the fact that there are new and old browsers and servers that have to work together. The problem is fixed with programs. For example a server may provide a Javascript program that detects the capability of the browser and operates differently for an old browser. Or the browser has programming that it determines it is working with an old server and makes accommodation for it. It's always a _program_ that has to solve the problem. So if we can't foresee the problem, we can foresee the solution. The solution is to make a place for the program that fixes the problem. 
 
-In the Apps for Work world you might expect in the future to have an A4W that is run by the [A4W Manager](A4W-Manager) when it receives an A4W so that it has an opportunity to upgrade it's representation of some data.
+In the Apps for Work world you might expect in the future to have an A4W that is run by the
+[A4W Manager](A4W-Managers) when it receives an A4W so that it has an opportunity to upgrade it's representation of some data.
 
 More specifically one should expect A4Ws that handle [schema](Types-and-Schemas) differences. I have one A4W that is expecting the old schema or maybe just the schema used by some part of the industry but I have a subject A4W that produces its data according to a different schema. So there would be a Schema Transformer A4W that would fix the differences. More likely that would be a Schema Broker A4W that will figure out what transform is needed and find and run the A4W that performs the appropriate transform.
 
@@ -2638,7 +2639,7 @@ A technical approach is first to get "data" in to "programming space". This mean
 _get "data" in to "programming space"_ means getting "data" to be available a single API, which means a single program execution environment, for which we choose the JVM, because "run anywhere". That limits the programming language to languages compilable to JVM byte code, of which Java is the principle language, but there are dozens of others.
 
 We call this API the _**[Part Interface](The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
-[An A4W file](An-A4W-file) is a file containing such a program.
+[An A4W file](Chapter-x-Apps-For-Work) is a file containing such a program.
 
 The intention of the [Part Interface](The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be 
 
@@ -4026,7 +4027,7 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 
 1. If primary beneficiary of any enhancement to the product development process is the consumer of the product, then the  first beneficiary in the supply chain are those who design, develop and manufacture those products. In the garment industry, these are the "Brands". The incumbents in the industry have the most to benefit from the application of better algorithms to make better products or make product better, and they have a wealth of data, which is fodder of algorithms. [The Feedback Loop](The-Feedback-Loop) is aimed at those Early Adopters.
 
-2. The software and tools suppliers to the Brands. The incumbents have an incentive to facilitate their customers access to new algorithms and to improve the [integration of their toolsets which each other and with new algorithms](Breaking-The-Chain).
+2. The software and tools suppliers to the Brands. The incumbents have an incentive to facilitate their customers access to new algorithms and to improve the [integration of their toolsets which each other and with new algorithms](Breaking-the-Chain).
 
 3. Algorithm providers. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to pursue. Those existing "garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two established players who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture. We the [Schema processing algorithms](Priming-The-Pump) as something to cut your teeth on, and [Construction Information](Construction-Information) as a first industry specific app, and then there's (The Billion Dollar App)[The-Billion-Dollar-App] to go for! We enumerated other opportunities in [Potential Industry Apps](Potential Industry Apps) and [Potential-Factory-Apps](Potential-Factory-Apps)
 
@@ -4325,7 +4326,7 @@ The automation would place data into the existing program's datastore and retrie
 
 In all cases your objective is to present information at the [Part Interface](The-Part-Interface) and to consume information from the [Part Interface](The-Part-Interface).
 
-This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Everything-is-a-NVH).
+This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Canonicalization-of-Data#everything-is-an-nvh).
 
 We use Java (JVM languages) because they are [portable](A4W-is-a-Portable-Object). Often porgrams written in other languages are not, and that reason, and other reasons, you may prefer a program structure in which the existing program is executed in a server, and referenced by a A4W that is local, portable facade. The function of the existing (non-GUI) program then appears to be 'local' and 'portable'.  Additional reasons for you to chose this structure, other than non-portable language implementations, are security of data and/or programs, and performance. YOu can construct this structure using [Remote Parts](Remote-Parts-and-Remote-Functions) where you write a Part that runs in your server and generate a stub that appears as the client portable object, or you can write your own client Part (in a JVM language) that communicates to your server back-end in using any protocol you wish. This might be appropriate if your programs have an existing interface such a RESTful interface.
 
@@ -5691,7 +5692,8 @@ At best it is a very tedious job; at worst it as reliable as a human.
 And it causes "creeping manualization".
 
 >sidebar
->"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates >the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require >the entire process to be manually.
+>"creeping manualization" is phenomenon that when a human intervenes in an automated process, it almost always creates >the need for another  human intervention. Single "helpful" intervention near of the beginning of process can require
+>the entire process to be manually.
 
 So the rules that we should have followed are
 1. No dead ends. No matter where a tote goes, it should possible for the programming to get it back and so it can do something else with it. You don't want it stuck in a dead end. 
@@ -5748,7 +5750,7 @@ But it turns out The Useless Connection is used all the time, and is invaluable 
 
 1. We avoided running into a deadend with Parts and Quality. As originally envisaged conveyors would take totes from cutting, and pause at "Parts" to pick up buttons and things and then go to the RBT system to cycle through the appropriate operations. When done it would go passed "Quality Assurance, and then "Packing" and then "Shipping".
 
-> Confusion warning: "Parts" is an operation in the manufacturing process where buttons, zips, labels, etc are place into the tote for later sewing into the product. It has nothing to do with the [Part Interface](The-Part-Tnterface).
+> Confusion warning: "Parts" is an operation in the manufacturing process where buttons, zips, labels, etc are place into the tote for later sewing into the product. It has nothing to do with the [Part Interface](The-Part-Interface).
 
 I persuaded Kirby that "Parts", "Quality" and "Packing" should each be considered as "just another sewing operation" from a topology point of view.
 And so "Parts", "Quality" and "Packing" are workstations on a backbone and can be routed to or from anywhere in the RBT system. 
@@ -6134,10 +6136,10 @@ My emulator deadlocked soon after I first ran it, which was just a few days befo
 
 ## Deadlocking
 ![deadlock](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbimCwysYL20VFu2voqcN6L-iNk59-k-NnC0q6ZUmKprigY8lb)
-A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology---Naming the beast) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
+A simple example of a deadlock would be circulation totes on the [brain](OPM-Terminology) being prevented by totes entering the brain. It deadlock because it cant get rid of totes. This is why roundabouts in Europe
 give precedence to cars that are already on the roundabout over those trying to enter. 
 
-One of Bill Barnes skills is designing conveyor systems that don't deadlock. Obviously that simple brain deadlock is handled like a roundabout. But the complex interconnecting conveyors create far more, and more subtle, opportunities for deadlock, all of which are prevented by Bill's design and [Michael's](Tribute-to-Michael) PLC programming. (Thank you, Bill and Michael).
+One of Bill Barnes skills is designing conveyor systems that don't deadlock. Obviously that simple brain deadlock is handled like a roundabout. But the complex interconnecting conveyors create far more, and more subtle, opportunities for deadlock, all of which are prevented by Bill's design and [Michael's](Michael-Johnson) PLC programming. (Thank you, Bill and Michael).
 
 ## So Why did it deadlock?
 The core problem is that the totes aren't independent of each other. As far as Bill's engineering and Michael's programming is concerned each tote is independent and should flow around the conveyors to their server-determined destinations without deadlocking, or crashing.
@@ -6715,7 +6717,7 @@ This is enable the Parts interface to be used a practical real, live, programmin
 
 >Client programs (Objects that use the `Part interface`) have the means to find out what a `Part` is capable of doing so that they can treat it intelligently. This is defined by the ValueType.
 
-There is a well defined way of dealing with all the content of a part. see [Tranversing a Part](Tranversing-a-Part)
+There is a well defined way of dealing with all the content of a part. see [Traversing a Part](Traversing-a-Part)
 
 
 ### The Third design Principle is that
@@ -9896,14 +9898,7 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle ("AGV" ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
 That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
 
-[AGVs on the market](AGV-Problems) don't address our needs, so we have [specified our own](Autototes-Requirements).
-
-
-
-
-
-
-The high level technical design is [here](Autototes-Technical-Design)
+[AGVs on the market](AGV-Problems) don't address our needs, so we have [specified](Autototes-Requirements) and [designed](Autototes-Technical-Design) our own.
 
 
 
@@ -10005,7 +10000,7 @@ The problems with all existing implementations of AGVs are:
 
 1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
 
-1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.# FILE:[Autototes-Requirements](Autototes-Requirements) 
+# FILE:[Autototes-Requirements](Autototes-Requirements) 
 We envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
 >sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
 > A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
@@ -10020,7 +10015,7 @@ We envisage a new breed of AGV, an "Autotote", something that owes more to a [Ro
     1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
     2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
     1. Connecting to another tote handling system, such as existing conveyors
-    2. In General being able to fully automate operations that are unworthy of human time.# FILE:[AutoTote-Traffic-Management](AutoTote-Traffic-Management) 
+# FILE:[AutoTote-Traffic-Management](AutoTote-Traffic-Management) 
 
 There's an interesting exercise for programmers: how to route autototes across the factory floor?
 
@@ -10181,38 +10176,6 @@ The test result was negative.
 I was unable find commodity motors to upgrade the power. I discovered the viscous feedback loop in the design process. Bigger motors and heavier and they consume higher currents (the next level motor I could find was 10-100 times increase in current, and 10 times the weight); higher currents require bigger batteries which weight more (the prototype use LiOn batteries, which are light), heavier batteries (possibly lead-acid batteries which are heavy) requires bigger motors. This suggests that find the right sized motor and corresponding battery is a critical design issue.
 
 Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
-
-
-
-
-# FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
-# Prototype 3
-
-The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
-
-1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
-
-2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
-
-3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up. The picture shows a pair of cones that are reflective on the inside, that concentrate an incoming laser signal to a light detector at the center of the cone, as sensor that determines whether the autototes is aiming at the left side or right side of the a target laser. It shows a optical mouse attached at floor level as a sensor of movement relative to the floor.
-
-
-![](images/autotote_prototype3.jpg)
-
-The test result was not totally successful.
-
-1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
-
-2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
-
-2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
-
-
-I concluded from this third prototype that it's time to get some real hardware experts involved.
-
-
-
-
 
 
 
@@ -10537,7 +10500,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 13:02:09 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 13:43:10 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10574,7 +10537,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1634 words 0 FIXME)
+1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1639 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
@@ -10602,7 +10565,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  (1013 words 0 FIXME)
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  (1171 words 6 FIXME)
 1. [Humans-in-Automation](Humans-in-Automation)  (1387 words 0 FIXME)
-1. [Conveyor-Problems](Conveyor-Problems)  (400 words 0 FIXME)
+1. [Conveyor-Problems](Conveyor-Problems)  (401 words 0 FIXME)
 1. [Conveyor-Mistakes](Conveyor-Mistakes)  (3751 words 1 FIXME)
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  (516 words 1 FIXME)
 1. [OPM-Software-Structure](OPM-Software-Structure)  (847 words 1 FIXME)
@@ -10641,7 +10604,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (805 words 3 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
-## [Chapter-x-Autototes](Chapter-x-Autototes)  (866 words 0 FIXME)
+## [Chapter-x-Autototes](Chapter-x-Autototes)  (168 words 0 FIXME)
+1. [AGV-Problems](AGV-Problems)  (363 words 0 FIXME)
+1. [Autototes-Requirements](Autototes-Requirements)  (349 words 0 FIXME)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
 1. [Autotote-Prototypes](Autotote-Prototypes)  (55 words 0 FIXME)
@@ -10655,14 +10620,14 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (723 words 117 FIXME)
+1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (308 words 0 FIXME)
+1. [index](index)  (312 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
 1. [Bill-Barnes](Bill-Barnes)  (6 words 1 FIXME)
-1. [Tribute-to-Michael](Tribute-to-Michael)  (5 words 1 FIXME)
+1. [Michael-Johnson](Michael-Johnson)  (5 words 1 FIXME)
 1. [Nicole-Woodis](Nicole-Woodis)  (2 words 1 FIXME)
 1. [Matthews-Take](Matthews-Take)  (2455 words 0 FIXME)
 1. [Dave-Pullin](Dave-Pullin)  (478 words 0 FIXME)
@@ -10790,10 +10755,11 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 13:02:09 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 13:43:10 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
+1. [AGV-Problems](AGV-Problems)
 1. [Algorithms](Algorithms)
 1. [Appendix](Appendix)
 1. [Apps-For-Work](Apps-For-Work)
@@ -10806,6 +10772,7 @@ b.	Online
 1. [Autotote-Prototypes](Autotote-Prototypes)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)
 1. [Autototes-Motor-Design](Autototes-Motor-Design)
+1. [Autototes-Requirements](Autototes-Requirements)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
@@ -10876,6 +10843,7 @@ b.	Online
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)
 1. [Matthews-Take](Matthews-Take)
+1. [Michael-Johnson](Michael-Johnson)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
 1. [Mutability-of-Parts](Mutability-of-Parts)
 1. [Network-Effect](Network-Effect)
@@ -10918,7 +10886,6 @@ b.	Online
 1. [The-Role-Of-3D](The-Role-Of-3D)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)
 1. [Traversing-a-Part](Traversing-a-Part)
-1. [Tribute-to-Michael](Tribute-to-Michael)
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [Use-Cases](Use-Cases)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)

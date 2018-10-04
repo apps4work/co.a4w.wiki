@@ -155,7 +155,6 @@ Autotote-Prototypes
 Autotote-Prototype-1
 Autotote-Prototype-2
 Autotote-Prototype-3
-Autotote-Prototype-3
 Autotote-Sensor-Challenges
 Autototes-Motor-Design
 Autotote-Charging

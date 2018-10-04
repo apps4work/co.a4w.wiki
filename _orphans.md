@@ -1,5 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Thu Oct  4 13:43:14 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 13:58:20 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -30,27 +30,21 @@
 1. [Why-does-this-continue-to-happen?](Why-does-this-continue-to-happen?)
 ## Broken Links
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software/_edit) has broken link to [How-to-screw-Your-Company-and-Retire](How-to-screw-Your-Company-and-Retire)
-1. [The-Digital-Product](The-Digital-Product/_edit) has broken link to [A4W-Manager](A4W-Manager)
-1. [Apps-For-Work](Apps-For-Work/_edit) has broken link to [An-A4W-file](An-A4W-file)
 1. [Canonicalization-of-Data](Canonicalization-of-Data/_edit) has broken link to [The_Part_Interface](The_Part_Interface)
 1. [Network-Effect](Network-Effect/_edit) has broken link to [History-of-the-name](History-of-the-name)
-1. [Early-Adopters](Early-Adopters/_edit) has broken link to [Breaking-The-Chain](Breaking-The-Chain)
 1. [The-Feedback-Loop](The-Feedback-Loop/_edit) has broken link to [The-On-Demand-Business](The-On-Demand-Business)
-1. [Breaking-the-Chain](Breaking-the-Chain/_edit) has broken link to [Everything-is-a-NVH](Everything-is-a-NVH)
 1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers/_edit) has broken link to [Autototes](Autototes)
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math/_edit) has broken link to [Utilization-vs-On-Demand](Utilization-vs-On-Demand)
 1. [Conveyor-Problems](Conveyor-Problems/_edit) has broken link to [Autototes](Autototes)
 1. [Conveyor-Mistakes](Conveyor-Mistakes/_edit) has broken link to [Autototes](Autototes)
-1. [Conveyor-Mistakes](Conveyor-Mistakes/_edit) has broken link to [The-Part-Tnterface](The-Part-Tnterface)
 1. [Conveyor-Mistakes](Conveyor-Mistakes/_edit) has broken link to [Hardware-Mindset](Hardware-Mindset)
 1. [Conveyor-Mistakes](Conveyor-Mistakes/_edit) has broken link to [Autototes](Autototes)
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory/_edit) has broken link to [Autototes](Autototes)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process/_edit) has broken link to [On-Demand-Printing-of-Fabric](On-Demand-Printing-of-Fabric)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process/_edit) has broken link to [Autototes](Autototes)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process/_edit) has broken link to [Order-Completion](Order-Completion)
-1. [Order-Consolidation](Order-Consolidation/_edit) has broken link to [Tribute-to-Michael](Tribute-to-Michael)
+1. [Order-Consolidation](Order-Consolidation/_edit) has broken link to [OPM-Terminology](OPM-Terminology)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface/_edit) has broken link to [An-A4W-File](An-A4W-File)
-1. [The-Part-Interface---Principles](The-Part-Interface---Principles/_edit) has broken link to [Tranversing-a-Part](Tranversing-a-Part)
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work/_edit) has broken link to [The_Work_Store](The_Work_Store)
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object/_edit) has broken link to [History-of-the-name](History-of-the-name)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service/_edit) has broken link to [Making-a-Server-A4W-aware](Making-a-Server-A4W-aware)

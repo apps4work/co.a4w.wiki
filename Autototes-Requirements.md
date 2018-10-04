@@ -12,7 +12,7 @@ We envisage a new breed of AGV, an "Autotote", something that owes more to a [Ro
     1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
     2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
     1. Connecting to another tote handling system, such as existing conveyors
-    2. In General being able to fully automate operations that are unworthy of human time.
+
 ***
 [Prev: AGV-Problems](AGV-Problems) \| Autototes-Requirements \| [Next: AutoTote-Traffic-Management](AutoTote-Traffic-Management)  
 Referenced by  [AGV-Problems](AGV-Problems) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
