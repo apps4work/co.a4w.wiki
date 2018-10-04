@@ -58,6 +58,11 @@ find_links () {
                                INFO "changing $LINK to $XLINK"
                                LINK="$XLINK"
                             done
+                            while [[ "$LINK" == *"#"* ]] ; do
+                               XLINK=${LINK%"#"*}
+                               WARN "changing $LINK to $XLINK"
+                               LINK="$XLINK"
+                            done
 
 		            if [[ "$LINK" == "http://"* || "$LINK" == "https://"* ]] ; then
 		                INFO "$LINK is outside"

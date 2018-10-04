@@ -1,5 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Thu Oct  4 12:58:47 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 13:02:12 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -35,7 +35,6 @@
 1. [Economics-of-Software](Economics-of-Software/_edit) has broken link to [Everything-is-a-NVH](Everything-is-a-NVH)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything/_edit) has broken link to [The-On-Demand-Business](The-On-Demand-Business)
 1. [Chapter-2-The-Solution](Chapter-2-The-Solution/_edit) has broken link to [The-Problem](The-Problem)
-1. [Chapter-2-The-Solution](Chapter-2-The-Solution/_edit) has broken link to [Strategy#our-strategy](Strategy#our-strategy)
 1. [The-Digital-Product](The-Digital-Product/_edit) has broken link to [A4W-Manager](A4W-Manager)
 1. [Apps-For-Work](Apps-For-Work/_edit) has broken link to [An-A4W-file](An-A4W-file)
 1. [Canonicalization-of-Data](Canonicalization-of-Data/_edit) has broken link to [Everything-is-a-NVH](Everything-is-a-NVH)
