@@ -8,7 +8,8 @@ This project is based on an *act of faith*: that, in the open source programming
 
 In order that this feedback loop works as a Network effect, as much data as possible must be available for "your" program to use, and as many programs as possible use be able to use "your" data.
 
-We are specifically aiming at *[Physical Product Design and Specification](The-Digital-Product)* data, and therefore at programs that add-value to the creation of physical products, anywhere from their conception, through design and manufacturing to their use as a products. Our initial focus is on [the On Demand Business](The-On-Demand-Business), the *[Garment Industry](http://paatintl.com/partners.html)* which has lots of opportunity for Smart Software to add value as the industry moves towards product digitization and [automation of manufacturing](https://www.youtube.com/watch?v=JNwzj2o-yS4)
+We are specifically aiming at *[Physical Product Design and Specification](The-Digital-Product)* data, and therefore at programs that add-value to the creation of physical products, anywhere from their conception, through design and manufacturing to their use as a products. Our initial focus is on [the On Demand Business](The-On-Demand-Business), the *[Garment Industry](http://paatintl.com/partners.html)* which has lots of opportunity for Smart Software to add value as the industry moves towards product digitization and 
+[automation of manufacturing](https://www.youtube.com/watch?v=JNwzj2o-yS4)
 
 This make this happen, we need 
 1. the data as [canonical as possible](Canonicalization-of-Data)
