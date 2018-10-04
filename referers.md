@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Thu Oct  4 17:32:26 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 17:33:33 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Data-vs-Function](Data-vs-Function) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 

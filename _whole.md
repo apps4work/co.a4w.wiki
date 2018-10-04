@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 17:32:24 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 17:33:31 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -19,8 +19,8 @@ and
 
 ***
 
-## Start Here; Read This First: How do you take your book?[^1]
-[^1]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
+## Start Here; Read This First: How do you take your book?[^audiences]
+[^audiences]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
 This is an On Demand Business book so we intend to deliver _What you want, How you Want it, When you want it_.
 
@@ -141,7 +141,7 @@ But the program can be manifested as file which makes did easy for people and sy
 
 Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
 
-Our solution is not Magic. It does not instantly make any program be able to speak to any other program.  
+Our solution is not magic. It does not instantly make any program be able to speak to any other program.
 In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
 This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
 
@@ -2422,9 +2422,9 @@ We suppose the existence of a thing that is "the digital product". We have calle
 
 An A4W is the fiction that there exists a digital product. The `Part interface` is the programming mechanics that enable programmers to create that fiction.
 
-You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^1]
+You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^bigdeal]
 
->sidebar[^1]: One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
+>sidebar[^bigdeal]: One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
 >
 >You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.
 >
@@ -3071,11 +3071,11 @@ The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonica
 In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
 
 ### 'Objects'
-The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in 
+The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^Everything]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in 
 the [real world](Canonicalization-of-Data#everything-is-an-nvh), or even an imaginary world. 
 If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
 
->sidebar[^1]:
+>sidebar[^Everything]:
 >## Everything is an NVH
 >    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
 >    ```
@@ -3522,9 +3522,9 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 # FILE:[Construction-Information](Construction-Information) 
 
-## Making Clothes for Programmers[^1]
+## Making Clothes for Programmers[^Shortening]
 
->sidebar[^1]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+>sidebar[^Shortening]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
 >Making clothes for programmers is much the same as making clothes for normal people).
 
 Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
@@ -3608,8 +3608,8 @@ I am going to solve this problem in the way that mathematicians solve problems:
 Assume the problem is solved
 ```
 
-For programmers, this is actually how you write recursive solutions to problems.[^1]
->sidebar[^1]: 
+For programmers, this is actually how you write recursive solutions to problems.[^Trivial]
+>sidebar[^Trivial]: 
 >### Trivial example of solving a problem by assuming that you have solved it.
 >How to write a function F(n) to calculate N factorial.
 >1. _Assume that I have function F(n) to calculate N factorial_.
