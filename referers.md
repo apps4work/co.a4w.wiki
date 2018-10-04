@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Thu Oct  4 08:46:31 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 10:31:21 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Data-vs-Function](Data-vs-Function) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -69,7 +69,7 @@ Referenced by  [Contents](Contents) | [Evolution-of-the-Book-Industry](Evolution
 ## [Chapter-x-People](Chapter-x-People) 
 Referenced by  [Contents](Contents) | [Glossary](Glossary) | [index](index) | [Kirby-Best](Kirby-Best) 
 ## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) 
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Story-in-One-Page](The-Story-in-One-Page) 
+Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Making-the-On-Demand-Business](Making-the-On-Demand-Business) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma) | [The-Story-in-One-Page](The-Story-in-One-Page) 
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface) 
 Referenced by  [Contents](Contents) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Part-Interface---Details](The-Part-Interface---Details) | [The-Part-Interface](The-Part-Interface) | [The-Part-Interface---Overview](The-Part-Interface---Overview) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Types-and-Schemas](Types-and-Schemas) | [Why-Java](Why-Java) 
 ## [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
@@ -167,7 +167,7 @@ Referenced by  [Contents](Contents) | [Evolution-of-the-Book-Industry](Evolution
 ## [Making-an-A4W-a-service](Making-an-A4W-a-service) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Contents](Contents) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
 ## [Making-the-On-Demand-Business](Making-the-On-Demand-Business) 
-Referenced by  [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) 
+Referenced by  [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) 
 ## [Matthews-Take](Matthews-Take) 
 Referenced by  [Contents](Contents) | [Dave-Pullin](Dave-Pullin) | [index](index) | [Nicole-Woodis](Nicole-Woodis) 
 ## [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) 
@@ -179,9 +179,9 @@ Referenced by  [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Conte
 ## [Nicole-Woodis](Nicole-Woodis) 
 Referenced by  [Contents](Contents) | [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) | [index](index) | [Matthews-Take](Matthews-Take) | [Tribute-to-Michael](Tribute-to-Michael) 
 ## [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
-Referenced by  [Contents](Contents) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [The-Digital-Product](The-Digital-Product) 
+Referenced by  [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [The-Digital-Product](The-Digital-Product) 
 ## [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
-Referenced by  [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Making-the-On-Demand-Business](Making-the-On-Demand-Business) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
+Referenced by  [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers) | [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) | [Making-the-On-Demand-Business](Making-the-On-Demand-Business) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
 ## [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory) 
 Referenced by  [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Technology-Driven-Opportunity](Technology-Driven-Opportunity) | [The-RBT-System](The-RBT-System) 
 ## [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers) 

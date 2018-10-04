@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 08:46:27 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 10:31:18 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -109,11 +109,9 @@ Our problem is how to get the existing industry to grasp the On-Demand Business 
 
 ### [The Opportunity](Chapter-x-The-On-Demand-Business)
 Just because there is a hole in the market doesn't mean there is a market in the hole.
-
 Is there a market for on demand products? Is there a market for on-demand garments?
 
-Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all?
-
+Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all? 
 Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
 
 Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
@@ -1485,22 +1483,19 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 
 
 # FILE:[IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) 
-> fixme
+>sidebar
+>
+>IMHO = _In My Humble Opinion_ where "humble" is used in the internet sense of "I am being an arrogant prick".
+>
+>My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look >at it from a different prospective, especially if armed with a pile of tools that might useful.
+>
+>But the real reason is that I can't help it. I question everything. I wonder why I do that?
 
-IMHO = In My Humble Opinion
+What is wrong with the way that the industry designs clothes is that they don't design clothes.
 
-where "humble" is used in the internet sense of "I am being an arrogant prick".
+A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") that matches what the designer desires. 
 
-My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look at it from a different prospective, especially if armed with a pile of tools that might useful.
-
-But the real reason is that I can't help it. I question everything. I wonder why I do that?
-
-***
- What is wrong with the way that the industry designs clothes is that they don't design clothes.
-
-A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") what the designer desires. 
-
-Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
+Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over then they might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares about what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
 
 But a little thought shows that it is the cutting line that should be the afterthought. Here is a piece I defined with appropriate size and shape - with the required wiggly edges to create the pleasing 3D effect. Now I want to manufacture it and since I have decided to join the edges together with sewing and not super-glue, I need some extra fabric for the seamstress to work with - the seam allowance added to the piece to get to the cut line.
 
@@ -1627,7 +1622,14 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 # FILE:[Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) 
-> fixme
+The On-Demand Opportunity is possible because there is now [manufacturing technology](Technology-Driven-Opportunity)
+that makes it possible
+but it's not the only technology that needs to be present to capture the on-demand garment business.
+[Technology is needed](Making-the-On-Demand-Business) for the entire development process: design, selling and ordering On Demand garments.
+
+We do understand that we are optimizing for value, not cost. 
+[On Demand Manufacturing Costs More](On-Demand-Manufacturing-Costs-More)
+and [On-Demand is not for Everything](On-Demand-is-not-for-Everything).
 # FILE:[Technology-Driven-Opportunity](Technology-Driven-Opportunity) 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
 
@@ -2051,9 +2053,10 @@ The reason we divided into the four quadrants it is because you can clearly see 
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
 [The Problems](The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
 
-[Our chosen Strategy](Strategy#our-strategy) is an open, competitive Marketplace for tools. Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit, recognizing that payload that the eco-system brings is [algorithms](Algorithms).  
+[Our chosen Strategy](Strategy#our-strategy) is called "Apps For Work". 
+It is an open, competitive Marketplace for tools. A single [eco system](eco-systems) based on mutual benefit, recognizing that payload that the eco-system brings is [algorithms](Algorithms).  
 
-Staring from our original thoughts on [Tech Packs](Tech-Packs,-STPs-and-Apps-For-Work) we derived our propposed manifestation of the concept of [The Digital Product](The-Digital-Product) as a defined computer entity: an [App For Work](Apps-For-Work). 
+Staring from our original thoughts on [Tech Packs](Tech-Packs,-STPs-and-Apps-For-Work) we derived our proposed manifestation of the concept of [The Digital Product](The-Digital-Product) as a defined computer entity: an [App For Work](Apps-For-Work). 
 [It is an App, and it is data; it is an Object, it is a program; and itis a file.](Data-Files,-Programs,-Classes,-Objects), that loads into [Programming System](Programming-System) - one that already widely exists and is the backbone of most Internet Servers.
 
 We picture [how this would look](The-Production-Process-diagram), 
@@ -2162,9 +2165,13 @@ When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it
 
 ## Our Strategy
 
+
+
 Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
 
-Our's is area strategy. We decided **not** to do a lots of things:
+Our chosen Strategy is called "Apps For Work". 
+
+Our's is a real strategy. We decided **not** to do a lots of things:
 
 1. NOT to attempt to capture the On Demand Garment Opportunity as unique new end-to-end provider.
 1. NOT to make the OnPointManufacturing Factories the unique provider on On Demand Garment Manufacturing.
@@ -3776,8 +3783,6 @@ Even if human hands are deemed to be better than robot hands at the construction
 
 So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): a set of distinct machines optimized to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
 # FILE:[How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem) 
-> fixme
-
 I am going to solve this problem in the way that mathematicians solve problems:
 
 ```
@@ -3813,7 +3818,7 @@ The harder cases are where the construction information has to changed. This wou
 
 * Suppose she wants to add a collar, or a belt, or a jacket. Not by adding individual pieces, but by picking them out of a library. They come with construction information too.
 
-* Suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat pieces is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The designer pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result. THe construction rule that the two pieces should be sewn back together along the new wiggly lines remains intact and correct.
+* Suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat piece is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The designer pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result. The construction rule that the two pieces should be sewn back together along the new wiggly lines remains intact and correct.
 
 
 My assertion here is that given the construction information for garment is in the garment specification (in the `Part`), smart editing software should not have any great difficulty maintaining that the "invariant" that construction information is in the in the `Part`.
@@ -10614,7 +10619,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 08:15:28 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 08:46:28 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10721,7 +10726,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-x-Autototes](Chapter-x-Autototes)  (866 words 0 FIXME)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
-1. [Autotote-Prototypes](Autotote-Prototypes)  (54 words 0 FIXME)
+1. [Autotote-Prototypes](Autotote-Prototypes)  (55 words 0 FIXME)
 1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
 1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
 1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
@@ -10736,7 +10741,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
 1. [index](index)  (308 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
-## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
+## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
 1. [Bill-Barnes](Bill-Barnes)  (6 words 1 FIXME)
 1. [Tribute-to-Michael](Tribute-to-Michael)  (5 words 1 FIXME)
@@ -10867,7 +10872,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 08:15:28 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 08:46:28 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10895,13 +10900,13 @@ b.	Online
 1. [Chapter-3-The-Project](Chapter-3-The-Project)
 1. [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
 1. [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)
-1. [Chapter-of-people](Chapter-of-people)
 1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
 1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
 1. [Chapter-x-Autototes](Chapter-x-Autototes)
 1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
+1. [Chapter-x-People](Chapter-x-People)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
