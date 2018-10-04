@@ -30,8 +30,8 @@ I have been assured, by professionals in the garment industry, who are absolutel
 an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
 
 >sidebar
->
->BTW if you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
+>## Attractive Math, Bi-lateral Symmetry, etc.
+>If you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
 >
 >A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans >are much more predictable than that.
 >
