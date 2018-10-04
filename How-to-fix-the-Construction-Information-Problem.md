@@ -1,5 +1,3 @@
-> fixme
-
 I am going to solve this problem in the way that mathematicians solve problems:
 
 ```
