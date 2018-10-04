@@ -18,6 +18,6 @@ With a new incentive of getting paid, and some hints such as [How to write Softw
 We describe a specific example where algorithms can add-value to establish players in 3D rendering of garments, by canonicalizing [Construction Information](Construction-Information) and get a leg up on writing the [billion dollar app](The-Billion-Dollar-App). 
 
 ***
-[Prev: The-On-Demand-Sectors](The-On-Demand-Sectors) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
-Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-On-Demand-Sectors](The-On-Demand-Sectors) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+[Prev: On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

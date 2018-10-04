@@ -1,9 +1,11 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Thu Oct  4 16:02:06 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 17:32:26 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
 1. [_full_sequence](_full_sequence)
+
+1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 
 1. [Part-Interface-Javadoc](Part-Interface-Javadoc)
 
@@ -12,6 +14,8 @@
 1. [_Sidebar](_Sidebar)
 
 1. [test-orphan](test-orphan)
+
+1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
 
 1. [The-Universal-Data-file-Translator](The-Universal-Data-file-Translator)
 
@@ -38,6 +42,7 @@
 1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
 1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [Chapter-x-Autototes](Chapter-x-Autototes)
+1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
 1. [Chapter-x-People](Chapter-x-People)
 1. [Contents-Kirby](Contents-Kirby)
@@ -59,6 +64,7 @@
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)
 1. [implementation-notes](implementation-notes)
 1. [index](index)
+1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 1. [Kirby-Best](Kirby-Best)
 1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
 1. [Levels-of-Automation](Levels-of-Automation)
@@ -86,6 +92,7 @@
 1. [_Sidebar](_Sidebar)
 1. [test-orphan](test-orphan)
 1. [The-Garment-Industry](The-Garment-Industry)
+1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
 1. [The-Part-Interface](The-Part-Interface)
 1. [The-RBT-System](The-RBT-System)
 1. [The-Role-Of-3D](The-Role-Of-3D)

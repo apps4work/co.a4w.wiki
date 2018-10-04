@@ -32,5 +32,5 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 
 ***
 [Prev: Economics-of-Software](Economics-of-Software) \| Economics-of-Robots \| [Next: IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  
-Referenced by  [_book](_book) | [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index)  
+Referenced by  [Contents](Contents) | [Economics-of-Software](Economics-of-Software) | [index](index)  
 

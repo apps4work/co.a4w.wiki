@@ -240,23 +240,42 @@ global_change () {
 }
 
 add_to_book () {
-     echo "# $1" >> _book.md
+     echo "" >> _book.md
+     echo "" >> _book.md
+     if [[ "$1" == *"Chapter"* ]] ; then
+        let chapter_number=chapter_number+1
+        chapter_name=$1
+        chapter_name=${chapter_name#"Chapter"}
+        chapter_name=${chapter_name:2}
+        chapter_name=${chapter_name//\-/ }
+     	echo "# ${chapter_number}. $chapter_name" >> _book.md
+     else
+         echo "<hr>" >> _book.md
+         page_name=${1//\-/ }
+         echo "## $page_name" >> _book.md
+     fi
+     echo "" >> _book.md
      cat $1.md >> _book.md
 }
 
 make_book () {
    do_for_all_in_sequence remove
+   let chapter_number=0
 
    echo "" > _book.md
-   if [[ "x" ]] ; then
+   if [[ "all" ]] ; then
 	   do_for_all_in_sequence add_to_book
    else
      add_to_book Home
      add_to_book The-Story-in-One-Page
      add_to_book Chapter-1-The-Problem
      add_to_book Our-Small-Problem
+     add_to_book The-Incumbent-Dilemma
+
+     add_to_book Chapter-x-The-On-Demand-Business
+     add_to_book Technology-Driven-Opportunity
    fi
-   pandoc --reference-doc=reference.docx -o book.docx _book.md
+   pandoc --reference-doc=custom-reference.docx -o book.docx _book.md --standalone
 }
 
 if [[ "$1" = "init" ]] ; then

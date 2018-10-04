@@ -28,12 +28,6 @@ Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
 
-Introduction-To-The-On-Demand-Business
-The-On-Demand-Sectors
-
-
-
-
 
 
 Chapter-2-The-Solution
@@ -112,7 +106,7 @@ co-a4w-create-A4wCreator
 
 
 
-Chapter-x-Conclusion
+
 
 
 

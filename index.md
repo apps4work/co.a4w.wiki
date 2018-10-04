@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Thu Oct  4 16:02:04 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 17:32:24 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11,7 +11,6 @@
 1. [Chapter-2-The-Solution](Chapter-2-The-Solution)
 1. [Chapter-3-The-Project](Chapter-3-The-Project)
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
-1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
@@ -36,7 +35,6 @@
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
 1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)
-1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 1. [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)
@@ -60,7 +58,6 @@
 1. [The-Digital-Product](The-Digital-Product)
 1. [The-Feedback-Loop](The-Feedback-Loop)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
-1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
 1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)
