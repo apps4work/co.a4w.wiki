@@ -9,6 +9,7 @@ CONTENTS_FILE="${NAME_FOR_CONTENTS}.md"
 TEMP_FILE="_temp_file~~"
 REFERER_FILE="referers.md"
 ORPHANS_FILE="_orphans.md"
+LINKS_FILE="$ORPHANS_FILE"
 WHOLE_FILE="_whole.md"
 
 init () {
@@ -32,6 +33,51 @@ referers () {
    SOURCE=$1
    echo "## [$1]($1) " >> ${REFERER_FILE}
    grep -lFe "]($SOURCE)" `ls *.md  | grep -v ${WHOLE_FILE}| grep -v ${REFERER_FILE}  | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
+        
+}
+
+find_links () {
+   SOURCE=$1
+   #echo "## [$1]($1) " >> ${LINKS_FILE}
+
+        regex='\]\((\S*)\)'
+
+	INFO "regex: $regex"
+	
+
+
+	 while IFS='[' read -ra ADDR; do
+	      for i in "${ADDR[@]}"; do
+		  #echo "processing $i"
+		if [[ $i =~ $regex ]] ; then
+	
+			i=1
+			n=${#BASH_REMATCH[*]}
+			#echo "$SOURCE matches $n times"
+			while [[ $i -lt $n ]]
+			do
+			    LINK="${BASH_REMATCH[$i]}"
+                            if [[ "$LINK" == "http://"* || "$LINK" == "https://"* ]] ; then
+                                INFO "$LINK is outside"
+                            elif [ -f $LINK.md ] ; then
+                                INFO "file $LINK.md exists"
+                            elif [ -f $LINK ] ; then
+                                INFO "file $LINK exists"
+                            else 
+                                ERROR "file $LINK does not exist"
+                                echo "[$SOURCE]($SOURCE) has broken link to [$LINK]($LINK)" >> ${LINKS_FILE}
+                            fi
+			    let i++
+			done
+		    
+		    fi
+	      done
+	 done < $SOURCE.md
+
+
+
+
+   ## grep -lFe "]($SOURCE)" `ls *.md  | grep -v ${WHOLE_FILE}| grep -v ${REFERER_FILE}  | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
         
 }
 
@@ -193,7 +239,7 @@ elif [[ "$1" == "whole"  ]] ; then
   make_whole
   exit
 
-elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan" || "$1" == "content"  ]] ; then
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan" || "$1" == "content" || "$1" == "find_links"  ]] ; then
    if [[ "$2" ]] ; then
      $1 $2
    else
@@ -215,7 +261,7 @@ elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence update_pointers
    make_referers
    make_orphans
-
+   do_for_all_in_sequence find_links
    /data/conf/git.sh commit "reseq"
 else
    ABORT "unknown command! $1"

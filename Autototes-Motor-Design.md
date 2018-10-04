@@ -37,7 +37,7 @@ For example, a sensor the measures the rotation of the drive wheel is closer to 
 
 Similar the steering motor's purpose might only be to position the steering wheel in 2 positions - straight and 90-degrees to the right (90 degrees to the left is the same as 90 degrees to the right with the drive wheel running backwards). A Micro-switch or pressure sensor at each end of the travel would be sufficient to tell the computer that the desired effect has been achieved.
 
-Similarly the purpose of the lift motor is to position the hanger at the correct height, which has nothing to do with the number of steps the motor as to turn, and needs to be sensed.
+
 ***
 [Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autototes-Motor-Design \| [Next: Autotote-Charging](Autotote-Charging)  
 Referenced by  [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index)  

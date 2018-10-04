@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 10:55:46 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 12:36:35 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -9508,7 +9508,6 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 # FILE:[Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 
-> fixme. isnt this the a4w version of [Prev: Making-Web-Application-Server-STP-Aware](Making-Web-Application-Server-STP-Aware)
 
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
@@ -10296,6 +10295,18 @@ The advantages are:
 
 3. The tricycle drive/steering wheel can be turned to 90 degrees from straight. In that position the driving the wheel move the autotote perpendicular to normal traval direction. This is the action required for positioning the autotote accurately for docking on a tote. (it works best if the steering/drive wheel is at the end of the autotote with the tote hanger/lift. This is the opposite end to that used in the prototypes).
 
+## Motors vs Sensors
+Typically the motors in a robot are stepper motors, which enables the computer to control exactly way much the motor moves.
+Steppers motors are more complicated, and likely to be more expensive, and less reliable, than ordinary motors.
+
+An alternative to a stepper motor is an ordinary motor plus a sensor. Instead of the computer telling the stepper motor how many steps to move, it tells the ordinary motor to move (using a known, repeatable, voltage and duration) and a sensor _measures_ how much movement happened. The computer can then calibrate its voltages and duration to get a repeatable behavior, and/or it can provide the voltage until the sensor returns the movement that it wants.
+
+The advantage of this (apart from the assumed cost advantage) is that the sensor can sense what actually happened rather than the computer assuming that it got what it asked for.
+
+For example, a sensor the measures the rotation of the drive wheel is closer to measuring what is wanted than measuring the movement of the motor that drives the wheel. Even better would measuring the movement of the autotote over the floor (Prototype 3 attempted to do that using a mouse), because the purpose of the drive function is to move the autotote, not to make the motor or wheel go round.
+
+Similar the steering motor's purpose might only be to position the steering wheel in 2 positions - straight and 90-degrees to the right (90 degrees to the left is the same as 90 degrees to the right with the drive wheel running backwards). A Micro-switch or pressure sensor at each end of the travel would be sufficient to tell the computer that the desired effect has been achieved.
+
 # FILE:[Autotote-Charging](Autotote-Charging) 
 [Autototes](Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
 
@@ -10517,7 +10528,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 10:31:18 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 10:55:46 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10531,7 +10542,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (914 words 0 FIXME)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
-1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2994 words 1 FIXME)
+1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2969 words 0 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (486 words 0 FIXME)
@@ -10543,7 +10554,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
-## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (268 words 0 FIXME)
+## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (283 words 0 FIXME)
 1. [Strategy](Strategy)  (1475 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
@@ -10555,7 +10566,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1634 words 0 FIXME)
-1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
+1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
@@ -10770,7 +10781,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 10:31:18 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 10:55:46 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

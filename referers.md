@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Thu Oct  4 10:55:49 EDT 2018. Do not edit it
+> This page is automatically built on Thu Oct  4 12:36:38 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [A4W-Technical-Structure](A4W-Technical-Structure) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Data-vs-Function](Data-vs-Function) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -227,7 +227,7 @@ Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1-The-Problem](Chapter-
 ## [The-Digital-Product](The-Digital-Product) 
 Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) | [The-Feedback-Loop](The-Feedback-Loop) | [Types-and-Schemas](Types-and-Schemas) 
 ## [The-Feedback-Loop](The-Feedback-Loop) 
-Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [The-Digital-Product](The-Digital-Product) | [The-Part-Interface](The-Part-Interface) 
+Referenced by  [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [_links](_links) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [The-Digital-Product](The-Digital-Product) | [The-Part-Interface](The-Part-Interface) 
 ## [The-Garment-Industry](The-Garment-Industry) 
 Referenced by  [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Contents](Contents) | [index](index) | [The-Role-Of-3D](The-Role-Of-3D) | [The-Story-in-One-Page](The-Story-in-One-Page) 
 ## [The-Incumbent-Dilemma](The-Incumbent-Dilemma) 
