@@ -1,4 +1,4 @@
-# An Application For Work (A4W, [formerly The STP](History-of-the-name) is a "Portable Object".
+# An Application For Work ("A4W") is a "Portable Object".
 
 ## It is an "Object" in the Computer Science meaning of the word.
 Computers only deal with 1's and 0's, but Computer Scientists combine 1's and 0's to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1's and 0's, as what they call "an object".  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as "an object".
