@@ -1,6 +1,6 @@
 > fixme spider diagram would be good!
 
-Building the [experience](Conveyor-Problems) and [lessons learned](Conveyor-Mistakes) of the first On Demand Manufacturing factory, I'd prefer the next factory to use [Autototes](Autototes). 
+Building the [experience](Conveyor-Problems) and [lessons learned](Conveyor-Mistakes) of the first On Demand Manufacturing factory, I'd prefer the next factory to use [Autototes](Chapter-x-Autototes). 
 If if that's not possible, this is the way I would design a Conveyor based factory.
 
 The logical topology would be a spider (though not necessarily 8 legs). 
