@@ -90,8 +90,3 @@ That does not, of itself, make it able to be programmed to understand any data b
 
 
 
-
-***
-[Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Chapter-x-The-Part-Interface \| [Next: The-Part-Interface---Overview](The-Part-Interface---Overview)  
-Referenced by  [_book](_book) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [index](index) | [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns) | [OPM-Software-Structure](OPM-Software-Structure) | [The-Part-Interface](The-Part-Interface) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
-

@@ -216,6 +216,9 @@ do_for_all_in_sorted_sequence () {
 update_pointers () {
 	SOURCE=$1
 	remove $1
+        if [[ "no pointers" ]] ; then
+           return
+        fi
 
 #DONT INDENT THE FOLLOWING LINES! (leading blanks causes the markdown syntax not to be interpreted by the markdown processor)
 	echo "
@@ -243,14 +246,16 @@ add_to_book () {
      echo "" >> _book.md
      echo "" >> _book.md
      if [[ "$1" == *"Chapter"* ]] ; then
-        let chapter_number=chapter_number+1
+        let chapter_number=chapter_number+1         
         chapter_name=$1
-        chapter_name=${chapter_name#"Chapter"}
-        chapter_name=${chapter_name:2}
-        chapter_name=${chapter_name//\-/ }
-     	echo "# ${chapter_number}. $chapter_name" >> _book.md
+        
+	chapter_name=${chapter_name#"Chapter"}
+	chapter_name=${chapter_name:2}
+	chapter_name=${chapter_name//\-/ }
+	echo "# ${chapter_number}. $chapter_name" >> _book.md
+     elif [[ "$1" == "Home" ]] ; then
+         INFO "skipping Home"   
      else
-         echo "<hr>" >> _book.md
          page_name=${1//\-/ }
          echo "## $page_name" >> _book.md
      fi
@@ -264,7 +269,7 @@ make_book () {
 
    echo "" > _book.md
    if [[ "all" ]] ; then
-	   do_for_all_in_sequence add_to_book
+	   do_for_all_in_this_sequence add_to_book _sequence_book.md
    else
      add_to_book Home
      add_to_book The-Story-in-One-Page

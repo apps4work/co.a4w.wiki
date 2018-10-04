@@ -3200,7 +3200,7 @@ The invention of "files" - named collections of bits - 0's and 1's - that separa
 The content of the files is opaque to the operating system; it associates no meaning to the bits. But it can do the jobs of copying and moving and defragmentation because it has a description of the bits external to the bits themselves; specifically it knows the length - the number of bits that make up the file. On the other hand, the physical location of the bits is opaque to the program using the file. This implied a Programming Interface (API) so that program can read and write bits, without knowing where they are stored, and the program and operating system can maintain a common knoweldge of how may bits make up the file.
 
 ### 'Characters'
-A convention that bits could be interpreted in groups of 6 (later 8, now up to 32) bits and deemed as representing characters such as "A" or "é" or "側" enabled programs to be written that maintained consistency between, for example, keyboard input, word manipulation, and printing. Unfortunately the conventions evolved erratically leading to confusion - perhaps between "é" and "側" - which is no longer a problem, having been resolved by description (the identification of a code page), and canonicalization (let's all use 'utf8'). Note that description and canonicalization work hand-in-hand. If data that described as "Ascii" needs to be passed to a program that requires 'utf8', a program can translate Ascii code points to the corresponding utf8 code points. This is not always perfect because the reverse case - a program expecting Ascii but reciveing utf8 can only be done if the utf8 charcaters contains only characters that are representable in Ascii. "A" yes,  "側" no, or "é" may be.
+A convention that bits could be interpreted in groups of 6 (later 8, now up to 32) bits and deemed as representing characters such as "A" or chinese characters or e-acute  enabled programs to be written that maintained consistency between, for example, keyboard input, word manipulation, and printing. Unfortunately the conventions evolved erratically leading to confusion - perhaps between e-acute  and chinese characters - which is no longer a problem, having been resolved by description (the identification of a code page), and canonicalization (let's all use 'utf8'). Note that description and canonicalization work hand-in-hand. If data that described as "Ascii" needs to be passed to a program that requires 'utf8', a program can translate Ascii code points to the corresponding utf8 code points. This is not always perfect because the reverse case - a program expecting Ascii but reciveing utf8 can only be done if the utf8 charcaters contains only characters that are representable in Ascii. "A" yes,  chinese characters no, or e-acute may be.
 
 ### 'Tables'
 The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonicalization of both the representation of data and the representation of a program.  The former being the idea that (all?) data could be represented as "tables" - set of columns and many rows. The latter being a specific language to express operation on such data. This enabled many programs to be written that did useful things with the data, so as to vastly improve the productivity of programmers for getting value out of data. A programmer can write SQL that says `SELECT sum(balance) from ACCOUNTS where customer_number=12345` without caring about how the data is stored, or how the relevant data is found. Another programmer can write indexing algorithms without caring what data it might index, and another can write access path optimization. None of them care about where the data files are kept by the hardware, or how an "A" is represented as bits. The programmers one line of SQL invokes use of thousands of lines of programs, and those same programs can get used by thousands of instances of one-of-of-SQL.
@@ -4403,7 +4403,7 @@ Our solution involves multiple steps:
 
 Established software companies, including those in the Garment industry, often have a plethora of software products. Often they are the result of acquisitions. 
 
-Frequently there is little integration between different software products. They are owned by the same parent company. They're in the same sales book. Therefore they work together ☺️
+Frequently there is little integration between different software products. They are owned by the same parent company. They're in the same sales book. Therefore they work together!
 
 This is not necessarily a problem because each tends to be a stand-alone product use to aid a human in some part of the computer aided design/ computer aided manufacturing system.
 
@@ -7475,8 +7475,6 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 <hr>
 ## A4W is a Portable Object
 
-# An Application For Work ("A4W") is a "Portable Object".
-
 ## It is an "Object" in the Computer Science meaning of the word.
 Computers only deal with 1's and 0's, but Computer Scientists combine 1's and 0's to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1's and 0's, as what they call "an object".  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as "an object".
 
@@ -7503,11 +7501,9 @@ Note that you can use  (as opposed to just move, copy, delete, email) a file as 
 
 An A4W design choice that we have taken is that the program that is represents the object that the A4W represents be a file that is understandable by a JVM. The core reason for this decision is that JVM implementations exist for every interesting computer system, already exist on most computers, and can easily be downloaded and instantiated on all interesting computer systems.
 
-This is similar to  a design decision that The program must be written in Java, but it is not quite the same. Although I guess 99%+ of the work done in  JVMs is from byte codes compiled from Java, there are other languages that have compilers that compile to the byte codes of a JVM.  https://en.wikipedia.org/wiki/List_of_JVM_languages lists 48 program languages (20* "existing" and 28 "new" languages) that compile to bytes codes for a JVM. As long as these produce valid .class and .jar files, they are just as good for the A4W as .class and .jar files produced by compiling Java.
+This is similar to  a design decision that The program must be written in Java, but it is not quite the same. Although I guess 99%+ of the work done in  JVMs is from byte codes compiled from Java, there are other languages that have compilers that compile to the byte codes of a JVM.  https://en.wikipedia.org/wiki/List_of_JVM_languages lists 48 program languages (20 "existing[^languages] " and 28 "new" languages) that compile to bytes codes for a JVM. As long as these produce valid .class and .jar files, they are just as good for the A4W as .class and .jar files produced by compiling Java.
 
-***
-
-(*)
+[^languages]:
 Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , CLforJava, Cypher , JavaScript , Nashorn, Mercury , Oberon , Pascal , MIDletPascal, Oxygene, Perl 6 , PHP , Prolog , TuProlog, Python , R , Rexx , Ruby , Mirah, Scheme , Kawa, SISC, JScheme, Tcl , Visual Basic
 
 
@@ -7795,8 +7791,6 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 As a creator of Parts you do not need to worry about the structure of an A4W file. It is all taken care of by the default implementation of [co.a4w.create.A4wCreator and its supporting classes](co-a4w-create-A4wCreator).
 
 
-Fixme: is this still true?
-
 A4Ws that are created by A4WCreator contain
 
 1. A `META-INF/context.xml` file that look like this:
@@ -7810,76 +7804,6 @@ A4Ws that are created by A4WCreator contain
 Note: it is possible to put the context information in other places. (for example to reference the WAR file so that it is deployed at WS startup. If this is done the `delegate="true"` must be specified there.
 
 2. A servlet startup listener that discovers (by reflection) the WAS's shared registry and (if it finds it, because it is an A4W WAS) it registers the the A4W's context.
-
-
-***
-
-[fixme: editor needed here]
-
-This directory contains code demonstrates how to access a shared library file in both a strongly-typed and optional manner. This means that A4Ws can use the `RegistryInterface` interface to communicate with the component registry rather than using reflection themselves. This could be generalized to use any interface we need (including `Part`).
-
-The mechanism includes several components: [Fixme: _the following is specific to the Tomcat WAS_].
-
-# API Library
-This library is a required dependency for all A4Ws and includes the `RegistryLookup` class for retrieving the shared registry (along with logic to handle when the registry is not present), the `RegistryInterface` interface for interacting with the A4W registry, and would also include any other common interfaces/components (like `Part`). In this particular example, the `Registry` class implements `RegistryInterface`. The `RegistryInterface` can be used to attempt to resolve the `Registry` class, if present. If it exists, the `Object` returned from the reflective method invocation is cast to a `RegistryInterface` and the A4W can interact with it in a strongly-typed manner. If it doesn't exist, `null` is returned and the calling A4W should handle that accordingly. 
-
-
-
-# Registry
-
-
-# Example A4W
-The example A4W depends on the API library and uses the `META-INF/context.xml` file to specify that the default app loader (`org.apache.catalina.loader.WebappLoader`) should delegate to parent class loaders before attempting to load a class. This is standard for normal Java apps, but the opposite of how Tomcat class loaders typically work. This means that if a class is present in *both* the `lib/` directory of the Tomcat server and in the `lib/` directory of the webapp, the version in the Tomcat `lib/` directory will be used.
-
-
-
-# Reasons for the cast errors
-The cast errors (_e.g._ `java.lang.String cannot be cast to java.lang.String`) occur because the a class is considered equal to another class if and only if the following two conditions are satisified:
-
-- The have the same fully qualified name (FQN)
-- The have the same class loader
-
-This means that if a class is loaded by a ancestor class loader and then loaded again by a child class loader, these classes will not be considered equal and casts will fail. Tomcat class loader hierarchies are described in the following [diagram](https://tomcat.apache.org/tomcat-8.0-doc/class-loader-howto.html):
-
-```
-      Bootstrap
-          |
-       System
-          |
-       Common
-       /     \
-  Webapp1   Webapp2 ...
-  ```
-
-  ## Class Loaders
-  Tomcat uses the following classloaders:
-
-  ### Bootstrap
-  This class loader loads the JRE system classes and any JRE extensions
-
-  ### System
-  This class loader loads the catalina system classes and any JAR files on the server classpath.
-
-  ### Common
-  This class loader loads JAR files present in the `$CATALINE_HOME/lib` directory. Classes loaded by this classloader are made available to the classes in the system class loader as well as all web application class loaders
-
-  ### Webapp
-  Each web application has its own instance of a class loader that is a child of the common class loader. The webapp class loader loads classes from within the `/WEB-INF/classes` directory as well as the JAR files contained within the `/WEB-INF/lib` directory. Because the webapp class loaders are siblings, they cannot share loaded classes. Further, if the common class loader has already loaded a class and the webapp class loader reloads that class, the two implementations will be considered incompatible.
-
-  ## Normal Resolution Strategy
-  Normally, in Tomcat, when a class needs to be loaded by a web application the web app class loader checks the following locations in this order:
-
-  1. JVM bootstrap/system classes
-  2. `/WEB-INF/classes`
-  3. `/WEB-INF/lib`
-  4. System class loader
-  5. Common class loader
-
-  This means that a class present in one of the `/WEB-INF` locations will _always_ be loaded in favor of the same class in the `$CATALINA_HOME/lib` directory.
-
-  However, in order to make this shared library approach work, the `delegate` flag on in the `context.xml` file causes the `/WEB-INF` locations to be search last meaning that the shared library classes will always be loaded by and referenced from the common class loader.
-
-
 
 
 
@@ -7981,118 +7905,6 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<hr>
-## co a4w create A4wCreator
-
-
-A4wCreator creates an A4W that can be deployed in a WAS.
-
-It registers to an instance of PartRegistry that it locates by Class.forName(hardcodedname-fixme);
-
-The PartRegistry Interface permits the registration of Parts via their relative URL (why not whole URL?) and discovery of a ClassLoader.
-
-***
-
-fixme: why not
-
-classloader = classforname(name from servlet context)
-registry = cl.loadclass("registry") load registry from whereever it wants
-
-why not loads implements PartRegistry, implements classloader.
-
-does it matter?
-
-***
-
-The default registry implementation provides a classloader that gets its class from (fixme-where to config) currently hardcode /s/repo/Smart-Tech-Pack/*/build/classes/*
-
-but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. They MUST be in the WAS shared lib.
 
 
 

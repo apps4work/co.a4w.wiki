@@ -100,8 +100,3 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
-
-***
-[Prev: Early-Adopters](Early-Adopters) \| The-Feedback-Loop \| [Next: Priming-The-Pump](Priming-The-Pump)  
-Referenced by  [_book](_book) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-To-Get-Paid](How-To-Get-Paid) | [index](index) | [_links](_links) | [Priming-The-Pump](Priming-The-Pump) | [Programming-System](Programming-System) | [The-Digital-Product](The-Digital-Product) | [The-Part-Interface](The-Part-Interface)  
-

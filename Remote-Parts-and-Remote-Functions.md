@@ -130,8 +130,3 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
-
-***
-[Prev: Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory) \| Remote-Parts-and-Remote-Functions \| [Next: Types-and-Schemas](Types-and-Schemas)  
-Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  
-

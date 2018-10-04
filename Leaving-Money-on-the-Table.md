@@ -44,8 +44,3 @@ Is possible to start a business based on the principle that your product will be
 
 The market and the technology exists to do this for apparel. [The On Demand Business](Chapter-x-The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
 And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
-
-***
-[Prev: We-Can-Do-Better](We-Can-Do-Better) \| Leaving-Money-on-the-Table \| [Next: Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  
-Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [We-Can-Do-Better](We-Can-Do-Better)  
-

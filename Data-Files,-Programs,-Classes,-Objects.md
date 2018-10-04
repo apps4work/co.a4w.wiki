@@ -105,8 +105,3 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
-
-***
-[Prev: Apps-For-Work](Apps-For-Work) \| Data-Files,-Programs,-Classes,-Objects \| [Next: Programming-System](Programming-System)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [_book](_book) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index)  
-
