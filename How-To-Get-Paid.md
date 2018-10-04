@@ -1,7 +1,6 @@
-tl;dr;
-We use the fact that people expect to pay for physical products to pay for software that helps created the products.
-
-***
+>sidebar 
+> ## tl;dr;
+> We use the fact that people expect to pay for physical products to pay for software that helps created the products.
 
 The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
 
