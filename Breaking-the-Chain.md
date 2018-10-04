@@ -28,7 +28,7 @@ The automation would place data into the existing program's datastore and retrie
 
 In all cases your objective is to present information at the [Part Interface](The-Part-Interface) and to consume information from the [Part Interface](The-Part-Interface).
 
-This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Everything-is-a-NVH).
+This means that programs, including the existing programs, can exchange information and control flow with data that is a [canonical nvh](Canonicalization-of-Data#everything-is-an-nvh).
 
 We use Java (JVM languages) because they are [portable](A4W-is-a-Portable-Object). Often porgrams written in other languages are not, and that reason, and other reasons, you may prefer a program structure in which the existing program is executed in a server, and referenced by a A4W that is local, portable facade. The function of the existing (non-GUI) program then appears to be 'local' and 'portable'.  Additional reasons for you to chose this structure, other than non-portable language implementations, are security of data and/or programs, and performance. YOu can construct this structure using [Remote Parts](Remote-Parts-and-Remote-Functions) where you write a Part that runs in your server and generate a stub that appears as the client portable object, or you can write your own client Part (in a JVM language) that communicates to your server back-end in using any protocol you wish. This might be appropriate if your programs have an existing interface such a RESTful interface.
 
