@@ -11,7 +11,7 @@ and
 
 My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
 
-Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but On Demand will lead the way.
 
 Starbucks is an On-Demand Business. But not every cup of coffee is made by a Starbuck's barista. But the quality of coffee you can by in McDonalds is far better now than it was before Starbucks. My office coffee machine makes better coffee, whether or not the K-Cups are Starbucks. A motorway service station in the UK went from offering black swill to having three Starbucks outlets within 100 ft of each other. Starbucks advanced the whole retail coffee industry.
 
