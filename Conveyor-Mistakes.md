@@ -3,7 +3,7 @@ _If you don't know how to do something better the second time, you weren't payin
 ***
 
 When you make decisions about a conveyor system, your decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
-That's the number one reason why [Autototes](Autototes) is a better solution than conveyors.
+That's the number one reason why [Autototes](Chapter-x-Autototes) is a better solution than conveyors.
 
 But the nature of the mistakes we made and those the we just avoided making is educational for the future.
 
