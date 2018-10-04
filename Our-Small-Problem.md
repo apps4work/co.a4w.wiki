@@ -57,5 +57,5 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 ***
 [Prev: Chapter-1-The-Problem](Chapter-1-The-Problem) \| Our-Small-Problem \| [Next: The-Picking-Problem](The-Picking-Problem)  
-Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [Kirby-Best](Kirby-Best) | [The-RBT-System](The-RBT-System)  
 

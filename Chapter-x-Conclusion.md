@@ -70,6 +70,6 @@ Concluding Arguments – which are …? Call to action?
 
 
 ***
-[Prev: Autotote-Factory-Initialization](Autotote-Factory-Initialization) \| Chapter-x-Conclusion \| [Next: Appendix](Appendix)  
-Referenced by  [Autotote-Factory-Initialization](Autotote-Factory-Initialization) | [_book](_book) | [Contents](Contents) | [index](index)  
+[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-x-Conclusion \| [Next: none]  
+Referenced by  [Appendix](Appendix) | [Autotote-Factory-Initialization](Autotote-Factory-Initialization) | [_book](_book) | [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [index](index)  
 

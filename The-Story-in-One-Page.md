@@ -76,5 +76,5 @@ into open physical product development where the generality of the Part Interfac
 
 ***
 [Prev: Home](Home) \| The-Story-in-One-Page \| [Next: Chapter-1-The-Problem](Chapter-1-The-Problem)  
-Referenced by  [_book](_book) | [Contents](Contents) | [Home](Home) | [index](index)  
+Referenced by  [_book](_book) | [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry) | [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) | [Contents](Contents) | [Home](Home) | [index](index) | [The-Garment-Industry](The-Garment-Industry)  
 
