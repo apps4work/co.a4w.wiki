@@ -12,11 +12,9 @@ Our problem is how to get the existing industry to grasp the On-Demand Business 
 
 ### [The Opportunity](Chapter-x-The-On-Demand-Business)
 Just because there is a hole in the market doesn't mean there is a market in the hole.
-
 Is there a market for on demand products? Is there a market for on-demand garments?
 
-Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all?
-
+Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all? 
 Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
 
 Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
