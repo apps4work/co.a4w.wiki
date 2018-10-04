@@ -1,8 +1,4 @@
-> fixme . This requires a version of OPL that is readable by normal people.
-
-## Open Product License (“OPL”)
-
-This is my pseudo-legalistic brain dump on what should be in the OPL. 
+This is my pseudo-legalistic brain dump on what should be in the Open Product License (“OPL”). 
 
 SHOULD/MUST/MAY are meant in the sense defined in RFC 2119 (https://www.ietf.org/rfc/rfc2119.txt) [and cross referencing might be a good idea)
 
