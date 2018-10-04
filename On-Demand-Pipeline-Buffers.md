@@ -118,5 +118,5 @@ The physical implementation of buffer using conveyor system leaves much to be de
 
 ***
 [Prev: Levels-of-Automation](Levels-of-Automation) \| On-Demand-Pipeline-Buffers \| [Next: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
-Referenced by  [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  
 

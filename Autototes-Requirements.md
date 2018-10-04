@@ -15,5 +15,5 @@ We envisage a new breed of AGV, an "Autotote", something that owes more to a [Ro
 
 ***
 [Prev: AGV-Problems](AGV-Problems) \| Autototes-Requirements \| [Next: AutoTote-Traffic-Management](AutoTote-Traffic-Management)  
-Referenced by  [AGV-Problems](AGV-Problems) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
+Referenced by  [AGV-Problems](AGV-Problems) | [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
 

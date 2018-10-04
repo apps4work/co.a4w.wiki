@@ -81,5 +81,5 @@ So our fundamental vision of the automated Factory is not the science fiction bl
 
 ***
 [Prev: How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) \| Construction-Information \| [Next: How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [We-Can-Do-Better](We-Can-Do-Better)  
+Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) | [index](index) | [We-Can-Do-Better](We-Can-Do-Better)  
 

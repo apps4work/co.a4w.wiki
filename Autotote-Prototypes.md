@@ -11,5 +11,5 @@ Some of the challenges left are [sensors](Autotote-Sensor-Challenges) and [charg
 
 ***
 [Prev: Autototes-Technical-Design](Autototes-Technical-Design) \| Autotote-Prototypes \| [Next: Autotote-Prototype-1](Autotote-Prototype-1)  
-Referenced by  [Autototes-Technical-Design](Autototes-Technical-Design) | [Contents](Contents) | [index](index)  
+Referenced by  [Autototes-Technical-Design](Autototes-Technical-Design) | [_book](_book) | [Contents](Contents) | [index](index)  
 

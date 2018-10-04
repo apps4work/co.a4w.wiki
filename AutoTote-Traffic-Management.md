@@ -12,5 +12,5 @@ Should be a fun algorithm to develop for a programmer wishing to get started on 
 
 ***
 [Prev: Autototes-Requirements](Autototes-Requirements) \| AutoTote-Traffic-Management \| [Next: Autototes-Technical-Design](Autototes-Technical-Design)  
-Referenced by  [Autototes-Requirements](Autototes-Requirements) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
+Referenced by  [Autototes-Requirements](Autototes-Requirements) | [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
 

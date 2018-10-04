@@ -19,5 +19,5 @@ The problems with all existing implementations of AGVs are:
 
 ***
 [Prev: Chapter-x-Autototes](Chapter-x-Autototes) \| AGV-Problems \| [Next: Autototes-Requirements](Autototes-Requirements)  
-Referenced by  [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
+Referenced by  [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
 

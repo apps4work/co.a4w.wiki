@@ -71,5 +71,5 @@ The on-demand sector is complicated and the further it reaches out from manufact
 
 ***
 [Prev: On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) \| Introduction-To-The-On-Demand-Business \| [Next: The-On-Demand-Sectors](The-On-Demand-Sectors)  
-Referenced by  [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  
 

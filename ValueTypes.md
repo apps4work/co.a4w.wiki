@@ -132,5 +132,5 @@ See [Technical Characteristics of `ValueType` objects](Technical-Characteristics
 
 ***
 [Prev: Types-and-Schemas](Types-and-Schemas) \| ValueTypes \| [Next: Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  
-Referenced by  [Contents](Contents) | [index](index) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Types-and-Schemas](Types-and-Schemas)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Types-and-Schemas](Types-and-Schemas)  
 

@@ -114,5 +114,5 @@ In studying the volume of sales of titles for very low volume titles, one might 
 
 ***
 [Prev: On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) \| Humans-in-Automation \| [Next: Conveyor-Problems](Conveyor-Problems)  
-Referenced by  [Contents](Contents) | [index](index) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [Strategy](Strategy)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math) | [Strategy](Strategy)  
 

@@ -94,5 +94,5 @@ For adding new use cases there is [a template in the repository](https://github.
 
 ***
 [Prev: Part-Diff](Part-Diff) \| Use-Cases \| [Next: Changing-Style-Size](Changing-Style-Size)  
-Referenced by  [Contents](Contents) | [index](index) | [Part-Diff](Part-Diff)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Part-Diff](Part-Diff)  
 

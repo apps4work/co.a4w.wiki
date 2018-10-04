@@ -29,5 +29,5 @@ In the case of a factory similar to OnPointManufacturing, where the work is taki
 
 ***
 [Prev: Autotote-Charging](Autotote-Charging) \| Autotote-Factory-Initialization \| [Next: Chapter-x-Conclusion](Chapter-x-Conclusion)  
-Referenced by  [Autotote-Charging](Autotote-Charging) | [Contents](Contents) | [index](index)  
+Referenced by  [Autotote-Charging](Autotote-Charging) | [_book](_book) | [Contents](Contents) | [index](index)  
 

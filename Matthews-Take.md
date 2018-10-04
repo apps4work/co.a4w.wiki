@@ -179,5 +179,5 @@ COTTON, T-SHIRT- MANUFACTURING EXAMPLE – WTF?!?
 
 ***
 [Prev: Nicole-Woodis](Nicole-Woodis) \| Matthews-Take \| [Next: Dave-Pullin](Dave-Pullin)  
-Referenced by  [Contents](Contents) | [index](index) | [Nicole-Woodis](Nicole-Woodis)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Nicole-Woodis](Nicole-Woodis)  
 

@@ -72,5 +72,5 @@ Factory –
 
 ***
 [Prev: Virtual-Scanners](Virtual-Scanners) \| Potential-Factory-Apps \| [Next: Potential-Industry-Apps](Potential-Industry-Apps)  
-Referenced by  [Contents](Contents) | [Early-Adopters](Early-Adopters) | [index](index) | [Virtual-Scanners](Virtual-Scanners)  
+Referenced by  [_book](_book) | [Contents](Contents) | [Early-Adopters](Early-Adopters) | [index](index) | [Virtual-Scanners](Virtual-Scanners)  
 

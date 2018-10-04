@@ -102,5 +102,5 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 ***
 [Prev: Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) \| A4W-Managers \| [Next: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  
-Referenced by  [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram)  
+Referenced by  [_book](_book) | [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work) | [Contents](Contents) | [FAQs-Big-Picture](FAQs-Big-Picture) | [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work) | [index](index) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) | [The-Digital-Product](The-Digital-Product) | [The-Production-Process-diagram](The-Production-Process-diagram)  
 

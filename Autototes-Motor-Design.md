@@ -40,5 +40,5 @@ Similar the steering motor's purpose might only be to position the steering whee
 
 ***
 [Prev: Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) \| Autototes-Motor-Design \| [Next: Autotote-Charging](Autotote-Charging)  
-Referenced by  [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [Contents](Contents) | [index](index)  
+Referenced by  [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges) | [_book](_book) | [Contents](Contents) | [index](index)  
 

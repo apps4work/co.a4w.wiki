@@ -234,6 +234,25 @@ global_change () {
         fi 
 }
 
+add_to_book () {
+     echo "# $1" >> _book.md
+     cat $1.md >> _book.md
+}
+
+make_book () {
+   do_for_all_in_sequence remove
+
+   echo "" > _book.md
+   if [[ "x" ]] ; then
+	   do_for_all_in_sequence add_to_book
+   else
+     add_to_book Home
+     add_to_book The-Story-in-One-Page
+     add_to_book Chapter-1-The-Problem
+     add_to_book Our-Small-Problem
+   fi
+   pandoc --reference-doc=reference.docx -o book.docx _book.md
+}
 
 if [[ "$1" = "init" ]] ; then
   init
@@ -261,6 +280,10 @@ elif [[ "$1" == "orphans"  ]] ; then
 
 elif [[ "$1" == "whole"  ]] ; then
   make_whole
+  exit
+
+elif [[ "$1" == "book"  ]] ; then
+  make_book
   exit
 
 elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan" || "$1" == "content" || "$1" == "find_links"  ]] ; then

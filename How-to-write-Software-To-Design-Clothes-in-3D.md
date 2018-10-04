@@ -74,5 +74,5 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 ***
 [Prev: Open-Product-Licence](Open-Product-Licence) \| How-to-write-Software-To-Design-Clothes-in-3D \| [Next: Construction-Information](Construction-Information)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [The-Role-Of-3D](The-Role-Of-3D) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+Referenced by  [_book](_book) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [Open-Product-Licence](Open-Product-Licence) | [The-Role-Of-3D](The-Role-Of-3D) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

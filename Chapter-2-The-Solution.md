@@ -19,5 +19,5 @@ We describe a specific example where algorithms can add-value to establish playe
 
 ***
 [Prev: The-On-Demand-Sectors](The-On-Demand-Sectors) \| Chapter-2-The-Solution \| [Next: Strategy](Strategy)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-On-Demand-Sectors](The-On-Demand-Sectors) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-On-Demand-Sectors](The-On-Demand-Sectors) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

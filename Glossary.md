@@ -220,5 +220,5 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 ***
 [Prev: index](index) \| Glossary \| [Next: Chapter-x-People](Chapter-x-People)  
-Referenced by  [Contents](Contents) | [index](index)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index)  
 

@@ -117,5 +117,5 @@ The bringing together of a lot of programs to do clever things to make products 
 
 ***
 [Prev: Getting-Paid-for-Software](Getting-Paid-for-Software) \| Economics-of-Software \| [Next: Economics-of-Robots](Economics-of-Robots)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [The-Part-Interface](The-Part-Interface)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [The-Part-Interface](The-Part-Interface)  
 

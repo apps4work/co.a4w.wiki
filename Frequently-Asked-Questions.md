@@ -468,5 +468,5 @@ ideas while you’re there.
 
 ***
 [Prev: Value-Proposition](Value-Proposition) \| Frequently-Asked-Questions \| [Next: FAQs-Big-Picture](FAQs-Big-Picture)  
-Referenced by  [Contents](Contents) | [index](index) | [Value-Proposition](Value-Proposition)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Value-Proposition](Value-Proposition)  
 

@@ -71,5 +71,5 @@ Concluding Arguments – which are …? Call to action?
 
 ***
 [Prev: Autotote-Factory-Initialization](Autotote-Factory-Initialization) \| Chapter-x-Conclusion \| [Next: Appendix](Appendix)  
-Referenced by  [Autotote-Factory-Initialization](Autotote-Factory-Initialization) | [Contents](Contents) | [index](index)  
+Referenced by  [Autotote-Factory-Initialization](Autotote-Factory-Initialization) | [_book](_book) | [Contents](Contents) | [index](index)  
 

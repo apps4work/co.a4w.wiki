@@ -27,5 +27,5 @@ The autotote should have sensors for detecting objects in front of it as an emer
 
 ***
 [Prev: Autotote-Prototype-3](Autotote-Prototype-3) \| Autotote-Sensor-Challenges \| [Next: Autototes-Motor-Design](Autototes-Motor-Design)  
-Referenced by  [Autotote-Prototype-3](Autotote-Prototype-3) | [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index)  
+Referenced by  [Autotote-Prototype-3](Autotote-Prototype-3) | [Autotote-Prototypes](Autotote-Prototypes) | [_book](_book) | [Contents](Contents) | [index](index)  
 

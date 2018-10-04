@@ -95,5 +95,5 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 ***
 [Prev: The-Billion-Dollar-App](The-Billion-Dollar-App) \| Utilization-of-Programming-Talent \| [Next: Getting-Paid-for-Software](Getting-Paid-for-Software)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [The-Billion-Dollar-App](The-Billion-Dollar-App) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

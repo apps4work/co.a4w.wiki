@@ -74,5 +74,5 @@
 
 ***
 [Prev: Why-we-Might-Succeed](Why-we-Might-Succeed) \| Chapter-4-Apps-For-Work-in-the-Garment-Industry \| [Next: The-Garment-Industry](The-Garment-Industry)  
-Referenced by  [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
 

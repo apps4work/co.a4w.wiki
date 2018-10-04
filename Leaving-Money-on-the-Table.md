@@ -47,5 +47,5 @@ And by 'industry' I don't mean just the Brands, I mean the [entire supply chain]
 
 ***
 [Prev: We-Can-Do-Better](We-Can-Do-Better) \| Leaving-Money-on-the-Table \| [Next: Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  
-Referenced by  [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [We-Can-Do-Better](We-Can-Do-Better)  
+Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Contents](Contents) | [index](index) | [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) | [We-Can-Do-Better](We-Can-Do-Better)  
 

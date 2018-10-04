@@ -140,5 +140,5 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 ***
 [Prev: Breaking-the-Chain](Breaking-the-Chain) \| Why-we-Might-Succeed \| [Next: Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  
-Referenced by  [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [eco-systems](eco-systems) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [Programming-System](Programming-System)  
+Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Chapter-3-The-Project](Chapter-3-The-Project) | [Contents](Contents) | [eco-systems](eco-systems) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [Programming-System](Programming-System)  
 

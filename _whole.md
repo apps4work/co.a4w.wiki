@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 15:00:10 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 15:57:31 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -10501,7 +10501,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 14:50:56 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 15:00:10 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10549,7 +10549,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (93 words 0 FIXME)
 1. [Network-Effect](Network-Effect)  (391 words 0 FIXME)
 1. [Early-Adopters](Early-Adopters)  (473 words 0 FIXME)
-1. [The-Feedback-Loop](The-Feedback-Loop)  (313 words 0 FIXME)
+1. [The-Feedback-Loop](The-Feedback-Loop)  (314 words 0 FIXME)
 1. [Priming-The-Pump](Priming-The-Pump)  (299 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1237 words 0 FIXME)
@@ -10599,7 +10599,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
 ## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (625 words 0 FIXME)
 1. [Data-vs-Function](Data-vs-Function)  (541 words 0 FIXME)
-1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1079 words 0 FIXME)
+1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1076 words 0 FIXME)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)  (227 words 2 FIXME)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)  (223 words 1 FIXME)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (805 words 3 FIXME)
@@ -10755,7 +10755,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 14:50:56 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 15:00:10 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

@@ -13,5 +13,5 @@ The reason we divided into the four quadrants it is because you can clearly see 
 
 ***
 [Prev: Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business) \| The-On-Demand-Sectors \| [Next: Chapter-2-The-Solution](Chapter-2-The-Solution)  
-Referenced by  [Contents](Contents) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  
+Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  
 
