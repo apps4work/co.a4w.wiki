@@ -10,7 +10,7 @@ Conveyor belts, as means to flexibly move WIP among production operations, leave
 
 1. They are inflexible. A Conveyor goes from A to B; that never changes. If there is a branch in the flow of work it was engineering in, at considerable expense. We made [some mistakes](Conveyor-Mistakes) in the design of the conveyors that are really hard to fix after the fact.
 
-The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Autototes)".
+The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Chapter-x-Autototes)".
 
 
 
