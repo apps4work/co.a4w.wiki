@@ -19,7 +19,9 @@ The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonica
 In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
 
 ### 'Objects'
-The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
+The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in 
+the [real world](Canonicalization-of-Data#everything-is-an-nvh), or even an imaginary world. 
+If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
 
 >sidebar[^1]:
 >## Everything is an NVH
