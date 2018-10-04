@@ -1,4 +1,4 @@
-[Autototes](Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
+[Autototes](Chapter-x-Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
 
 The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
 
