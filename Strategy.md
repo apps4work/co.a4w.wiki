@@ -93,9 +93,13 @@ When Microsoft was busy cementing it's dumb luck into a unassailable monopoly it
 
 ## Our Strategy
 
+
+
 Our strategy is an open competitive Marketplace for tools - a single [eco system](eco-systems) based on mutual benefit.  The current closed limited marketplace for tools, which cannot keep up with the technology advancement, cannot embrace and exploit the power of algorithm writers nor support the needs of the with the algorithm writers, or for them to prosper.
 
-Our's is area strategy. We decided **not** to do a lots of things:
+Our chosen Strategy is called "Apps For Work". 
+
+Our's is a real strategy. We decided **not** to do a lots of things:
 
 1. NOT to attempt to capture the On Demand Garment Opportunity as unique new end-to-end provider.
 1. NOT to make the OnPointManufacturing Factories the unique provider on On Demand Garment Manufacturing.
