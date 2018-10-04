@@ -22,6 +22,7 @@ In spite of the intense desire of SQL fans, not all data fits comfortably in tab
 The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
 
 >sidebar[^1]:
+>## Everything is an NVH
 >    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
 >    ```
 >    The Multiverse
