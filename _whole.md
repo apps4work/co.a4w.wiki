@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 10:31:18 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 10:55:46 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -1102,9 +1102,7 @@ So I have the dubious benefit of having seen it all.
 
 It's a manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'Brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
-fixme: add image of company market values (this isn't the best one, I want the bbule chart I sent kirby but I cant find it)
-
-![company values](https://i.redditmedia.com/1xy9tPLNlGsP9t1K90DpWUlqmW-qinNBpiaoVZ2wqZo.png?fit=crop&crop=faces%2Centropy&arh=2&w=960&s=2fc2f38d6b929c378a7f05f90ce2a87f)
+![company values](http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg)
 
 But creating value and appropriating value are two different issues.
 The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found get people to play for it.
@@ -2063,11 +2061,11 @@ We picture [how this would look](The-Production-Process-diagram),
 
 Existing software technology can be used to the benefit of both the existing tool providers and new algorithm providers, to the benefits of product developers and manufacturers and retailers, and ultimately to the benefit of the consumer. 
 
-The marketplace we are targeting creates an interesting opportunity for 
-[a merit based way of making money](How-To-Get-Paid#the-solution)
-and we propose a way to use copyright law to protect the value of Intellect Property both as data, such a garments design specifications, and as algorithms,using our [Open Product Licence](Open-Product-Licence).
+The marketplace we are targeting enables us to use the fact that people expect to pay for physical products to [pay for software](How-To-Get-Paid) that helps created the products.
 
-With a new incentive of getting paid, and with [a little help](How-to-write-Software-To-Design-Clothes-in-3D), algorithm writers will be able to get started on adding value to physical products. 
+We use copyright law to protect the value of Intellect Property both as data, such a garments design specifications, and as algorithms,using our [Open Product Licence](Open-Product-Licence).
+
+With a new incentive of getting paid, and some hints such as [How to write Software To Design Clothes in 3D](How-to-write-Software-To-Design-Clothes-in-3D), algorithm writers will be able to get started on adding value to physical products. 
 We describe a specific example where algorithms can add-value to establish players in 3D rendering of garments, by canonicalizing [Construction Information](Construction-Information) and get a leg up on writing the [billion dollar app](The-Billion-Dollar-App). 
 # FILE:[Strategy](Strategy) 
 
@@ -3329,36 +3327,17 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 # FILE:[How-To-Get-Paid](How-To-Get-Paid) 
-tl;dr;
-We use the fact that people expect to pay for physical products to pay for software that helps created the products.
-
-***
-
-> fixme. There is substantial repetition between this preamble (that describes the problem) and [this](Getting-Paid-for-Software). Is that good or bad? may be merge this preamble into there and point to it? DO NOT LOOSE the "Solutin" part.
+>sidebar 
+> ## tl;dr;
+> We use the fact that people expect to pay for physical products to pay for software that helps created the products.
 
 The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
 
 This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
 
-Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on how good a trick they have. 
+Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on [how good a trick they have](Getting-Paid-for-Software). 
 
-Originally the trick was they owned and sold the hardware and so they gave their software for free. That was the original IBM model.
-
-When lawyers intervened and decided that that was preventing the existence of a free market in software, IBM agreed that it would sell it software which created the second form of trick the Monopoly.
-
-Customers having purchased the software for effectively stock with it which became up or taking attractive business if the software was sold on a monthly license charge.
-
-Next game one-time charge software which has the unfortunate problem that it could be copied without limitation. So they added limitations such as dongles. For those who don't remember back that long ago was simply a piece of hardware that you had to have in order to run the software which ironically puts us back to square one.
-
-Then came the internet with the ability to distribute ones and zeros for free anywhere in huge quantities. Adding a dongle clearly just throw it down which if you're selling $100,000 software you are probably okay but it destroys the value of the internet as a wide distribution mechanism. 
-
-Then came advertising funded. We sold software for free in exchange for our ability to annoy the hell out of our customers. 
-
-Then came malware we gave our software for free in exchange for your personal information. I'm thinking of viruses and Facebook.
-
-The currently fashionable means of appropriating money is software-as-a-service which is really just I've got your data and if you want to keep using it you have to keep paying me.
-
-And there's a whole bunch of other tricks all of which are rather annoying. 
+ 
 
 ## The Solution
 The marketplace we are targeting creates an interesting opportunity for a merit based way of making money.
@@ -3388,87 +3367,6 @@ This strikes me as the most direct free market in software that could be made. Y
 Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have. It doesn't guarantee you an income from your software but it gives you an opportunity to sell it.
 
 In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 > fixme . This requires a version of OPL that is readable by normal people.
 
@@ -10619,7 +10517,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 08:46:28 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 10:31:18 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10636,17 +10534,17 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2994 words 1 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
-1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (480 words 1 FIXME)
+1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (486 words 0 FIXME)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1076 words 0 FIXME)
-## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (2 words 1 FIXME)
+## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (69 words 0 FIXME)
 1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  (1854 words 0 FIXME)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
-## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (272 words 0 FIXME)
-1. [Strategy](Strategy)  (1466 words 0 FIXME)
+## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (268 words 0 FIXME)
+1. [Strategy](Strategy)  (1475 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (859 words 0 FIXME)
@@ -10661,7 +10559,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
-1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (779 words 1 FIXME)
+1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (777 words 0 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (738 words 0 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (93 words 0 FIXME)
@@ -10872,7 +10770,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 08:46:28 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 10:31:18 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

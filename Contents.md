@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 10:31:18 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 10:55:46 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -12,7 +12,7 @@
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (914 words 0 FIXME)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
-1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2994 words 1 FIXME)
+1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2969 words 0 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (486 words 0 FIXME)
@@ -24,7 +24,7 @@
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
-## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (268 words 0 FIXME)
+## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (283 words 0 FIXME)
 1. [Strategy](Strategy)  (1475 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
@@ -36,7 +36,7 @@
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1634 words 0 FIXME)
-1. [How-To-Get-Paid](How-To-Get-Paid)  (1236 words 1 FIXME)
+1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)

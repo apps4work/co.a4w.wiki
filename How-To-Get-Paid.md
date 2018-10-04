@@ -41,5 +41,5 @@ In our view of an open system of product specifications you don't need to own an
 
 ***
 [Prev: Canonicalization-of-Data](Canonicalization-of-Data) \| How-To-Get-Paid \| [Next: Open-Product-Licence](Open-Product-Licence)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop)  
+Referenced by  [Apps-For-Work](Apps-For-Work) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Getting-Paid-for-Software](Getting-Paid-for-Software) | [index](index) | [The-Feedback-Loop](The-Feedback-Loop)  
 
