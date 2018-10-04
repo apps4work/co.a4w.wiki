@@ -1,19 +1,16 @@
-> fixme
+>sidebar
+>
+>IMHO = _In My Humble Opinion_ where "humble" is used in the internet sense of "I am being an arrogant prick".
+>
+>My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look >at it from a different prospective, especially if armed with a pile of tools that might useful.
+>
+>But the real reason is that I can't help it. I question everything. I wonder why I do that?
 
-IMHO = In My Humble Opinion
+What is wrong with the way that the industry designs clothes is that they don't design clothes.
 
-where "humble" is used in the internet sense of "I am being an arrogant prick".
+A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") that matches what the designer desires. 
 
-My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look at it from a different prospective, especially if armed with a pile of tools that might useful.
-
-But the real reason is that I can't help it. I question everything. I wonder why I do that?
-
-***
- What is wrong with the way that the industry designs clothes is that they don't design clothes.
-
-A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") what the designer desires. 
-
-Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
+Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over then they might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares about what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
 
 But a little thought shows that it is the cutting line that should be the afterthought. Here is a piece I defined with appropriate size and shape - with the required wiggly edges to create the pleasing 3D effect. Now I want to manufacture it and since I have decided to join the edges together with sewing and not super-glue, I need some extra fabric for the seamstress to work with - the seam allowance added to the piece to get to the cut line.
 
