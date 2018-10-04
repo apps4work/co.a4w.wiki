@@ -138,8 +138,3 @@ Our strategy has potential dis-benefits to the established Garment Industry tool
 
 
 
-
-***
-[Prev: Chapter-2-The-Solution](Chapter-2-The-Solution) \| Strategy \| [Next: eco-systems](eco-systems)  
-Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [Humans-in-Automation](Humans-in-Automation) | [index](index) | [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  
-

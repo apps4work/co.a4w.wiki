@@ -95,8 +95,3 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
-
-***
-[Prev: The-Part-Interface---Details](The-Part-Interface---Details) \| Writing-a-Mutable-Part \| [Next: Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  
-Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [The-Part-Interface---Details](The-Part-Interface---Details) | [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch) | [Writing-a-Part](Writing-a-Part)  
-

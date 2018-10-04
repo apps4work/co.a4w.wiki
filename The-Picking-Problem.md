@@ -73,8 +73,3 @@ We use a Marker once. It has to be created automatically; to have the matching l
 
 
 
-
-***
-[Prev: Our-Small-Problem](Our-Small-Problem) \| The-Picking-Problem \| [Next: The-Big-Problem](The-Big-Problem)  
-Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Levels-of-Automation](Levels-of-Automation) | [Our-Small-Problem](Our-Small-Problem) | [The-Role-Of-3D](The-Role-Of-3D)  
-

@@ -23,8 +23,8 @@ and
 
 ***
 
-## Start Here; Read This First: How do you take your book?[^1]
-[^1]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
+## Start Here; Read This First: How do you take your book?[^audiences]
+[^audiences]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
 This is an On Demand Business book so we intend to deliver _What you want, How you Want it, When you want it_.
 
@@ -149,7 +149,7 @@ But the program can be manifested as file which makes did easy for people and sy
 
 Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
 
-Our solution is not Magic. It does not instantly make any program be able to speak to any other program.  
+Our solution is not magic. It does not instantly make any program be able to speak to any other program.
 In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
 This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
 
@@ -2057,98 +2057,6 @@ The On Demand business will advance the whole industry.
 
 
 
-<hr>
-## Introduction To The On Demand Business
-
->comment Kirby's words. Dave's problem: If this is the intro of the book it starts with "This is the solution" (ie on demand) not "what is the problem?". We decided "what is the problem comes" first.
-
-# Introduction
-To us the world is broken into two models – “on-demand” or  “on the shelf”.
-You are either producing for your customer what they want and getting it to them quickly or you are producing to put it on a shelf in the hopes it will sell someday. 
-
-And although on-demand is often referred to as on-demand manufacturing, that is only the middle of the equation. A small but critical part of the equation.  Its just one step in the process between creation and customer – the more that is done to streamline and automate on either side the more efficient it is for everybody.  Its not just about manufacturing or the makers space its about so much more!
-
-## In the Beginning….
-
-On-demand has been around for long time. Its not new in the apparel industry, the book industry and particularly in the restaurant business, but it is changing and changing at a very rapid pace, and everything digital is driving it at light speed.  The concept and definition of on-demand is getting more and more refined, connected and end to end.  There is no question that the digital and on-line world are critical influencers and without them the progress would be difficult or impossible.
-
-Just think of restaurants, they have been serving food primarily “on demand” for a long long time. One of the first to really streamline and simply food product and service was McDonalds.  Although other had done it before, McDonalds took it to a whole new level…and took it further up and down the supply chain.    It is very important to note the words “streamline” and “up and down the supple chain” as these are two important aspects of understanding the on-demand sector and we will come back that that many times during the book.
-
-The next step was adding value or customization – Timothy’s Coffees of the world and Starbucks took it to a whole new level of speed and customization, and the customer received exactly what they wanted fast and efficiently and they paid for it.  And if Starbucks didn’t make it to your satisfaction they would make it again! 
-Speed, and value – exactly what you wanted when you wanted it….and you paid for it.
-
-What is not quite clear is that everything was aligned to make this happen – it was not luck at all. They have the ingredients, they knew how to mix them in any combination, they had the staff to make them quickly and the ability to serve them equally quickly.  This concept of and is very important. We can’t look at on-demand and isolate manufacturing without realizing there’s much more to the story and the more that’s connected then people realize up and down the supply chain.
-
-The on-demand sector is complicated and the further it reaches out from manufacturing the more efficient it becomes ... FIXME
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<hr>
-## The On Demand Sectors
-
-
-We visualize the on-demand business as four equal segments of a circle.  
-
-The first quarter in the design world is the “creative” this is where the Tommy Hilfiger’s,  Ralph Lorean’s, Ann Klein’s  reside   they do the creative drawings, the pen and ink, watercolor sketches, mood boards etc. They’re the brains behind thinking differently in creating a garment in a way slightly differently  then any competitor 
-The second quadrant holds the technical geniuses of the industry. They translate the creative design into into a set of instructions that can be manufactured into the garment included in the set of instructions other grading I Someone sample the order of operations etc.
-
-The third quadrant is the best-known and that is the on-demand manufacturing Martian portion is where these instructions are sent to create one garment
-
-The third and final quadrant is the retail Space the Amazons of the world
-
-The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
-
-
-
 # 3.  The Solution
 
 [The Problems](Chapter-1-The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
@@ -2627,9 +2535,9 @@ We suppose the existence of a thing that is "the digital product". We have calle
 
 An A4W is the fiction that there exists a digital product. The `Part interface` is the programming mechanics that enable programmers to create that fiction.
 
-You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^1]
+You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?[^bigdeal]
 
->sidebar[^1]: One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
+>sidebar[^bigdeal]: One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.
 >
 >You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.
 >
@@ -3300,11 +3208,11 @@ The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonica
 In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
 
 ### 'Objects'
-The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in 
+The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^Everything]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in 
 the [real world](Canonicalization-of-Data#everything-is-an-nvh), or even an imaginary world. 
 If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
 
->sidebar[^1]:
+>sidebar[^Everything]:
 >## Everything is an NVH
 >    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
 >    ```
@@ -3767,9 +3675,9 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 ## Construction Information
 
 
-## Making Clothes for Programmers[^1]
+## Making Clothes for Programmers[^Shortening]
 
->sidebar[^1]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
+>sidebar[^Shortening]:(Shortening sentences - like tweeting - is dangerous: I mean "Here is information for programmers about making clothes".
 >Making clothes for programmers is much the same as making clothes for normal people).
 
 Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
@@ -3857,8 +3765,8 @@ I am going to solve this problem in the way that mathematicians solve problems:
 Assume the problem is solved
 ```
 
-For programmers, this is actually how you write recursive solutions to problems.[^1]
->sidebar[^1]: 
+For programmers, this is actually how you write recursive solutions to problems.[^Trivial]
+>sidebar[^Trivial]: 
 >### Trivial example of solving a problem by assuming that you have solved it.
 >How to write a function F(n) to calculate N factorial.
 >1. _Assume that I have function F(n) to calculate N factorial_.

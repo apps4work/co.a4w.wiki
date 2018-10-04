@@ -166,8 +166,3 @@ This means that if a class is loaded by a ancestor class loader and then loaded 
 
 
 
-
-***
-[Prev: Making-an-A4W-a-service](Making-an-A4W-a-service) \| Technical-details-for-A4W-registration \| [Next: A4W-Managers](A4W-Managers)  
-Referenced by  [_book](_book) | [Contents](Contents) | [implementation-notes](implementation-notes) | [index](index) | [Making-an-A4W-a-service](Making-an-A4W-a-service) | [The-Production-Process-diagram](The-Production-Process-diagram)  
-

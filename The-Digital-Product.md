@@ -139,8 +139,3 @@ It's not Rocket Science. But it is Computer Science!
 
 
 
-
-***
-[Prev: Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) \| The-Digital-Product \| [Next: Apps-For-Work](Apps-For-Work)  
-Referenced by  [Apps-For-Work](Apps-For-Work) | [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) | [OPM-Ingestion-Process](OPM-Ingestion-Process) | [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work) | [The-Feedback-Loop](The-Feedback-Loop)  
-

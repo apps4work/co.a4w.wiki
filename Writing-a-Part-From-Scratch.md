@@ -218,8 +218,3 @@ Press h to open a hovercard with more details.
 
 
 
-
-***
-[Prev: Writing-a-Mutable-Part](Writing-a-Mutable-Part) \| Writing-a-Part-From-Scratch \| [Next: Writing-a-Part](Writing-a-Part)  
-Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Writing-a-Mutable-Part](Writing-a-Mutable-Part) | [Writing-a-Part](Writing-a-Part)  
-

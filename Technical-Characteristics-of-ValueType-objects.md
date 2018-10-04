@@ -110,8 +110,3 @@ FIXME:
 
 
 
-
-***
-[Prev: ValueTypes](ValueTypes) \| Technical-Characteristics-of-ValueType-objects \| [Next: Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  
-Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [ValueTypes](ValueTypes)  
-

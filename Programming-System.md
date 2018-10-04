@@ -98,8 +98,3 @@
 
 
 
-
-***
-[Prev: Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) \| Programming-System \| [Next: Why-Java](Why-Java)  
-Referenced by  [_book](_book) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) | [Economics-of-Software](Economics-of-Software) | [FAQs-Big-Picture](FAQs-Big-Picture) | [FAQs-Making-Money](FAQs-Making-Money) | [index](index) | [Network-Effect](Network-Effect) | [The-Feedback-Loop](The-Feedback-Loop) | [Why-we-Might-Succeed](Why-we-Might-Succeed)  
-

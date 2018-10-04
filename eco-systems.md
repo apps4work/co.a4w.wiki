@@ -111,8 +111,3 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
-
-***
-[Prev: Strategy](Strategy) \| eco-systems \| [Next: Algorithms](Algorithms)  
-Referenced by  [_book](_book) | [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [Strategy](Strategy)  
-

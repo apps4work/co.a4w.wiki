@@ -105,8 +105,3 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
-
-***
-[Prev: A4W-Managers](A4W-Managers) \| co-a4w-create-A4wCreator \| [Next: none]  
-Referenced by  [A4W-Managers](A4W-Managers) | [_book](_book) | [Chapter-x-Autototes](Chapter-x-Autototes) | [Chapter-x-Conclusion](Chapter-x-Conclusion) | [Contents](Contents) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  
-
