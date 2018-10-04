@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 08:15:27 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 08:46:27 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -10222,7 +10222,7 @@ I have made and tested three prototypes
 2. [Prototype 2](Autotote-Prototype-2) had motors and computer and was intended to actually operate under manual control or computer control.
 2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.
 
-Someof the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
+Some of the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
 
 
 # FILE:[Autotote-Prototype-1](Autotote-Prototype-1) 
@@ -10614,7 +10614,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Wed Oct  3 18:31:08 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 08:15:28 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10624,7 +10624,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [How-Software-Works](How-Software-Works)  (1377 words 0 FIXME)
 1. [Hardware-mindset](Hardware-mindset)  (657 words 0 FIXME)
 1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
-1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (959 words 2 FIXME)
+1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (959 words 0 FIXME)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (914 words 0 FIXME)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
@@ -10685,17 +10685,6 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [OPM-Software-Structure](OPM-Software-Structure)  (847 words 1 FIXME)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
 1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
-1. [Autototes](Autototes)  (866 words 0 FIXME)
-1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
-1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
-1. [Autotote-Prototypes](Autotote-Prototypes)  (54 words 0 FIXME)
-1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
-1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
-1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
-1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
-1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
-1. [Autotote-Charging](Autotote-Charging)  (878 words 0 FIXME)
-1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)  (7 words 1 FIXME)
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
@@ -10729,11 +10718,23 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (815 words 4 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
+## [Chapter-x-Autototes](Chapter-x-Autototes)  (866 words 0 FIXME)
+1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
+1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
+1. [Autotote-Prototypes](Autotote-Prototypes)  (54 words 0 FIXME)
+1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
+1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
+1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
+1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
+1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
+1. [Autototes-Motor-Design](Autototes-Motor-Design)  (432 words 0 FIXME)
+1. [Autotote-Charging](Autotote-Charging)  (878 words 0 FIXME)
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (717 words 116 FIXME)
+1. [Contents](Contents)  (723 words 117 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (306 words 0 FIXME)
+1. [index](index)  (308 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10866,7 +10867,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Wed Oct  3 18:31:08 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 08:15:28 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10880,8 +10881,8 @@ b.	Online
 1. [Autotote-Prototype-3](Autotote-Prototype-3)
 1. [Autotote-Prototype-3](Autotote-Prototype-3)
 1. [Autotote-Prototypes](Autotote-Prototypes)
-1. [Autototes](Autototes)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)
+1. [Autototes-Motor-Design](Autototes-Motor-Design)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
@@ -10898,6 +10899,7 @@ b.	Online
 1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
 1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
+1. [Chapter-x-Autototes](Chapter-x-Autototes)
 1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
@@ -11230,9 +11232,9 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-# FILE:[Chapter-of-people](Chapter-of-people) 
+# FILE:[Chapter-x-People](Chapter-x-People) 
 
-
+>fixme
 
 
 

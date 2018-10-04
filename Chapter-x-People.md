@@ -24,6 +24,6 @@
 
 
 ***
-[Prev: Glossary](Glossary) \| Chapter-of-people \| [Next: Kirby-Best](Kirby-Best)  
+[Prev: Glossary](Glossary) \| Chapter-x-People \| [Next: Kirby-Best](Kirby-Best)  
 Referenced by  [Contents](Contents) | [Glossary](Glossary) | [index](index)  
 

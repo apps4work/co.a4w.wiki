@@ -4,6 +4,6 @@
 
 
 ***
-[Prev: Chapter-of-people](Chapter-of-people) \| Kirby-Best \| [Next: Bill-Barnes](Bill-Barnes)  
-Referenced by  [Chapter-of-people](Chapter-of-people) | [Contents](Contents) | [Home](Home) | [index](index) | [Our-Small-Problem](Our-Small-Problem)  
+[Prev: Chapter-x-People](Chapter-x-People) \| Kirby-Best \| [Next: Bill-Barnes](Bill-Barnes)  
+Referenced by  [Chapter-x-People](Chapter-x-People) | [Contents](Contents) | [Home](Home) | [index](index) | [Our-Small-Problem](Our-Small-Problem)  
 

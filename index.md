@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Thu Oct  4 08:15:28 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 08:46:28 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -26,13 +26,13 @@
 1. [Chapter-3-The-Project](Chapter-3-The-Project)
 1. [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
 1. [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)
-1. [Chapter-of-people](Chapter-of-people)
 1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
 1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
 1. [Chapter-x-Autototes](Chapter-x-Autototes)
 1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
 1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
+1. [Chapter-x-People](Chapter-x-People)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)

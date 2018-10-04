@@ -170,7 +170,7 @@ index
 
 Glossary
 
-Chapter-of-people
+Chapter-x-People
 Kirby-Best
 Bill-Barnes
 Tribute-to-Michael

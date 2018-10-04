@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 08:15:28 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 08:46:28 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -105,7 +105,7 @@
 ## [Chapter-x-Autototes](Chapter-x-Autototes)  (866 words 0 FIXME)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
-1. [Autotote-Prototypes](Autotote-Prototypes)  (54 words 0 FIXME)
+1. [Autotote-Prototypes](Autotote-Prototypes)  (55 words 0 FIXME)
 1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
 1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
 1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
@@ -120,7 +120,7 @@
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
 1. [index](index)  (308 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
-## [Chapter-of-people](Chapter-of-people)  (0 words 0 FIXME)
+## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
 1. [Bill-Barnes](Bill-Barnes)  (6 words 1 FIXME)
 1. [Tribute-to-Michael](Tribute-to-Michael)  (5 words 1 FIXME)
