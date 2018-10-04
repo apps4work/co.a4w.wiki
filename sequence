@@ -40,7 +40,7 @@ find_links () {
    SOURCE=$1
    #echo "## [$1]($1) " >> ${LINKS_FILE}
 
-	regex='\]\((\S?)\)'
+	regex='\]\((\S*?)\)'
 	INFO "regex: $regex"
 
 	 while IFS='[' read -ra ADDR; do
@@ -53,6 +53,12 @@ find_links () {
 			while [[ $i -lt $n ]]
 			do
 			    LINK="${BASH_REMATCH[$i]}"
+                            while [[ "$LINK" == *")" ]] ; do
+                               XLINK=${LINK%")"}
+                               INFO "changing $LINK to $XLINK"
+                               LINK="$XLINK"
+                            done
+
 		            if [[ "$LINK" == "http://"* || "$LINK" == "https://"* ]] ; then
 		                INFO "$LINK is outside"
 		            elif [ -f $LINK.md ] ; then

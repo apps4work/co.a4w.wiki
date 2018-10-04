@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 12:50:17 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 12:58:43 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -10528,19 +10528,19 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 12:41:59 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 12:57:53 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
-1. [The-Picking-Problem](The-Picking-Problem)  (1091 words 0 FIXME)
+1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
 1. [The-Big-Problem](The-Big-Problem)  (721 words 0 FIXME)
 1. [How-Software-Works](How-Software-Works)  (1377 words 0 FIXME)
 1. [Hardware-mindset](Hardware-mindset)  (657 words 0 FIXME)
 1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (959 words 0 FIXME)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
-1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (914 words 0 FIXME)
+1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (918 words 0 FIXME)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2969 words 0 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
@@ -10781,7 +10781,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 12:41:59 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 12:57:53 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
