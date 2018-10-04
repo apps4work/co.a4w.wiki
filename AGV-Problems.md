@@ -17,3 +17,7 @@ The problems with all existing implementations of AGVs are:
 1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
 
 1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.
+***
+[Prev: Chapter-x-Autototes](Chapter-x-Autototes) \| AGV-Problems \| [Next: Autototes-Requirements](Autototes-Requirements)  
+Referenced by  [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index)  
+

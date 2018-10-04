@@ -147,7 +147,8 @@ A4W-Managers
 co-a4w-create-A4wCreator
 
 Chapter-x-Autototes
-
+AGV-Problems
+Autototes-Requirements
 AutoTote-Traffic-Management
 Autototes-Technical-Design
 Autotote-Prototypes
@@ -173,7 +174,7 @@ Glossary
 Chapter-x-People
 Kirby-Best
 Bill-Barnes
-Tribute-to-Michael
+Michael-Johnson
 Nicole-Woodis
 Matthews-Take
 Dave-Pullin

@@ -97,5 +97,5 @@ And solving these problems creates a new problem: [The Incumbent Dilemma](The-In
 
 ***
 [Prev: The-Story-in-One-Page](The-Story-in-One-Page) \| Chapter-1-The-Problem \| [Next: Our-Small-Problem](Our-Small-Problem)  
-Referenced by  [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
+Referenced by  [Chapter-2-The-Solution](Chapter-2-The-Solution) | [Contents](Contents) | [index](index) | [The-Story-in-One-Page](The-Story-in-One-Page)  
 

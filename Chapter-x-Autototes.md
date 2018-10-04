@@ -95,6 +95,6 @@ The high level technical design is [here](Autototes-Technical-Design)
 
 
 ***
-[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-x-Autototes \| [Next: AutoTote-Traffic-Management](AutoTote-Traffic-Management)  
+[Prev: co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) \| Chapter-x-Autototes \| [Next: AGV-Problems](AGV-Problems)  
 Referenced by  [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) | [Contents](Contents) | [Conveyor-Problems](Conveyor-Problems) | [index](index)  
 

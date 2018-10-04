@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 13:02:08 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 13:43:10 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -828,8 +828,8 @@ You have to design the product, and the development and manufacturing process,  
 
 Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
-The market and the technology exists to do this for apparel. [The On Demand Business](The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
-And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain)
+The market and the technology exists to do this for apparel. [The On Demand Business](Chapter-x-The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
+And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
 # FILE:[Value-in-the-Supply-Chain](Value-in-the-Supply-Chain) 
 I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
 
@@ -872,7 +872,7 @@ That's a dream for many women, and a nightmare for the garment industry.
 
 It's a nightmare for the garment industry because it can't be done by their existing product development and manufacturing process. And it's worse than that, because it is just one example of how algorithms could be applied to the industry. Any good Software Engineer seeing the state of the industry,  could come up with dozens of algorithms that would change the industry - to make better products - what the customers want - or make products better - such as faster and more responsive to changing customer desires - what the industry must do to be more profitable.
 
-The technology that can deliver a dress customized to make a specific women look as attractive as possible (given that algorithm) is, of course, [On Demand Manufacturing](On-Demand-Manufacturing).
+The technology that can deliver a dress customized to make a specific women look as attractive as possible (given that algorithm) is, of course, [On Demand Manufacturing](Chapter-5-The-OnPointManufacturing-Factory).
 
 If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
 
@@ -1351,7 +1351,8 @@ This is the stove pipe problem because the small program written by A eventually
 
 But person A's program and person B's program can work together when A and B have some givens that they take for granted. Nowadays if  a program consumes or produces a text value that text value would be recognizable by essentially any other program that consumes or produces a text value. It will most most likely be a utf-8 string and no program will confuse an a with a different character or even an e acute with a different funny French character.
 
-The [`Part interface`](The-Part-Interface) is a [higher level form of data](Everything-is-a-NVH) that programmers will take as a given. It is essentially taking the JSON data format which is pretty much a given and putting it into an API. It is taking a [programming environment](Programming-System) that is pretty much a given ... the jvm ... and uses it as the common place where programs talk to each other. It is using the web application server structure for programs that aren't just programs but have their own collection of data in things approximating to files.
+The [`Part interface`](The-Part-Interface) is a 
+[higher level form of data](Canonicalization-of-Data#everything-is-an-nvh) that programmers will take as a given. It is essentially taking the JSON data format which is pretty much a given and putting it into an API. It is taking a [programming environment](Programming-System) that is pretty much a given ... the jvm ... and uses it as the common place where programs talk to each other. It is using the web application server structure for programs that aren't just programs but have their own collection of data in things approximating to files.
 
 Unfortunately the environment lacks actual data particularly when it comes to product specifications data. One could argue that product specification data is too commercially sensitive to be made available. In the same way that one can argue that personal information is too private to make available on the internet which is why Facebook never took off.
 
@@ -1913,7 +1914,7 @@ and
 
 My socks and t-shirts will always be made by long-run manufacturing, possibly in Asia. But the dress that only fits me that makes me look very uniquely cute cannot be made by long-run Manufacturing. It's worth more to me. And typically I want it now. It never will be left on the shelf because it wasn't made until I bought it. It will never be discounted.
 
-Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but [On Demand](The-On-Demand-Business) will lead the way.
+Long Run manufacturing will have to adapt to [the digital product](The-Digital-Product), but On Demand will lead the way.
 
 Starbucks is an On-Demand Business. But not every cup of coffee is made by a Starbuck's barista. But the quality of coffee you can by in McDonalds is far better now than it was before Starbucks. My office coffee machine makes better coffee, whether or not the K-Cups are Starbucks. A motorway service station in the UK went from offering black swill to having three Starbucks outlets within 100 ft of each other. Starbucks advanced the whole retail coffee industry.
 
@@ -2049,7 +2050,7 @@ The third and final quadrant is the retail Space the Amazons of the world
 The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
 
 # FILE:[Chapter-2-The-Solution](Chapter-2-The-Solution) 
-[The Problems](The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
+[The Problems](Chapter-1-The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
 
 [Our chosen Strategy](Strategy#our-strategy) is called "Apps For Work". 
 It is an open, competitive Marketplace for tools. A single [eco system](eco-systems) based on mutual benefit, recognizing that payload that the eco-system brings is [algorithms](Algorithms).  
@@ -3153,9 +3154,12 @@ The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonica
 In spite of the intense desire of SQL fans, not all data fits comfortably in tables, and they have been forced to admit the existence of "unstructured" data. While this can mean a `Blob` of 0's and 1's that SQL does not understand, it has come to mean data that is structured, not in tables, but what programmers more generally call an `Object`.
 
 ### 'Objects'
-The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in the [real world](Everything-is-a-NVH), or even an imaginary world. If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
+The term `Object` is intentionally vague. It's merit is that it can represent "anything"[^1]. It's the Computer Science solution to the problem that programmers must represent "anything" that exists in 
+the [real world](Canonicalization-of-Data#everything-is-an-nvh), or even an imaginary world. 
+If someone can conceive of "it", some programmer must represent "it" on 0's and 1's if she is to do programming on "it".
 
 >sidebar[^1]:
+>## Everything is an NVH
 >    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
 >    ```
 >    The Multiverse
@@ -5617,7 +5621,7 @@ Conveyor belts, as means to flexibly move WIP among production operations, leave
 
 3. Almost every point on them and every physical item (eg rollers, diverts) is single point failure for all or a substantial part of the factory.
 
-1. The technology they are built out off is archaic. The PLC is a computer that pretends to be a cascade of relays (eventually cascading to actual relays), designed primarily to make electrical engineers turned "relay programmers" feel comfortable. The PLC, as a computer, in measurements other than the number of real relays attached, the size of the box it lives in, and the price, is smaller than the server that "serves" it by a factor between 1  million and 10 million. Whether or not using relays as an abstraction for programming is a good idea (it isn't), "relay" programmers are dying off. In our case, [literally](Tribute-To-Michael). Servers are generally not good at having a relay attached, nor reading real time data signals, but a $35 Raspberry PI with a $30 Motor HAT does it just fine. The PLC controls the actions of the conveyors (and therefore the totes running on them) by servos triggered by a mixture of electrical systems and compressed air, and some that are TCP/IP attached. In a modern architecture they would all be modular control systems signalled by TCP/IP.  
+1. The technology they are built out off is archaic. The PLC is a computer that pretends to be a cascade of relays (eventually cascading to actual relays), designed primarily to make electrical engineers turned "relay programmers" feel comfortable. The PLC, as a computer, in measurements other than the number of real relays attached, the size of the box it lives in, and the price, is smaller than the server that "serves" it by a factor between 1  million and 10 million. Whether or not using relays as an abstraction for programming is a good idea (it isn't), "relay" programmers are dying off. In our case, unfortunately, [literally](Michael-Johnson). Servers are generally not good at having a relay attached, nor reading real time data signals, but a $35 Raspberry PI with a $30 Motor HAT does it just fine. The PLC controls the actions of the conveyors (and therefore the totes running on them) by servos triggered by a mixture of electrical systems and compressed air, and some that are TCP/IP attached. In a modern architecture they would all be modular control systems signalled by TCP/IP.  
 
 1. They are inflexible. A Conveyor goes from A to B; that never changes. If there is a branch in the flow of work it was engineering in, at considerable expense. We made [some mistakes](Conveyor-Mistakes) in the design of the conveyors that are really hard to fix after the fact.
 
@@ -9889,44 +9893,15 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 # FILE:[Chapter-x-Autototes](Chapter-x-Autototes) 
 Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
 
-The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
+The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle ("AGV" ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
 That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
 
-The problems with all existing implementations of AGVs are:
-
-1. They aren't scaled for our problem. They carry 100 times the payload that we need, and their intended product development is that the next version will carry 1000 times more payload than we need.
-
-2. They are either very high tech devices that deliver the payload to a position with high accuracy, or they are low precision that expect a human intervention at the beginning and end of their journey. Typically they are intended operate in a highly dynamic environments and have sensors and smart software to let them do it.
+[AGVs on the market](AGV-Problems) don't address our needs, so we have [specified our own](Autototes-Requirements).
 
 
 
-1. While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts & sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.
 
-1. They are expected to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost is high. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
 
-1. Because they are expensive there would be only a few in the factory. 
-
-1. Having only a few, mean they would be points of failure, if not single points of failure. Because they are expensive, having a few spare AGVs in case one breaks would be uneconomic.  This means they have to be very reliable; which makes them more expensive.
-
-1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
-
-1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.
-
-So we envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
->sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
-> A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
-
-1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
-
-1. It is built out of commodity parts. For example, an on-board computer like a Raspberry Pi - which starts at $5. Motors might be the in-wheel motors used in [electric skateboards](https://www.youtube.com/watch?v=hLWSiO-JQjg), which may also be the source of battery technology. In general, it should ride upon the rapidly developing consumer technology, (see new the [competitor](https://youtu.be/ELVJSqdO25Q?t=49) to the top electric skateboard, at a quarter the price). THis is analogous to the development of RAID disks.
-
-2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
-
-1. It can pick up and put down its payload (the tote) without human intervention. This allows for fully automated processes such as:
-    1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
-    2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
-    1. Connecting to another tote handling system, such as existing conveyors
-    2. In General being able to fully automate operations that are unworthy of human time.
 
 The high level technical design is [here](Autototes-Technical-Design)
 
@@ -10011,7 +9986,41 @@ The high level technical design is [here](Autototes-Technical-Design)
 
 
 
-# FILE:[AutoTote-Traffic-Management](AutoTote-Traffic-Management) 
+# FILE:[AGV-Problems](AGV-Problems) 
+The problems with all existing implementations of AGVs are:
+
+1. They aren't scaled for our problem. They carry 100 times the payload that we need, and their intended product development is that the next version will carry 1000 times more payload than we need.
+
+2. They are either very high tech devices that deliver the payload to a position with high accuracy, or they are low precision that expect a human intervention at the beginning and end of their journey. Typically they are intended operate in a highly dynamic environments and have sensors and smart software to let them do it.
+
+
+
+1. While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts & sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.
+
+1. They are expected to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost is high. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
+
+1. Because they are expensive there would be only a few in the factory. 
+
+1. Having only a few, mean they would be points of failure, if not single points of failure. Because they are expensive, having a few spare AGVs in case one breaks would be uneconomic.  This means they have to be very reliable; which makes them more expensive.
+
+1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
+
+1. Having only a few they would be the limiting factor of the factory. It would expensive to have an AGV sitting waiting for an operation to be performed. It would be better for AGV to deposit the work item and go do something else. But existing AGV are either high precision (ie. expensive) depositors, or require  human to load and unload payload.# FILE:[Autototes-Requirements](Autototes-Requirements) 
+We envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
+>sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
+> A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
+
+1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
+
+1. It is built out of commodity parts. For example, an on-board computer like a Raspberry Pi - which starts at $5. Motors might be the in-wheel motors used in [electric skateboards](https://www.youtube.com/watch?v=hLWSiO-JQjg), which may also be the source of battery technology. In general, it should ride upon the rapidly developing consumer technology, (see new the [competitor](https://youtu.be/ELVJSqdO25Q?t=49) to the top electric skateboard, at a quarter the price). THis is analogous to the development of RAID disks.
+
+2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
+
+1. It can pick up and put down its payload (the tote) without human intervention. This allows for fully automated processes such as:
+    1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
+    2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
+    1. Connecting to another tote handling system, such as existing conveyors
+    2. In General being able to fully automate operations that are unworthy of human time.# FILE:[AutoTote-Traffic-Management](AutoTote-Traffic-Management) 
 
 There's an interesting exercise for programmers: how to route autototes across the factory floor?
 
@@ -10528,7 +10537,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 12:58:43 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 13:02:09 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10781,7 +10790,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 12:58:43 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 13:02:09 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -11205,7 +11214,7 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
-# FILE:[Tribute-to-Michael](Tribute-to-Michael) 
+# FILE:[Michael-Johnson](Michael-Johnson) 
 > fixme, assigned to Kirby.
 
 
