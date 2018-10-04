@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 13:58:16 EDT 2018. Do not edit it
+Whole file automatically generated on Thu Oct  4 14:50:56 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -3239,7 +3239,7 @@ In any decent programming system the length of a String is a known fact that is 
 ### Name/Value Hierarchy
 Therefore the true ("should be") canonicalized form of data exchange between two programs is the NVH, *abstract of any syntax*. Representation as a String in JSON format should be no problem, when it is necessary, but should not be a necessary part of communication between the programs.
 
-[The Part Interface](The_Part_Interface) is defined with intention of being a convenient, uniform, and adequately powerful programming interface across which two programs can communicate an NVH.
+[The Part Interface](Chapter-x-The-Part-Interface) is defined with intention of being a convenient, uniform, and adequately powerful programming interface across which two programs can communicate an NVH.
 
 ### Types
 NVH's on their own aren't enough to modularize the semantics of the data. We need [Types and Schemas](Types-and-Schemas).
@@ -4002,7 +4002,7 @@ That's the network effect.
 Its power is huge, and the difficulty of getting it started is equally huge.
 The keys to getting it started are [Early-Adopters](Early-Adopters).
 
-Another key is publicity. This book is part of that effort. The name "Apps For Work" was [chosen](History-of-the-name) expressly for its ability to convey the key idea in a sound bite - for the largest possible audience, which means the least accessible audience.
+Another key is publicity. This book is part of that effort. The name "Apps For Work" was [chosen](Tech-Packs,-STPs-and-Apps-For-Work) expressly for its ability to convey the key idea in a sound bite - for the largest possible audience, which means the least accessible audience.
 
 People get "Apps". "I have  an Apps for that".
 
@@ -5270,7 +5270,7 @@ The advantages of a shared buffer are:
 2. The whole buffer is shared all operators. This means the entire buffer can be consumed by the backlog for one operation. 
 In the absence of visibility that's a problem, but the system knows that fact and needs to make it visible so that the backlog can be addressed. If it is not then it is diagnosed by [pleas for more totes](Pleas-for-more-totes). It means that the production system has a greater tolerance for deviations from the average, although it does not create an exemption from the [laws of pipelines](On--Demand-Pipeline-Math).
 
-The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Autototes).
+The physical implementation of buffer using conveyor system leaves much to be desired. Conveyors are very constraining. They are serial access devices - the order you get the item back is determined by the order you put them in. We use a loop as a buffer, and we use intersecting loops a sorting device. A random access WIP storage device would be much more flexible. [See AutoTotes](Chapter-x-Autototes).
 
 
 
@@ -5626,7 +5626,7 @@ Conveyor belts, as means to flexibly move WIP among production operations, leave
 
 1. They are inflexible. A Conveyor goes from A to B; that never changes. If there is a branch in the flow of work it was engineering in, at considerable expense. We made [some mistakes](Conveyor-Mistakes) in the design of the conveyors that are really hard to fix after the fact.
 
-The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Autototes)".
+The obvious implementation is  WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle (ie computer controlled moving totes). We call these "[autototes](Chapter-x-Autototes)".
 
 
 
@@ -5662,7 +5662,7 @@ _If you don't know how to do something better the second time, you weren't payin
 ***
 
 When you make decisions about a conveyor system, your decisions aren't set in concrete. They are set in steel, and the steel is set in concrete.
-That's the number one reason why [Autototes](Autototes) is a better solution than conveyors.
+That's the number one reason why [Autototes](Chapter-x-Autototes) is a better solution than conveyors.
 
 But the nature of the mistakes we made and those the we just avoided making is educational for the future.
 
@@ -5783,7 +5783,7 @@ This may have made economic sense thirty years ago.
 It does not make sense today, and definitely not for an On Demand Manufacturing Factory.
 This is why I highlight [Hardware Mindset](Hardware-Mindset) in the Garment Industry.
 
-Just for fun, I designed the [Ideal Conveyor Based On Demand Factory](Ideal-Conveyor-Based-On-Demand-Factory) using the lessons learnt from the first one. (Even though [Autototes](Autototes) are obviously  a better solution.)
+Just for fun, I designed the [Ideal Conveyor Based On Demand Factory](Ideal-Conveyor-Based-On-Demand-Factory) using the lessons learnt from the first one. (Even though [Autototes](Chapter-x-Autototes) are obviously  a better solution.)
 
 It is entirely analogous to the problem of garment industry software. 
 
@@ -5848,7 +5848,7 @@ that reduces the development cost it simplifies the software it broadens their a
 # FILE:[Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory) 
 > fixme spider diagram would be good!
 
-Building the [experience](Conveyor-Problems) and [lessons learned](Conveyor-Mistakes) of the first On Demand Manufacturing factory, I'd prefer the next factory to use [Autototes](Autototes). 
+Building the [experience](Conveyor-Problems) and [lessons learned](Conveyor-Mistakes) of the first On Demand Manufacturing factory, I'd prefer the next factory to use [Autototes](Chapter-x-Autototes). 
 If if that's not possible, this is the way I would design a Conveyor based factory.
 
 The logical topology would be a spider (though not necessarily 8 legs). 
@@ -6049,7 +6049,7 @@ The general information flow in OPM is
 The difficultly in performing Realtime Manufacturing control in the current, conveyor based, OPM factory is that the PLC doesn't ask the right question. 
 The PLC sees at a tote and asks "what shall I do with this tote?". A better question would be "which of the totes that are waiting for operations shall I send to where?". A simple minded server response might to the question asked by the PLC might send a low priority tote to the bottle-necked resource and be forced to send the next tote, which might be high priority and require the same resource to the wait list.
 
-It is obvious that an [autotote](Autototes) implementation would not have that problem. The server would know that it has a crowd of autototes waiting for work, and would send the one that it chose to the workstation that it chose. The PLC can't do that because it can only see the one tote that just passed under the reader and it can only route that one tote.
+It is obvious that an [autotote](Chapter-x-Autototes) implementation would not have that problem. The server would know that it has a crowd of autototes waiting for work, and would send the one that it chose to the workstation that it chose. The PLC can't do that because it can only see the one tote that just passed under the reader and it can only route that one tote.
 
 But programming can fix this, not unlike how programming turns "pull" protocols into "push" protocols.
 
@@ -10028,7 +10028,7 @@ Should be a fun algorithm to develop for a programmer wishing to get started on 
 
 
 # FILE:[Autototes-Technical-Design](Autototes-Technical-Design) 
-The [Autotote](Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
+The [Autotote](Chapter-x-Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
 In modern hardware technology that means the hardware does not perform 'logic' operations using relays, levers, or interlocks, or similar mechanical devices if the logic can be handed to the software to perform.
 On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes (sensors) of software.
 
@@ -10280,7 +10280,7 @@ For example, a sensor the measures the rotation of the drive wheel is closer to 
 Similar the steering motor's purpose might only be to position the steering wheel in 2 positions - straight and 90-degrees to the right (90 degrees to the left is the same as 90 degrees to the right with the drive wheel running backwards). A Micro-switch or pressure sensor at each end of the travel would be sufficient to tell the computer that the desired effect has been achieved.
 
 # FILE:[Autotote-Charging](Autotote-Charging) 
-[Autototes](Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
+[Autototes](Chapter-x-Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
 
 The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
 
@@ -10500,7 +10500,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 13:43:10 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 13:58:16 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10570,7 +10570,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  (516 words 1 FIXME)
 1. [OPM-Software-Structure](OPM-Software-Structure)  (847 words 1 FIXME)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
-1. [Order-Consolidation](Order-Consolidation)  (1389 words 3 FIXME)
+1. [Order-Consolidation](Order-Consolidation)  (1387 words 3 FIXME)
 ## [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)  (7 words 1 FIXME)
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
@@ -10604,15 +10604,14 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (805 words 3 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
-## [Chapter-x-Autototes](Chapter-x-Autototes)  (168 words 0 FIXME)
-1. [AGV-Problems](AGV-Problems)  (363 words 0 FIXME)
-1. [Autototes-Requirements](Autototes-Requirements)  (349 words 0 FIXME)
+## [Chapter-x-Autototes](Chapter-x-Autototes)  (163 words 0 FIXME)
+1. [AGV-Problems](AGV-Problems)  (300 words 0 FIXME)
+1. [Autototes-Requirements](Autototes-Requirements)  (334 words 0 FIXME)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
 1. [Autotote-Prototypes](Autotote-Prototypes)  (55 words 0 FIXME)
 1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
 1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
-1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
 1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
 1. [Autototes-Motor-Design](Autototes-Motor-Design)  (722 words 0 FIXME)
@@ -10620,9 +10619,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (735 words 119 FIXME)
+1. [Contents](Contents)  (729 words 118 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (312 words 0 FIXME)
+1. [index](index)  (310 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10755,7 +10754,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 13:43:10 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 13:58:16 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10767,7 +10766,6 @@ b.	Online
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
 1. [Autotote-Prototype-1](Autotote-Prototype-1)
 1. [Autotote-Prototype-2](Autotote-Prototype-2)
-1. [Autotote-Prototype-3](Autotote-Prototype-3)
 1. [Autotote-Prototype-3](Autotote-Prototype-3)
 1. [Autotote-Prototypes](Autotote-Prototypes)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)

@@ -221,6 +221,19 @@ update_pointers () {
 #UP TO HERE
 }
 
+global_change () {
+	FROM=$1
+	TO=$2
+        FOUND=`grep -le "\]\($1\)" Home.md`
+# limit to a link	
+        if [[ "$FOUND" ]] ; then
+                echo "changing $1 into $2 in files: $FOUND"
+  		sed -i -e "s/\]\($1\)/($2)/g" $FOUND
+        else
+                echo "not found: $1"
+        fi 
+}
+
 
 if [[ "$1" = "init" ]] ; then
   init
@@ -229,6 +242,11 @@ if [[ "$1" = "init" ]] ; then
 
 elif [[ "$1" = "contents" ]] ; then
   contents
+  
+  exit
+
+elif [[ "$1" = "change" ]] ; then
+  global_change ${@:2}
   
   exit
 
