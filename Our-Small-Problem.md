@@ -6,7 +6,7 @@ Prior to this, I had written Kirby's website that accepted customer orders, orga
 
 So I had already automated customer-order through to entry of the production system, but from then on it was humans following instructions.
 
-Now we had a fancy top-of-the-line high-speed numerically-controlled cutter, and the guy with scissors was out of a job, (or so we thought). And we had a fancy laser for the [pick problem](The-Pick-Problem).  Kirb just needed me to give the cutter the instructions as what to cut, like I had for the person with the scissors; and to give the laser the instructions to drive the picking. Of course the numerically-controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
+Now we had a fancy top-of-the-line high-speed numerically-controlled cutter, and the guy with scissors was out of a job, (or so we thought). And we had a fancy laser for the [pick problem](The-Picking-Problem).  Kirb just needed me to give the cutter the instructions as what to cut, like I had for the person with the scissors; and to give the laser the instructions to drive the picking. Of course the numerically-controlled cutter didn't use cardboard patterns; it required numbers.  So he bought the cutter vendor's pattern software and his designers recreated the cardboard patterns as digital patterns.
 
 And the big innovation of Kirby's factory - [the RBT system](The-RBT-System) - just needed to know where to send totes.
 
