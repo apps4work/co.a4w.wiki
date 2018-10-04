@@ -41,17 +41,13 @@ find_links () {
    #echo "## [$1]($1) " >> ${LINKS_FILE}
 
         regex='\]\((\S*)\)'
-
 	INFO "regex: $regex"
 	
-
-
 	 while IFS='[' read -ra ADDR; do
 	      for i in "${ADDR[@]}"; do
 		  #echo "processing $i"
 		if [[ $i =~ $regex ]] ; then
-	
-			i=1
+	 		i=1
 			n=${#BASH_REMATCH[*]}
 			#echo "$SOURCE matches $n times"
 			while [[ $i -lt $n ]]
@@ -65,12 +61,11 @@ find_links () {
                                 INFO "file $LINK exists"
                             else 
                                 ERROR "file $LINK does not exist"
-                                echo "[$SOURCE]($SOURCE) has broken link to [$LINK]($LINK)" >> ${LINKS_FILE}
+                                echo "1. [$SOURCE]($SOURCE) has broken link to [$LINK]($LINK)" >> ${LINKS_FILE}
                             fi
 			    let i++
-			done
-		    
-		    fi
+			done	    
+		 fi
 	      done
 	 done < $SOURCE.md
 
@@ -261,6 +256,7 @@ elif [[ "$1" == "" ]] ; then
    do_for_all_in_sequence update_pointers
    make_referers
    make_orphans
+   echo "## Broken Links" >> $LINKS_FILE
    do_for_all_in_sequence find_links
    /data/conf/git.sh commit "reseq"
 else
