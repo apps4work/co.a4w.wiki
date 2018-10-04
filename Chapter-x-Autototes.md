@@ -3,14 +3,7 @@ Conveyor belts as means to flexibly move WIP among production operations leaves 
 The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle ("AGV" ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
 That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
 
-[AGVs on the market](AGV-Problems) don't address our needs, so we have [specified our own](Autototes-Requirements).
-
-
-
-
-
-
-The high level technical design is [here](Autototes-Technical-Design)
+[AGVs on the market](AGV-Problems) don't address our needs, so we have [specified](Autototes-Requirements) and [designed](Autototes-Technical-Design) our own.
 
 
 
