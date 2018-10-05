@@ -20,11 +20,11 @@ To make it abundantly clear, we are asking you to do something.
     1. Any computer readable form you have it
     1. any form you have it
 
-1.If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
+1. If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
     1. Ideally as PartToXXX(part) with a specified Schema.
     1. As JSON or XML, with a specified Schema.
 
-1. Recruit a customer (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
+1. Recruit one of your good customers (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
 
 ## If you are a 3D tool provider
 1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
@@ -36,6 +36,8 @@ To make it abundantly clear, we are asking you to do something.
   
 
 ## If you make Open Source Software
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
 1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
 
 1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
@@ -43,6 +45,8 @@ To make it abundantly clear, we are asking you to do something.
 1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
 
 ## If you are an Algorithm writer
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
 1. Collaborate with Tool Providers on PartSchema for
      1. Avatars
      2. Construction information
