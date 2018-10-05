@@ -1,7 +1,7 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 10:38:22 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 10:42:13 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
-1. [To-Do-List](To-Do-List)  (443 words 0 FIXME)
+1. [To-Do-List](To-Do-List)  (468 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)

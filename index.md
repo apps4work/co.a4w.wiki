@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Fri Oct  5 10:38:22 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 10:42:13 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

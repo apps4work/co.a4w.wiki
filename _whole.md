@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 10:38:21 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 10:42:12 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -181,7 +181,9 @@ To make it abundantly clear, we are asking you to do something.
 1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
 
 ## If you are a 2D tool provider (eg 2D design tools).
-1. Develop software that will take "a product" from it's proprietary store and render it as an NVH.
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
     1. The ideally as a PartFromYourStore() object
     1. The easiest NVH is probably JSON, or XML
    
@@ -10470,9 +10472,10 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 19:38:44 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 10:38:22 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
+1. [To-Do-List](To-Do-List)  (443 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
@@ -10482,7 +10485,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (959 words 0 FIXME)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
-1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (918 words 0 FIXME)
+1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (920 words 0 FIXME)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2970 words 0 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
@@ -10544,8 +10547,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)  (7 words 1 FIXME)
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
-1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1524 words 2 FIXME)
-## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (339 words 0 FIXME)
+1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1518 words 0 FIXME)
+## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (346 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
@@ -10580,18 +10583,18 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
 1. [Autotote-Prototypes](Autotote-Prototypes)  (55 words 0 FIXME)
-1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
-1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
-1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
+1. [Autotote-Prototype-1](Autotote-Prototype-1)  (406 words 0 FIXME)
+1. [Autotote-Prototype-2](Autotote-Prototype-2)  (519 words 0 FIXME)
+1. [Autotote-Prototype-3](Autotote-Prototype-3)  (396 words 0 FIXME)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
 1. [Autototes-Motor-Design](Autototes-Motor-Design)  (722 words 0 FIXME)
 1. [Autotote-Charging](Autotote-Charging)  (878 words 0 FIXME)
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (729 words 118 FIXME)
+1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (310 words 0 FIXME)
+1. [index](index)  (312 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10724,7 +10727,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 19:38:44 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 10:38:22 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10853,6 +10856,7 @@ b.	Online
 1. [The-RBT-System](The-RBT-System)
 1. [The-Role-Of-3D](The-Role-Of-3D)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)
+1. [To-Do-List](To-Do-List)
 1. [Traversing-a-Part](Traversing-a-Part)
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [Use-Cases](Use-Cases)
