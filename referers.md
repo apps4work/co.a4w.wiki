@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Thu Oct  4 19:38:46 EDT 2018. Do not edit it
+> This page is automatically built on Fri Oct  5 10:38:23 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -256,6 +256,8 @@ Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Levels-
 Referenced by  [_book](_book) | [Contents](Contents) | [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) | [index](index) | [The-Picking-Problem](The-Picking-Problem) 
 ## [The-Story-in-One-Page](The-Story-in-One-Page) 
 Referenced by  [_book](_book) | [Contents](Contents) | [Home](Home) | [index](index) 
+## [To-Do-List](To-Do-List) 
+Referenced by  [Contents](Contents) | [index](index) 
 ## [Traversing-a-Part](Traversing-a-Part) 
 Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [The-Part-Interface---Principles](The-Part-Interface---Principles) | [Writing-a-Part](Writing-a-Part) 
 ## [Types-and-Schemas](Types-and-Schemas) 

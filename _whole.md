@@ -1,4 +1,4 @@
-Whole file automatically generated on Thu Oct  4 19:38:44 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 10:38:21 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -170,6 +170,58 @@ There are the opportunities for software, for a [better utilization software tal
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](Priming-The-Pump), 
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
+# FILE:[To-Do-List](To-Do-List) 
+To make it abundantly clear, we are asking you to do something.
+
+## If you have garment product data (eg. you are a Brand or pattern company or design school)
+1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
+    1. The ideally as a PartFromXXX() object
+    1. The easiest NVH is probably JSON, or XML
+    
+1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
+
+## If you are a 2D tool provider (eg 2D design tools).
+1. Develop software that will take "a product" from it's proprietary store and render it as an NVH.
+    1. The ideally as a PartFromYourStore() object
+    1. The easiest NVH is probably JSON, or XML
+   
+1. If possible, provide the schema describing the NVH that your software produces.
+    1. Ideally as Part that implements PartSchema
+    1. As JSON conforming to the the JSON Schema Schema
+    1. Any computer readable form you have it
+    1. any form you have it
+
+1.If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
+    1. Ideally as PartToXXX(part) with a specified Schema.
+    1. As JSON or XML, with a specified Schema.
+
+1. Recruit a customer (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
+
+## If you are a 3D tool provider
+1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
+2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
+1. Collaborate with Algorithm Writers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+  
+
+## If you make Open Source Software
+1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
+
+## If you are an Algorithm writer
+1. Collaborate with Tool Providers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+
+1. Develop, as PartFunctions, algorithms to add value to Part
+     1. The Billion Dollar App (adjusts patterns to fit Avatar)
+     1. Propose Construction Information
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -863,8 +915,10 @@ Consider this problem (and bear with me if this makes no sense to you):
 
 That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, or just to show off on Reddit r/DataIsBeautiful. It is harder that solving Tic-Tac-Toe and easier than an algorithm that beats Grand-masters at Chess (which is old-hat). It is quite soluble for a good programmer who knows his geometry.
 
-Consider this problem: 
+Consider this problem:
+>
 > Fit a dress pattern to a specific woman to make her look as attractive as possible.
+>
 
 That's a dream for many women, and a nightmare for the garment industry.
 
@@ -6374,17 +6428,15 @@ In addition to the sales and fulfillment argument, the dramatic reduction of was
 
 "Book Returns" run at the order of 50% of the copies printed. If this could be avoided, other things being equal, there is a substantial savings in money and resources.
 
-These two statements are not the same, and the clue is in "other things being equal". You can work the difference by understanding all the mechanics of the book industry supply chain, but there is another way to understand what is going on.
+These two statements are not the same, and the clue is in _"other things being equal"_. You can work out the difference by understanding all the mechanics of the book industry supply chain, but there is another way to understand what is going on.
 
 Firstly it dangerous to assume that people don't know what they are doing.  Well-established long-term surviving publishers run at returns of the order of 50%. They know that they are doing. Doing it is obviously not a fatal flaw in their industry. Otherwise they'd be dead. But they may no know why they are doing, because evolution doesn't give out browney points for knowing _why_, but only for _doing_ what enables you to survive. 
 
 Secondly, let's look at the industry in a different way. Ask "What if it were free?".  Suppose that the cost of manufacturing an additional copy of a book was zero. How many copies would a rational publisher produce. The answer is infinity and his return rate would be asymptotically close to 100%. Infinity is hard to deal with. So suppose that the cost was just above zero; at least enough so it was worth having procurement look at the grand total. They wouldn't order infinity, but they'd have to ask "when is enough". What would be the criteria to stop making copies even though the cost is negligible.
 
-> fixme sidebar
-***
+> sidebar
 > "What if it were free?" is an example of a thinking technique, from the general set called "Outlier Analysis". If you want to understand the effect of changing some parameter, plug in an extreme value and see you can figure what would happen, and then back off the extreme value and see if what you observe the extreme effect existing, probably less extremely, with the less extreme parameter.  If is very useful in Physics. consider the vexing question: if you holding a heavy object while sitting in a boat on a lake, and you throw the weight overboard, does the level of the water in the lake go up or down or stay the same. You can do all the Archimedes stuff, or you can ask what would happen if the heavy object was a Black Hole. In about 2000, the question "what if it were free?" to contact your customer (forecasting email taking over from snail-mail). The typical executiove response to thquestion was to argue about whether email is actually free (it isn't; $2/million emails isn't free; snail-mail costs about $2/piece), but the correct response would have to predict Phishing attacks.
-***
-> fixme: end sidebar
+
 
 When do you stop making copies of your "Lost Cat" poster? When there is no where else to post them. When do you stop making more copies of your book, when there is no where to put them that has any chance of being sold. When the cost is tiny, but not zero, you put them everywhere you can where the probability of sale covers the tiny cost of the copy.
 
@@ -6482,6 +6534,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+* see [The Part Interface - javadoc](http://apps4work.info/javadoc/co/a4w/api/Part.html)
 
 That does not, of itself, make it able to be programmed to understand any data because all data has a deeper level of semantics. It's one thing to understand that the value of a name value pair is a number. It is another thing to understand that the number is the X part of a coordinate or the age of the designer or the size of the shirt. Deeper level of semantics is dealt with by [schema](Types-and-Schemas).
 
@@ -10053,7 +10106,6 @@ Some of the challenges left are [sensors](Autotote-Sensor-Challenges) and [charg
 
 
 # FILE:[Autotote-Prototype-1](Autotote-Prototype-1) 
-# Prototype 1
 The purpose of the first prototype was
 
 1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
@@ -10073,7 +10125,6 @@ As seen in the picture the physical structure with 3.7kg payload sags a little, 
 
 
 # FILE:[Autotote-Prototype-2](Autotote-Prototype-2) 
-# Prototype 2
 The second prototype was physically constructed by a pro. The design is my fault.
 The purpose of this prototype was
 
@@ -10102,8 +10153,6 @@ Providing there was no load (wheels in the air), the RPi with the appropriate Mo
 
 
 # FILE:[Autotote-Prototype-3](Autotote-Prototype-3) 
-# Prototype 3
-
 The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
 
 1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
@@ -10421,7 +10470,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 17:48:16 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Thu Oct  4 19:38:44 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
@@ -10435,7 +10484,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (918 words 0 FIXME)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
-1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2969 words 0 FIXME)
+1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2970 words 0 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (486 words 0 FIXME)
@@ -10445,12 +10494,14 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
+1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
+1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (283 words 0 FIXME)
 1. [Strategy](Strategy)  (1475 words 0 FIXME)
 1. [eco-systems](eco-systems)  (647 words 0 FIXME)
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (859 words 0 FIXME)
-1. [The-Digital-Product](The-Digital-Product)  (1358 words 0 FIXME)
+1. [The-Digital-Product](The-Digital-Product)  (1353 words 0 FIXME)
 1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (705 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
@@ -10458,7 +10509,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1639 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
-1. [Open-Product-Licence](Open-Product-Licence)  (869 words 1 FIXME)
+1. [Open-Product-Licence](Open-Product-Licence)  (852 words 0 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (777 words 0 FIXME)
@@ -10471,11 +10522,34 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Priming-The-Pump](Priming-The-Pump)  (299 words 0 FIXME)
 1. [Breaking-the-Chain](Breaking-the-Chain)  (1297 words 1 FIXME)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)  (1237 words 0 FIXME)
+## [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)  (21 words 1 FIXME)
+1. [The-Garment-Industry](The-Garment-Industry)  (270 words 1 FIXME)
+1. [The-Role-Of-3D](The-Role-Of-3D)  (221 words 1 FIXME)
+1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
+1. [Potential-Factory-Apps](Potential-Factory-Apps)  (199 words 1 FIXME)
+1. [Potential-Industry-Apps](Potential-Industry-Apps)  (398 words 1 FIXME)
+## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)  (21 words 1 FIXME)
+1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  (256 words 2 FIXME)
+1. [The-RBT-System](The-RBT-System)  (1186 words 1 FIXME)
+1. [Levels-of-Automation](Levels-of-Automation)  (414 words 0 FIXME)
+1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)  (1013 words 0 FIXME)
+1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)  (1171 words 6 FIXME)
+1. [Humans-in-Automation](Humans-in-Automation)  (1387 words 0 FIXME)
+1. [Conveyor-Problems](Conveyor-Problems)  (401 words 0 FIXME)
+1. [Conveyor-Mistakes](Conveyor-Mistakes)  (3751 words 1 FIXME)
+1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)  (516 words 1 FIXME)
+1. [OPM-Software-Structure](OPM-Software-Structure)  (847 words 1 FIXME)
+1. [OPM-Ingestion-Process](OPM-Ingestion-Process)  (2099 words 1 FIXME)
+1. [Order-Consolidation](Order-Consolidation)  (1387 words 3 FIXME)
+## [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)  (7 words 1 FIXME)
+1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
+1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
+1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1524 words 2 FIXME)
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (339 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
-1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (696 words 0 FIXME)
+1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
-1. [Mutability-of-Parts](Mutability-of-Parts)  (283 words 0 FIXME)
+1. [Mutability-of-Parts](Mutability-of-Parts)  (282 words 0 FIXME)
 1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)  (217 words 0 FIXME)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)  (158 words 1 FIXME)
 1. [Writing-a-Mutable-Part](Writing-a-Mutable-Part)  (153 words 1 FIXME)
@@ -10499,6 +10573,49 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)  (223 words 1 FIXME)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (140 words 0 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
+1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
+## [Chapter-x-Autototes](Chapter-x-Autototes)  (163 words 0 FIXME)
+1. [AGV-Problems](AGV-Problems)  (300 words 0 FIXME)
+1. [Autototes-Requirements](Autototes-Requirements)  (334 words 0 FIXME)
+1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)  (213 words 0 FIXME)
+1. [Autototes-Technical-Design](Autototes-Technical-Design)  (716 words 0 FIXME)
+1. [Autotote-Prototypes](Autotote-Prototypes)  (55 words 0 FIXME)
+1. [Autotote-Prototype-1](Autotote-Prototype-1)  (409 words 0 FIXME)
+1. [Autotote-Prototype-2](Autotote-Prototype-2)  (522 words 0 FIXME)
+1. [Autotote-Prototype-3](Autotote-Prototype-3)  (399 words 0 FIXME)
+1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)  (1020 words 0 FIXME)
+1. [Autototes-Motor-Design](Autototes-Motor-Design)  (722 words 0 FIXME)
+1. [Autotote-Charging](Autotote-Charging)  (878 words 0 FIXME)
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
+## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
+## [Appendix](Appendix)  (21 words 0 FIXME)
+1. [Contents](Contents)  (729 words 118 FIXME)
+1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
+1. [index](index)  (310 words 0 FIXME)
+## [Glossary](Glossary)  (1000 words 2 FIXME)
+## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
+1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
+1. [Bill-Barnes](Bill-Barnes)  (6 words 1 FIXME)
+1. [Michael-Johnson](Michael-Johnson)  (5 words 1 FIXME)
+1. [Nicole-Woodis](Nicole-Woodis)  (2 words 1 FIXME)
+1. [Matthews-Take](Matthews-Take)  (2455 words 0 FIXME)
+1. [Dave-Pullin](Dave-Pullin)  (478 words 0 FIXME)
+## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  (2 words 1 FIXME)
+1. [Value-Proposition](Value-Proposition)  (658 words 0 FIXME)
+1. [Frequently-Asked-Questions](Frequently-Asked-Questions)  (3795 words 1 FIXME)
+1. [FAQs-Big-Picture](FAQs-Big-Picture)  (750 words 0 FIXME)
+1. [FAQs-Making-Money](FAQs-Making-Money)  (578 words 0 FIXME)
+1. [FAQs-Smart-Programming](FAQs-Smart-Programming)  (547 words 0 FIXME)
+1. [FAQs-Technical-Questions](FAQs-Technical-Questions)  (592 words 0 FIXME)
+1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)  (170 words 0 FIXME)
+1. [Webinar-Questions](Webinar-Questions)  (664 words 0 FIXME)
+## [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)  (2 words 1 FIXME)
+1. [implementation-notes](implementation-notes)  (14 words 0 FIXME)
+1. [Part-Diff](Part-Diff)  (60 words 0 FIXME)
+1. [Use-Cases](Use-Cases)  (101 words 0 FIXME)
+1. [Changing-Style-Size](Changing-Style-Size)  (1066 words 0 FIXME)
+1. [VDY-3D-file-parsing](VDY-3D-file-parsing)  (265 words 0 FIXME)
+1. [Converting-Measurements](Converting-Measurements)  (451 words 0 FIXME)
 # FILE:[Contents-Kirby](Contents-Kirby) 
 The On-Demand Sector for Dummies!
 
@@ -10607,52 +10724,111 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Thu Oct  4 17:48:16 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Thu Oct  4 19:38:44 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
+1. [AGV-Problems](AGV-Problems)
 1. [Algorithms](Algorithms)
+1. [Appendix](Appendix)
 1. [Apps-For-Work](Apps-For-Work)
+1. [Autotote-Charging](Autotote-Charging)
+1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)
+1. [Autotote-Prototype-1](Autotote-Prototype-1)
+1. [Autotote-Prototype-2](Autotote-Prototype-2)
+1. [Autotote-Prototype-3](Autotote-Prototype-3)
+1. [Autotote-Prototypes](Autotote-Prototypes)
+1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)
+1. [Autototes-Motor-Design](Autototes-Motor-Design)
+1. [Autototes-Requirements](Autototes-Requirements)
+1. [Autototes-Technical-Design](Autototes-Technical-Design)
+1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)
+1. [Bill-Barnes](Bill-Barnes)
 1. [Breaking-the-Chain](Breaking-the-Chain)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)
+1. [Changing-Style-Size](Changing-Style-Size)
 1. [Chapter-1-The-Problem](Chapter-1-The-Problem)
 1. [Chapter-2-The-Solution](Chapter-2-The-Solution)
 1. [Chapter-3-The-Project](Chapter-3-The-Project)
+1. [Chapter-4-Apps-For-Work-in-the-Garment-Industry](Chapter-4-Apps-For-Work-in-the-Garment-Industry)
+1. [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)
+1. [Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book](Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book)
+1. [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)
 1. [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)
+1. [Chapter-x-Autototes](Chapter-x-Autototes)
+1. [Chapter-x-Conclusion](Chapter-x-Conclusion)
+1. [Chapter-x-On-Demand-in-the-Book-Industry](Chapter-x-On-Demand-in-the-Book-Industry)
+1. [Chapter-x-People](Chapter-x-People)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
+1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
+1. [Contents](Contents)
+1. [Contents-Kirby](Contents-Kirby)
+1. [Converting-Measurements](Converting-Measurements)
+1. [Conveyor-Mistakes](Conveyor-Mistakes)
+1. [Conveyor-Problems](Conveyor-Problems)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)
 1. [Data-vs-Function](Data-vs-Function)
+1. [Dave-Pullin](Dave-Pullin)
 1. [Early-Adopters](Early-Adopters)
 1. [Economics-of-Robots](Economics-of-Robots)
 1. [Economics-of-Software](Economics-of-Software)
 1. [eco-systems](eco-systems)
+1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)
 1. [Exception-Handling](Exception-Handling)
 1. [Extending-Parts](Extending-Parts)
+1. [FAQs-Big-Picture](FAQs-Big-Picture)
+1. [FAQs-Making-Money](FAQs-Making-Money)
+1. [FAQs-Smart-Programming](FAQs-Smart-Programming)
+1. [FAQs-Technical-Questions](FAQs-Technical-Questions)
+1. [Frequently-Asked-Questions](Frequently-Asked-Questions)
 1. [Function-Part-Piping](Function-Part-Piping)
 1. [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)
+1. [Glossary](Glossary)
 1. [Hardware-mindset](Hardware-mindset)
 1. [Home](Home)
 1. [How-Software-Works](How-Software-Works)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)
 1. [How-To-Get-Paid](How-To-Get-Paid)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)
+1. [Humans-in-Automation](Humans-in-Automation)
+1. [Ideal-Conveyor-Based-On-Demand-Factory](Ideal-Conveyor-Based-On-Demand-Factory)
 1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)
+1. [implementation-notes](implementation-notes)
+1. [index](index)
 1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)
+1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)
 1. [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)
+1. [Kirby-Best](Kirby-Best)
+1. [Kirby-Questions-And-Answers](Kirby-Questions-And-Answers)
 1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)
+1. [Levels-of-Automation](Levels-of-Automation)
+1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)
+1. [Matthews-Take](Matthews-Take)
+1. [Michael-Johnson](Michael-Johnson)
+1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)
 1. [Mutability-of-Parts](Mutability-of-Parts)
 1. [Network-Effect](Network-Effect)
+1. [Nicole-Woodis](Nicole-Woodis)
 1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)
+1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)
+1. [On-Demand-Pipeline-Buffers](On-Demand-Pipeline-Buffers)
+1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math)
 1. [Open-Product-Licence](Open-Product-Licence)
+1. [OPM-Ingestion-Process](OPM-Ingestion-Process)
+1. [OPM-Software-Structure](OPM-Software-Structure)
+1. [Order-Consolidation](Order-Consolidation)
 1. [Our-Small-Problem](Our-Small-Problem)
+1. [Part-Diff](Part-Diff)
+1. [Potential-Factory-Apps](Potential-Factory-Apps)
+1. [Potential-Industry-Apps](Potential-Industry-Apps)
 1. [Priming-The-Pump](Priming-The-Pump)
 1. [Programming-System](Programming-System)
 1. [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)
@@ -10665,19 +10841,28 @@ b.	Online
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
 1. [The-Digital-Product](The-Digital-Product)
 1. [The-Feedback-Loop](The-Feedback-Loop)
+1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
+1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
 1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)
 1. [The-Picking-Problem](The-Picking-Problem)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
+1. [The-RBT-System](The-RBT-System)
+1. [The-Role-Of-3D](The-Role-Of-3D)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)
 1. [Traversing-a-Part](Traversing-a-Part)
 1. [Types-and-Schemas](Types-and-Schemas)
+1. [Use-Cases](Use-Cases)
 1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)
 1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)
+1. [Value-Proposition](Value-Proposition)
 1. [ValueTypes](ValueTypes)
+1. [VDY-3D-file-parsing](VDY-3D-file-parsing)
+1. [Virtual-Scanners](Virtual-Scanners)
+1. [Webinar-Questions](Webinar-Questions)
 1. [We-Can-Do-Better](We-Can-Do-Better)
 1. [Why-Java](Why-Java)
 1. [Why-we-Might-Succeed](Why-we-Might-Succeed)
