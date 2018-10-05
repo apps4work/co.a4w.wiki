@@ -1,7 +1,9 @@
-To make it abundantly clear, we are asking you to do something[^3D-and-construction-info].
+To make it abundantly clear, we are asking you to do something.
 
 
-## If you have garment product data (eg. you are a Brand or pattern company or design school)
+## If you have garment product data 
+(eg. you are a Brand or pattern company or design school)
+
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
     1. The ideally as a PartFromXXX() object
     1. The easiest NVH is probably JSON, or XML
@@ -59,7 +61,5 @@ To make it abundantly clear, we are asking you to do something[^3D-and-construct
      1. Supply Avatar as Part
      1. Size Engine
  
-
-[^3D-and-construction-info]:
 ## How It Comes Together: The Construction Information Project
 ![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
