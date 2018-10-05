@@ -5,18 +5,34 @@ To make it abundentally clear, we are asking you to do something.
     1. The ideally ss a PartFromXXX() object
     1. The easiest NVH is probably JSON, or XML
     
-1. Provide us a library of non-commercially sensitive instances of your Products from in either the JSON or PartFromXXX form.
+1. Provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromXXX form.
 
-## If you are a tool provider.
+## If you are a 2D tool provider (eg 2D design tools).
 1. Develop software that will take "a product" from it's proprietary store and render it as an NVH.
-    1. The ideally ss a PartFromYourStore() object
+    1. The ideally as a PartFromYourStore() object
     1. The easiest NVH is probably JSON, or XML
    
-1.If possible, provide the schema describing the NVH that your software produces.
+1. If possible, provide the schema describing the NVH that your software produces.
     1. Ideally as Part that implements PartSchema
     1. As JSON conforming to the the JSON Schema Schema
     1. Any computer readable form you have it
     1. any form you have it
 
-1. Recruit a customer (Brand) who can be persuaded
+1. Recruit a customer (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
 
+## If you make Open Source Software
+1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
+
+## If you are an Algorithm writer
+1. Collaborate with Tool Providers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+
+1.Develop, as PartFunctions, algorithms to add value to Part
+     1. The Billion Dollar App
+     1. others !
