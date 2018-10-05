@@ -2,7 +2,7 @@
 
 "Book Returns" run at the order of 50% of the copies printed. If this could be avoided, other things being equal, there is a substantial savings in money and resources.
 
-These two statements are not the same, and the clue is in "other things being equal". You can work the difference by understanding all the mechanics of the book industry supply chain, but there is another way to understand what is going on.
+These two statements are not the same, and the clue is in _"other things being equal"_. You can work out the difference by understanding all the mechanics of the book industry supply chain, but there is another way to understand what is going on.
 
 Firstly it dangerous to assume that people don't know what they are doing.  Well-established long-term surviving publishers run at returns of the order of 50%. They know that they are doing. Doing it is obviously not a fatal flaw in their industry. Otherwise they'd be dead. But they may no know why they are doing, because evolution doesn't give out browney points for knowing _why_, but only for _doing_ what enables you to survive. 
 
