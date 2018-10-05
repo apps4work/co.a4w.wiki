@@ -8,7 +8,9 @@ To make it abundantly clear, we are asking you to do something.
 1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
 
 ## If you are a 2D tool provider (eg 2D design tools).
-1. Develop software that will take "a product" from it's proprietary store and render it as an NVH.
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
     1. The ideally as a PartFromYourStore() object
     1. The easiest NVH is probably JSON, or XML
    
