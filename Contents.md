@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:00:50 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:49:02 EDT 2018. Do not edit this page.
 1. [Home](Home)  (336 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
@@ -36,7 +36,7 @@
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1639 words 0 FIXME)
+1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1490 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (852 words 0 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)

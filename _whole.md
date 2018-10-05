@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 17:00:49 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 17:49:02 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -3233,57 +3233,9 @@ If someone can conceive of "it", some programmer must represent "it" on 0's and 
 >sidebar[^Everything]:
 >## Everything is an NVH
 >    A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of [JSON](JSON-and-the-Parts-Interface) and XML and programming Objects.
->    ```
->    The Multiverse
->      /Our_universe
->        /The_milky_way   **Type="Galaxy"**
->           /our_sun
->             /earth
->               /usa
->                  /com
->                     /mydomain
->                        /myserver
->                          /myapplication  **Type="web application"**
->                            /my_garment_collection
->                              /my_shirt   **Type="sewn Product"**
->                                /left_sleeve
->                                   /patterns
->                                      /polygon
->                                          /line
->                                             /point
->                                                /x   **Type="coordinate"**
->                                                   /digits **Type="number"**
->                                                      /3
->                                                         /1 **Type="bit"**
->    ```
->    Unfortunately we make life gratuitously hard for ourselves when we make arbitrary distinctions in the hierarchy
->    ```
->    The Multiverse
->      /Our_universe
->        /The_milky_way   **Type="Galaxy"**
->           /our_sun
->             /earth
->               /usa
->                  /com
->                     /mydomain
->    ```
->    ```                 
->                        /myFILEserver **Type="file server"**
->                          /myapplication  **Type="file folder"**
->                            /my_garment_collection **="zip file"**
->                              /my_shirt   **Type="folder in zip file"**
->                                /left_sleeve  **Type="folder in zip file"**
->                                   /patterns    **Type="dxf file in zip file"**
->                                      /polygon    **Type="AutoCAD format Section"**
->    ```
->    ```
->                                          /line
->                                             /point
->                                                /x   **Type="coordinate"**
->                                                   /digits **Type="number"**
->                                                      /3
->                                                         /1 **Type="bit"**
->    ```
+>    
+> ![](images/everything-is-nvh.png)
+>
 >    None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the `Part interface` is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the "types" that the program(mer) needs to consider are semantic "types", not physical manifestations. So that , actually, [everything is an NVTH](Types-and-Schemas).
 
 
@@ -10487,7 +10439,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 16:01:59 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:00:50 EDT 2018. Do not edit this page.
 1. [Home](Home)  (336 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
@@ -10563,7 +10515,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1518 words 0 FIXME)
-## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (346 words 0 FIXME)
+## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (347 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
@@ -10742,7 +10694,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 16:01:59 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 17:00:50 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
