@@ -1,4 +1,5 @@
 To make it abundantly clear, we are asking you to do something.
+![images/3D-and-construction-info.png](images/3D-and-construction-info.png)
 
 ## If you have garment product data (eg. you are a Brand or pattern company or design school)
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
