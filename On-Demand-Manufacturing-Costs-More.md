@@ -1,4 +1,4 @@
-### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
+__I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?__
 
 What you are missing is the money you are [leaving on the table](Leaving-Money-on-the-Table).
 
