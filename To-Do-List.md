@@ -54,4 +54,7 @@ To make it abundantly clear, we are asking you to do something.
 
 1. Develop, as PartFunctions, algorithms to add value to Part
      1. The Billion Dollar App (adjusts patterns to fit Avatar)
-     1. Propose Construction Information
+     1. Propose Construction Information from 2D patterns
+     1. Supply Avatar as Part
+     1. Size Engine
+     
