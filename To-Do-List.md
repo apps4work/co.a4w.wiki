@@ -1,8 +1,5 @@
 To make it abundantly clear, we are asking you to do something[^3D-and-construction-info].
 
-[^3D-and-construction-info]:
-## How It Comes Together: The Construction Information Project
-![images/3D-and-construction-info.png](images/3D-and-construction-info.png)
 
 ## If you have garment product data (eg. you are a Brand or pattern company or design school)
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
@@ -61,4 +58,8 @@ To make it abundantly clear, we are asking you to do something[^3D-and-construct
      1. Propose Construction Information from 2D patterns
      1. Supply Avatar as Part
      1. Size Engine
-     
+ 
+
+[^3D-and-construction-info]:
+## How It Comes Together: The Construction Information Project
+![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
