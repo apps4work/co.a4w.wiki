@@ -180,76 +180,7 @@ or [general purpose](Priming-The-Pump),
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 
-# 2.  To Do List
-
-To make it abundantly clear, we are asking you to do something.
-
-
-## If you have garment product data 
-(eg. you are a Brand or pattern company or design school)
-
-1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
-    1. The ideally as a PartFromXXX() object
-    1. The easiest NVH is probably JSON, or XML
-    
-1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
-
-## If you are a 2D tool provider (eg 2D design tools).
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
-    1. The ideally as a PartFromYourStore() object
-    1. The easiest NVH is probably JSON, or XML
-   
-1. If possible, provide the schema describing the NVH that your software produces.
-    1. Ideally as Part that implements PartSchema
-    1. As JSON conforming to the the JSON Schema Schema
-    1. Any computer readable form you have it
-    1. any form you have it
-
-1. If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
-    1. Ideally as PartToXXX(part) with a specified Schema.
-    1. As JSON or XML, with a specified Schema.
-
-1. Recruit one of your good customers (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
-
-## If you are a 3D tool provider
-1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
-2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
-1. Collaborate with Algorithm Writers on PartSchema for
-     1. Avatars
-     2. Construction information
-     3. 2D pattern
-  
-
-## If you make Open Source Software
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
-
-1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
-
-1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
-
-## If you are an Algorithm writer
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Collaborate with Tool Providers on PartSchema for
-     1. Avatars
-     2. Construction information
-     3. 2D pattern
-
-1. Develop, as PartFunctions, algorithms to add value to Part
-     1. The Billion Dollar App (adjusts patterns to fit Avatar)
-     1. Propose Construction Information from 2D patterns
-     1. Supply Avatar as Part
-     1. Size Engine
- 
-## How It Comes Together: The Construction Information Project
-![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
-
-
-# 3.  The Problem
+# 2.  The Problem
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -1749,7 +1680,7 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
-# 4.  The On Demand Business
+# 3.  The On Demand Business
 
 The On-Demand Opportunity is possible because there is now [manufacturing technology](Technology-Driven-Opportunity)
 that makes it possible
@@ -1975,7 +1906,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 ## On Demand Manufacturing Costs More
 
-### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
+__I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?__
 
 What you are missing is the money you are [leaving on the table](Leaving-Money-on-the-Table).
 
@@ -1999,7 +1930,7 @@ The majority of the Garment industry is *not* a low margin business. Outside of 
 
 Low-margin businesses have no choice but to focus on costs. If you buy for 99 cents and sell for a dollar, a ten-percent decrease in costs is a 10 fold increase in profit. If you buy for 1 cent and sell for a dollar, a 100% decrease in costs is a 1% increase in profits.
 
-High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar,  a change in product that increases your costs by 10 times increases profits if it increases your sales by more thaa 10%.
+High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar,  a change in product that increases your costs by 10 times increases profits if it increases your sales by more than 10%.
 
 An important means making your product high margin is Branding. Talking to many consumers - particularly ladies - and experts in the industry suggests that much of the Brand loyalty is sizing. "I always buy Brand X, because their size 14 fits me, but brand Y's size 14 does not."
 
@@ -2043,7 +1974,7 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 ## On Demand is not for Everything
 
-### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
+__On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?__
 
 You should recognize that:
 * Cable TV didn't replace broadcast TV.
@@ -2109,7 +2040,7 @@ The On Demand business will advance the whole industry.
 
 
 
-# 5.  The Solution
+# 4.  The Solution
 
 [The Problems](Chapter-1-The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
 
@@ -3977,7 +3908,7 @@ May be we are all in the Information processing business.
 
 
 
-# 6.  The Project
+# 5.  The Project
 
 The solution wont make itself. Its needs  this project to get it done. It is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
@@ -4613,7 +4544,7 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
-# 7.  The Part Interface
+# 6.  The Part Interface
 
 
 
@@ -7294,7 +7225,7 @@ FIXME:
 
 
 
-# 8.  Apps For Work
+# 7.  Apps For Work
 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 
@@ -7430,7 +7361,8 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 
 ## A4W is a Portable Object
 
-## It is an "Object" in the Computer Science meaning of the word.
+__It is an "Object" in the Computer Science meaning of the word__
+
 Computers only deal with 1's and 0's, but Computer Scientists combine 1's and 0's to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1's and 0's, as what they call "an object".  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as "an object".
 
 Computer Scientists represents objects, as 1's and 0's,  in various different ways, but they all convey essentially the same kind of information. One commonly used way is JSON; another is XML. These are "static" objects. That means that if you discovered from one of them the value of the answer to some question has being "42", the answer will always and forever be "42".
@@ -7940,3 +7872,72 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
+
+
+# 8.  To Do List
+
+To make it abundantly clear, we are asking you to do something.
+
+
+## If you have garment product data 
+(eg. you are a Brand or pattern company or design school)
+
+1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
+    1. The ideally as a PartFromXXX() object
+    1. The easiest NVH is probably JSON, or XML
+    
+1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
+
+## If you are a 2D tool provider (eg 2D design tools).
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
+    1. The ideally as a PartFromYourStore() object
+    1. The easiest NVH is probably JSON, or XML
+   
+1. If possible, provide the schema describing the NVH that your software produces.
+    1. Ideally as Part that implements PartSchema
+    1. As JSON conforming to the the JSON Schema Schema
+    1. Any computer readable form you have it
+    1. any form you have it
+
+1. If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
+    1. Ideally as PartToXXX(part) with a specified Schema.
+    1. As JSON or XML, with a specified Schema.
+
+1. Recruit one of your good customers (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
+
+## If you are a 3D tool provider
+1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
+2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
+1. Collaborate with Algorithm Writers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+  
+
+## If you make Open Source Software
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
+
+## If you are an Algorithm writer
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Collaborate with Tool Providers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+
+1. Develop, as PartFunctions, algorithms to add value to Part
+     1. The Billion Dollar App (adjusts patterns to fit Avatar)
+     1. Propose Construction Information from 2D patterns
+     1. Supply Avatar as Part
+     1. Size Engine
+ 
+## How It Comes Together: The Construction Information Project
+![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
