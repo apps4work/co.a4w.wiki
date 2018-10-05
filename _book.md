@@ -45,6 +45,7 @@ Or just [read on](The-Story-in-One-Page) ...
 >***
 >![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
+<h1></h1>
 
 
 
@@ -98,9 +99,11 @@ Or just [read on](The-Story-in-One-Page) ...
 
 
 
-## The Story in One Page
 
-This page is the best one-page version of the whole story that we can write. It links to the chapters for more detail, and each chapter starts with the best one page version of that chapter, with links to the content of the chapter for detail. And each detail page links back to the big picture pages for someone who dips into the book and finds the content without a context.
+# 1.  The Story in One Page
+
+[^one-page]
+[^one-page]:This page is the best one-page version of the whole story that we can write. It links to the chapters for more detail, and each chapter starts with the best one page version of that chapter, with links to the content of the chapter for detail. And each detail page links back to the big picture pages for someone who dips into the book and finds the content without a context.
 
 ### [The Problem](Chapter-1-The-Problem)
 
@@ -177,12 +180,14 @@ or [general purpose](Priming-The-Pump),
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 
 
-## To Do List
+# 2.  To Do List
 
-To make it abundantly clear, we are asking you to do something[^3D-and-construction-info].
+To make it abundantly clear, we are asking you to do something.
 
 
-## If you have garment product data (eg. you are a Brand or pattern company or design school)
+## If you have garment product data 
+(eg. you are a Brand or pattern company or design school)
+
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
     1. The ideally as a PartFromXXX() object
     1. The easiest NVH is probably JSON, or XML
@@ -240,13 +245,11 @@ To make it abundantly clear, we are asking you to do something[^3D-and-construct
      1. Supply Avatar as Part
      1. Size Engine
  
-
-[^3D-and-construction-info]:
 ## How It Comes Together: The Construction Information Project
 ![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
 
 
-# 1.  The Problem
+# 3.  The Problem
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -1746,7 +1749,7 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
-# 2.  The On Demand Business
+# 4.  The On Demand Business
 
 The On-Demand Opportunity is possible because there is now [manufacturing technology](Technology-Driven-Opportunity)
 that makes it possible
@@ -2106,7 +2109,7 @@ The On Demand business will advance the whole industry.
 
 
 
-# 3.  The Solution
+# 5.  The Solution
 
 [The Problems](Chapter-1-The-Problem) that we described need to be solved to address the [Opportunity](Chapter-x-The-On-Demand-Business) that we have laid out.
 
@@ -4022,7 +4025,7 @@ May be we are all in the Information processing business.
 
 
 
-# 4.  The Project
+# 6.  The Project
 
 The solution wont make itself. Its needs  this project to get it done. It is a challenging project [but we might succeed](Why-we-Might-Succeed).
 
@@ -4658,7 +4661,7 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
-# 5.  The Part Interface
+# 7.  The Part Interface
 
 
 
@@ -7339,7 +7342,7 @@ FIXME:
 
 
 
-# 6.  Apps For Work
+# 8.  Apps For Work
 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
 

@@ -1,7 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Fri Oct  5 15:48:13 EDT 2018. Do not edit it
-
-1. [Chapter-x-To-Do-List](Chapter-x-To-Do-List)
+> This page is automatically built on Fri Oct  5 16:02:01 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -24,7 +22,6 @@
 1. [Why-does-this-continue-to-happen?](Why-does-this-continue-to-happen?)
 # Not in Book (pages not referenced in _sequence.md ) 
 1. [_book](_book)
-1. [Chapter-x-To-Do-List](Chapter-x-To-Do-List)
 1. [_Footer](_Footer)
 1. [_links](_links)
 1. [More-Details-about-A4W-registration](More-Details-about-A4W-registration)

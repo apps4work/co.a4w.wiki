@@ -1,7 +1,7 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 15:48:12 EDT 2018. Do not edit this page.
-1. [Home](Home)  (335 words 0 FIXME)
-## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1455 words 0 FIXME)
-## [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md)  (1 words  FIXME)
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 16:01:59 EDT 2018. Do not edit this page.
+1. [Home](Home)  (336 words 0 FIXME)
+## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
+## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
@@ -118,7 +118,7 @@
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (734 words 119 FIXME)
+1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
 1. [index](index)  (312 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)

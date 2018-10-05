@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Fri Oct  5 15:48:13 EDT 2018. Do not edit it
+> This page is automatically built on Fri Oct  5 16:02:00 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -76,7 +76,7 @@ Referenced by  [_book](_book) | [Chapter-1-The-Problem](Chapter-1-The-Problem) |
 Referenced by  [_book](_book) | [Canonicalization-of-Data](Canonicalization-of-Data) | [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page) | [Contents](Contents) | [index](index) | [The-Part-Interface](The-Part-Interface) 
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page) 
 Referenced by  [Contents](Contents) | [index](index) 
-## [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md) 
+## [Chapter-x-To-Do-List](Chapter-x-To-Do-List) 
 Referenced by  [Contents](Contents) | [index](index) 
 ## [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator) 
 Referenced by  [_book](_book) | [Contents](Contents) | [index](index) | [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration) 

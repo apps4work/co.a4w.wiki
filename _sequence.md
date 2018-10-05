@@ -1,6 +1,6 @@
 Home
 Chapter-x-The-Story-in-One-Page
-Chapter-x-To-Do-List.md
+Chapter-x-To-Do-List
 
 Chapter-1-The-Problem
 Our-Small-Problem
