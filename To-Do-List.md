@@ -1,4 +1,7 @@
-To make it abundantly clear, we are asking you to do something.
+To make it abundantly clear, we are asking you to do something[^3D-and-construction-info].
+
+[^3D-and-construction-info]:
+## How It Comes Together: The Construction Information Project
 ![images/3D-and-construction-info.png](images/3D-and-construction-info.png)
 
 ## If you have garment product data (eg. you are a Brand or pattern company or design school)
