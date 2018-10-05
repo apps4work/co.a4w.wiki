@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:49:02 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 18:09:04 EDT 2018. Do not edit this page.
 1. [Home](Home)  (336 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
@@ -21,8 +21,8 @@
 ## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (69 words 0 FIXME)
 1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  (1854 words 0 FIXME)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
-1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
-1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
+1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (547 words 0 FIXME)
+1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (457 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (283 words 0 FIXME)
@@ -97,7 +97,7 @@
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
 ## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (625 words 0 FIXME)
 1. [Data-vs-Function](Data-vs-Function)  (541 words 0 FIXME)
-1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1066 words 0 FIXME)
+1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1065 words 0 FIXME)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)  (227 words 2 FIXME)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)  (223 words 1 FIXME)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (140 words 0 FIXME)

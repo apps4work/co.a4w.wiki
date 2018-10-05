@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 17:49:02 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 18:09:03 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -1907,7 +1907,7 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 # FILE:[On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More) 
-### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
+__I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?__
 
 What you are missing is the money you are [leaving on the table](Leaving-Money-on-the-Table).
 
@@ -1931,7 +1931,7 @@ The majority of the Garment industry is *not* a low margin business. Outside of 
 
 Low-margin businesses have no choice but to focus on costs. If you buy for 99 cents and sell for a dollar, a ten-percent decrease in costs is a 10 fold increase in profit. If you buy for 1 cent and sell for a dollar, a 100% decrease in costs is a 1% increase in profits.
 
-High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar,  a change in product that increases your costs by 10 times increases profits if it increases your sales by more thaa 10%.
+High-margin businesses should focus on volume. If you buy for 1 cent and sell for a dollar,  a change in product that increases your costs by 10 times increases profits if it increases your sales by more than 10%.
 
 An important means making your product high margin is Branding. Talking to many consumers - particularly ladies - and experts in the industry suggests that much of the Brand loyalty is sizing. "I always buy Brand X, because their size 14 fits me, but brand Y's size 14 does not."
 
@@ -1972,7 +1972,7 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 # FILE:[On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything) 
-### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
+__On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?__
 
 You should recognize that:
 * Cable TV didn't replace broadcast TV.
@@ -9229,7 +9229,8 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 
 
 # FILE:[A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
-## It is an "Object" in the Computer Science meaning of the word.
+__It is an "Object" in the Computer Science meaning of the word__
+
 Computers only deal with 1's and 0's, but Computer Scientists combine 1's and 0's to represent conceptually more complicated things, such as a number than can be bigger than 1, or a negative number, a rectangle, or the state of the universe.  Computer Scientists believe that anything can be described in a computer in 1's and 0's, as what they call "an object".  Anything that exists, or anything that could exist, an abstract anything, or anything that can be conceived of that could not exist. Computer Scientists cannot conceive of anything that cannot be described, in a computer, as "an object".
 
 Computer Scientists represents objects, as 1's and 0's,  in various different ways, but they all convey essentially the same kind of information. One commonly used way is JSON; another is XML. These are "static" objects. That means that if you discovered from one of them the value of the answer to some question has being "42", the answer will always and forever be "42".
@@ -10439,7 +10440,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:00:50 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:49:02 EDT 2018. Do not edit this page.
 1. [Home](Home)  (336 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
@@ -10477,7 +10478,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
-1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1639 words 0 FIXME)
+1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1490 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (852 words 0 FIXME)
 1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
@@ -10694,7 +10695,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 17:00:50 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 17:49:02 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
