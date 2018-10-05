@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 11:21:24 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 12:58:04 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -172,6 +172,7 @@ or [general purpose](Priming-The-Pump),
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
 # FILE:[To-Do-List](To-Do-List) 
 To make it abundantly clear, we are asking you to do something.
+![images/3D-and-construction-info.png](images/3D-and-construction-info.png)
 
 ## If you have garment product data (eg. you are a Brand or pattern company or design school)
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
@@ -227,7 +228,10 @@ To make it abundantly clear, we are asking you to do something.
 
 1. Develop, as PartFunctions, algorithms to add value to Part
      1. The Billion Dollar App (adjusts patterns to fit Avatar)
-     1. Propose Construction Information
+     1. Propose Construction Information from 2D patterns
+     1. Supply Avatar as Part
+     1. Size Engine
+     
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -10476,10 +10480,10 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 10:42:13 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 11:21:25 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
-1. [To-Do-List](To-Do-List)  (468 words 0 FIXME)
+1. [To-Do-List](To-Do-List)  (522 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
@@ -10731,7 +10735,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 10:42:13 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 11:21:25 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
