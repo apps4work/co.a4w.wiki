@@ -4683,7 +4683,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
-* see [The Part Interface - javadoc](http://apps4work.info/javadoc/co/a4w/api/Part.html)
+* see [The Part Interface - javadoc](http://apps4work.info/javadoc/co/a4w/api/Part.html) http://apps4work.info/javadoc/co/a4w/api/Part.html
 
 That does not, of itself, make it able to be programmed to understand any data because all data has a deeper level of semantics. It's one thing to understand that the value of a name value pair is a number. It is another thing to understand that the number is the X part of a coordinate or the age of the designer or the size of the shirt. Deeper level of semantics is dealt with by [schema](Types-and-Schemas).
 
