@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Fri Oct  5 12:58:04 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 15:48:12 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -36,6 +36,8 @@
 1. [Chapter-x-People](Chapter-x-People)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
+1. [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)
+1. [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
 1. [Contents](Contents)
@@ -126,8 +128,6 @@
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
 1. [The-RBT-System](The-RBT-System)
 1. [The-Role-Of-3D](The-Role-Of-3D)
-1. [The-Story-in-One-Page](The-Story-in-One-Page)
-1. [To-Do-List](To-Do-List)
 1. [Traversing-a-Part](Traversing-a-Part)
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [Use-Cases](Use-Cases)

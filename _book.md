@@ -1,8 +1,6 @@
 
 
 
-<hr>
-## Home
 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -100,7 +98,6 @@ Or just [read on](The-Story-in-One-Page) ...
 
 
 
-<hr>
 ## The Story in One Page
 
 This page is the best one-page version of the whole story that we can write. It links to the chapters for more detail, and each chapter starts with the best one page version of that chapter, with links to the content of the chapter for detail. And each detail page links back to the big picture pages for someone who dips into the book and finds the content without a context.
@@ -178,6 +175,75 @@ There are the opportunities for software, for a [better utilization software tal
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](Priming-The-Pump), 
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
+
+
+## To Do List
+
+To make it abundantly clear, we are asking you to do something[^3D-and-construction-info].
+
+
+## If you have garment product data (eg. you are a Brand or pattern company or design school)
+1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
+    1. The ideally as a PartFromXXX() object
+    1. The easiest NVH is probably JSON, or XML
+    
+1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
+
+## If you are a 2D tool provider (eg 2D design tools).
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
+    1. The ideally as a PartFromYourStore() object
+    1. The easiest NVH is probably JSON, or XML
+   
+1. If possible, provide the schema describing the NVH that your software produces.
+    1. Ideally as Part that implements PartSchema
+    1. As JSON conforming to the the JSON Schema Schema
+    1. Any computer readable form you have it
+    1. any form you have it
+
+1. If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
+    1. Ideally as PartToXXX(part) with a specified Schema.
+    1. As JSON or XML, with a specified Schema.
+
+1. Recruit one of your good customers (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
+
+## If you are a 3D tool provider
+1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
+2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
+1. Collaborate with Algorithm Writers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+  
+
+## If you make Open Source Software
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
+
+## If you are an Algorithm writer
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Collaborate with Tool Providers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+
+1. Develop, as PartFunctions, algorithms to add value to Part
+     1. The Billion Dollar App (adjusts patterns to fit Avatar)
+     1. Propose Construction Information from 2D patterns
+     1. Supply Avatar as Part
+     1. Size Engine
+ 
+
+[^3D-and-construction-info]:
+## How It Comes Together: The Construction Information Project
+![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
 
 
 # 1.  The Problem
@@ -280,7 +346,6 @@ And solving these problems creates a new problem: [The Incumbent Dilemma](The-In
 
 
 
-<hr>
 ## Our Small Problem
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a [big problem for us](The-Big-Problem). 
@@ -341,7 +406,6 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 
 
-<hr>
 ## The Picking Problem
 
 
@@ -421,7 +485,6 @@ We use a Marker once. It has to be created automatically; to have the matching l
 
 
 
-<hr>
 ## The Big Problem
 
 The Big Problem for us is the feature - and not necessarily a bug - of the Garment Industry that 
@@ -498,7 +561,6 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 
-<hr>
 ## How Software Works
 
 The great innovation that spurred the computer industry what's the invention of the computer.
@@ -593,7 +655,6 @@ The On Demand Business - where the consumer will be much more closely connected 
 
 
 
-<hr>
 ## Hardware mindset
 
 ![](https://i.redditmedia.com/Mzh_x4rsmkno7AQikAVguzosm7LgKQply0BDTfL17Nw.jpg?fit=crop&crop=faces%2Centropy&arh=2&w=960&s=301a378550de4982ab8cf17eac821ba7)
@@ -698,7 +759,6 @@ A net of all this is that while a technical designer in Product Development Hous
 
 
 
-<hr>
 ## We Can Do Better
 
 
@@ -820,7 +880,6 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
-<hr>
 ## Leaving Money on the Table
 
 
@@ -871,7 +930,6 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
 
 
-<hr>
 ## Value in the Supply Chain
 
 I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
@@ -900,7 +958,6 @@ In this information world, we can do better. In the On-Demand Business we can co
 
 
 
-<hr>
 ## The Billion Dollar App
 
 
@@ -910,8 +967,10 @@ Consider this problem (and bear with me if this makes no sense to you):
 
 That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, or just to show off on Reddit r/DataIsBeautiful. It is harder that solving Tic-Tac-Toe and easier than an algorithm that beats Grand-masters at Chess (which is old-hat). It is quite soluble for a good programmer who knows his geometry.
 
-Consider this problem: 
+Consider this problem:
+>
 > Fit a dress pattern to a specific woman to make her look as attractive as possible.
+>
 
 That's a dream for many women, and a nightmare for the garment industry.
 
@@ -1050,7 +1109,6 @@ These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
 
-<hr>
 ## Utilization of Programming Talent
 
 
@@ -1149,7 +1207,6 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 
-<hr>
 ## Getting Paid for Software
 
 I am older than software. At least I am older than the word 'software', if not the concept.
@@ -1289,9 +1346,9 @@ It has been said that Black & Decker had an Ah Ah moment when they realized thei
 
 Kirby stands in a bookstore and admires the structure integrity of the binding of a book.
 
-Programming admire the elegance of the structure of a program (may be just how few characters it can be squashed into)
+Programmers admire the elegance of the structure of a program (or may be just how few characters it can be squashed into)
 
-But normal people buy drills for the holes they make, books for the words they contain, and software for what it does.
+But normal people buy drills for the holes they make, books for the words they contain, and software for what it _does_.
 
 
 In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. 
@@ -1389,7 +1446,6 @@ Like a market is supposed to be.
 
 
 
-<hr>
 ## Economics of Software
 
 
@@ -1510,7 +1566,6 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
-<hr>
 ## Economics of Robots
 
 
@@ -1546,7 +1601,6 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 
 
 
-<hr>
 ## IMHO The Industry Garment designs clothes the Wrong Way
 
 >sidebar
@@ -1595,7 +1649,6 @@ A designer of clothes should design clothes using a 3D representation of the clo
 
 
 
-<hr>
 ## The Incumbent Dilemma
 
 
@@ -1705,7 +1758,6 @@ We do understand that we are optimizing for value, not cost.
 and [On-Demand is not for Everything](On-Demand-is-not-for-Everything).
 
 
-<hr>
 ## Technology Driven Opportunity
 
 The word _manufactured_ has an interesting etymology. It comes from the Latin _Manus Factum_ which means handmade. Only with the Industrial Revolution did manufactured come to mean machine made. 
@@ -1846,7 +1898,6 @@ Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Bu
 
 
 
-<hr>
 ## Making the On Demand Business
 
 
@@ -1919,7 +1970,6 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
-<hr>
 ## On Demand Manufacturing Costs More
 
 ### I’m sure you are thinking producing in the US has to be more expensive and therefore not something they can entertain. What I am missing with that assumption?
@@ -1988,7 +2038,6 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
-<hr>
 ## On Demand is not for Everything
 
 ### On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?
@@ -2079,7 +2128,6 @@ With a new incentive of getting paid, and some hints such as [How to write Softw
 We describe a specific example where algorithms can add-value to establish players in 3D rendering of garments, by canonicalizing [Construction Information](Construction-Information) and get a leg up on writing the [billion dollar app](The-Billion-Dollar-App). 
 
 
-<hr>
 ## Strategy
 
 
@@ -2224,7 +2272,6 @@ Our strategy has potential dis-benefits to the established Garment Industry tool
 
 
 
-<hr>
 ## eco systems
 
 
@@ -2342,7 +2389,6 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
-<hr>
 ## Algorithms
 
 
@@ -2402,7 +2448,6 @@ Creating an automated system is about connecting algorithms together. Programs t
 
 
 
-<hr>
 ## Tech Packs, STPs and Apps For Work
 
 
@@ -2514,10 +2559,9 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 
-<hr>
 ## The Digital Product
 
-## The Digital Product - Stranger than Fact.
+__Stranger than Fact__
 
 Nowadays everybody knows how to do computing. Everybody knows how to click on a button with a mouse and make a window open. They understand that a window can be partially obscured if  another window is on top of it.
 
@@ -2660,7 +2704,6 @@ It's not Rocket Science. But it is Computer Science!
 
 
 
-<hr>
 ## Apps For Work
 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
@@ -2779,25 +2822,24 @@ Note that getting data into and out of programming, and getting control to the p
 
 
 
-<hr>
 ## Data Files, Programs, Classes, Objects
 
-## Data files
+### Data files
 "Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
 
 Standard Data files rapidly become throttles on the communication between the two programs. Even if the two programs have a mutual understanding on the semantics of some data, they can't express it in the Standard Data File - and so something breaks. Usually the notion the Standard Data File is "Standard".
 
 This suggests that "data files" are not the definition of the problem, they are not a necessary or essential element of a solution, and in fact they are part of the problem.
 
-## Programs
+### Programs
 The problem this "two programs communicating". Because that's how work gets done. I have a program A that does part of what I need done, and Program B that does some more that I need done. In the general case I want them to work an a single "thing" so I get both A and B to do their things to it. If A and B get get on and do that completely automatically that's great, because automatic programs can always be turned in to manually controlled programs, but the reverse in not true.
 
 Note that the example of HTML files between web server and browser has evolved into program-to-program communications. Modern web application serve minimal HTML whose primary function is to hand control to a javascript program. Then the JavaScript program takes care of everything else, including dealing with vagueries and incompatibilities of browsers, servers and content.
 
-## Classes
+### Classes
 In Java a program is a Class, plus more classes. It might, for example, be a Class "Shirt" - that represents a shirt; most likely that Class would be a subclass of the Class SewnProduct, which might be a subclass of Class Product.
 
-## Objects
+### Objects
 Actually Class Shirt does not represent **a** shirt, it's represents **all possible** Shirts. To represent a particular Shirt on Object has to be instantiated. An object has it behavior defined by the Class Shirt but the facts that make it a particular shirt contained in the Object. 
 
 So when a user works with my program A to say he wants a Green Shirt, that program A creates an Object that has class Shirt and has data that says color=Green. So when I want my program B to take over and do its thing, I want it to work on my **Green Shirt** not just any shirt or the set of all possible Shirts. It is the **Object** that needs to be communicated not (just) the Class.
@@ -2891,7 +2933,6 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
-<hr>
 ## Programming System
 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
@@ -2996,7 +3037,6 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
-<hr>
 ## Why Java
 
 
@@ -3040,7 +3080,6 @@ Java is the best choice because
 
 
 
-<hr>
 ## The Production Process diagram
 
 > fixme. could use some pictures. may be a 'diagram'.
@@ -3184,7 +3223,6 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
-<hr>
 ## Canonicalization of Data
 
 #### tl;dr
@@ -3200,7 +3238,7 @@ The invention of "files" - named collections of bits - 0's and 1's - that separa
 The content of the files is opaque to the operating system; it associates no meaning to the bits. But it can do the jobs of copying and moving and defragmentation because it has a description of the bits external to the bits themselves; specifically it knows the length - the number of bits that make up the file. On the other hand, the physical location of the bits is opaque to the program using the file. This implied a Programming Interface (API) so that program can read and write bits, without knowing where they are stored, and the program and operating system can maintain a common knoweldge of how may bits make up the file.
 
 ### 'Characters'
-A convention that bits could be interpreted in groups of 6 (later 8, now up to 32) bits and deemed as representing characters such as "A" or chinese characters or e-acute  enabled programs to be written that maintained consistency between, for example, keyboard input, word manipulation, and printing. Unfortunately the conventions evolved erratically leading to confusion - perhaps between e-acute  and chinese characters - which is no longer a problem, having been resolved by description (the identification of a code page), and canonicalization (let's all use 'utf8'). Note that description and canonicalization work hand-in-hand. If data that described as "Ascii" needs to be passed to a program that requires 'utf8', a program can translate Ascii code points to the corresponding utf8 code points. This is not always perfect because the reverse case - a program expecting Ascii but reciveing utf8 can only be done if the utf8 charcaters contains only characters that are representable in Ascii. "A" yes,  chinese characters no, or e-acute may be.
+A convention that bits could be interpreted in groups of 6 (later 8, now up to 32) bits and deemed as representing characters such as "A" or "é" or "側" enabled programs to be written that maintained consistency between, for example, keyboard input, word manipulation, and printing. Unfortunately the conventions evolved erratically leading to confusion - perhaps between "é" and "側" - which is no longer a problem, having been resolved by description (the identification of a code page), and canonicalization (let's all use 'utf8'). Note that description and canonicalization work hand-in-hand. If data that described as "Ascii" needs to be passed to a program that requires 'utf8', a program can translate Ascii code points to the corresponding utf8 code points. This is not always perfect because the reverse case - a program expecting Ascii but reciveing utf8 can only be done if the utf8 charcaters contains only characters that are representable in Ascii. "A" yes,  "側" no, or "é" may be.
 
 ### 'Tables'
 The success of [SQL](https://en.wikipedia.org/wiki/SQL) depended on the canonicalization of both the representation of data and the representation of a program.  The former being the idea that (all?) data could be represented as "tables" - set of columns and many rows. The latter being a specific language to express operation on such data. This enabled many programs to be written that did useful things with the data, so as to vastly improve the productivity of programmers for getting value out of data. A programmer can write SQL that says `SELECT sum(balance) from ACCOUNTS where customer_number=12345` without caring about how the data is stored, or how the relevant data is found. Another programmer can write indexing algorithms without caring what data it might index, and another can write access path optimization. None of them care about where the data files are kept by the hardware, or how an "A" is represented as bits. The programmers one line of SQL invokes use of thousands of lines of programs, and those same programs can get used by thousands of instances of one-of-of-SQL.
@@ -3386,7 +3424,6 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
-<hr>
 ## How To Get Paid
 
 >sidebar 
@@ -3431,14 +3468,9 @@ Your software sits right next to anybody else is software who can offer a better
 In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
 
 
-<hr>
 ## Open Product Licence
 
-> fixme . This requires a version of OPL that is readable by normal people.
-
-## Open Product License (“OPL”)
-
-This is my pseudo-legalistic brain dump on what should be in the OPL. 
+This is my pseudo-legalistic brain dump on what should be in the Open Product License (“OPL”). 
 
 SHOULD/MUST/MAY are meant in the sense defined in RFC 2119 (https://www.ietf.org/rfc/rfc2119.txt) [and cross referencing might be a good idea)
 
@@ -3474,7 +3506,7 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
   
  	[tl;dr; what comes in in an A4W goes out in a A4W ]
 
-3. YOU MUST honor the terms and limitations imposed by, and expressed within, Attributions of STPs you or your tool use (modify, etc).
+3. YOU MUST honor the terms and limitations imposed by, and expressed within, Attributions of A4Ws you or your tool use (modify, etc).
         [including (just for emphasis) a prohibition on manufacturing or supplying as a physical product
        and/or a quantity. [I envisage a rule (1) This A4W is not permitted to be manufactured or fulfilled (meaning payment is required before it can be (2) This A4W has been approved (paid for) for a Quantity of 1 (only) manufactured by XYZ. Inc.(only)]
 
@@ -3500,7 +3532,7 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 9.You SHOULD (are encouraged to?) mark A4W's that you /your tool creates/modifies with “Derived Works Permitted” and encourage users who operate the your tool to do so.
 
-[tl;dr; you get benefit from people providing STPS, sso you should allow peope to get benefit from the STPs you create and/or your modifications ]
+[tl;dr; you get benefit from people providing A4Ws, sso you should allow people to get benefit from the A4Ws you create and/or your modifications ]
 
 10. This should apply regardless of whether therefore exist any mechanism to prevent, or police, breach, or whether mechanisms that exist are “effective”.
 
@@ -3593,7 +3625,6 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 
 
-<hr>
 ## How to write Software To Design Clothes in 3D
 
 
@@ -3671,7 +3702,6 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 
 
-<hr>
 ## Construction Information
 
 
@@ -3756,7 +3786,6 @@ Even if human hands are deemed to be better than robot hands at the construction
 So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): a set of distinct machines optimized to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
 
 
-<hr>
 ## How to fix the Construction Information Problem
 
 I am going to solve this problem in the way that mathematicians solve problems:
@@ -3822,7 +3851,6 @@ The problem is starting. [How do we get the egg into the chicken?](Getting-Start
 
 
 
-<hr>
 ## Getting Started with Construction Information
 
 Having solved the Construction Information problem we are left with "how to get started".
@@ -3910,7 +3938,6 @@ And when you have done that, you have leg up on writing the [billion dollar app]
 
 
 
-<hr>
 ## Benefits to The Supply Chain
 
 This book talks a lot about the benefit to the Brands, and the benefits and threats to establish tool vendors, and benefits to software nerds.
@@ -4069,7 +4096,6 @@ At its core it depends on the [network effect](Network-Effect), and in particula
 
 
 
-<hr>
 ## Network Effect
 
 The be all and end all of this project is the Network Effect.
@@ -4112,7 +4138,6 @@ Or that essentially no invention is required. It has all been done. It is [estab
 
 
 
-<hr>
 ## Early Adopters
 
 Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in several classes:
@@ -4181,7 +4206,6 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 
 
 
-<hr>
 ## The Feedback Loop
 
 ![programs make data](images/programs_make_data.png)
@@ -4288,7 +4312,6 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
-<hr>
 ## Priming The Pump
 
 This is how we start [The Feedback Loop](The-Feedback-Loop) going.
@@ -4398,12 +4421,11 @@ Our solution involves multiple steps:
 
 
 
-<hr>
 ## Breaking the Chain
 
 Established software companies, including those in the Garment industry, often have a plethora of software products. Often they are the result of acquisitions. 
 
-Frequently there is little integration between different software products. They are owned by the same parent company. They're in the same sales book. Therefore they work together!
+Frequently there is little integration between different software products. They are owned by the same parent company. They're in the same sales book. Therefore they work together ☺️
 
 This is not necessarily a problem because each tends to be a stand-alone product use to aid a human in some part of the computer aided design/ computer aided manufacturing system.
 
@@ -4493,7 +4515,6 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
-<hr>
 ## Why we Might Succeed
 
 
@@ -4659,6 +4680,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
+* see [The Part Interface - javadoc](http://apps4work.info/javadoc/co/a4w/api/Part.html)
 
 That does not, of itself, make it able to be programmed to understand any data because all data has a deeper level of semantics. It's one thing to understand that the value of a name value pair is a number. It is another thing to understand that the number is the X part of a coordinate or the age of the designer or the size of the shirt. Deeper level of semantics is dealt with by [schema](Types-and-Schemas).
 
@@ -4733,7 +4755,6 @@ That does not, of itself, make it able to be programmed to understand any data b
 
 
 
-<hr>
 ## The Part Interface   Overview
 
 This is the necessary and sufficient interface to make an Object be a
@@ -4874,11 +4895,10 @@ are also permitted)
 
 
 
-<hr>
 ## The Part Interface   Principles
 
-### The Part Interface - Principles
-This page describes *why* the Part Interface is what it is.
+
+This is *why* the Part Interface is what it is.
 
 The `Part interface` is how programs deal with the Object content that's in an STP. Programs do not deal with an STP directly, other than being the object of `SaveAsSTP` and `OpenSTP`.
 
@@ -5005,7 +5025,6 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
-<hr>
 ## Traversing a Part
 
 It is essential to the purpose of the `Part` interface that there is a well defined, singular, way for a program to process all of the content of as `Part` without any necessary dependence on knowledge of what the `Part` might contain.
@@ -5124,10 +5143,9 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
-<hr>
 ## Mutability of Parts
 
-## Can a Part be changed?
+_Can a Part be changed?_
 
 The `Part interface` includes methods that change the information stored in a Part.
 
@@ -5226,7 +5244,6 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
-<hr>
 ## The Part Interface   Changing a Part
 
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
@@ -5321,7 +5338,6 @@ Our default implementations of PartObject and PartList permits a Part to be buil
 
 
 
-<hr>
 ## The Part Interface   Details
 
 
@@ -5420,7 +5436,6 @@ If you are a provider of data _that can be changed_ then you should support the 
 
 
 
-<hr>
 ## Writing a Mutable Part
 
 ### Optional Data changing Methods
@@ -5522,7 +5537,6 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
-<hr>
 ## Writing a Part From Scratch
 
 > fixme: the examples, recheck them, see PartFromStructureTest, check and correct _name, _valuetype etc. in or not in the examples)
@@ -5747,7 +5761,6 @@ Press h to open a hovercard with more details.
 
 
 
-<hr>
 ## Writing a Part
 
 ## How to Write a Part
@@ -5881,7 +5894,6 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
-<hr>
 ## Writing a Part Wrapper
 
 
@@ -6015,7 +6027,6 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
-<hr>
 ## JSON and the Parts Interface
 
 The Parts Interface is intended to have a close relationship to [JSON](http://www.json.org/).
@@ -6173,7 +6184,6 @@ icon:{"_valueType":"java.awt.Img"
 
 
 
-<hr>
 ## Exception Handling
 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
@@ -6310,7 +6320,6 @@ A client might:
 
 
 
-<hr>
 ## Extending Parts
 
 The objectives of the design of Part interface are, *in priority order*
@@ -6459,7 +6468,6 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
-<hr>
 ## Function Part Piping
 
 Linix nerds have at their disposal an incredibily power tool: 
@@ -6561,7 +6569,6 @@ But it is easy to envisage a GUI that would have the same functional effect, but
 
 
 
-<hr>
 ## Function Parts and Apps For Work
 
 
@@ -6672,7 +6679,6 @@ PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which
 
 
 
-<hr>
 ## Instantiating a Part Using the Part Factory
 
 
@@ -6831,7 +6837,6 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
-<hr>
 ## Remote Parts and Remote Functions
 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
@@ -6968,7 +6973,6 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
-<hr>
 ## Types and Schemas
 
 ### tl;dr; 
@@ -7084,7 +7088,6 @@ In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTy
 
 
 
-<hr>
 ## ValueTypes
 
 A `Part` is an object that connects a `name` to a typed `value`. *`ValueType`* describes that type of the value.
@@ -7220,7 +7223,6 @@ See [Technical Characteristics of `ValueType` objects](Technical-Characteristics
 
 
 
-<hr>
 ## Technical Characteristics of ValueType objects
 
 ## A `ValueType` Object ...
@@ -7426,7 +7428,6 @@ The important things that humans do with an A4W are
 
 
 
-<hr>
 ## Data vs Function
 
 For normal people the Computer Science concept of an `Object` is hard to conceptualize, and throws up questions like "Why is called a Object? Can't you be more specific?", and is it "Data" (like a "Shirt") or a Program (like "CutWorks").
@@ -7472,7 +7473,6 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 
 
 
-<hr>
 ## A4W is a Portable Object
 
 ## It is an "Object" in the Computer Science meaning of the word.
@@ -7588,7 +7588,6 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
-<hr>
 ## A4W Technical Structure
 
 * An A4W is a file - it can be manipulated using well known file operations such as copy, delete and attach to email
@@ -7679,7 +7678,6 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
-<hr>
 ## Making an A4W a service
 
 #### tl;dr
@@ -7784,7 +7782,6 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
-<hr>
 ## Technical details for A4W registration
 
 
@@ -7885,7 +7882,6 @@ Note: it is possible to put the context information in other places. (for exampl
 
 
 
-<hr>
 ## A4W Managers
 
 

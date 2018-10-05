@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 12:58:04 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 15:48:11 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -94,7 +94,7 @@ Or just [read on](The-Story-in-One-Page) ...
 
 
 
-# FILE:[The-Story-in-One-Page](The-Story-in-One-Page) 
+# FILE:[Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page) 
 This page is the best one-page version of the whole story that we can write. It links to the chapters for more detail, and each chapter starts with the best one page version of that chapter, with links to the content of the chapter for detail. And each detail page links back to the big picture pages for someone who dips into the book and finds the content without a context.
 
 ### [The Problem](Chapter-1-The-Problem)
@@ -170,68 +170,7 @@ There are the opportunities for software, for a [better utilization software tal
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](Priming-The-Pump), 
 into open physical product development where the generality of the Part Interface will returns on investment across all industries.
-# FILE:[To-Do-List](To-Do-List) 
-To make it abundantly clear, we are asking you to do something.
-![images/3D-and-construction-info.png](images/3D-and-construction-info.png)
-
-## If you have garment product data (eg. you are a Brand or pattern company or design school)
-1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
-    1. The ideally as a PartFromXXX() object
-    1. The easiest NVH is probably JSON, or XML
-    
-1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
-
-## If you are a 2D tool provider (eg 2D design tools).
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
-    1. The ideally as a PartFromYourStore() object
-    1. The easiest NVH is probably JSON, or XML
-   
-1. If possible, provide the schema describing the NVH that your software produces.
-    1. Ideally as Part that implements PartSchema
-    1. As JSON conforming to the the JSON Schema Schema
-    1. Any computer readable form you have it
-    1. any form you have it
-
-1. If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
-    1. Ideally as PartToXXX(part) with a specified Schema.
-    1. As JSON or XML, with a specified Schema.
-
-1. Recruit one of your good customers (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
-
-## If you are a 3D tool provider
-1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
-2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
-1. Collaborate with Algorithm Writers on PartSchema for
-     1. Avatars
-     2. Construction information
-     3. 2D pattern
-  
-
-## If you make Open Source Software
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
-
-1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
-
-1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
-
-## If you are an Algorithm writer
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Collaborate with Tool Providers on PartSchema for
-     1. Avatars
-     2. Construction information
-     3. 2D pattern
-
-1. Develop, as PartFunctions, algorithms to add value to Part
-     1. The Billion Dollar App (adjusts patterns to fit Avatar)
-     1. Propose Construction Information from 2D patterns
-     1. Supply Avatar as Part
-     1. Size Engine
-     
+# FILE:[Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md) 
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -10480,10 +10419,10 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 11:21:25 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 15:48:02 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
-1. [The-Story-in-One-Page](The-Story-in-One-Page)  (1455 words 0 FIXME)
-1. [To-Do-List](To-Do-List)  (522 words 0 FIXME)
+## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1455 words 0 FIXME)
+## [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md)  (1 words  FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
@@ -10600,7 +10539,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (735 words 119 FIXME)
+1. [Contents](Contents)  (734 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
 1. [index](index)  (312 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
@@ -10735,7 +10674,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 11:21:25 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 15:48:02 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10773,6 +10712,8 @@ b.	Online
 1. [Chapter-x-People](Chapter-x-People)
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
+1. [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)
+1. [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
 1. [Contents](Contents)
@@ -10863,8 +10804,6 @@ b.	Online
 1. [The-Production-Process-diagram](The-Production-Process-diagram)
 1. [The-RBT-System](The-RBT-System)
 1. [The-Role-Of-3D](The-Role-Of-3D)
-1. [The-Story-in-One-Page](The-Story-in-One-Page)
-1. [To-Do-List](To-Do-List)
 1. [Traversing-a-Part](Traversing-a-Part)
 1. [Types-and-Schemas](Types-and-Schemas)
 1. [Use-Cases](Use-Cases)
