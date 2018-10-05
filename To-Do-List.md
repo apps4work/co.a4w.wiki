@@ -1,6 +1,6 @@
 To make it abundentally clear, we are asking you to do something.
 
-## If you have garment product data (eg. you are a Brand or pattern company or design house)
+## If you have garment product data (eg. you are a Brand or pattern company or design school)
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
     1. The ideally ss a PartFromXXX() object
     1. The easiest NVH is probably JSON, or XML
@@ -19,7 +19,7 @@ To make it abundentally clear, we are asking you to do something.
     1. any form you have it
 
 1.If your tool consumes 2D patterns, develop software that will accept patterns from Parts
-    1. Ideally as PartToXXX(part)
+    1. Ideally as PartToXXX(part) with a specified Schema.
     1. As JSON or XML, with a specified Schema.
 
 1. Recruit a customer (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
