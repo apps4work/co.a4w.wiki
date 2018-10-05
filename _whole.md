@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 16:01:58 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct  5 17:00:49 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -6551,7 +6551,7 @@ The `Part interface` is how Java programs deal with the Object content that's in
 
 * see [The Part Interface - Principles](The-Part-Interface---Principles)
 * see [The Part Interface - Details](The-Part-Interface---Details)
-* see [The Part Interface - javadoc](http://apps4work.info/javadoc/co/a4w/api/Part.html)
+* see [The Part Interface - javadoc](http://apps4work.info/javadoc/co/a4w/api/Part.html) http://apps4work.info/javadoc/co/a4w/api/Part.html
 
 That does not, of itself, make it able to be programmed to understand any data because all data has a deeper level of semantics. It's one thing to understand that the value of a name value pair is a number. It is another thing to understand that the number is the X part of a coordinate or the age of the designer or the size of the shirt. Deeper level of semantics is dealt with by [schema](Types-and-Schemas).
 
@@ -10487,10 +10487,10 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 15:48:12 EDT 2018. Do not edit this page.
-1. [Home](Home)  (335 words 0 FIXME)
-## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1455 words 0 FIXME)
-## [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md)  (1 words  FIXME)
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 16:01:59 EDT 2018. Do not edit this page.
+1. [Home](Home)  (336 words 0 FIXME)
+## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
+## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
@@ -10607,7 +10607,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Autotote-Factory-Initialization](Autotote-Factory-Initialization)  (523 words 0 FIXME)
 ## [Chapter-x-Conclusion](Chapter-x-Conclusion)  (25 words 1 FIXME)
 ## [Appendix](Appendix)  (21 words 0 FIXME)
-1. [Contents](Contents)  (734 words 119 FIXME)
+1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
 1. [index](index)  (312 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
@@ -10742,7 +10742,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 15:48:12 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 16:01:59 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10781,7 +10781,7 @@ b.	Online
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)
-1. [Chapter-x-To-Do-List.md](Chapter-x-To-Do-List.md)
+1. [Chapter-x-To-Do-List](Chapter-x-To-Do-List)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
 1. [Contents](Contents)

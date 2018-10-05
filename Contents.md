@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 16:01:59 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:00:50 EDT 2018. Do not edit this page.
 1. [Home](Home)  (336 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
@@ -74,7 +74,7 @@
 1. [Evolution-of-the-Book-Industry](Evolution-of-the-Book-Industry)  (919 words 1 FIXME)
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1518 words 0 FIXME)
-## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (346 words 0 FIXME)
+## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (347 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
