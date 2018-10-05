@@ -1,4 +1,3 @@
-# Prototype 2
 The second prototype was physically constructed by a pro. The design is my fault.
 The purpose of this prototype was
 

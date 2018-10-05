@@ -1,4 +1,3 @@
-# Prototype 1
 The purpose of the first prototype was
 
 1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
