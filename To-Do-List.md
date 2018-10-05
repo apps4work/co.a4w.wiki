@@ -18,7 +18,20 @@ To make it abundentally clear, we are asking you to do something.
     1. Any computer readable form you have it
     1. any form you have it
 
+1.If your tool consumes 2D patterns, develop software that will accept patterns from Parts
+    1. Ideally as PartToXXX(part)
+    1. As JSON or XML, with a specified Schema.
+
 1. Recruit a customer (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
+
+## If you are a 3D tool provider
+1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
+2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
+1. Collaborate with Algorithm Writers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D pattern
+  
 
 ## If you make Open Source Software
 1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
@@ -33,6 +46,6 @@ To make it abundentally clear, we are asking you to do something.
      2. Construction information
      3. 2D pattern
 
-1.Develop, as PartFunctions, algorithms to add value to Part
+1. Develop, as PartFunctions, algorithms to add value to Part
      1. The Billion Dollar App
      1. others !
