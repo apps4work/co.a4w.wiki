@@ -54,7 +54,9 @@ Those humans are the software that build the hard-wired devices into a system.
 
 In the On Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to do it, even if they could.
 
-The decisions are too frequent because On Demand implies high degrees of variation and volume. They are too difficult because they are based on another of real-time data. They are insignificant because each decision effects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
+The decisions are too frequent because On Demand implies high degrees of variation and volume.
+They are too difficult because they are based on vast amounts of real-time data.
+They are insignificant because each decision affects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
 
 Therefore, for an On Demand Factory, the software that composes the parts of the factory must be actual software. Humans can't handle it.
 
