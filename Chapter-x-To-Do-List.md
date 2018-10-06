@@ -41,7 +41,7 @@ To make it abundantly clear, we are asking you to do something.
 ## If you make Open Source Software
 1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
 
-1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+1. Develop a PartFunction that analyzes a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
 
 1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
 
@@ -53,9 +53,9 @@ To make it abundantly clear, we are asking you to do something.
 1. Collaborate with Tool Providers on PartSchema for
      1. Avatars
      2. Construction information
-     3. 2D pattern
+     3. 2D patterns
 
-1. Develop, as PartFunctions, algorithms to add value to Part
+1. Develop, as PartFunctions, algorithms to add value to Parts
      1. The Billion Dollar App (adjusts patterns to fit Avatar)
      1. Propose Construction Information from 2D patterns
      1. Supply Avatar as Part
