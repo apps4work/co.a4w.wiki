@@ -21,13 +21,13 @@ But at the same time something different happened to my life.
 
 As a graduating theoretical physicist, I had listened to the head of the Cavendish Laboratory Professor, Sir Brian Pippard, who made it clear that a PhD was a stupid career move. Yet the Chief Examiner for the theoretical physics finals, Professor Richard Eden, cherry-picked from the graduating class and sold the idea that those who study complex systems should apply the skills to more real life situations. Not that the beginning of the universe isn't part of real life, it's just a not a part of everyday life for my people.
 
-Sidebar: Professor Eden was not his correct title. In British universities and most particularly the older ones like Cambridge, professor was a term used for the guy in charge. Brian Pippard. The top researchers had the title 'reader' a significance completely lost all Americans, American universities use the term Professor form or less anyone who's not an undergraduate or a janitor. So Richard Aiden was only Professor Richard Eaton when we were meeting with Americans.
+Sidebar: Professor Eden was not his correct title. In British universities and most particularly the older ones like Cambridge, 'Professor' was the term used for the guy in charge. At that time, Brian Pippard. The top researchers had the title 'Reader', a significance completely lost on all Americans as American universities use the term Professor for more or less anyone who's not an undergraduate or a janitor. So Richard Eden was only Professor Richard Eden when we were meeting with Americans.
 
 End side bar
 
-So I joined Professor Eden and two other new graduates, as a Founder member of the Cambridge Energy Research group, energy being the part of real life we chose to study because the first major worldwide energy crisis that just happened. 
+So I joined Professor Eden and two other new graduates as a Founder member of the Cambridge Energy Research group, energy being the part of real life we chose to study because the first major worldwide energy crisis had just happened. 
 
-My PhD is entitled The structuring of Energy Systems, and I have come to think of systems "holistically". 
+My PhD is entitled The Structuring of Energy Systems, and I have come to think of systems "holistically". 
 
 It was perfectly natural to me just think all the OnPoint Manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, in which software was the overarching controller taking action by controlling the appropriate piece of Hardware.
 
