@@ -2,7 +2,7 @@
 
 ## PartFromStructure
 
-This is designed to be useful when you know ("in your head") the content of a Part, you just need to write it done so that it appears as a `Part`
+This is designed to be useful when you know ("in your head") the content of a Part, you just need to write it down so that it appears as a `Part`
 
 This example creates a Part with name "my_address" that whose value is an object with name values 
 "street_address"="123 My St.", "city"="MyTown",   "state"="AL",  "priority"=1.
