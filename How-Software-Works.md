@@ -29,28 +29,28 @@ So I joined Professor Eden and two other new graduates as a Founder member of th
 
 My PhD is entitled The Structuring of Energy Systems, and I have come to think of systems "holistically". 
 
-It was perfectly natural to me just think all the OnPoint Manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, in which software was the overarching controller taking action by controlling the appropriate piece of Hardware.
+As such, it was perfectly natural to me to just think of the OnPoint Manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, in which software was the overarching controller taking action by controlling the appropriate piece of hardware.
 
-Bill and Michael had a holistic View of the parts they were doing. Bills' Conveyors are an integrated whole. They take care of themselves. They avoid Deadlocks for example.
+Bill and Michael had a holistic view of the parts they were doing. Bills' conveyors are an integrated whole. They take care of themselves. They avoid deadlocks, for example.
 
-The PLC maybe an archaic a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
+The PLC may be an archaic a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
 
-The Cutter vendor and the laser Vendor look at their products holistically. 
+The cutter vendor and the laser vendor look at their products holistically. 
 
-But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had new view -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
+But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had no view of -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
 
-And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's View was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
+And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's view was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
 That's not how you build systems.
 Our problem showed that the approach to systems is wrong.
 
-No one in their right mind would populate a factory with a collection of machines and operators and hope they organized themselves into a production system.
+No-one in their right mind would populate a factory with a collection of machines and operators and hope they organized themselves into a production system.
 
-You'd design how the parts would fit together, and probably hardwire many design decisions.
+You'd design how the parts would fit together, and probably hard-wire many design decisions.
 
-You'd add managers and supervisors to organize and monitor the production, and seal with inevitable variations, problems, and changes. 
+You'd add managers and supervisors to organize and monitor the production, and deal with inevitable variations, problems, and changes. 
 
-Those Humans are the software that builds the hardwired devices into a system.
+Those humans are the software that build the hardwired devices into a system.
 
 In the On Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to so, it even if they could.
 
