@@ -1,4 +1,4 @@
-It's commonly believed that the great innovation that spurred the computer industry was the invention of the computer.
+It's commonly believed that the great innovation that spurred the computer industry was the invention of The Computer.
 
 Yet surprisingly, that's not true.
 
