@@ -1,6 +1,6 @@
 
-30 years ago the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
-It involved a series of consecutive process, in we called a "Water Fall", something like
+Thirty years ago, the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
+It involved a series of consecutive processes, in what we called a "Water Fall", something like:
 1. * requirements
 1. * specifications
 1. * high-level design
