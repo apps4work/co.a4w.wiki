@@ -37,7 +37,7 @@ The PLC may be an archaic a piece of hardware but Michael's programming of it ha
 
 The cutter vendor and the laser vendor look at their products holistically. 
 
-But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had no view of -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
+But each one of them created a _programmed_ system. A hard-wired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had no view of -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
 
 And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's view was that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
@@ -46,11 +46,11 @@ Our problem showed that the approach to systems is wrong.
 
 No-one in their right mind would populate a factory with a collection of machines and operators and hope they organized themselves into a production system.
 
-You'd design how the parts would fit together, and probably hardwire many design decisions.
+You'd design how the parts would fit together, and probably hard-wire many design decisions.
 
 You'd add managers and supervisors to organize and monitor the production, and deal with inevitable variations, problems, and changes. 
 
-Those humans are the software that build the hardwired devices into a system.
+Those humans are the software that build the hard-wired devices into a system.
 
 In the On Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to do it, even if they could.
 
@@ -58,7 +58,7 @@ The decisions are too frequent because On Demand implies high degrees of variati
 
 Therefore, for an On Demand Factory, the software that composes the parts of the factory must be actual software. Humans can't handle it.
 
-But it cannot just be software that hardwires the parts of the factory together.
+But it cannot just be software that hard-wires the parts of the factory together.
 ***
 
 Having hardware guys make things they think software will find useful, or things they think software can't do, is a disaster ...
@@ -76,9 +76,9 @@ When I criticize [The OPM Factory Design](Conveyor-Mistakes) Kirby ribs me, quit
 "there was never a need to worry about XXX when the RBT concept was being designed - all we were doing was YYY" and  "hindsight is always so wonderful".  
 
 The latter is what you get to say when you didn't have foresight. 
-But foresight is really hard. The foresight that a good programming prospective brings is not that we know what we will need to do in the future, it is that we know that we don't know. So good system design avoids hard-wiring decisions that may be regretted, and enables - with varying degrees of pain - the system to be programmed to accommodate need that we have not predicted. It means we needs a set "hardware" that is programmable, not programmed. Soft-wired, not hard-wired.
+But foresight is really hard. The foresight that a good programming prospective brings is not that we know what we will need to do in the future, it is that we know that we don't know. So good system design avoids hard-wiring decisions that may be regretted, and enables - with varying degrees of pain - the system to be programmed to accommodate needs that we have not predicted. It means we need a set "hardware" that is programmable, not programmed. Soft-wired, not hard-wired.
 
-The On Demand Business - where the consumer will be much more closely connected to the product development, where consumer needs, or whims, and technology that might deliver them, will be changing faster, by orders of magnitude, than the old long-run business - needs that "program-ability" more than ever.
+The On Demand Business - where the consumer will be much more closely connected to the product development, where consumer needs, or whims, and the technology that might deliver them, will be changing faster, by orders of magnitude, than the old long-run business - needs that "program-ability" more than ever.
 
 
 
