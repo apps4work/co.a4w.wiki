@@ -69,7 +69,7 @@ This is an opportunity for product developers and for those who provide the tool
 
 We describe how early adopters are making contributions to the creation of the network effect, be they data providers, tool providers, or algorithm providers. This is a value-feedback loop among those players, but also one that will offer significant first-mover advantages.
 
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+There are the opportunities for software - for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), - that have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. And there are many opportunities for software to get a leg up that are 
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](Priming-The-Pump), 
-into open physical product development where the generality of the Part Interface will returns on investment across all industries.
+into open physical product development where the generality of the Part Interface will make returns on investment across all industries.
