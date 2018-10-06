@@ -1,8 +1,8 @@
-The Big Problem for us is the feature - and not necessarily a bug - of the Garment Industry that 
+The Big Problem for us is a feature - and not necessarily a bug - of the Garment Industry, in that: 
 
-1. The industry is optimized for Long Run manufacturing, which means the cardinality of actions differs widely. We *must* optimize actions there is litte incentive to optimize for long run manaufacturing.
+1. The industry is optimized for Long-Run manufacturing, which means the cardinality of actions differs widely. We *must* optimize actions that there is little incentive to optimize for Long-Run manufacturing.
 
-2. The software that supports the industry is not structured to enabling programming to make them do anything that they do not already do. There are exactly zero APIs, data formats are obscure, often proprietary, and data flows are limited to the minimum required for fixed workflow.
+2. The software that supports the industry is not structured to enabling programming to make them do anything that they do not already do. There are exactly zero APIs; data formats are obscure and often proprietary; and data flows are limited to the minimum required for fixed workflow.
 
 The first problem means that we have a unique incentive to do something, and the second means that it is nearly impossible to do it.
 
