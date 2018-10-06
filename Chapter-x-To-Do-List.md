@@ -5,7 +5,7 @@ To make it abundantly clear, we are asking you to do something.
 (eg. you are a Brand or pattern company or design school)
 
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
-    1. The ideally as a PartFromXXX() object
+    1. The ideal NVH is as a PartFromXXX() object
     1. The easiest NVH is probably JSON, or XML
     
 1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
