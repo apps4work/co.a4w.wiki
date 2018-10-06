@@ -7,20 +7,19 @@ We had a problem with automating manufacturing. Even though we used the best too
 
 We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
 
-We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically of the cost the automation.
+We are in the On-Demand business - high-volume unique products, and not the Long- Run business of high volumes of identical products - and the On-Demand business demands a degree of automation that isn't necessary in the Long-Run business. But not only does the On-Demand business demand the automation, the automation of manufacturing requires the value that the On-Demand business brings to justify economically the cost the automation.
 
-Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem does not mean you have to solve it. 
+Our problem is how to get the existing industry to grasp the On-Demand business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem does not mean you have to solve it. 
 
 ### [The Opportunity](Chapter-x-The-On-Demand-Business)
 Just because there is a hole in the market doesn't mean there is a market in the hole.
-Is there a market for on demand products? Is there a market for on-demand garments?
+Is there a market for on-demand products? Is there a market for on-demand garments?
 
-Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all? 
-Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
+Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all? Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
 
 Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
 
-This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they can do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance of not being left behind.
+This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand business, they can do economically unjustifiable automation for the Long-Run business, they can hope to stem the wave of algorithms, they can lead the way into it, or just come along for the ride. Our solution gives them the best chance of not being left behind.
 
 ### [The Solution](Chapter-2-The-Solution)
 
