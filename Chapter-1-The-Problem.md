@@ -1,7 +1,11 @@
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
-Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - maybe Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
+Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had by-passed by the garment industry, possibly because it didn't need it.
+But industry is aware of the problem. They debate which technology is going to disrupt the industry. 
+Maybe it is Blockchain or perhaps IoT.
+But these technologies wont solve the industry's problems. 
+They will expose the problem, which we diagnose as the lack of systems approach to whole problem of garment design and manufacturing.
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](Chapter-x-The-On-Demand-Business) 
 and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
