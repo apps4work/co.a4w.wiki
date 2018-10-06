@@ -1,10 +1,10 @@
 
 Thirty years ago, the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
 It involved a series of consecutive processes, in what we called a "Water Fall", something like:
-1. * requirements
-1. * specifications
-1. * high-level design
-1. * low-level design
+1. * Requirements
+1. * Specifications
+1. * High-level design
+1. * Low-level design
 1. * Coding
 1. * Inspections
 1. * Unit Test
