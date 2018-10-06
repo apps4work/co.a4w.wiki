@@ -23,7 +23,7 @@ This creates a dilemma for the incumbent tool providers. They can ignore the On-
 
 ### [The Solution](Chapter-2-The-Solution)
 
-The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
+The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or allow them to prosper.
 
 
 
