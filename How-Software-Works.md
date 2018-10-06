@@ -1,11 +1,11 @@
-The great innovation that spurred the computer industry was the invention of the computer.
+It's commonly believed that the great innovation that spurred the computer industry was the invention of the computer.
 
-Surprisingly that's not true.
+Yet surprisingly, that's not true.
 
 [Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) (26 December 1791 – 18 October 1871) invented the computer and many  of the concepts of software programming.
 Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
 
-It was the multimillion-dollar, building-sized monstrosities that manifested an actual real computer that kick-started the computer industry.
+It was the multi-million-dollar, building-sized monstrosities that manifested an actual real computer that kick-started the computer industry.
 
 Programming was almost irrelevant.
 
@@ -19,7 +19,7 @@ We served the Colossus.
 
 But at the same time something different happened to my life.
 
-Has a graduating theoretical physicist I had listened to the head of the Cavendish Laboratory Professor Sir Brian Pippard, who made it clear that a PhD was a stupid career move, yet the chief Examiner for the theoretical physics finals, Professor Richard Eden, Cherry Picked from the graduating class and sold the idea that who study complex systems should apply the skills two more real life situations. Not that the beginning of the universe isn't the part of real life it's just a not a part of everyday life for my people.
+As a graduating theoretical physicist, I had listened to the head of the Cavendish Laboratory Professor, Sir Brian Pippard, who made it clear that a PhD was a stupid career move. Yet the Chief Examiner for the theoretical physics finals, Professor Richard Eden, cherry-picked from the graduating class and sold the idea that those who study complex systems should apply the skills to more real life situations. Not that the beginning of the universe isn't part of real life, it's just a not a part of everyday life for my people.
 
 Sidebar: Professor Eden was not his correct title. In British universities and most particularly the older ones like Cambridge, professor was a term used for the guy in charge. Brian Pippard. The top researchers had the title 'reader' a significance completely lost all Americans, American universities use the term Professor form or less anyone who's not an undergraduate or a janitor. So Richard Aiden was only Professor Richard Eaton when we were meeting with Americans.
 
