@@ -31,7 +31,7 @@ If you get the wikipedia-problem, come back and read it in the sequence we hope 
 
 Or you can take it [a la carte](index).
 
-Or just [read on](The-Story-in-One-Page) ...
+Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 
 
 >sidebar 
