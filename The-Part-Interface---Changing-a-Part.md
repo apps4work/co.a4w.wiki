@@ -1,3 +1,7 @@
+> OBSOLETE: it turns out to make tedious programming to have a separate interface for `MutablePart interface` 
+> so the `Part interface` now has the methods for changing parts although they are allowed to fail with 
+> ImmutablePartException
+
 The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
 
 Changing a Part is different from deriving a Part form an existing Part. The former actually changes teh Part; the latter makes it appear like a changed part. See [Writing a Part Wrapper](Writing-a-Part-Wrapper).
