@@ -37,16 +37,15 @@ The Project is the means by which we can bring this to fruition. At its core it 
 
 ### Technical Details
 
-The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as are in a JSON string.
+The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. It is a programming interface that speaks the same data structures as are in a JSON string.
 
-It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to problems, including those inherent in Data File formats, is programs talking programs.
-But the program can be manifested as file which makes did easy for people and systems to evolve from current practice to the future systems. 
+It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to such problems, including those inherent in Data File formats, is programs talking programs.
+But the program can be manifested as a file which makes it easy for people and systems to evolve from the current practice to the future systems. 
 
 Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
 
 Our solution is not magic. It does not instantly make any program be able to speak to any other program.
-In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
-This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
+In particular programs, it can only work on data for which it understands the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher semantic objects. This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
 
 Our solution breaks down the infinite schema problem into a series of finite schema problems starting at the most primitive JSON data types, through to any level of high semantics in the form of what we call typed JSON, which means schema names at any level of the hierarchy within the JSON.  It breaks down the infinite problem into a series of finite problems that we can be solved independently by interested participants, and where conflicts exist it can be solved in the only way that computers can solve complex which is with a program to translate one to the other.
 
