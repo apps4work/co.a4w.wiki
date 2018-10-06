@@ -51,9 +51,9 @@ Our solution breaks down the infinite schema problem into a series of finite sch
 
 We chose infrastructure so that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as "I've got an app for it".
 
-The same core technology that runs apps on Android is used to run Apps For Work. The difference is that Apps For Work primarily run on work computers/servers with an interface to a human, when necessary, using it in a browser. 
+The same core technology that runs apps on Android is used to run Apps for Work. The difference is that Apps for Work primarily run on work computers/servers with an interface to a human, when necessary, using it in a browser. 
 
-In the same way that having Apps work on the phone was not an accident but requires the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish Lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the Apps for Work makes would be very challenging but it's all been done, and is supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
+In the same way that having apps work on a phone was not an accident but required the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the Apps for Work makes would be very challenging but it's all been done, and is supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
 
 We have a new way for software, specifically for algorithms that add value to physical products specifications, to appropriate value  for their software, and for that software and other products in the supply-chain traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
 
