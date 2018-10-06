@@ -39,7 +39,7 @@ The cutter vendor and the laser vendor look at their products holistically.
 
 But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had no view of -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
 
-And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's view was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
+And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's view was that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
 That's not how you build systems.
 Our problem showed that the approach to systems is wrong.
@@ -52,21 +52,21 @@ You'd add managers and supervisors to organize and monitor the production, and d
 
 Those humans are the software that build the hardwired devices into a system.
 
-In the On-Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to do it, even if they could.
+In the On Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to do it, even if they could.
 
-The decisions are too frequent because On-Demand implies high degrees of variation and volume. They too difficult because they are based on another of real-time data. They are insignificant because each decision effects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
+The decisions are too frequent because On Demand implies high degrees of variation and volume. They are too difficult because they are based on another of real-time data. They are insignificant because each decision effects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
 
-Therefore for an On Demand Factory the software that composes the parts of the factory must be actual software. Humans can't handle it.
+Therefore, for an On Demand Factory, the software that composes the parts of the factory must be actual software. Humans can't handle it.
 
 But it cannot just be software that hardwires the parts of the factory together.
 ***
 
-Having hardware guys make things they think software will find useful, or things they think software cant do, is a disaster ...
+Having hardware guys make things they think software will find useful, or things they think software can't do, is a disaster ...
 
-In 1977 I read an IBM research paper on the problems with the S/370 Principles of Operation because hardware guys were driving it. 
+In 1977, I read an IBM research paper on the problems with the S/370 Principles of Operation because hardware guys were driving it. 
 
 The famous Edit & Mark operation: very expensive implementation in hardware, completely useless to software.
-Reading between the lines, a hardware engineer saw printed on his bank statement a number like "$1,234.58". Knowing that that's not how a computer stores a number, he designed a single machine instruction - Edit & Mark - that would convert the internal representation into that printed form - insert commas, period, and dollar sign in the right places. The problem, as the Paper explained, was that he did not understand how machine instructions were used. No programmer wrote a banking application in machine instructions (or a symbolic assembler). They wrote it in COBOL, and the COBOL compiler _generated_ the machine instructions. There was COBOL language to compose a number in the required printed form, but no language to tell the compiler to generate an Edit & Mark instruction, and essentially impossible for the Compiler to deduce from the use of the COBOL language that it should.
+Reading between the lines, a hardware engineer saw printed on his bank statement a number like "$1,234.58". Knowing that that's not how a computer stores a number, he designed a single machine instruction - Edit & Mark - that would convert the internal representation into that printed form - insert commas, period, and dollar sign in the right places. The problem, as the Paper explained, was that he did not understand how machine instructions were used. No programmer wrote a banking application in machine instructions (or a symbolic assembler). They wrote it in COBOL, and the COBOL compiler _generated_ the machine instructions. There was COBOL language to compose a number in the required printed form, but no language to tell the compiler to generate an Edit & Mark instruction, and it was essentially impossible for the compiler to deduce from the use of the COBOL language that it should.
 
 The paper proposed designing hardware using actual knowledge of how software is written; to make machine instructions that software needed and could use, rather than something hardware guys thought might be useful.
 The essence of what they proposed is that a Computer should be programmable, not programmed.
