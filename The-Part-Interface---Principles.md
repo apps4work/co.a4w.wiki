@@ -1,7 +1,7 @@
 
 This is *why* the Part Interface is what it is.
 
-The `Part interface` is how programs deal with the Object content that's in an STP. Programs do not deal with an STP directly, other than being the object of `SaveAsSTP` and `OpenSTP`.
+The `Part interface` is how programs deal with the Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
 
 ### The first principle of the `Part Interface` is that:
 > Everything that is knowable about the Part can be obtained by recursive iteration, recursing to a non-iterable "primitive" and dealing with the non-iterable. Parts are required to "deal with" the same set of non-iterable primitives as exist in JSON: String, Number, boolean, and null
