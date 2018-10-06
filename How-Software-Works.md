@@ -78,7 +78,7 @@ When I criticize [The OPM Factory Design](Conveyor-Mistakes) Kirby ribs me, quit
 The latter is what you get to say when you didn't have foresight. 
 But foresight is really hard. The foresight that a good programming prospective brings is not that we know what we will need to do in the future, it is that we know that we don't know. So good system design avoids hard-wiring decisions that may be regretted, and enables - with varying degrees of pain - the system to be programmed to accommodate needs that we have not predicted. It means we need a set "hardware" that is programmable, not programmed. Soft-wired, not hard-wired.
 
-The On Demand Business - where the consumer will be much more closely connected to the product development, where consumer needs, or whims, and the technology that might deliver them, will be changing faster, by orders of magnitude, than the old long-run business - needs that "program-ability" more than ever.
+The On Demand Business - where the consumer will be much more closely connected to the product development; and where consumer needs or whims and the technology that might deliver them will be changing faster, by orders of magnitude, than the old Long-Run business - needs that "program-ability" more than ever.
 
 
 
