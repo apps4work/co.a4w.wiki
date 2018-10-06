@@ -118,9 +118,10 @@ Misunderstanding-Book-Returns
 Chapter-x-The-Part-Interface
 The-Part-Interface---Overview
 The-Part-Interface---Principles
+The-Part-Interface---Details
+
 Traversing-a-Part
 Mutability-of-Parts
-The-Part-Interface---Details
 Writing-a-Mutable-Part
 Writing-a-Part-From-Scratch
 Writing-a-Part
