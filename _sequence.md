@@ -120,7 +120,6 @@ The-Part-Interface---Overview
 The-Part-Interface---Principles
 Traversing-a-Part
 Mutability-of-Parts
-The-Part-Interface---Changing-a-Part
 The-Part-Interface---Details
 Writing-a-Mutable-Part
 Writing-a-Part-From-Scratch
