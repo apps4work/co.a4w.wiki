@@ -23,7 +23,7 @@ This creates a dilemma for the incumbent tool providers. They can ignore the On-
 
 ### [The Solution](Chapter-2-The-Solution)
 
-The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or allow them to prosper.
+The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the algorithm writers, or allow them to prosper.
 
 
 
@@ -33,7 +33,7 @@ We show how existing software technology can be used to the benefit of both the 
 
 
 
-The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with, to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
 ### Technical Details
 
