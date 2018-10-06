@@ -1,17 +1,17 @@
-The great innovation that spurred the computer industry what's the invention of the computer.
+The great innovation that spurred the computer industry was the invention of the computer.
 
 Surprisingly that's not true.
 
 [Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) (26 December 1791 – 18 October 1871) invented the computer and many  of the concepts of software programming.
-Folk like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
+Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
 
-It was the multimillion-dollar building sized monstrosities that manifested an actual real computer that kick-started the computer industry.
+It was the multimillion-dollar, building-sized monstrosities that manifested an actual real computer that kick-started the computer industry.
 
-Programming was almost irelevant.
+Programming was almost irrelevant.
 
 I picture the early computers as the Colossus in [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy) with the white robed servants being the programmers, who programmed the Colossus with a single question which (spoiler alert) had a bug in it.
 
-This was undoubtedly the right perspective of the early computers. As an undergraduate I stayed up at night to get the opportunity to feed my Punch Cards to the computer in order to consume my daily allowance of 5 Seconds of computer time. My programs had bugs in too. I would fix my bugs or change them into new bikes and next day get another 5 Seconds of computer time to make a second attempt.
+This was undoubtedly the right perspective of the early computers. As an undergraduate, I stayed up at night to get the opportunity to feed my punch cards to the computer in order to consume my daily allowance of 5 seconds of computer time. My programs had bugs in them too. I would fix my bugs or change them into new bikes and next day get another 5 seconds of computer time to make a second attempt.
 
 We served the Colossus.
 
