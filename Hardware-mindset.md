@@ -16,9 +16,9 @@ Twenty-five years ago, $50 house design software understood the semantics of a "
 
 Throughout the product design and manufacturing process is it self-evident that "CAD/CAM" is an accurate name. Computer Aided Design / Computer Aided Manufacturing. It is Design done by a human, Aided by a Computer. It is Manufacturing done by a human, Aided by a Computer.
 
-The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
+The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, a textual note. The more advanced form is an information flow that is machine readable, rather than on paper, and communicated by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
-A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+A net of all this is that while a technical designer in a Product Development House ought to be worrying about the application of Machine Learning, AI, and Big Data to develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get it imported into her manufacturer's product system.
 
 
 
