@@ -88,6 +88,7 @@ Virtual-Scanners
 
 Potential-Factory-Apps
 Potential-Industry-Apps
+The-choice-challenge
 
 
 Chapter-5-The-OnPointManufacturing-Factory
