@@ -2,7 +2,8 @@
 >
 >IMHO = _In My Humble Opinion_ where "humble" is used in the internet sense of "I am being an arrogant prick".
 >
->My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look >at it from a different prospective, especially if armed with a pile of tools that might useful.
+>My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look
+>at it from a different prospective, especially if armed with a pile of tools that might useful.
 >
 >But the real reason is that I can't help it. I question everything. I wonder why I do that?
 
