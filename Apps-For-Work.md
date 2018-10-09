@@ -23,4 +23,7 @@ These programs might be rigid in what order things must be done, for two reasons
 2. It is accidentally impossible because of implementation decisions. For example, the output of A contains all the information that C needs, but C only accepts that information in the form that B outputs it.
 The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.
 
-Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
+Note that getting data into and out of programming, and getting control to the program, is only part of the story. 
+There's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
+
+And there's a largely separate, but desperately important, story on "[how the programmer gets paid](How-To-Get-Paid)". 
