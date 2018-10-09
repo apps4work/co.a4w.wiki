@@ -2,10 +2,10 @@ It's commonly believed that the great innovation that spurred the computer indus
 
 Yet surprisingly, that's not true.
 
-[Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) (26 December 1791 – 18 October 1871) invented the computer and many  of the concepts of software programming.
+[Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) (1791 – 1871) invented the computer and many  of the concepts of software programming.
 Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
 
-It was the multi-million-dollar, building-sized monstrosities that manifested an actual real computer that kick-started the computer industry.
+It was the multi-million-dollar, building-sized, monstrosities that manifested an actual real computer that kick-started the computer industry.
 
 And even then, programming was almost irrelevant.
 
