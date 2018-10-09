@@ -18,15 +18,15 @@ It's a nightmare for the garment industry because it can't be done by their exis
 
 The technology that can deliver a dress customized to make a specific women look as attractive as possible (given that algorithm) is, of course, [On Demand Manufacturing](Chapter-5-The-OnPointManufacturing-Factory).
 
-If you are an incumbent in the industry, then maybe the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best software engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
+If you are an incumbent in the industry, then maybe the opportunity for your company is to be the creator and owner of that Billion Dollar App. Of course, that's assuming you beat the best software engineers that choose to tackle product industry problem... and that your app turns out to be the right Billion Dollar app... and that it's the only one, or at least that you can keep up with all the software engineers that are also getting into new billion dollar apps.
 
 Or you could be skeptical. 
 You might feel that garment industry problems aren't amenable to algorithms. 
-Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about them. 
+Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about it. 
 You would have plenty of supporters for this view. 
 In fact, [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that while the majority of people believe that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
 There's even consensus on what that exception is: it is "My Job". 
-Everyone feels other people's job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
+Everyone feels other people's jobs can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
 
 I have been assured, by professionals in the garment industry, who are absolutely certain that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
 an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
