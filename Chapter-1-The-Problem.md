@@ -5,6 +5,7 @@ Kirby's expansion of his small garment business into a US-based automated manufa
 But the garment industry is aware of the problem. They debate which technology is going to disrupt the industry, wondering if it will be Blockchain or perhaps IoT.
 But these technologies won't solve the industry's problems. 
 They will expose the problem, which we diagnose as the lack of a 'systems approach' to the whole issue of garment design and manufacturing.
+Steve Jobs said of IBM: "It is a hardware company in a software decade". The garment industry is a hardware industry in a software millenium. As that may be true of much of the physical production industries.
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](Chapter-x-The-On-Demand-Business) 
 and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
