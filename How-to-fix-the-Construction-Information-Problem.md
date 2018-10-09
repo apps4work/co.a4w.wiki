@@ -11,7 +11,7 @@ For programmers, this is actually how you write recursive solutions to problems.
 >1. _Assume that I have function F(n) to calculate N factorial_.
 >2. How can I use that? I can calculate N factorial as N*F(N-1).
 >3. Ergo: my function is  F(int N){return N*(N-1);}
->4. Now the edge cases: how do I get started and how do I stop. In the case starting is not a problem, but stopping is.
+>4. Now the edge cases: how do I get started and how do I stop. In this case starting is not a problem, but stopping is.
 >5. F(int N){return if(N<=1) return 1; else return N*(N-1);}
 >6. job done.
 
