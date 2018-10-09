@@ -12,18 +12,18 @@ There are good commercial reasons for this 'size blindness': the size of the she
 >Sidebar
 >
 >### Cell Size Matters
->If you guess - sorry, forecast - a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
->If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
+>If you guess - sorry, forecast - a number, you will get it wrong to some degree. For example, if you estimate the voting pattern by phoning 1000 people you get an margin of error (a confidence range) of about +/- 3%.
+>If you guess whether 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
 >
 >If you divide the population into smaller cells, say men who buy blue caps, your error bar is a larger percentage of your smaller cell. 
 >For example it might be 5% of the 500 men - which is 25 (which is less that 30!), but there two of them - so the total error is 50. 
 >The more cells there are, the smaller population in each cell, the bigger the total error is. 
 >
->In the garment industry "Error bar" is spelled "remainders" or "markdown" or "lost margin".
+>In the garment industry "error bar" is spelled "remainders" or "markdown" or "lost margin".
 >
 >But it is worse than that. 
->One side of the "error bar"  is how many you had left over, which translates into  markdowns,. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
->Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather making sure you can sell that you produce, (like [books]>(Misunderstanding-Book-Returns)) More, smaller, cells, means bigger error bars, which means more over-production, which means more markdowns.
+>One side of the "error bar"  is how many you had left over, which translates into  markdowns. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
+>Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather than making sure you can sell what you produce, (like [books]>(Misunderstanding-Book-Returns)). But more, smaller cells, means bigger error bars, which means more over-production, which means more markdowns.
 
 
 ## But Size Matters
