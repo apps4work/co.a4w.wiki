@@ -25,11 +25,11 @@ You might feel that garment industry problems aren't amenable to algorithms.
 Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about it. 
 You would have plenty of supporters for this view. 
 In fact, [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that while the majority of people believe that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
-There's even consensus on what that exception is: it is "My Job". 
+There's even consensus on what that exception is: "My Job". 
 Everyone feels other people's jobs can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
 
-I have been assured, by professionals in the garment industry, who are absolutely certain that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
-an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
+I have been assured by professionals in the garment industry who are absolutely certain that while a computer can win at Jeopardy, drive a car with a large multiple of safety over a human driver, or land a rover on Mars, 
+an algorithm will never be able to turn a pattern for a medium-sized skirt into one for a large-sized skirt.
 
 >sidebar
 >## Attractive Math, Bi-lateral Symmetry, etc.
