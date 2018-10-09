@@ -40,17 +40,18 @@ an algorithm will never be able to turn a pattern for a medium-sized skirt into 
 >Humans have been subject to countless generations of [sexual selection](https://en.wikipedia.org/wiki/Sexual_selection), and we are pretty clear about what we consider "attractive" and, surprisingly, it is "average". Not "normal", but "average". Most humans deviate from the average of many humans, but the average of many (or even a relatively small number of) humans is what we consider attractive.
  
 >![average faces](http://1.bp.blogspot.com/-nVYbLa7aTyY/UlSmgq0hTmI/AAAAAAAABJo/ZMjFZ-_peTc/s320/average+male+faces.png)
+
 >You can check this out for yourself [here](http://faceresearch.org/demos/average).
 >
 >The most obvious mathematical characteristic we look for is 
->[bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry)
+>[bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry),
 >aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
 >
->This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they >adjust clothing to create bilateral symmetry where it did not quite exist.
+>This is clearly true not only of faces but bodies, including the fact that "attractive" means symmetrical and that most humans aren't actually perfectly symmetric. Dressmakers and tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
 
 
 
-Or you may be comfortable with the position that while it can be done, but it _wont_ be done.
+Or you may be comfortable with the position that it can be done, but it _won't_ be done.
 
 You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
 
