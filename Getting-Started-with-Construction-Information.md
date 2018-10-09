@@ -1,4 +1,4 @@
-Having solved the Construction Information problem we are left with "how to get started".
+Having [solved the Construction Information problem](How-to-fix-the-Construction-Information-Problem) we are left with "how to get started".
 
 Programmers will recognize this as the bootstrap problem.
 
