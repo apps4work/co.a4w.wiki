@@ -9,7 +9,7 @@ _That's where the big money is for programmers, but how is that a useful deploym
 
 Malware is often an incredible feat of programming, but how is that a useful deployment of programming talent?
 
-And yet we know from our own experiences, and from the experiences of others, that deploying programming in the garment industry is really hard, and we have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for software to be made to help the physical product industries, how much better off would consumers be? How much better off would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it?
+And yet we know from our own experiences, and from the experiences of others, that deploying programming in the garment industry is really hard, and we have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for software to be made to help the physical product industries, how much better off would consumers be? How much better off would the products be? Better fit, more in line with the customers needs, more sustainable in the manufacturing or resource consumption, or better in ways that cannot even be enumerated until somebody does it?
 
 
 
