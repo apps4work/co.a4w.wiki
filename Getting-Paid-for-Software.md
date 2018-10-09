@@ -28,15 +28,13 @@ Even if they did not write programs, they used your software to create, or at le
 Ah, but why does it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which are just the software company equivalent to IBM's Monthly Licence Charge, though it works better (for the software company, not the customer). (Can you tell IBM was not a software company?)
 
 Under this trick, not only did the customer pay the software company a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". 
-The charge was typically a fixed percentage of the one time charge. 
-Not the one time charge that this customer paid, but the current list price. 
-Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. 
-And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
+The charge was typically a fixed percentage of the one time charge. And not the one-time charge that this customer paid, but the current list price. 
+Salesmen made full advantage of this, engaging in hard - but mock - negotiations over the one-time charge, ending with giving the customer a huge discount because the software company made almost all of its money from the maintenance fees. 
+And there was no discussion to be had about the increase in the maintenance fees. It said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
 
 ![selling customers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ImjZdn_RecJ-9KNgZ6ZfNP0dTV-ogVloSFb0KlQsas5OeazJ)
 
 This was the entire strategy of Computer Associates. They bought up companies with locked-in customers and maintenance contracts, and screwed them.
-
 
 ... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
 
