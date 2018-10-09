@@ -14,11 +14,11 @@ That's a dream for many women, and a nightmare for the garment industry.
 
 **But they are the same problem.** The first one is simply the mathematical expression of the second problem. 
 
-It's a nightmare for the garment industry because it can't be done by their existing product development and manufacturing process. And it's worse than that, because it is just one example of how algorithms could be applied to the industry. Any good Software Engineer seeing the state of the industry,  could come up with dozens of algorithms that would change the industry - to make better products - what the customers want - or make products better - such as faster and more responsive to changing customer desires - what the industry must do to be more profitable.
+It's a nightmare for the garment industry because it can't be done by their existing product development and manufacturing process. And it's worse than that, because it is just one example of how algorithms could be applied to the industry. Any good software engineer seeing the state of the industry could come up with dozens of algorithms that would change the industry: to make better products - which is what the customers want; or to make products better - such as faster and more responsive to changing customer desires - which is what the industry must do to be more profitable.
 
 The technology that can deliver a dress customized to make a specific women look as attractive as possible (given that algorithm) is, of course, [On Demand Manufacturing](Chapter-5-The-OnPointManufacturing-Factory).
 
-If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
+If you are an incumbent in the industry, then maybe the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best software engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
 
 Or you could be skeptical. 
 You might feel that garment industry problems aren't amenable to algorithms. 
