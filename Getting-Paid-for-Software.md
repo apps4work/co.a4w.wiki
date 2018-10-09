@@ -40,7 +40,7 @@ This was the entire strategy of Computer Associates. They bought up companies wi
 
 ## Dongles
 Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
-(Notice that Software companies have a problem with other people pulling tricks that prevent software companies' tricks working)..
+(Notice that software companies have a problem with other people pulling tricks that prevent software companies' tricks working).
 
 When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than only big companies for thousands of dollars, pirating software flourished too.
 
