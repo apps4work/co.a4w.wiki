@@ -20,12 +20,12 @@ At one point in my career it was my job to explain to customers why we had incre
 ## Lock In
 "Lock In" is where the customer can't stop using your product. They are captive customers. This is the aspect of computing that the lawyers didn't get, and it works for software vendors even if they aren't hardware vendors.
 
-As soon as customer uses your software they are building an asset that they own, but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (btw "API"s aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things have existed for ages. If the Auto industry followed the lead, we would see cars advertised with slogans like "Now With Wheels").
+As soon as a customer starts using your software, they are building an asset that they own but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (By the way, "API's" aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things that have existed for ages. If the Auto industry followed their lead, we would see cars advertised with slogans like "Now With Wheels").
 
-Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
+Even if they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property. But without your software they can't access it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
 
 ## Maintenance Fees
-Ah, but why it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the software company, not the customer). (Can you tell IBM was not a software company?).
+Ah, but why does it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which are just the software company equivalent to IBM's Monthly Licence Charge, though it works better (for the software company, not the customer). (Can you tell IBM was not a software company?)
 
 Under this trick, not only did the customer pay the software company a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". 
 The charge was typically a fixed percentage of the one time charge. 
