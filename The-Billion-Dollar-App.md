@@ -24,9 +24,9 @@ Or you could be skeptical.
 You might feel that garment industry problems aren't amenable to algorithms. 
 Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about them. 
 You would have plenty of supporters for this view. 
-In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
+In fact, [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that while the majority of people believe that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
 There's even consensus on what that exception is: it is "My Job". 
-Everyone feels other peoples job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
+Everyone feels other people's job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
 
 I have been assured, by professionals in the garment industry, who are absolutely certain that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
 an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
@@ -49,99 +49,13 @@ an algorithm will never be able to turn a pattern for Medium sized skirt into a 
 
 
 
-Or you may be comfortable with the position that it can be done, but it _wont_ be done.
+Or you may be comfortable with the position that while it can be done, but it _wont_ be done.
 
 You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
-
-
 
 If you are not going to be Johnny-come-lately and you aren't going to bet your business on being the creator of all the Billion dollar apps that will come along, your best bet is to make sure that you can take advantage of all that come along that you might need.
 
 If you are going to be the Software Engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
 
 These two needs are the motivation for [Apps For Work](Apps-For-Work).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
