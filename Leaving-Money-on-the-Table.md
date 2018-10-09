@@ -28,19 +28,19 @@ There are good commercial reasons for this 'size blindness': the size of the she
 
 ## But Size Matters
 
-Anecdotal evidence from discussions with ladies is clear that that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did it, it would only be if the discount was sufficient was pay for the cost and/or effort to alter the clothes to make them fit. They are not going to _wear_ clothes that don't fit. 
-But  reality is worse. 
+Anecdotal evidence from discussions with women show it is clear that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did, it would only be if the discount was sufficient to pay for the cost and/or effort to alter the clothes to make them fit. They are not going to _wear_ clothes that don't fit. 
+But reality is worse. 
 They buy clothes that don't fit all the time.
-They pay full price for clothes that don't fit and then pay more to make it fit. "I paid $80 for prom dress for my daughter, and $120 for the alterations to make it fit."
+They pay full price for clothes that don't fit and then pay more to make them fit. "I paid $80 for prom dress for my daughter, and $120 for the alterations to make it fit."
 
-And it's not only fit. "I pay $40 to have the pockets removed from each pair of pants I buy", "I'd buy that dress if I could add a slit".
+And it's not only fit: "I pay $40 to have the pockets removed from each pair of pants I buy." "I'd buy that dress if I could add a slit."
 
 Therefore we have a customer set that craves uniqueness that is served by an industry optimized to one-size-fits (well, almost one size). 
 
-For a moment, let's pretend that the cost of manufacturing a garment is actually zero (rather than just just very close to zero). The first things that changes is accounting practice. Accountants like to take the cost of a product and add prorated SG&A and profit margin to get to the selling price,; it is not a good idea to scale up a from a zero cost to get to your selling price. You have to price the product to its _value_, not its manufacturing cost. Apple does not sell an iPhone based on what it costs to manufacture; Apple prices it at what the market will bear. 
-You have to design the product, and the development and manufacturing process,  to maximize the value, not minimize the cost.
+For a moment, let's pretend that the cost of manufacturing a garment is actually zero (rather than just just very close to zero). The first thing that changes is the accounting practice. Accountants like to take the cost of a product and add prorated SG&A and profit margin to get to the selling price. It is not a good idea to scale up a from a zero cost to get to your selling price. You have to price the product to its _value_, not its manufacturing cost. Apple does not sell an iPhone based on what it costs to manufacture; Apple prices it at what the market will bear. 
+You have to design the product, and the development and manufacturing process, to maximize the value, not minimize the cost.
 
-Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
+Is it possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](Chapter-x-The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
-And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
+And by 'industry' I don't mean just the big brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
