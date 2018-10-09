@@ -18,9 +18,9 @@ For programmers, this is actually how you write recursive solutions to problems.
 
 For those who think this a joke, it isn't. In math it is "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
 
-So, suppose the problem is solved. Every garment specification contains not only the geometry of the pieces but also the construction information. So it can be drawn in 3D or made into a garment without any additional information - without any human intervention.
+So, suppose the problem is solved. Every garment specification contains not only the 2D geometry of the pieces but also the construction information. So it can be drawn in 3D or made into a garment without any additional information - without any human intervention.
 
-And when the design is changed, the construction information is maintained or may be changed too.
+And when the design is changed, the construction information is maintained, or it may be changed too.
 How to do that is work for you programmers but it looks pretty straightforward.
 
 * Changing the size of a piece does not change the construction information. If I need to sew side A1 of piece A to side B1 of piece B, then I'm still going to need to do it if I make piece A smaller. But that side A1 and side B1 have to be the same length, so the programming can also know that size B1 needs to be smaller and so piece B needs to smaller.
