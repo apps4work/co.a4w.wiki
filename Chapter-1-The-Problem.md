@@ -4,7 +4,7 @@ We cobbled together a solution, while wondering why everyone else in Automated M
 Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed that there were problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had bypassed the garment industry, possibly because it didn't need it.
 But the garment industry is aware of the problem. They debate which technology is going to disrupt the industry, wondering if it will be Blockchain or perhaps IoT.
 But these technologies won't solve the industry's problems. 
-They will expose the problem, which we diagnose as the lack of systems approach to the whole issue of garment design and manufacturing.
+They will expose the problem, which we diagnose as the lack of a 'systems approach' to the whole issue of garment design and manufacturing.
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](Chapter-x-The-On-Demand-Business) 
 and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
