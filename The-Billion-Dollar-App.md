@@ -38,9 +38,9 @@ an algorithm will never be able to turn a pattern for a medium-sized skirt into 
 >A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.
 >
 >Humans have been subject to countless generations of [sexual selection](https://en.wikipedia.org/wiki/Sexual_selection), and we are pretty clear about what we consider "attractive" and, surprisingly, it is "average". Not "normal", but "average". Most humans deviate from the average of many humans, but the average of many (or even a relatively small number of) humans is what we consider attractive.
- 
+>
 >![average faces](http://1.bp.blogspot.com/-nVYbLa7aTyY/UlSmgq0hTmI/AAAAAAAABJo/ZMjFZ-_peTc/s320/average+male+faces.png)
-
+>
 >You can check this out for yourself [here](http://faceresearch.org/demos/average).
 >
 >The most obvious mathematical characteristic we look for is 
@@ -53,11 +53,11 @@ an algorithm will never be able to turn a pattern for a medium-sized skirt into 
 
 Or you may be comfortable with the position that it can be done, but it _won't_ be done.
 
-You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
+You are wrong. It can be done and it _is_ being done. Your strategic choice is whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business or a job left.
 
-If you are not going to be Johnny-come-lately and you aren't going to bet your business on being the creator of all the Billion dollar apps that will come along, your best bet is to make sure that you can take advantage of all that come along that you might need.
+If you are not going to be Johnny-come-lately and you aren't going to bet your business on being the creator of all the billion dollar apps that will come along, your best bet is to make sure that you can take advantage of all that comes along that you might need.
 
-If you are going to be the Software Engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
+If you are going to be the software engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
 
 These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
