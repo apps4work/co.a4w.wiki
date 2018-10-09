@@ -7,7 +7,7 @@ Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) an
 
 It was the multi-million-dollar, building-sized monstrosities that manifested an actual real computer that kick-started the computer industry.
 
-Programming was almost irrelevant.
+And even then, programming was almost irrelevant.
 
 I picture the early computers as the Colossus in [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy) with the white robed servants being the programmers, who programmed the Colossus with a single question which (spoiler alert) had a bug in it.
 
@@ -54,7 +54,7 @@ In the On-Demand Business, human software isn't good enough. The decisions that 
 
 The decisions are too frequent because On-Demand implies high degrees of variation and volume.
 They are too difficult because they are based on vast amounts of real-time data.
-They are insignificant because each decision affects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
+They are too insignificant because each decision affects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
 
 Therefore, for an On Demand Factory, the software that composes the parts of the factory must be actual software. Humans can't handle it.
 
