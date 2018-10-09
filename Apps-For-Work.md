@@ -6,10 +6,10 @@ A technical approach is first to get "data" in to "programming space". This mean
 
 _get "data" in to "programming space"_ means getting "data" to be available a single API, which means a single program execution environment, for which we choose the JVM, because "run anywhere". That limits the programming language to languages compilable to JVM byte code, of which Java is the principle language, but there are dozens of others.
 
-We call this API the _**[Part Interface](The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
+We call this API the _**[Part Interface](Chapter-x-The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
 [An A4W file](Chapter-x-Apps-For-Work) is a file containing such a program.
 
-The intention of the [Part Interface](The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be 
+The intention of the [Part Interface](Chapter-x-The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be 
 
 The next problem is to get "data" (created/changed/added by "program") to flow in the next part of the process. Since we have decided that all data is available "through the one API", the "output data" must be available through the same API. We do this by an "Object Wrapper".   The data is provided to a program as a Part Object. That programmer uses that data and changes and adds to it and presents that result as a Part object.  We say the program "wraps" the input Part object (or objects) to present the output as a Part Object. Clearly this can be repeated over and over again with different programs providing successive layers of "wrapping".
 
@@ -24,91 +24,3 @@ These programs might be rigid in what order things must be done, for two reasons
 The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.
 
 Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
-
-	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
