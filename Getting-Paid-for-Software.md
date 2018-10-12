@@ -55,18 +55,18 @@ In the consumer shrink-wrap software business, dongles went out of fashion quick
 Dongles are still popular with high-priced industry software - that is still in the process of discovering the Internet. Hardware-wise, they are usually just USB-attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing, for example, the verification of a specific copy of the software to work only with a specific instance of the dongle. The software companies believe they are fool-proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of the Internet for this particular software product.
 
 ## Open Source
-Before delving into the Software Tricks of The Internet, we should consider Open Source. The Open Source movement started a few years before The Internet became Big. This is not a coincidence because without open source the internet would unlikely to have become big, or at least not the Internet as we know it.
+Before delving into the 'Software Tricks of The Internet', we should consider Open Source. The Open Source movement started a few years before the Internet became Big. This is not a coincidence because without open source the Internet would not likely have become Big, or at least not as the Internet as we know it.
 
-The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the life style of humans.
+The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the lifestyle of humans.
 
 But why should the creators of this wealth be obliged to give their creation for free?
 
-Richard Stallman, one of the founders of the open source movement vigorously distinguishes between "free" as in "Free Beer" and "Free" as in "Free Speech". Or in French, between gratuite and liberte. He asserts that Open Source -- Free software - is free like free speech. 
-Programmers are at liberty to do what the like with it.
+Richard Stallman, one of the founders of the open source movement, vigorously distinguishes between "free" as in "Free Beer" and "free" as in "Free Speech". Or, in French, between gratuite and liberte. He asserts that Open Source -- free software - is free like free speech. 
+Programmers are at liberty to do what they like with it.
 He is right in theory, but he's not living in reality.
-In reality, open source software is free, as in free beer; you dont pay for it.
+In reality, open source software is free, as in free beer; you don't pay for it.
 
-So if you a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
+So if you are a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
 Services is the trick most commonly used by open source software companies.
 
 ## Services
