@@ -129,19 +129,18 @@ The consumer must keep paying Intuit for software they have already bought for a
 
 Note that Quicken keeps your data in a impenetrable private binary format with no API and crappy GUI-driven import/export functions. Sound familiar?
 
-## A Proper market for Software
-It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, although I still haven't found the shelf of holes for sale in Home Depot.
+## A Proper Market For Software
+It has been said that Black & Decker had an "Ah Ah" moment when they realized their customers don't want drills, they want holes... although I still haven't found the shelf of holes for sale in Home Depot.
 
-Kirby stands in a bookstore and admires the structure integrity of the binding of a book.
+Kirby stands in a bookstore and admires the structural integrity of the binding of a book.
 
-Programmers admire the elegance of the structure of a program (or may be just how few characters it can be squashed into)
+Programmers admire the elegance of the structure of a program (or maybe just how few a characters it can be squashed into.)
 
 But normal people buy drills for the holes they make, books for the words they contain, and software for what it _does_.
 
-
-In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. 
+In particular, the consumer of a software that helps make a better product, is buying the product, not the software. More specifically, he is buying the added-value of the product that the software adds.
 That is the real measure of the value of the software. 
-A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
+A real market for software would display (ideally, literally) what the software does for that product to the consumer who also sees the price for that value-add, and gives her the choice to buy it or not.
 
 I mean the consumer. 
 Almost all software associated with product development is consumed by people in the development process, not the consumer of the product.
