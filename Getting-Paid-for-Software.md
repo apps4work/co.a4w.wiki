@@ -83,25 +83,25 @@ Poking people in the face with advertisements at any and every opportunity is a 
 It is most certainly not the way a valuable product should determine its value in the marketplace. 
 
 It is anti-market. 
-The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and, often, not afterwards. 
+The consumer is paying a cost for the product he wants, but he does not fully know what that cost is before he pays it, and, often, not afterwards. 
 The cost of advertising is attention and the costs associated with losing that attention. 
-I have something I need to do or want to do, and I am not helped, and actively hurt by, advertisement intentionally, and often successfully, distracting my attention to something else. 
+I have something I need to do or want to do and I am not helped, and am actively hurt by, advertisement intentionally and often successfully distracting my attention to something else. 
 I have a limited supply of attention; I value the resource. 
 Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
 
-The relative ability to steal peoples attention is certainly no way to establish the value of a software product.
+The relative ability to steal peoples' attention is certainly no way to establish the value of a software product.
 
-## You Are The Product, not the customer
+## You Are The Product, Not The Customer
 Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. 
 It is not a process where you buy something for the price that it is worth to you. 
-It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
+It is the company buying you for an undisclosed price, and selling you to whomever they can for whatever they can get.
 
 Facebook is a company worth hundreds of billions whose market value is built largely on its ability to sell the private property of the people dumb enough to entrust it to them. 
-It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. 
+It is analogous to a parking lot company whose small print says that your car becomes their property, or if the Post Office opened your mail and sold off the contents. 
 Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
 ![banks](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz219D5PsPwfkweC8kdL7A_1yJbA3EPTmcYzdTYmiaDZCpKWbAMw)
 
-Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
+Again, the price you pay for the use of Facebook software has no bearing on the value you get.
 
 ## Freeware and Malware
 Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
