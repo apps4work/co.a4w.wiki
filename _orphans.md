@@ -1,5 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Fri Oct  5 18:09:05 EDT 2018. Do not edit it
+> This page is automatically built on Tue Oct 16 08:36:03 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -34,12 +34,12 @@
 1. [_sequence](_sequence)
 1. [_Sidebar](_Sidebar)
 1. [test-orphan](test-orphan)
+1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface](The-Part-Interface)
 1. [The-Universal-Data-file-Translator](The-Universal-Data-file-Translator)
 1. [_whole](_whole)
 1. [Why-does-this-continue-to-happen?](Why-does-this-continue-to-happen?)
 ## Broken Links
-1. [Home](Home/_edit) has broken link to [The-Story-in-One-Page](The-Story-in-One-Page)
 1. [Getting-Paid-for-Software](Getting-Paid-for-Software/_edit) has broken link to [How-to-screw-Your-Company-and-Retire](How-to-screw-Your-Company-and-Retire)
 1. [On--Demand-Pipeline-Math](On--Demand-Pipeline-Math/_edit) has broken link to [Utilization-vs-On-Demand](Utilization-vs-On-Demand)
 1. [OPM-Ingestion-Process](OPM-Ingestion-Process/_edit) has broken link to [On-Demand-Printing-of-Fabric](On-Demand-Printing-of-Fabric)

@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct  5 18:09:03 EDT 2018. Do not edit it
+Whole file automatically generated on Tue Oct 16 08:36:00 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -22,18 +22,18 @@ and
 ## Start Here; Read This First: How do you take your book?[^audiences]
 [^audiences]:comment The point of this section is to address Kirby's issue that there are many different audiences interest in different aspects of what we are doing and don't care about other aspects. So this section is to steer them as fast as possible to the right part of the book, rather than have them read it as a novel, and get disinterested. The web page version uses links; the physical needs some other clear mechanism. (page references, and other ways of making it easy to find. Big Pictures, Big Titles, page colors, Tabs ...), and the links we have should be automatically translated into the content (each page numbers) for the physical book. It is really important that once we have triggered someone into opening the book, that they find what triggered them easily, and find that it is consistent with what triggered them.
 
-This is an On Demand Business book so we intend to deliver _What you want, How you Want it, When you want it_.
+This is an On Demand Business book so we intend to deliver _What you want, How you want it, When you want it_.
 
-You can read the book from beginning to the end following to prev/next links a the bottom of the page in the online version, swipe the page on your e-book, or use a manual page turner for the dead tree edition.
+You can read the book from beginning to end following the prev/next links at the bottom of the page in the online version, swipe the page on your e-book, or use a manual page turner for the dead tree edition.
 
-Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the on-line version easier. 
+Or you can follow the links [page references] so that you can quickly get to the bits that interest you. If you are a link follower, you might find the online version easier. 
 It is at [http://apps4work.info/book](http://apps4work.info/book). 
 
 If you get the wikipedia-problem, come back and read it in the sequence we hope makes most sense. You can see that [here](Contents). 
 
 Or you can take it [a la carte](index).
 
-Or just [read on](The-Story-in-One-Page) ...
+Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 
 
 >sidebar 
@@ -106,24 +106,23 @@ We had a problem with automating manufacturing. Even though we used the best too
 
 We discovered this was not because the tools weren't suitable for their customers' business but that we are in a different business.
 
-We are in the On-Demand Business - high-volume unique products, and not the long run business of high volumes of identical products - and the On-Demand Business demands a degree of automation that isn't necessary in the long run business. But not only does the on-demand business demand the automation, the automation of manufacturing requires the value that On-Demand Business brings to justify economically of the cost the automation.
+We are in the On-Demand business - high-volume unique products, and not the Long- Run business of high volumes of identical products - and the On-Demand business demands a degree of automation that isn't necessary in the Long-Run business. But not only does the On-Demand business demand the automation, the automation of manufacturing requires the value that the On-Demand business brings to justify economically the cost the automation.
 
-Our problem is how to get the existing industry to grasp the On-Demand Business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem does not mean you have to solve it. 
+Our problem is how to get the existing industry to grasp the On-Demand business opportunity and to retool to be able to take advantage of it. That may not be _your_ problem. Just because there is a problem does not mean you have to solve it. 
 
 ### [The Opportunity](Chapter-x-The-On-Demand-Business)
 Just because there is a hole in the market doesn't mean there is a market in the hole.
-Is there a market for on demand products? Is there a market for on-demand garments?
+Is there a market for on-demand products? Is there a market for on-demand garments?
 
-Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all? 
-Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
+Is the American Consumer patient and willing to put off gratification to a future date? Does the appearance of clothes matter to the wearer? Does it matter if they fit? Do humans really come in just a small set of sizes, defined by a single word or number? Does one-size really fit all? Are people okay with wearing the same style outfit every day? Is it okay for a woman to be wearing the same outfit as another woman in the same party, meeting, or wedding? Is last year's fashion okay this year? Does the consumer want today's fashion today?
 
 Yes, emphatically, there is an opportunity for On-Demand garments. And we suspect it is true of many other segments. This is an opportunity worth pursuing and, therefore, the problem is worth solving.
 
-This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand Business, they can do economically unjustifiable automation for the long run business, they can hope to stem the wave of algorithms or they can lead the way into it, or just come along for the ride. Our solution gives them the best chance of not being left behind.
+This creates a dilemma for the incumbent tool providers. They can ignore the On-Demand business, they can do economically unjustifiable automation for the Long-Run business, they can hope to stem the wave of algorithms, they can lead the way into it, or just come along for the ride. Our solution gives them the best chance of not being left behind.
 
 ### [The Solution](Chapter-2-The-Solution)
 
-The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the  with the algorithm writers, or for them to prosper.
+The solution we choose is an open, competitive Marketplace for tools. This is in contrast to the current closed, limited marketplace for tools which cannot keep up with the technology's advancement, and cannot embrace and exploit the power of algorithm writers nor support the needs of the algorithm writers, or allow them to prosper.
 
 
 
@@ -133,29 +132,29 @@ We show how existing software technology can be used to the benefit of both the 
 
 
 
-The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
+The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with, to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
 ### Technical Details
 
-The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. it is a programming interface that speaks the same data structures as are in a JSON string.
+The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. It is a programming interface that speaks the same data structures as are in a JSON string.
 
-It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to problems, including those inherent in Data File formats, is programs talking programs.
-But the program can be manifested as file which makes did easy for people and systems to evolve from current practice to the future systems. 
+It is a programming interface, and not a file format, because the problem is programs talking to programs, and the solution to such problems, including those inherent in Data File formats, is programs talking programs.
+But the program can be manifested as a file which makes it easy for people and systems to evolve from the current practice to the future systems. 
 
 Our system is essentially the wrapping of data sources in an abstraction analogous to JSON, which is a sufficiently comprehensive data structure to handle any current or future data format. 
 
 Our solution is not magic. It does not instantly make any program be able to speak to any other program.
-In particular programs can only work on data for which they understand  the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher sematic objects.
-This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
+In particular programs, it can only work on data for which it understands the semantics. Not just the values of primitives but the schema in which primitives are compounded into higher semantic objects. This schema problem is potentially an infinite problem, since there is always more semantics that could be understood. 
 
-Our solution breaks down the infinite schema problem into a series of finite schema problems starting at the most primitive JSON data types, through to any level of high semantics in the form of what we call typed JSON, which means schema names at any level of the hierarchy within the JSON.  It breaks down the infinite problem into a series of finite problems that we can be solved independently by interested participants, and where conflicts exist it can be solved in the only way that computers can solve complex which is with a program to translate one to the other.
+Our solution breaks down the infinite schema problem into a series of finite schema problems starting at the most primitive JSON data types, through to any level of high semantics in the form of what we call typed JSON, which means schema names at any level of the hierarchy within the JSON.  It breaks down the infinite problem into a series of finite problems that can be solved independently by interested participants, and, where conflicts exist, it can be solved in the only way that computers can solve complex problems which is with a program to translate one to the other.
 
-We chose infrastructure so that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as I've got an app for it.
-The same core technology that runs apps on Android is used to run Apps for Work. The difference is that Apps For Work primarily run on a work computers/servers with an interface to a human, when necessary, using is a browser. 
+We chose infrastructure so that putting together these various programs that achieve schema transforms and algorithmic results can be made as simple as "I've got an app for it".
 
-In the same way that having Apps work on the phone was not an accident but requires the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish Lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that the Apps for Work makes would be very challenging but it's all been done, and is supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
+The same core technology that runs apps on Android is used to run Apps for Work. The difference is that Apps for Work primarily run on work computers/servers with an interface to a human, when necessary, using it in a browser. 
 
-We have a new way for software, specifically for algorithms that add value to physical products specifications, to appropriate value  for their software, and for that software and other products in the supply-chain traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
+In the same way that having apps work on a phone was not an accident but required the design of some rules to make it work, we propose rules to make Apps for Work work. There is no huge invention: little more than drawing the lines on a existing road to establish lanes so that they can be used efficiently and effectively and avoid head-on collisions.  The technology demands that Apps for Work makes would be very challenging but it's all been done, and it's supported by major software organizations; it is battle-tested over the last 20 years, and, if it matters, it is available in versions that are free and open source.
+
+We have a new way for software, specifically for algorithms that add value to physical products specifications, to appropriate value for their software; and for that software, and the other products in the supply-chain traditionally hidden from the consumer, to enter a vigorous, value-based, consumer-centric marketplace.
 
 We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) in simple language for you to explain to your boss, and in the details you need to evaluate it and even write code.
 
@@ -165,59 +164,59 @@ We explain [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work
 Our initial focus is the [Garment Industry](The-Garment-Industry), since we built our own [On Demand Garment Manufacturing Factory](Chapter-5-The-OnPointManufacturing-Factory), but we have good reason to believe both that it's a good place to start and that the problems and solutions we discuss are applicable to wider industries, and to the physical product development and manufacturing industries in general.
 
 ## Conclusion
-This is an opportunity for product developers and for those who provide the tools for product developers and for software creators. It is an opportunity that is well suited to the state of the technology and to the desires of the consumers. It is an opportunity just begging to be taken.
+This is an opportunity for product developers and for those who provide the tools for product developers and software creators. It is an opportunity that is well suited to the state of the technology and to the desires of the consumers. It is an opportunity just begging to be taken.
 
 We describe how early adopters are making contributions to the creation of the network effect, be they data providers, tool providers, or algorithm providers. This is a value-feedback loop among those players, but also one that will offer significant first-mover advantages.
 
-There are the opportunities for software, for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. There are many opportunities for software to get a leg up that are 
+There are the opportunities for software - for a [better utilization software talent](Utilization-of-Programming-Talent), and better way for [software to make money](Getting-Paid-for-Software), - that have no specific dependence on the Garment industry, since [the Part Interface](Chapter-x-The-Part-Interface) and [Apps For Work](Chapter-x-Apps-For-Work) do not. And there are many opportunities for software to get a leg up that are 
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](Priming-The-Pump), 
-into open physical product development where the generality of the Part Interface will returns on investment across all industries.
+into open physical product development where the generality of the Part Interface will make returns on investment across all industries.
 # FILE:[Chapter-x-To-Do-List](Chapter-x-To-Do-List) 
 To make it abundantly clear, we are asking you to do something.
 
 
 ## If you have garment product data 
-(eg. you are a Brand or pattern company or design school)
+(e.g. you are a brand or pattern company or design school)
 
 1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
-    1. The ideally as a PartFromXXX() object
+    1. The ideal NVH is as a PartFromXXX() object
     1. The easiest NVH is probably JSON, or XML
     
 1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
 
-## If you are a 2D tool provider (eg 2D design tools).
+## If you are a 2D tool provider (e.g. 2D design tools).
 1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
 
 1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
-    1. The ideally as a PartFromYourStore() object
+    1. The ideal NVH is as a PartFromYourStore() object
     1. The easiest NVH is probably JSON, or XML
    
 1. If possible, provide the schema describing the NVH that your software produces.
-    1. Ideally as Part that implements PartSchema
+    1. Ideally as a Part that implements PartSchema
     1. As JSON conforming to the the JSON Schema Schema
     1. Any computer readable form you have it
-    1. any form you have it
+    1. Any form you have it
 
-1. If your tool uses 2D patterns (eg design, nester), develop software that will accept patterns from Parts
-    1. Ideally as PartToXXX(part) with a specified Schema.
+1. If your tool uses 2D patterns (e.g. design, nester), develop software that will accept patterns from Parts
+    1. Ideally as a PartToXXX(part) with a specified Schema.
     1. As JSON or XML, with a specified Schema.
 
-1. Recruit one of your good customers (Brand) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products from in either the JSON, or XML or PartFromYourStore form
+1. Recruit one of your good customers (brands) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromYourStore form
 
 ## If you are a 3D tool provider
-1. Develop software that will accept a Part containing 2D patterns, an avatar, and Construction information, for 3D presentation
+1. Develop software that will accept a Part containing 2D patterns, an avatar, and construction information, for 3D presentation
 2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
 1. Collaborate with Algorithm Writers on PartSchema for
      1. Avatars
      2. Construction information
-     3. 2D pattern
+     3. 2D patterns
   
 
 ## If you make Open Source Software
 1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
 
-1. Develop a PartFunction that analyses a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+1. Develop a PartFunction that analyzes a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
 
 1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
 
@@ -229,9 +228,9 @@ To make it abundantly clear, we are asking you to do something.
 1. Collaborate with Tool Providers on PartSchema for
      1. Avatars
      2. Construction information
-     3. 2D pattern
+     3. 2D patterns
 
-1. Develop, as PartFunctions, algorithms to add value to Part
+1. Develop, as PartFunctions, algorithms to add value to Parts
      1. The Billion Dollar App (adjusts patterns to fit Avatar)
      1. Propose Construction Information from 2D patterns
      1. Supply Avatar as Part
@@ -243,7 +242,11 @@ To make it abundantly clear, we are asking you to do something.
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
 
-Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had by-passed by the garment industry, possibly because it didn't need it. But industry is aware of the problem and debate disruptors - maybe Blockchain or IoT - but we diagnose the problem as the lack of systems approach to holistic problem of garment design and manufacturing.
+Kirby's expansion of his small garment business into a US-based automated manufacturing facility showed that there were problems in the available tools for automating manufacturing, and that the market was not ready for the business Kirby had in mind. It seemed that a generation of software innovation had bypassed the garment industry, possibly because it didn't need it.
+But the garment industry is aware of the problem. They debate which technology is going to disrupt the industry, wondering if it will be Blockchain or perhaps IoT.
+But these technologies won't solve the industry's problems. 
+They will expose the problem, which we diagnose as the lack of a 'systems approach' to the whole issue of garment design and manufacturing.
+Steve Jobs said of IBM: "It is a hardware company in a software decade". The garment industry is a hardware industry in a software millenium. As that may be true of much of the physical production industries.
 
 When we looked at the bigger picture, our place in it, and the problem we had, we found many more problems in the industry, and a great opportunity - for [the On Demand Business](Chapter-x-The-On-Demand-Business) 
 and for [Software Engineers - The Billion Dollar App](The-Billion-Dollar-App) - provided we could solve that same problem.
@@ -264,7 +267,7 @@ and [terrible tricks for software value appropriation](Getting-Paid-for-Software
 And 
 [IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-And solving these problems creates a new problem: [The Incumbent Dilemma](The-Incumbent-Dilemma)
+And solving these problems, and seizing the opportunity,  creates a new problem: [The Incumbent Dilemma](The-Incumbent-Dilemma)
 
 
 
@@ -470,44 +473,45 @@ We use a Marker once. It has to be created automatically; to have the matching l
 
 
 # FILE:[The-Big-Problem](The-Big-Problem) 
-The Big Problem for us is the feature - and not necessarily a bug - of the Garment Industry that 
+The Big Problem for us is a feature - and not necessarily a bug - of the Garment Industry, in that: 
 
-1. The industry is optimized for Long Run manufacturing, which means the cardinality of actions differs widely. We *must* optimize actions there is litte incentive to optimize for long run manaufacturing.
+1. The industry is optimized for Long-Run manufacturing, which means the cardinality of actions differs widely. We *must* optimize actions that there is little incentive to optimize for Long-Run manufacturing.
 
-2. The software that supports the industry is not structured to enabling programming to make them do anything that they do not already do. There are exactly zero APIs, data formats are obscure, often proprietary, and data flows are limited to the minimum required for fixed workflow.
+2. The software that supports the industry is not structured to enabling programming to make them do anything that they do not already do. There are exactly zero APIs; data formats are obscure and often proprietary; and data flows are limited to the minimum required for fixed workflow.
 
 The first problem means that we have a unique incentive to do something, and the second means that it is nearly impossible to do it.
 
 The Big Problem - for the industry - is that this is an archaic approach to information systems.
 
-The industry looks to the future and sees technology like BlockChain and IoT, yet have as little clue as to what they will do with them as most other industries. They wonder which technology will be the most disruptive. 
-And they so this navel gazing while the real answer is staring them in the face. 
+The industry looks to the future and sees technology like BlockChain and IoT, yet they have as little clue as to what they will do with them as most other industries. They wonder which technology will be the most disruptive. 
+And they do this navel gazing while the real answer is staring them in the face. 
+
 ![blockchain](https://248qms3nhmvl15d4ne1i4pxl-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/dilbert-april20.gif)
 
 
 
-If the answer is Blockchain (which most likely isn't) then for an establish player in the garment industry the question isn't "how do I become a BlockChain company", or "How do I make my garment company software engineers the leaders in BlockChain?" because
+If the answer is Blockchain (which it most likely isn't) then for an established player in the garment industry the question isn't "How do I become a BlockChain company?", or "How do I make my garment company software engineers the leaders in BlockChain?" because:
 1. You aren't going to be able to do those things.
 2. If you want to do those things you don't need to be, and wont be, a garment industry player.
 3. It is not going to be BlockChain.
 
 You can repeat the above replacing "BlockChain" with whatever your favorite technology is. 
  
-What is more is that you can be certain that almost all proponents of "favorite most disrupting technology" are goig to be wrong. If not "almost all", then "all". Like Gods. Because they can't all be right, but they can all be wrong.
+What is more is that you can be certain that almost all proponents of "favorite most disrupting technology" are going to be wrong. If not "almost all", then "all". Like Gods. Because they can't all be right, but they can all be wrong.
 
-As an established player in the Garment Industry your problem isn't picking the disruptive technology. Your problem is living with it, or to be more precise, not dying from it.
+As an established player in the Garment Industry, your problem isn't picking the disruptive technology. Your problem is living with it, or to be more precise, not dying from it.
 
 Your problem is avoiding being the one who **can't** work with it. The problem of your competitor being able to do it, while you are still struggling with your archaic information systems.
 
-To make an absurd analogy, do you remember "Silly Bands"? For a few months wiggly elastic bands, where _the thing_ every child _had to have_. They sold a profit margins with more nines than you ever seen before. 
-Now I'm sure fashion industry is much more sane and stable and would never shot off on something as intrinsically silly as Silly Bands, such as pre-torn jeans, so let;s just pretend that there's a sudden fashion for pre-torn jeans sewn up with a silly band in the shape of your initials. So for 3 months you can't sell jeans unless they are like that. 
-As a jean manufacturer who couldn't do it, would that affect your quarterly results? As a Jeans Brand, would you be changing manufacturers? As a jeans retailer, would you be inclined to change your supply to one who could do it?
+To make an absurd analogy, do you remember "Silly Bands"? For a few months, these wiggly elastic bands, were _the thing_ every child _had to have_. They sold at profit margins with more nines than you've ever seen before. 
+Now I'm sure the fashion industry is much more sane and stable and would never shoot off on something as intrinsically silly as Silly Bands, such as pre-torn jeans. So let's just pretend that there's a sudden fashion for pre-torn jeans sewn up with a silly band in the shape of your initials. So for 3 months you can't sell jeans unless they are like that. 
+As a jean manufacturer who couldn't do it, would that affect your quarterly results? As a jeans brand, would you be changing manufacturers? As a jeans retailer, would you be inclined to change your supply to one who could do it?
 
 Of course that's not going to happen, is it? It's not going to be silly bands sewn into pre-torn jeans. It is not going to be anything like that. May be it will be [catsuits engineered to prevent blood clots](https://www.glamour.com/story/serena-williams-response-catsuit-ban).
 But how big a bet to do you want to place on it not being anything at all?
 
-I am absolutely certain that algorithms are going to working on product data to produce products that are better. 
-The question in doubt is whether it is going to be **your** data. Whether the data that you have, or that can be produced by your software, can be the input to the algorithms, and whether the results produced by the algorithms can be consumed by your software and used by your processes, and whether your processes are open to the execution of algorithms. For you, it is a question of whether you can carry forward the established position you have and the value you bring to your customers, before they abandon you.
+I am absolutely certain that algorithms are going to be working on product data to produce products that are better. 
+The question in doubt is whether it is going to be **your** data. Whether the data that you have, or that can be produced by your software, can be the input for the algorithms, and whether the results produced by the algorithms can be consumed by your software and used by your processes, and whether your processes are open to the execution of algorithms. For you, it is a question of whether you can carry forward the established position you have and the value you bring to your customers, before they abandon you.
 
 And that is largely a question about [how software works](How-Software-Works).
 
@@ -543,20 +547,20 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 # FILE:[How-Software-Works](How-Software-Works) 
-The great innovation that spurred the computer industry what's the invention of the computer.
+It's commonly believed that the great innovation that spurred the computer industry was the invention of The Computer.
 
-Surprisingly that's not true.
+Yet surprisingly, that's not true.
 
-[Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) (26 December 1791 – 18 October 1871) invented the computer and many  of the concepts of software programming.
-Folk like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
+[Charles Babbage](https://en.wikipedia.org/wiki/Charles_Babbage) (1791 – 1871) invented the computer and many  of the concepts of software programming.
+Folks like [John Von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) and [Alan Turing](https://en.wikipedia.org/wiki/Alan_Turing) did a lot with the theory of computer. But Charles Babbage made his computers out of wood and they didn't work very well. 
 
-It was the multimillion-dollar building sized monstrosities that manifested an actual real computer that kick-started the computer industry.
+It was the multi-million-dollar, building-sized, monstrosities that manifested an actual real computer that kick-started the computer industry.
 
-Programming was almost irelevant.
+And even then, programming was almost irrelevant.
 
 I picture the early computers as the Colossus in [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy) with the white robed servants being the programmers, who programmed the Colossus with a single question which (spoiler alert) had a bug in it.
 
-This was undoubtedly the right perspective of the early computers. As an undergraduate I stayed up at night to get the opportunity to feed my Punch Cards to the computer in order to consume my daily allowance of 5 Seconds of computer time. My programs had bugs in too. I would fix my bugs or change them into new bikes and next day get another 5 Seconds of computer time to make a second attempt.
+This was undoubtedly the right perspective of the early computers. As an undergraduate, I stayed up at night to get the opportunity to feed my punch cards to the computer in order to consume my daily allowance of 5 seconds of computer time. My programs had bugs in them too. I would fix my bugs or change them into new bugs and in the small hours of the next day get another 5 seconds of computer time to make a second attempt.
 
 We served the Colossus.
 
@@ -564,54 +568,54 @@ We served the Colossus.
 
 But at the same time something different happened to my life.
 
-Has a graduating theoretical physicist I had listened to the head of the Cavendish Laboratory Professor Sir Brian Pippard, who made it clear that a PhD was a stupid career move, yet the chief Examiner for the theoretical physics finals, Professor Richard Eden, Cherry Picked from the graduating class and sold the idea that who study complex systems should apply the skills two more real life situations. Not that the beginning of the universe isn't the part of real life it's just a not a part of everyday life for my people.
+As a graduating theoretical physicist, I had listened to the head of the Cavendish Laboratory Professor, Sir Brian Pippard, who made it clear that a PhD was a stupid career move. Yet the Chief Examiner for the theoretical physics finals, Professor[^realtitle] Richard Eden, cherry-picked from the graduating class and sold the idea that those who study complex systems should apply the skills to more real life situations. Not that the beginning of the universe isn't part of real life, it's just a not a part of everyday life for most people.
 
-Sidebar: Professor Eden was not his correct title. In British universities and most particularly the older ones like Cambridge, professor was a term used for the guy in charge. Brian Pippard. The top researchers had the title 'reader' a significance completely lost all Americans, American universities use the term Professor form or less anyone who's not an undergraduate or a janitor. So Richard Aiden was only Professor Richard Eaton when we were meeting with Americans.
+[^realtitle]: Professor Eden was not his correct title. In British universities and most particularly the older ones like Cambridge, 'Professor' was the term used for the guy in charge. At that time, Brian Pippard. The top researchers had the title 'Reader', a significance completely lost on all Americans as American universities use the term Professor for more or less anyone who's not an undergraduate or a janitor. So Richard Eden was only Professor Richard Eden when we were meeting with Americans.
 
-End side bar
 
-So I joined Professor Eden and two other new graduates, as a Founder member of the Cambridge Energy Research group, energy being the part of real life we chose to study because the first major worldwide energy crisis that just happened. 
+So I joined Professor Eden and two other new graduates as a Founder member of the Cambridge Energy Research group, energy being the part of real life we chose to study because the first major worldwide energy crisis had just happened. 
 
-My PhD is entitled The structuring of Energy Systems, and I have come to think of systems "holistically". 
+My PhD is entitled The Structuring of Energy Systems, and I have come to think of systems "holistically". 
 
-It was perfectly natural to me just think all the OnPoint Manufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, in which software was the overarching controller taking action by controlling the appropriate piece of Hardware.
+As such, it was perfectly natural to me to just think of the OnPointManufacturing Factory as a system. A giant robot controlled by a computer that manufactured clothes. I conceived it as a single whole, in which software was the overarching controller taking action by controlling the appropriate piece of hardware.
 
-Bill and Michael had a holistic View of the parts they were doing. Bills' Conveyors are an integrated whole. They take care of themselves. They avoid Deadlocks for example.
+Bill and Michael had a holistic view of the parts they were doing. Bills' conveyors are an integrated whole. They take care of themselves. They avoid deadlocks, for example.
 
-The PLC maybe an archaic a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
+The PLC may be an archaic a piece of hardware but Michael's programming of it had no choice but to look at the combination of the conveyors and the control mechanisms as a whole system. 
 
-The Cutter vendor and the laser Vendor look at their products holistically. 
+The cutter vendor and the laser vendor look at their products holistically. 
 
-But each one of them created a _programmed_ system. A hardwired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had new view -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
+But each one of them created a _programmed_ system. A hard-wired system. A system that for all practical purposes could be just hardware. They did not create _programmable_ systems. Each system operated in its own scope, but had no view of -- no connection to -- the rest of the parts. For example, Bill's conveyors avoid deadlocks, but will quite happily have totes go around forever without ever completing an order.
 
-And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's View was, that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
+And Kirby's view of the role of software was the glue between each of these pieces.  Kirby's view was that given these pieces of what are essentially "hardware", software was the after-thought that wired them together.
 
 That's not how you build systems.
 Our problem showed that the approach to systems is wrong.
 
-No one in their right mind would populate a factory with a collection of machines and operators and hope they organized themselves into a production system.
+No-one in their right mind would populate a factory with a collection of machines and operators and hope they organized themselves into a production system.
 
-You'd design how the parts would fit together, and probably hardwire many design decisions.
+You'd design how the parts would fit together, and probably hard-wire many design decisions.
+You'd add managers and supervisors to organize and monitor the production, and deal with inevitable variations, problems, and changes. 
 
-You'd add managers and supervisors to organize and monitor the production, and seal with inevitable variations, problems, and changes. 
+Those humans are the software that build the hard-wired devices into a system.
 
-Those Humans are the software that builds the hardwired devices into a system.
+In the On-Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to do it, even if they could.
 
-In the On Demand Business, human software isn't good enough. The decisions that those humans make are too frequent, too difficult, and too insignificant for humans to make. And humans are too expensive to so, it even if they could.
+The decisions are too frequent because On-Demand implies high degrees of variation and volume.
+They are too difficult because they are based on vast amounts of real-time data.
+They are too insignificant because each decision affects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
 
-The decisions are too frequent because On Demand implies high degrees of variation and volume. They too difficult because they are based on another of real-time data. They are insignificant because each decision effects only a tiny part of the production capacity, although in aggregate they determine the cost effectiveness of the production facility.
+Therefore, for an On Demand Factory, the software that composes the parts of the factory must be actual software. Humans can't handle it.
 
-Therefore for an On Demand Factory the software that composes the parts of the factory must be actual software. Humans can't handle it.
-
-But it cannot just be software that hardwires the parts of the factory together.
+But it cannot just be software that hard-wires the parts of the factory together.
 ***
 
-Having hardware guys make things they think software will find useful, or things they think software cant do, is a disaster ...
+Having hardware guys make things they think software will find useful, or things they think software can't do, is a disaster ...
 
-In 1977 I read an IBM research paper on the problems with the S/370 Principles of Operation because hardware guys were driving it. 
+In 1977, I read an IBM research paper on the problems with the S/370 Principles of Operation because hardware guys were driving it. 
 
 The famous Edit & Mark operation: very expensive implementation in hardware, completely useless to software.
-Reading between the lines, a hardware engineer saw printed on his bank statement a number like "$1,234.58". Knowing that that's not how a computer stores a number, he designed a single machine instruction - Edit & Mark - that would convert the internal representation into that printed form - insert commas, period, and dollar sign in the right places. The problem, as the Paper explained, was that he did not understand how machine instructions were used. No programmer wrote a banking application in machine instructions (or a symbolic assembler). They wrote it in COBOL, and the COBOL compiler _generated_ the machine instructions. There was COBOL language to compose a number in the required printed form, but no language to tell the compiler to generate an Edit & Mark instruction, and essentially impossible for the Compiler to deduce from the use of the COBOL language that it should.
+Reading between the lines, a hardware engineer saw printed on his bank statement a number like "$1,234.58". Knowing that that's not how a computer stores a number, he designed a single machine instruction - Edit & Mark - that would convert the internal representation into that printed form - insert commas, period, and dollar sign in the right places. The problem, as the Paper explained, was that he did not understand how machine instructions were used. No programmer wrote a banking application in machine instructions (or a symbolic assembler). They wrote it in COBOL, and the COBOL compiler _generated_ the machine instructions. There was COBOL language to compose a number in the required printed form, but no language to tell the compiler to generate an Edit & Mark instruction, and it was essentially impossible for the compiler to deduce from the use of the COBOL language that it should.
 
 The paper proposed designing hardware using actual knowledge of how software is written; to make machine instructions that software needed and could use, rather than something hardware guys thought might be useful.
 The essence of what they proposed is that a Computer should be programmable, not programmed.
@@ -621,9 +625,11 @@ When I criticize [The OPM Factory Design](Conveyor-Mistakes) Kirby ribs me, quit
 "there was never a need to worry about XXX when the RBT concept was being designed - all we were doing was YYY" and  "hindsight is always so wonderful".  
 
 The latter is what you get to say when you didn't have foresight. 
-But foresight is really hard. The foresight that a good programming prospective brings is not that we know what we will need to do in the future, it is that we know that we don't know. So good system design avoids hard-wiring decisions that may be regretted, and enables - with varying degrees of pain - the system to be programmed to accommodate need that we have not predicted. It means we needs a set "hardware" that is programmable, not programmed. Soft-wired, not hard-wired.
+But foresight is really hard. The foresight that a good programming prospective brings is not that we know what we will need to do in the future, it is that we know that we don't know.
+So good system design avoids hard-wiring decisions that may be regretted, and enables - with varying degrees of pain - the system to be programmed to accommodate needs that we have not predicted.
+It means we need a set "hardware" that is programmable, not programmed. Soft-wired, not hard-wired.
 
-The On Demand Business - where the consumer will be much more closely connected to the product development, where consumer needs, or whims, and technology that might deliver them, will be changing faster, by orders of magnitude, than the old long-run business - needs that "program-ability" more than ever.
+The On Demand Business - where the consumer will be much more closely connected to the product development; and where consumer needs or whims and the technology that might deliver them will be changing faster, by orders of magnitude, than the old Long-Run business - needs that "program-ability" more than ever.
 
 
 
@@ -636,23 +642,25 @@ The On Demand Business - where the consumer will be much more closely connected 
 # FILE:[Hardware-mindset](Hardware-mindset) 
 ![](https://i.redditmedia.com/Mzh_x4rsmkno7AQikAVguzosm7LgKQply0BDTfL17Nw.jpg?fit=crop&crop=faces%2Centropy&arh=2&w=960&s=301a378550de4982ab8cf17eac821ba7)
 
-The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many many pairs of scissors and the hands wielding them.
+The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many, many pairs of scissors and the hands wielding them.
 
 This colossus required feeding. It could not cut around cardboard patterns, nor trace lines on paper, but needed digital specification of lines. So software was created to help get lines into a computer instead of drawn on paper.
 
-The colossus consumed fabric - lots of it - so the layout polygons of on the multi-layers of cloth needed to optimized, so nesting software was created, that worked long hours to save a few percent of cloth -- well worth it for the volume of pieces that would be cut.
+The colossus consumed fabric - lots of it - so the layout of polygons on the multi-layers of cloth needed to optimized, so nesting software was created, that worked long hours to save a few percent of cloth -- well worth it for the volume of pieces that would be cut.
 
-And groups of colossi needed to be efficiently deployed to, so Cut Room Optimization software proposed operation plans for the best schedule and costs.
+And groups of colossi needed to be efficiently deployed too, so Cut Room Optimization software proposed operation plans for the best schedule and costs.
 
 On the other hand, post-cutting optimization was "low cost labor". It's fairly easy for a person to pick from the cutter bed a stack  of left leg pieces and a stack of right leg pieces and take them to the lady who sewed left legs to right legs.
 
-Further back in the production process, software was enhanced to provide more information for the colossus, or the software that fed it - notches to cut, permitted orientations of pieces to optimize placement. But the software remains to this day relatively "dumb".  25 years ago $50 house design software understood the semantics of a "wall" and a "window".  Walls joined together. Windows can be place in walls, but not where there are no walls. Windows cannot be placed across the junction of two walls. Walls are three dimensional objects, that can be viewed in elevation, and a window in the wall in elevation can be seen through, and enables you to see the wall on the other side.   There are no equivalent semantics in garment design software. The software does not know that the designer is designing a collar; she is merely drawing lines that look like a collar. Or rather that are shapes of pieces of cloth that can be sewn into a shape that is a collar. The software does not understand "zipper". It does not understand that a zipper can be placed into fabric, and not where there is no fabric. It does not understand that a seam cannot run across a zipper. It is merely drawing lines, that designer might annotate as "zipper".  Generally only semantics are recorded when the colossus needs to know - such as the distinction between a fold line and a cut line, because cutting a fold line messes things up.
+Further back in the production process, software was enhanced to provide more information for the colossus, or the software that fed it - e.g. notches to cut, permitted orientations of pieces to optimize placement. But the software remains to this day relatively "dumb". 
+
+Twenty-five years ago, $50 house design software understood the semantics of a "wall" and a "window". Walls joined together. Windows can be placed in walls, but not where there are no walls. Windows cannot be placed across the junction of two walls. Walls are three dimensional objects that can be viewed in elevation, and a window in the wall in elevation can be seen through, and enables you to see the wall on the other side. There are no equivalent semantics in garment design software. The software does not know that the designer is designing a collar; she is merely drawing lines that look like a collar. Or rather, that are shapes of pieces of cloth that can be sewn into a shape that is a collar. The software does not understand "zipper". It does not understand that a zipper must be placed into fabric, and not where there is no fabric. It does not understand that a seam cannot run across a zipper. It is merely drawing lines that the designer might annotate as "zipper". Generally only semantics are recorded when the colossus needs to know - such as the distinction between a fold line and a cut line, because cutting a fold line messes things up.
 
 Throughout the product design and manufacturing process is it self-evident that "CAD/CAM" is an accurate name. Computer Aided Design / Computer Aided Manufacturing. It is Design done by a human, Aided by a Computer. It is Manufacturing done by a human, Aided by a Computer.
 
-The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, textual notes. The more advanced form is an information flow that is machine readable, rather than on paper, and communication by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
+The information flow is human oriented. Humans are typically involved in every data flow. Much of the data is human oriented. A sketch, a photo, a spreadsheet, a textual note. The more advanced form is an information flow that is machine readable, rather than on paper, and communicated by a shared file system or an email attachment, rather than sneaker net. Comparatively recent software development is the Product Line Manager (PLM), which is a manager of the disparate data and human interactions that comprise the product development process.
 
-A net of all this is that while a technical designer in Product Development House ought to be worrying about the application of Machine Learning, AI and Big Data to the develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get in imported into her manufacturer's product system.
+A net of all this is that while a technical designer in a Product Development House ought to be worrying about the application of Machine Learning, AI, and Big Data to develop better, more profitable, more customer responsive product to the market place, she's actually more bothered about how difficult it is to export her data from her product design system and get it imported into her manufacturer's product system.
 
 
 
@@ -736,12 +744,12 @@ A net of all this is that while a technical designer in Product Development Hous
 
 # FILE:[We-Can-Do-Better](We-Can-Do-Better) 
 
-30 years ago the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
-It involved a series of consecutive process, in we called a "Water Fall", something like
-1. * requirements
-1. * specifications
-1. * high-level design
-1. * low-level design
+Thirty years ago, the State of The Art for the Software Development Life Cycle (SDLC) was 2 years between versions.
+It involved a series of consecutive processes, in what we called a "Water Fall", something like:
+1. * Requirements
+1. * Specifications
+1. * High-level design
+1. * Low-level design
 1. * Coding
 1. * Inspections
 1. * Unit Test
@@ -753,24 +761,24 @@ It involved a series of consecutive process, in we called a "Water Fall", someth
 
 For example "Build" was performed by the Build Group, led by the Build Manager, and the process took perhaps a week in the schedule.
 
-Today a programmer can open his Integrate Development Environment (IDE), create a new project, give it a name, choose a type, perhaps make a few choices, click the "Run" button, and he has a fully working product. It may not do much; it may only say "Hello World", but all the paraphernalia for getting the product built happened automatically. And the word in Nerdville is that if it takes more than 15 seconds, you should get a new employer. (And the employer should know that if it takes more than 15 seconds, your programmer is now on Reddit or LinkedIn.). 
+Today a programmer can open his Integrate Development Environment (IDE), create a new project, give it a name, choose a type, perhaps make a few choices, click the "Run" button, and he has a fully working product. It may not do much - it may only say "Hello World" - but all the paraphernalia for getting the product built happened automatically. And the word in Nerdville is that if it takes more than 15 seconds, you should get a new employer. (And the employer should know that if it takes more than 15 seconds, your programmer is now on Reddit or LinkedIn.). 
 
-The task of programming isn't concerned with that paraphernalia; it is concerned the adding value to the "Hello World" to make the project do something useful.
+The task of programming isn't concerned with that paraphernalia; it is concerned with adding value to the "Hello World" to make the project do something useful.
 
-Product development life cycles for garments are measured in Quarters, several of them, sometimes more than 4. "Princess Michelle creates a new sensation with the dress she wore to the Royal Wedding; we'll have a dress like that in our store, _in less than a year and half_."
+Product development life cycles for garments are measured in Quarters, several of them, sometimes more than 4. "Princess Michelle creates a new sensation with the dress she wears to the Royal Wedding; we'll have a dress like that in our store, _in less than a year and half_."
 
-A high-end fashion website grabs the latest fashion from Paris and advertises to it customers, so that they can purchase a skirt, seen yesterday in Paris, for $1300, if the put 50% down and wait 6 to 12 months. "Yesterday's fashion, Next Year".
+A high-end fashion website grabs the latest fashion from Paris and advertises to its customers, so that they can purchase a skirt, seen yesterday in Paris, for $1300, if they put 50% down and wait 6 to 12 months. "Yesterday's fashion, Next Year".
 
 Everybody knows that in the future everything will be made by robots and computers and machines. Although about 80% of people are sure _their job_ [will be much the same in fifty years](https://youtu.be/y3uuX8Jtqxw?t=254).
 
 Skilled professionals in the Garment industry are firmly in that 80%. And they are just as wrong as most of the rest of the 80%.
 
-There is no question whether new innovative software will break into the garment industry. The questions are when will it happen, and which existing players, if any, will survive it, and, may be, whether any existing player will lead it.
+There is no question whether new innovative software will break into the garment industry. The questions are when will it happen; which existing players, if any, will survive it; and, may be, whether any existing player will lead it.
 
-We need an Integrated **Dress/Design** Environment in which the paraphenalia of the development process is taken care of by the software. In which the process of creating a dress is little more than giving it a name and choosing the type. Where the dress is always a complete garment, complete, for example, with [construction information](Construction-Information), and always just one button click away from something that can be worn, on an avatar or a human, even if it starts only as the "Hello World" of dresses (a shift dress?). We need software that understands the semantics of the product being designed, so that it cares care of the human-mind-numbing details.
+We need an Integrated **Dress/Design** Environment in which the paraphenalia of the development process is taken care of by the software. In which the process of creating a dress is little more than giving it a name and choosing the type. Where the dress is always a complete garment - complete, for example, with [construction information](Construction-Information), - and always just one button click away from something that can be worn, on an avatar or a human, even if it starts only as the "Hello World" of dresses (like a shift dress). We need software that understands the semantics of the product being designed, so that it takes care of the human-mind-numbing details.
 We need human time to be consumed adding value to the product specification, and the associated elapsed time to be a choice we make in exchange for the value we get, not the unavoidable delay while we crank the wheels of an archaic process.
 
-And just like the Programmer's IDE, the Integrated **Dress/Design** Environment isn't, and can't, one monolithic program; it must be a set of programs working together, open to new function, and advancing with the needs of its users.
+And just like the Programmer's IDE, the Integrated **Dress/Design** Environment isn't, and can't, be one monolithic program; it must be a set of programs working together, open to new function, and advancing with the needs of its users.
 
 
 
@@ -854,66 +862,66 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 # FILE:[Leaving-Money-on-the-Table](Leaving-Money-on-the-Table) 
 
-The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by Retailers taking 50% of the retail price, while retailers are going bankrupt with that 100% markup.
+The Apparel Industry is intensely focused on costs. Product developers and manufacturers are irked by retailers taking 50% of the retail price, while retailers are going bankrupt with that 100% markup.
 
-Even though the actual manufacturing costs represent a small proportion of the retail price, and have been squeezed by off-shoring to low-labor-cost countries, margins are tight, and it's always seen as worth squeezing another cent out of the manufacturing cost. And the lowest cost manufacturing goes hand in hand with the highest volumes. The quality and efficiency of manufacturing, specially in low-labor-cost countries depends at lot on doing the same thing over and over again.
+Even though the actual manufacturing costs represent a small proportion of the retail price - and have been squeezed by off-shoring to low-labor-cost countries, - margins are tight, and it's still always seen as worthwhile to squeeze another cent out of the manufacturing cost. And the lowest cost manufacturing goes hand in hand with the highest volumes. The quality and efficiency of manufacturing, especially in low-labor-cost countries, depends a lot on doing the same thing over and over again.
 
-Yet the customer, especially the American female customer, wouldn't be seen dead wearing the same garment over and over gain. Showing up at a wedding wearing the same outfit as the Mother of The Bride is a fate worse than death. The customer does not want to wear what any other lady in the room is wearing, and she will not wear what she wore yesterday, or what she wore last year (unless it's still fashionable - but there is an industry - the Fashion Industry - dedicated to making sure that what she wore last year isn't fashionable.)
+Yet the customer, especially the American female customer, wouldn't be seen dead wearing the same garment over and over again. Showing up at a wedding wearing the same outfit as the Mother of The Bride is a fate worse than death. The customer does not want to wear what any other lady in the room is wearing, and she will not wear what she wore yesterday, or what she wore last year (unless it's still fashionable - but there is an industry - the Fashion Industry - dedicated to making sure that what she wore last year isn't fashionable.)
 
-The Apparel Industry acts as if their customers' size and shape can be described by one single integer number in a small range, and not even use the odd integers. With the recent trend in vanity sizes, it would appear that the industry are more concerned about what a size is called, than what size a customer is.
+The Apparel Industry acts as if their customers' size and shape can be described by one single integer number in a small range, and that's not even including the odd integers. With the recent trend in vanity sizes, it would appear that the industry is more concerned about what a size is called, than what size a customer actually is.
 
-There are good commercial reasons for this 'size blindness': the size of the Shelf (or rack or warehouse), and, somewhat, the manufacturing run length. More sizes means more inventory, more working capital, more risk, more errors in forecasting, more discounting, higher production costs, and lower net margins.
+There are good commercial reasons for this 'size blindness': the size of the shelf (or rack or warehouse), and, somewhat, the manufacturing run length. More sizes means more inventory, more working capital, more risk, more errors in forecasting, more discounting, higher production costs, and lower net margins.
 
 >Sidebar
 >
 >### Cell Size Matters
->If you guess - sorry, forecast - a number you will get it wrong to some degree. For example if you estimate the voting pattern by phoning 1000 people you get an error (a confidence range) of about +/- 3%.
->If you guess whether a 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
+>If you guess - sorry, forecast - a number, you will get it wrong to some degree. For example, if you estimate the voting pattern by phoning 1000 people you get an margin of error (a confidence range) of about +/- 3%.
+>If you guess whether 1000 people will buy red caps or blues caps, your confidence range will be about 3% - about 30.
 >
 >If you divide the population into smaller cells, say men who buy blue caps, your error bar is a larger percentage of your smaller cell. 
 >For example it might be 5% of the 500 men - which is 25 (which is less that 30!), but there two of them - so the total error is 50. 
 >The more cells there are, the smaller population in each cell, the bigger the total error is. 
 >
->In the garment industry "Error bar" is spelled "remainders" or "markdown" or "lost margin".
+>In the garment industry "error bar" is spelled "remainders" or "markdown" or "lost margin".
 >
 >But it is worse than that. 
->One side of the "error bar"  is how many you had left over, which translates into  markdowns,. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
->Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather making sure you can sell that you produce, (like [books]>(Misunderstanding-Book-Returns)) More, smaller, cells, means bigger error bars, which means more over-production, which means more markdowns.
+>One side of the "error bar"  is how many you had left over, which translates into  markdowns. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
+>Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather than making sure you can sell what you produce, (like [books]>(Misunderstanding-Book-Returns)). But more, smaller cells, means bigger error bars, which means more over-production, which means more markdowns.
 
 
 ## But Size Matters
 
-Anecdotal evidence from discussions with ladies is clear that that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did it, it would only be if the discount was sufficient was pay for the cost and/or effort to alter the clothes to make them fit. They are not going to _wear_ clothes that don't fit. 
-But  reality is worse. 
+Anecdotal evidence from discussions with women show it is clear that "fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did, it would only be if the discount was sufficient to pay for the cost and/or effort to alter the clothes to make them fit. They are not going to _wear_ clothes that don't fit. 
+But reality is worse. 
 They buy clothes that don't fit all the time.
-They pay full price for clothes that don't fit and then pay more to make it fit. "I paid $80 for prom dress for my daughter, and $120 for the alterations to make it fit."
+They pay full price for clothes that don't fit and then pay more to make them fit. "I paid $80 for prom dress for my daughter, and $120 for the alterations to make it fit."
 
-And it's not only fit. "I pay $40 to have the pockets removed from each pair of pants I buy", "I'd buy that dress if I could add a slit".
+And it's not only fit: "I pay $40 to have the pockets removed from each pair of pants I buy." "I'd buy that dress if I could add a slit."
 
 Therefore we have a customer set that craves uniqueness that is served by an industry optimized to one-size-fits (well, almost one size). 
 
-For a moment, let's pretend that the cost of manufacturing a garment is actually zero (rather than just just very close to zero). The first things that changes is accounting practice. Accountants like to take the cost of a product and add prorated SG&A and profit margin to get to the selling price,; it is not a good idea to scale up a from a zero cost to get to your selling price. You have to price the product to its _value_, not its manufacturing cost. Apple does not sell an iPhone based on what it costs to manufacture; Apple prices it at what the market will bear. 
-You have to design the product, and the development and manufacturing process,  to maximize the value, not minimize the cost.
+For a moment, let's pretend that the cost of manufacturing a garment is actually zero (rather than just just very close to zero). The first thing that changes is the accounting practice. Accountants like to take the cost of a product and add prorated SG&A and profit margin to get to the selling price. It is not a good idea to scale up a from a zero cost to get to your selling price. You have to price the product to its _value_, not its manufacturing cost. Apple does not sell an iPhone based on what it costs to manufacture; Apple prices it at what the market will bear. 
+You have to design the product, and the development and manufacturing process, to maximize the value, not minimize the cost.
 
-Is possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
+Is it possible to start a business based on the principle that your product will be priced five times higher than the current market, and cost two or three times more to manufacture? Yes: Starbucks.
 
 The market and the technology exists to do this for apparel. [The On Demand Business](Chapter-x-The-On-Demand-Business). If the industry doesn't do it, it is leaving money on the table.
-And by 'industry' I don't mean just the Brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
+And by 'industry' I don't mean just the big brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
 # FILE:[Value-in-the-Supply-Chain](Value-in-the-Supply-Chain) 
-I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments, or the construction of parts, such as a zipper, that are used in the construction of garments.
+I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments or the construction of parts, such as a zipper, that are used in the construction of garments.
 
 And then I got to understand that there is a long supply chain of value.
 
-Brands understand their customer and may sell the value of their Brand and might sell greater value if they went into the On-demand business. But the supply chain sells to the next step in the supply chain. The Ribbon guy has to sell the value of his ribbon to the zipper manufacturer, who has to sell the value of his zipper to the garment manufacturer, or may be the garment designer.
+Brands understand their customers and may sell the value of their brand, and they might sell greater value if they went into the On-Demand business. But the supply chain sells to the next step in the supply chain. The ribbon guy has to sell the value of his ribbon to the zipper manufacturer, who has to sell the value of his zipper to the garment manufacturer, or may be the garment designer.
 
-I even found the guy who manufacturers thread. In particular, thread that he claims has extra-ordinary value - carbon fiber-based thread. He sells to the guy who makes ribbon, who sells to the guy who makes zippers, who sell to the guy who makes garments, who sells to the customer.
+I even found the guy who manufacturers thread. In particular, he sells thread that he claims has extra-ordinary value - carbon fiber-based thread. He sells to the guy who makes ribbon, who sells to the guy who makes zippers, who sells to the guy who makes garments, who sells to the customer.
 
 I feel for the guy who makes carbon-fiber-based thread. I presume that his claims that the thread makes a better garment are correct and his skills in determining the right carbon content for a given application are valued. But it's not my job or my skills to determine the validity of his claims.
 
 I feel for him because the process of getting his value to be appreciated by, and therefore paid for by, the customer who benefits from it is so tortuous and indirect.
-Each step in the supply chain is guarded by someone who primary question will be "is it cheaper?". By someone whose connection to the customer's valuation of the benefit is only slightly less remote that the supplier, and who, honestly and reasonably, doesn't know, and will most likely not take the risk.
+Each step in the supply chain is guarded by someone whose primary question will be "Is it cheaper?", by someone whose connection to the customer's valuation of the benefit is only slightly less remote than the supplier, and who, honestly and reasonably, doesn't know and will most likely not take the risk.
 
-In this information world, we can do better. In the On-Demand Business we can connect the supplier directly with the consumer, taking out the risk, leaving the supplier and the consumer to strike a deal on the value vs cost.
+In this information world, we can do better. In the On-Demand Business we can connect the supplier directly with the consumer, taking out the risk, and leaving the supplier and the consumer to strike a deal on the value vs. cost.
 
 
 
@@ -941,149 +949,66 @@ That's a dream for many women, and a nightmare for the garment industry.
 
 **But they are the same problem.** The first one is simply the mathematical expression of the second problem. 
 
-It's a nightmare for the garment industry because it can't be done by their existing product development and manufacturing process. And it's worse than that, because it is just one example of how algorithms could be applied to the industry. Any good Software Engineer seeing the state of the industry,  could come up with dozens of algorithms that would change the industry - to make better products - what the customers want - or make products better - such as faster and more responsive to changing customer desires - what the industry must do to be more profitable.
+It's a nightmare for the garment industry because it can't be done by their existing product development and manufacturing process. And it's worse than that, because it is just one example of how algorithms could be applied to the industry. Any good software engineer seeing the state of the industry could come up with dozens of algorithms that would change the industry: to make better products - which is what the customers want; or to make products better - such as faster and more responsive to changing customer desires - which is what the industry must do to be more profitable.
 
 The technology that can deliver a dress customized to make a specific women look as attractive as possible (given that algorithm) is, of course, [On Demand Manufacturing](Chapter-5-The-OnPointManufacturing-Factory).
 
-If you are an incumbent in the industry, then may be the opportunity for your company is to be the creator and owner of that Billion Dollar App, assuming you beat the best Software Engineers that choose to tackle product industry problems, and assuming that this one turns out to be the right Billion Dollar app, and that it's the only one, or that you can keep up with all the Software Engineers that getting into new billion dollar apps.
+If you are an incumbent in the industry, then maybe the opportunity for your company is to be the creator and owner of that Billion Dollar App. Of course, that's assuming you beat the best software engineers that choose to tackle product industry problem... and that your app turns out to be the right Billion Dollar app... and that it's the only one, or at least that you can keep up with all the software engineers that are also getting into new billion dollar apps.
 
 Or you could be skeptical. 
 You might feel that garment industry problems aren't amenable to algorithms. 
-Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about them. 
+Your gut might tell you that the problem I described is impossible to solve; you don't need to worry about it. 
 You would have plenty of supporters for this view. 
-In fact, while [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that the majority of people beleive that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
-There's even consensus on what that exception is: it is "My Job". 
-Everyone feels other peoples job can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
+In fact, [surveys](https://youtu.be/y3uuX8Jtqxw?t=254) show that while the majority of people believe that almost everything will be done by robots and computers, they also are confident that there will be an exception. 
+There's even consensus on what that exception is: "My Job". 
+Everyone feels other people's jobs can be replaced by algorithms but _their_ job can't; it's too hard, too subtle, too something for a computer to do.  
 
-I have been assured, by professionals in the garment industry, who are absolutely certain that while a computer can win at Jeopardy, can drive a car with a large multiple of safety over a human driver, or a land a rover on Mars, 
-an algorithm will never be able to turn a pattern for Medium sized skirt into a Large sized skirt.
+I have been assured by professionals in the garment industry who are absolutely certain that while a computer can win at Jeopardy, drive a car with a large multiple of safety over a human driver, or land a rover on Mars, 
+an algorithm will never be able to turn a pattern for a medium-sized skirt into one for a large-sized skirt.
 
 >sidebar
 >## Attractive Math, Bi-lateral Symmetry, etc.
->If you think this problem can't be solved because "_attractive_" can't be defined in Math, you are wrong.
+>If you think this problem can't be solved because "_attractive_" can't be defined in math, you are wrong.
 >
->A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans >are much more predictable than that.
+>A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.
 >
->Humans have been subject to countless generations of [sexual selection](https://en.wikipedia.org/wiki/Sexual_selection), and we are pretty clear about what we consider "attractive" and, surprisingly, it is >"average". Not "normal", but "average". Most humans deviate from the average of many humans, but the average of many (even a relatively small number of) humans is what we consider attractive. 
+>Humans have been subject to countless generations of [sexual selection](https://en.wikipedia.org/wiki/Sexual_selection), and we are pretty clear about what we consider "attractive" and, surprisingly, it is "average". Not "normal", but "average". Most humans deviate from the average of many humans, but the average of many (or even a relatively small number of) humans is what we consider attractive.
+>
 >![average faces](http://1.bp.blogspot.com/-nVYbLa7aTyY/UlSmgq0hTmI/AAAAAAAABJo/ZMjFZ-_peTc/s320/average+male+faces.png)
+>
 >You can check this out for yourself [here](http://faceresearch.org/demos/average).
 >
 >The most obvious mathematical characteristic we look for is 
->[bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry)
+>[bilateral symmetry](https://en.wikipedia.org/wiki/Symmetry_in_biology#Bilateral_symmetry),
 >aka [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry).
 >
->This is clearly true not only of faces but bodies. Including the fact that "attractive" means symmetric, and that most humans aren't actually perfectly symmetric. Dressmakers and Tailors know this, and they >adjust clothing to create bilateral symmetry where it did not quite exist.
+>This is clearly true not only of faces but bodies, including the fact that "attractive" means symmetrical and that most humans aren't actually perfectly symmetric. Dressmakers and tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
 
 
 
-Or you may be comfortable with the position that it can be done, but it _wont_ be done.
+Or you may be comfortable with the position that it can be done, but it _won't_ be done.
 
-You are wrong. It can be done and it is being done. Your strategic choice to whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business left or a job.
+You are wrong. It can be done and it _is_ being done. Your strategic choice is whether to oppose it or lead it. You can be the bleeding edge, or the [early adopter](Early-Adopters), or just part of the herd that follows, as long as you don't become the Johnny-come-lately who is likely to find Johnny doesn't have a business or a job left.
 
+If you are not going to be Johnny-come-lately and you aren't going to bet your business on being the creator of all the billion dollar apps that will come along, your best bet is to make sure that you can take advantage of all that comes along that you might need.
 
-
-If you are not going to be Johnny-come-lately and you aren't going to bet your business on being the creator of all the Billion dollar apps that will come along, your best bet is to make sure that you can take advantage of all that come along that you might need.
-
-If you are going to be the Software Engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
+If you are going to be the software engineering company that makes the Billion Dollar Apps, or one of them, you are going to want as many ways for your algorithm to be exploited as possible.
 
 These two needs are the motivation for [Apps For Work](Apps-For-Work).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # FILE:[Utilization-of-Programming-Talent](Utilization-of-Programming-Talent) 
 
 The world has more programming talent than is being usefully deployed.
 
-Good programming talent should be seen as one the most valuable assets that humanity has. The key differentiation between humans and other animals is our brains. Good Software is brains on steroids. Good software multiplies the value of human thinking. For example, a programmer thinks though how to use NAND operations to perform a floating point multiplication and embodies that thinking in an algorithm, that then does floating-point multiplication trillions of times, without anyone else having to think it through. A programmer can figure out how to use a map to find the shortest  road journey between two points, and then millions of people don't have to.
+Good programming talent should be seen as one of the most valuable assets that humanity has. The key differentiation between humans and other animals is our brains. Good software is like our brains on steroids. Good software multiplies the value of human thinking. For example, a programmer thinks though how to use NAND operations to perform a floating point multiplication and embodies that thinking in an algorithm that then does floating-point multiplication trillions of times, without anyone else having to think it through. A programmer can figure out how to use a map to find the shortest road journey between two points, and then millions of people don't have to.
 
-A programmer can write code that will figure out that a certain pattern of small movements in stock prices often predicts a specific subsequent change, so that bankers can bet a billions dollars on that prediction and be right often enough so that his bank can snatch unearned profits out of the hands of another bank, and fail so rarely and so spectacularly the government will be  bail them out. 
+A programmer can write code that will figure out that a certain pattern of small movements in stock prices often predicts a specific subsequent change, so that a banker can bet a billions dollars on that prediction and be right often enough that his bank can snatch unearned profits out of the hands of another bank, and fail so rarely and so spectacularly that the government will bail them out. 
+
 _That's where the big money is for programmers, but how is that a useful deployment of programming talent?_
 
 Malware is often an incredible feat of programming, but how is that a useful deployment of programming talent?
 
-Yet we know from our own experience, and from the experiences of others, that deploying programming in garment industry is really hard, and have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for Software to be made to help the physical product industries, how better off would consumers be, how much better would the products be - better in fit to the customers needs, or more sustainable in the manufacturing, or resource consumption or better in ways that cannot be enumerated until somebody does it?
+And yet we know from our own experiences, and from the experiences of others, that deploying programming in the garment industry is really hard, and we have good reason to believe that other physical product industries are equally impenetrable. If we made it possible, or even easy, for software to be made to help the physical product industries, how much better off would consumers be? How much better off would the products be? Better fit, more in line with the customers needs, more sustainable in the manufacturing or resource consumption, or better in ways that cannot even be enumerated until somebody does it?
 
 
 
@@ -1168,168 +1093,166 @@ Yet we know from our own experience, and from the experiences of others, that de
 
 
 # FILE:[Getting-Paid-for-Software](Getting-Paid-for-Software) 
-I am older than software. At least I am older than the word 'software', if not the concept.
+I am older than software. At least, I am older than the word 'software', if not the concept.
 So I have the dubious benefit of having seen it all.
 
-It's a manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'Brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
+It's manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
 ![company values](http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg)
 
 But creating value and appropriating value are two different issues.
-The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found get people to play for it.
+The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found to get people to pay for it.
 
 
 ## Free
 In the beginning, software was free marketing support for hardware. Computers cost multiple millions of dollars and did (by today's standards) almost nothing. Programming was entirely specific to the computer being sold, and it was tossed in for free.
 
 ## Monopoly
-Then Lawyers fixed the problem. The Justice department thought IBM was getting too big for it's boots, and decided to create a market for software, by forcing IBM to charge for the software it provided. Since lawyers are experts at everything, including computers and market economics, it failed. But it created a handy, highly profitable, revenue stream for IBM that lasted longer than it's hardware profits: the software monopoly. For all practical purposes customer of IBM computer hardware had no choice but to buy the software, and as soon as he used that software to join with programming or data that ran his business, he had no choice but to continue paying for the IBM software.
+Then lawyers fixed the problem. The Justice Department thought IBM was getting too big for its boots, and decided to create a market for software by forcing IBM to charge for the software it provided. Since lawyers are experts at everything, including computers and market economics, it failed. But it created a handy, highly profitable revenue stream for IBM that lasted longer than its hardware profits: the software monopoly. For all practical purposes, a customer of IBM's computer hardware had no choice but to buy the software, and as soon as he used that software to join with the programming or data that ran his business, he had no choice but to continue paying for the IBM software.
 
-At one point in my career it was my job to explain to customers why we had increased the price of the software. The reasons we showed had the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. The real reason we put the price up was "because we can and you have no choice but to pay it". (This is the strategy discussed [here](The-Billion-Dollar-App)). Ironically IBM accidentally chose to make the charge for charging of software a monthly  licence charge (rental) rather than one-time-charge (purchase). It was "an accident" because they just copied what they were doing for Hardware (because "Hardware Mindset"). The irony is because IBM stopped renting hardware (see [how to screw your company and retire rich](How-to-screw-Your-Company-and-Retire) ) and learnt the hard way, before they did it to software (which was always second to hardware in IBM).
+At one point in my career it was my job to explain to customers why we had increased the price of the software. The reasons we showed included the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. But the real reason we put the price up was "because we can and you have no choice but to pay it". (This is the strategy discussed [here](The-Billion-Dollar-App)). Ironically, IBM accidentally chose to make the charge for the charging of software a monthly licence fee (rental) rather than one-time-charge (purchase). It was "an accident" because they just copied what they were doing for hardware (because of the "Hardware Mindset"). The irony is that IBM stopped renting hardware (see [how to screw your company and retire rich](How-to-screw-Your-Company-and-Retire) ) and learnt the hard way, before they did it to software (which was always second to hardware in IBM).
 
 ## Lock In
 "Lock In" is where the customer can't stop using your product. They are captive customers. This is the aspect of computing that the lawyers didn't get, and it works for software vendors even if they aren't hardware vendors.
 
-As soon as customer uses your software they are building an asset that they own, but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (btw "API"s aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things have existed for ages. If the Auto industry followed the lead, we would see cars advertised with slogans like "Now With Wheels").
+As soon as a customer starts using your software, they are building an asset that they own but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (By the way, "API's" aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things that have existed for ages. If the Auto industry followed their lead, we would see cars advertised with slogans like "Now With Wheels").
 
-Even they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property, but without your software they can't get at it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
+Even if they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property. But without your software they can't access it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
 
 ## Maintenance Fees
-Ah, but why it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which is just the software company equivalent to IBM's Monthly Licence Charge, but it works better (for the software company, not the customer). (Can you tell IBM was not a software company?).
+Ah, but why does it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which are just the software company equivalent to IBM's Monthly Licence Charge, though it works better (for the software company, not the customer). (Can you tell IBM was not a software company?)
 
 Under this trick, not only did the customer pay the software company a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". 
-The charge was typically a fixed percentage of the one time charge. 
-Not the one time charge that this customer paid, but the current list price. 
-Salesmen made full advantage of this, engaging in hard, but mock,  negotiations over the one time charge, ending with giving the customer a huge discount, because the software company made almost all of its money from the maintenance fees. 
-And there was no discussion to be had about the increase in the maintenance fees: it said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
+The charge was typically a fixed percentage of the one time charge. And not the one-time charge that this customer paid, but the current list price. 
+Salesmen made full advantage of this, engaging in hard - but mock - negotiations over the one-time charge, ending with giving the customer a huge discount because the software company made almost all of its money from the maintenance fees. 
+And there was no discussion to be had about the increase in the maintenance fees. It said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
 
 ![selling customers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ImjZdn_RecJ-9KNgZ6ZfNP0dTV-ogVloSFb0KlQsas5OeazJ)
 
 This was the entire strategy of Computer Associates. They bought up companies with locked-in customers and maintenance contracts, and screwed them.
 
-
 ... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
 
 ## Dongles
 Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
-(Notice that Software companies have a problem with other people pulling tricks that prevent software companies' tricks working)..
+(Notice that software companies have a problem with other people pulling tricks that prevent software companies' tricks working).
 
-When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than only big companies for thousands of dollars, pirating software flourished too.
+When the PC industry flourished and software became something that ordinary consumers bought for tens of dollars rather than something that only big companies bought for thousands of dollars, pirating software flourished too.
 
-This was the days of "Shrink-wrap" software. So-called because it came in a big box, mostly containing air, that was shrink wrapped in cellophane. [And a "manual", which, for younger readers,  is a dead-tree edition of a website]
+This was the days of "shrink-wrap" software, so-called because it came in a big box, mostly containing air, that was shrink wrapped in cellophane. (And a "manual", which, for younger readers, is a dead-tree edition of a website.)
 
-The industry became briefly infatuated with "Dongles". A dongle is a piece of hardware whose soles purpose that was required to be attached to your computer for the software to run. If it wasn't there, the software refused to work. This meant that you could not run a pirated copy of software without a dongle, and it was hard, expensive, and perhaps impossible, to copy the dongle, or at least harder than it was worth. 
+During this time, the industry became briefly infatuated with "dongles". A dongle is a piece of hardware whose soles purpose was that is was required to be attached to your computer for the software to run. If it wasn't there, the software refused to work. This meant that you could not run a pirated copy of software without a dongle, and it was hard, expensive, and perhaps impossible to copy the dongle, or at least harder than it was worth. 
 
-This worked ok for Shrink-wrap software since the dongle was included in the box. IT was unpopular with consumers for various reasons: it is an extra hassle, sometimes it didn't work, and why can I run my software (that I have paid for) on both of my computers?  It wasn't that great for software companies either: it was a cost, and it was not foul proof, more significantly it's not hacker proof since the dongle can be spoofed.
+This worked okay for shrink-wrap software since the dongle was included in the box. But it was unpopular with consumers for various reasons: it was an extra hassle, sometimes it didn't work, and why can't I run my software (that I have paid for) on both of my computers?  It wasn't that great for software companies either: it was a cost, it was not fool-proof, and more significantly it's not hacker-proof since the dongle can be spoofed.
 
-In the consumer shrinkage-wrap software business, dongles went out of fashion quickly, and well before The Internet, which would have wiped them out were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which Dongles are obviously not going to work.
+In the consumer shrink-wrap software business, dongles went out of fashion quickly and well before the Internet, which would have wiped them out instantly were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which dongles are obviously not going to work.
 
-Dongles are still popular with high-priced industry software - that is still in the process of discovering The Internet. Hardware-wise they are usually just USB attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing for example, the verification of a specific copy of a the software to work only with a specific instance of the dongle. The software companies believe they are fool proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of The Internet for this particular software product.
+Dongles are still popular with high-priced industry software - that is still in the process of discovering the Internet. Hardware-wise, they are usually just USB-attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing, for example, the verification of a specific copy of the software to work only with a specific instance of the dongle. The software companies believe they are fool-proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of the Internet for this particular software product.
 
 ## Open Source
-Before delving into the Software Tricks of The Internet, we should consider Open Source. The Open Source movement started a few years before The Internet became Big. This is not a coincidence because without open source the internet would unlikely to have become big, or at least not the Internet as we know it.
+Before delving into the 'Software Tricks of The Internet', we should consider Open Source. The Open Source movement started a few years before the Internet became Big. This is not a coincidence because without open source the Internet would not likely have become Big, or at least not as the Internet as we know it.
 
-The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the life style of humans.
+The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the lifestyle of humans.
 
 But why should the creators of this wealth be obliged to give their creation for free?
 
-Richard Stallman, one of the founders of the open source movement vigorously distinguishes between "free" as in "Free Beer" and "Free" as in "Free Speech". Or in French, between gratuite and liberte. He asserts that Open Source -- Free software - is free like free speech. 
-Programmers are at liberty to do what the like with it.
+Richard Stallman, one of the founders of the open source movement, vigorously distinguishes between "free" as in "Free Beer" and "free" as in "Free Speech". Or, in French, between gratuite and liberte. He asserts that Open Source -- free software - is free like free speech. 
+Programmers are at liberty to do what they like with it.
 He is right in theory, but he's not living in reality.
-In reality, open source software is free, as in free beer; you dont pay for it.
+In reality, open source software is free, as in free beer; you don't pay for it.
 
-So if you a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
+So if you are a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
 Services is the trick most commonly used by open source software companies.
 
 ## Services
 You get our software for free but you pay us for services to help you use it.
 
 This is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. 
-The trick incents the software company to write bad software. In a proper market the value of the software should standalone from the value of services.
+The trick incentivizes the software company to write bad software. In a proper market, the value of the software should standalone from the value of services.
 
 ## Advertising
-The early Internet was all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated in Apps and any form of information services.
+The early Internet is all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated to Apps and any form of information services.
 
 Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. 
 Poking people in the face with advertisements at any and every opportunity is a scourge on humanity. 
 It is most certainly not the way a valuable product should determine its value in the marketplace. 
 
 It is anti-market. 
-The consumer is paying a cost for the product he wants, but he does not know what that cost is before he pays it, and often not afterwards. 
-The cost of advertising is Attention and the costs associated with loosing that attention. 
-I have something I need to do or want to do, and I am not helped, and actively hurt by ,advertisement intentionally, and often successfully, distracting my attention to something else. 
+The consumer is paying a cost for the product he wants, but he does not fully know what that cost is before he pays it, and, often, not afterwards. 
+The cost of advertising is attention and the costs associated with losing that attention. 
+I have something I need to do or want to do and I am not helped, and am actively hurt by, advertisement intentionally and often successfully distracting my attention to something else. 
 I have a limited supply of attention; I value the resource. 
 Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
 
-The relative ability to steal peoples attention is certainly no way to establish the value of a software product.
+The relative ability to steal peoples' attention is certainly no way to establish the value of a software product.
 
-## You Are The Product, not the customer
+## You Are The Product, Not The Customer
 Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. 
 It is not a process where you buy something for the price that it is worth to you. 
-It is the company buying you for an undisclosed price, and selling selling you to whomever they can for whatever they can get.
+It is the company buying you for an undisclosed price, and selling you to whomever they can for whatever they can get.
 
 Facebook is a company worth hundreds of billions whose market value is built largely on its ability to sell the private property of the people dumb enough to entrust it to them. 
-It is analogous to a parking lot company whose small print says that your car becomes their property. Or if the Post Office opened your mail and sold off the contents. 
+It is analogous to a parking lot company whose small print says that your car becomes their property, or if the Post Office opened your mail and sold off the contents. 
 Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
+
 ![banks](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz219D5PsPwfkweC8kdL7A_1yJbA3EPTmcYzdTYmiaDZCpKWbAMw)
 
-Again, the price you pay for the use of FaceBook software has no bearing on the value you get.
+Again, the price you pay for the use of Facebook software has no bearing on the value you get.
 
 ## Freeware and Malware
 Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
 I put Freeware in the same group because you can't tell the difference.
 
-## Trialware, Limited Use, and Free for personal use
-Trialware is a half decent way of allowing the consumer to see the value of what they are getting before they pay for it.
+## Trialware, Limited Use, and Free for Personal Use
+Trialware is a half-decent way of allowing the consumer to see the value of what they are getting before they pay for it.
 
-It fails  for the consumer when the Trail version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). 
-Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce,  but also tends to cause price distortions and perverse incentives.
+It fails for the consumer when the trial version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). 
+Free for personal use (charged for commercial use), or any other form of customer set distinction is hard to enforce, but also tends to cause price distortions and perverse incentives.
 
 Customers who 'buy' into something 'for free', typically do not understand the costs. 
 They are surrendering to ransonware, because they are coming dependent. 
-No company has a business model that is "give all our products for free forever". 
+No company has a business model that is "give all our products away for free forever". 
 Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand. 
 For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the "free" level and what it will cost you when you do. Good luck.
 
 ## Subscriptions
-The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud, or on your computer in their format, and unless you keep paying us a subscription you can't get at it. Legal ransomware.
+The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud or on your computer in their format, and unless you keep paying them a subscription, you can't get at it. Legal ransomware.
 
-Intuit did this with Quicken for more than 20 years; a de facto subscription service but not called that. 
-Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same s, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). 
+Intuit did this with Quicken for more than 20 years - a de facto subscription service but not called that. 
+Every couple of years you had to pay 100% of the purchase price to get a product that is essentially the same as, but sometimes worse than, the previous version, just so that you can continue to download transactions from your bank (a service not provided by Intuit). 
 The consumer must keep paying Intuit for software they have already bought for a service provided for free by a bank. Legal ransomware. 
 
-Note that Quicken keeps your data in a impenetrable private binary format with no API, and crappy GUI-driven import/export functions. Sound familiar?
+Note that Quicken keeps your data in a impenetrable private binary format with no API and crappy GUI-driven import/export functions. Sound familiar?
 
-## A Proper market for Software
-It has been said that Black & Decker had an Ah Ah moment when they realized their customers don't want drills, they want holes, although I still haven't found the shelf of holes for sale in Home Depot.
+## A Proper Market For Software
+It has been said that Black & Decker had an "Ah Ah" moment when they realized their customers don't want drills, they want holes... although I still haven't found the shelf of holes for sale in Home Depot.
 
-Kirby stands in a bookstore and admires the structure integrity of the binding of a book.
+Kirby stands in a bookstore and admires the structural integrity of the binding of a book.
 
-Programmers admire the elegance of the structure of a program (or may be just how few characters it can be squashed into)
+Programmers admire the elegance of the structure of a program (or maybe just how few a characters it can be squashed into.)
 
 But normal people buy drills for the holes they make, books for the words they contain, and software for what it _does_.
 
-
-In particular, the consumer of software that helps make a better product, is buying the product, not the software. More specifically he is buying the added-value of the product that the software adds. 
+In particular, the consumer of a software that helps make a better product, is buying the product, not the software. More specifically, he is buying the added-value of the product that the software adds.
 That is the real measure of the value of the software. 
-A real market for software would display (ideally, literally) what the software does for that product, to the consumer who also sees the price for that value-add, and gives her the choice to buy or not.
+A real market for software would display (ideally, literally) what the software does for that product to the consumer who also sees the price for that value-add, and gives her the choice to buy it or not.
 
-I mean the consumer. 
+And by "her" I mean the consumer of the product. 
 Almost all software associated with product development is consumed by people in the development process, not the consumer of the product.
-The software sales pitch is probably to a procurement professional measured on keeping to budget, who must be convinced that the cost of the software will be handsomely returned, as increases product margin, by the use of it by some professional in the CAD/CAM. 
+The software sales pitch is probably to a procurement professional measured on keeping to budget, who must be convinced that the cost of the software will be handsomely returned, as it increases product margin, by the use of it by some professional in the CAD/CAM. 
 
-It likely that neither the procurement professional nor the CAD/CAM professional has heard the VP of Sales pulling her hair out because it takes 14 months to get a product from concept to the retail shelf, nor, even if they have, would be able to relate what the software did to but a tiny proportion of that 14 month cycle.
+It likely that neither the procurement professional nor the CAD/CAM professional has heard or seen the VP of Sales pulling her hair out because it takes 14 months to get a product from concept to the retail shelf, nor, even if they have, would they be able to relate what the software did to but a tiny proportion of that 14 month cycle.
 
-This is not only true of Software but also true of most of the supplies that go into the garment product. 
+This is not only true of software but also true of most of the supplies that go into the garment product. 
 See [The benefits to The Supply Chain](Benefits-to-The-Supply-Chain).
 
-But imagine instead that the Software presents it's results to the Lady who is buying the dress. "H_ere's is what you look like in the standard dress_" vs "_here is what you look like wearing the Pattern enhanced by our make-you-look-cute software_".
+But imagine instead that the software presents its results directly to the woman who is buying the dress. "_Here is what you look like in the standard dress_" vs "_Here is what you look like wearing the pattern enhanced by our make-you-look-cute software_".
 
-The question is not which one she is going to buy. It is how much more she it willing to pay. And 100% of extra goes to the software creator.
+The question is not which one she is going to buy; it is how much more she it willing to pay. And 100% of that extra goes to the software creator.
 
-No procurement officer risked his career. No Brand had to gamble on whether the software does what it claims, nor discount in its evaluation of the software the 90% of cases where it might not be perceived as working.
+No procurement officer risked his career. No brand had to gamble on whether the software does what it claims, nor discount in its evaluation of the software the 90% of cases where it might not be perceived as working.
 
-It was a straightforward bargain between the person who adds the value and the person who gets the benefit. 
+It is a straightforward bargain between the person who adds the value and the person who gets the benefit. 
 
 Like a market is supposed to be.
 
@@ -1557,17 +1480,19 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 >
 >IMHO = _In My Humble Opinion_ where "humble" is used in the internet sense of "I am being an arrogant prick".
 >
->My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look >at it from a different prospective, especially if armed with a pile of tools that might useful.
+>My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look
+>at it from a different prospective, especially if armed with a pile of tools that might useful.
 >
 >But the real reason is that I can't help it. I question everything. I wonder why I do that?
 
 What is wrong with the way that the industry designs clothes is that they don't design clothes.
 
-A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") that matches what the designer desires. 
+A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") that matches what the creative designer desires. 
 
-Depending on the pattern design software, she not may be even doing that. She may be defining pieces that if certain edges are folded over then they might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares about what to cut. Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
+Depending on the pattern design software she uses, she not may be even doing that. She may be defining pieces that if certain edges are folded over then they might be assembled into that 3D shape. She's doing this because she, and the software she is using, is serving the Colossus that only cares about what to cut. 
+Seam allowances - the parts that should be folded over - are of no interest to the colossus, they are just for the low-cost labor, and so they are an afterthought.
 
-But a little thought shows that it is the cutting line that should be the afterthought. Here is a piece I defined with appropriate size and shape - with the required wiggly edges to create the pleasing 3D effect. Now I want to manufacture it and since I have decided to join the edges together with sewing and not super-glue, I need some extra fabric for the seamstress to work with - the seam allowance added to the piece to get to the cut line.
+But a little thought shows that it is the cutting line that should be the afterthought. Here is a piece I defined with appropriate size and shape - with the required wiggly edges to create the pleasing 3D effect. Now I want to manufacture it and since I have decided to join the edges together with sewing and not super-glue, I need some extra fabric for the seamstress to work with - the seam allowance _added_ to the piece, to get to the cut line.
 
 But really the piece shouldn't be the starting point, either.
 
@@ -1576,9 +1501,11 @@ You can't build house without knowing where the nails and 2x4s go, but you don't
 The design of house gets turned into "where that nails and 2x4s go", not the other way around.
 
 An analogy for programmers: it is like you writing ones and zeroes and having a compiler turn it into Java. 
-Yes I know we have programs that can do that (why wouldn't we? - we are nerds), but that's not how we do programming.
+Yes, I know we have programs that can do that (why wouldn't we? - we are nerds), but that's not how we do programming.
 
-A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
+A designer of clothes should design clothes using a 3D representation of the clothes adjusting the 3D image to get the desired pleasing effect. The problem of determining the pieces and how to assemble them is job for a computer. 
+
+Since we know this can't be done, I have written a chapter on [how do it](How-to-write-Software-To-Design-Clothes-in-3D).
 
 
 
@@ -2703,16 +2630,16 @@ It's not Rocket Science. But it is Computer Science!
 # FILE:[Apps-For-Work](Apps-For-Work) 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
 
-Our technical objective is for third-party programming (which means any programmer) to be able to fill "gaps" (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be "dropped into " a system as easily as adding a App to a phone. "Apps for Work" to get work done just like Apps for phones get play done.
+Our technical objective is for third-party programming (which means any programmer) to be able to fill "gaps" (which means perform any part of the process) in the product design and manufacturing process, in a way that allows programming function to be "dropped into" a system as easily as adding a App to a phone. "Apps for Work" to get work done just like Apps for phones get play done.
 
-A technical approach is first to get "data" in to "programming space". This means that a programmer can spend his efforts on doing something useful with the data, and not on locating/accessing/acquiring the data. It means that the [ROI](Economics-of-Software) on that effort can be very much greater because the data available to work on is much greater. It means that "third party programming" could be widely available in a market, rather than necessarily custom provided for a narrow circumstance; it could mean custom programming for a narrow circumstance without cost of education or programming for details of the data used. "Third Party" does not necessarily mean "another company"; it could mean "another dept" or "someone who doesn't have a decade of learning a legacy or specialized data system".
+A technical approach is first to get "data" in to "programming space". This means that a programmer can spend his efforts on doing something useful with the data, and not on locating/accessing/acquiring the data. It means that the [ROI](Economics-of-Software) on that effort can be very much greater because the data available to work on is much greater. It means that "third party programming" could be widely available in a market, rather than necessarily custom provided for a narrow circumstance; it could mean custom programming for a narrow circumstance without cost of education or programming for details of the data used. "Third Party" does not necessarily mean "another company"; it could mean "another department" or "someone who doesn't have a decade of learning a legacy or specialized data system" (i.e any new hire).
 
 _get "data" in to "programming space"_ means getting "data" to be available a single API, which means a single program execution environment, for which we choose the JVM, because "run anywhere". That limits the programming language to languages compilable to JVM byte code, of which Java is the principle language, but there are dozens of others.
 
-We call this API the _**[Part Interface](The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
+We call this API the _**[Part Interface](Chapter-x-The-Part-Interface),**_ and it means the technically precise thing called a "`Java interface`". A program that uses the Part Interface is the functional part of a App For Work. 
 [An A4W file](Chapter-x-Apps-For-Work) is a file containing such a program.
 
-The intention of the [Part Interface](The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a PartObject, and it is made up of named sub-parts that are called Parts, which can be a PartObject, PartArray or a PartValue (a primitive such as a string, number, or boolean). and can be 
+The intention of the [Part Interface](Chapter-x-The-Part-Interface) is *not* to constrain the "data" that can be represented at the API. We do this using the accepted "Object" idea. (That everything can be represented as an "Object" which is really just a list of name/value pairs, whose values can be primitives, or Objects).  The Object in the Parts interface is called a Part, and it is made up of named sub-parts that are called Parts, which can be a Part, an array of Parts, or a primitive such as a string, number, or boolean.
 
 The next problem is to get "data" (created/changed/added by "program") to flow in the next part of the process. Since we have decided that all data is available "through the one API", the "output data" must be available through the same API. We do this by an "Object Wrapper".   The data is provided to a program as a Part Object. That programmer uses that data and changes and adds to it and presents that result as a Part object.  We say the program "wraps" the input Part object (or objects) to present the output as a Part Object. Clearly this can be repeated over and over again with different programs providing successive layers of "wrapping".
 
@@ -2726,95 +2653,10 @@ These programs might be rigid in what order things must be done, for two reasons
 2. It is accidentally impossible because of implementation decisions. For example, the output of A contains all the information that C needs, but C only accepts that information in the form that B outputs it.
 The intention of the Part interface is to eliminate the second case. It cannot, by definition, eliminate the first case.
 
-Note that getting data into and out of programming, and getting control to the program, is only part of the story. There's a largely separate story on "[how the programmer gets paid](How-To-Get-Paid)". And there's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
+Note that getting data into and out of programming, and getting control to the program, is only part of the story. 
+There's how programs understand semantics. Semantics is a potentially infinite hierarchy, that is opened up with the Parts interface, but not solved. The next part of that story is [Types and Schemas](Types-and-Schemas).
 
-	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+And there's a largely separate, but desperately important, story on "[how the programmer gets paid](How-To-Get-Paid)". 
 # FILE:[Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects) 
 ### Data files
 "Inter-operation" is traditionally defined as the interchange of information in a standardized data format - for example as a "file" or as a "wire format". In many cases implementations of such inter-operation are such that humans are necessarily involved in the process. A human must ask the source program to 'export' that file, must transport to to near the target program and ask the target program to 'import'.  Sometimes its possible to "automate" this human activity, and some systems are built with that automation intrinsically (You don't ask a Web Server to export an HTML and then ask a browser to import it - but that's what happens when you browse a webpage).
@@ -3357,44 +3199,68 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 # FILE:[How-To-Get-Paid](How-To-Get-Paid) 
 >sidebar 
 > ## tl;dr;
-> We use the fact that people expect to pay for physical products to pay for software that helps created the products.
+> We use the fact that people expect to pay for a physical products to pay for software that helped created that product.
 
-The internet has become the place for free stuff. There is an expectation that you can get everything you want without paying anything. 
+The Internet has become the place where stuff is free.
+There is an expectation that you can get everything you want without paying anything. 
 
 This is a problem for any product  that is essentially ones and zeros and that that can be copied for nothing and distributed to everybody.
 
-Companies that make things that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment. It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on [how good a trick they have](Getting-Paid-for-Software). 
+Companies that make products that are essentially ones and zeros have come up with all sorts of tricks to try and get a return on their investment.
+It is more than reasonable that they can get a return on their investment but it's not reasonable that it depends on [how good a trick they have](Getting-Paid-for-Software) rather than how good their product is. 
 
  
 
 ## The Solution
 The marketplace we are targeting creates an interesting opportunity for a merit based way of making money.
 
-Firstly it is assumes that you will be making money not just taking money. It's actually not difficult to make useful valuable software that is worth money the problem is appropriating some of that value so that you get a return on your investment. 
+Firstly it is assumes that you will be making money not just taking money.
+It's actually not difficult to make useful valuable software that is worth money the problem is appropriating some of that value so that you get a return on your investment. 
 
-So we are referring specifically to software that adds value to the design and specification of a physical product. Rather like the idea of a dongle we are going to tie appropriation of value of software to a physical thing except that the physical thing is not only actually useful it's actually the only thing that the customer wants.
+So we are referring specifically to software that _adds value_ to the design and specification of a _physical_ product. Rather like the idea of a dongle, we tie appropriation of value of software to a physical thing except that the physical thing is not only actually useful it's actually the only thing that the customer wants.
 
-The customer doesn't want your software the customer doesn't even want the designer that yourself for produces. the customer wants the dress or whatever it is that you're software has helped her create.
+The customer doesn't want your software. The customer doesn't even want the design that you software produces.
+The customer wants the dress or whatever it is that your software has helped her create.
 
-Not only is the dress ultimately the only thing of value the customer wants the customer actually value is it and does not expect it to be free. She is willing to pay money for it and expect to pay money for it.
+Not only is the dress ultimately the only thing of value the customer wants, the customer actually values
+it and does not expect it to be free. 
+She expects to pay money for it and is willing to pay money for it.
 
-So our way of you appropriating money for your software has these few steps.
+So our way of you appropriating money for your software has these few steps:
 
-During the course of going from the idea of a physical product 2 the physical manifestation any software that is involved in that process becomes part of an audit Trail. That software my also include in the audit Trail the identity of people who are involved in that process. Think for example of some software that assists a creative designer to capture her creation the audit Trail can maintain the fact that the creative software was used but also the fact that that particular designer contributed her expertise.
+During the course of going from the idea of a physical product to the physical manifestation any software that is involved in that process becomes part of an Audit Trail.
+That software may also include in the audit Trail the identity of people who are involved in that process.
+Think for example of some software that assists a creative designer to capture her creation. 
+The audit Trail can maintain the fact that the creative software was used but also the fact that that particular designer contributed her expertise.
 
-Secondly for any given piece of software we suppose the existence of some data that isn't required in the purchase or customisation process but is required for the physical manifestation of the product. Search data is liable to be unique 4 any given piece of software but the general example would be a visualization of a dress is different from the instructions for how to Cut & Sew the dress. The visualization May well be used in the retail purchasers decision process the instructions are only required for the manufacturing process. So assume that the latter are capped in a Secure Vault associated with the product that's being visualized but not accessible to the customer or anybody sneaky software.
+Secondly for any given piece of software we suppose the existence of some data that _isn't required_ in the purchase or customisation process but _is required_ for the physical manifestation of the product.
+Such data is liable to be unique for any given piece of software
+but the general example would be a visualization of a dress is different from the instructions for how to Cut & Sew the dress. 
+The visualization may well be used in the retail purchasers decision process,
+but the instructions are only required for the manufacturing process.
+So assume that the latter are kept in a Secure Vault associated with the product that's being visualized but not accessible to the customer or anybody's sneaky software.
 
-At some point you hope a retail customer will decide to buy a product into which your software has added value. At that point there is a Control process that takes the money and distributes it not only to The Entity that's going to manufacture the dress but also to each of the software contributors or there named operating in the process of creating the dress.
+At some point you hope a retail customer will decide to buy a product to which your software has added value.
+At that point there is a control process that takes the money and distributes it, not only to the entity that's going to manufacture the dress but also to each of the software contributors named in the process of creating the dress.
 
-The price of the product offered at a retail platform is the sum of the price ask for by each of the contributing elements including the retail platform itself the manufacturer all the software all of the operators of that software including both their costs and their desired profit share. Conceptually this could be as simple as thearithmetic some of dollar values or of percentages of the retail price, or as complications set of rules that it's programmers are capable of coming up with.
+The price of the product offered at a retail platform is the sum of the price ask for by each of the contributing elements including
+* the retail platform itself
+* the manufacturer all the software 
+* all of the operators of that software 
 
+including both their costs and their desired profit share. 
+
+Conceptually this could be as simple as the arithmetic sum of dollar values or of percentages of the retail price, or as complications set of rules that it's programmers are capable of coming up with.
 
 When combined with suitable open retail platforms such as those that would allow arbitrary software to offer alterations enhancements and changes to the product, so that it can run your software and offer and improved product at an enhanced price, this puts the direct value of the software directory in front of the person who should most value it and who can decide if the value is worth what is being offered.
 
-This strikes me as the most direct free market in software that could be made. You show the customer what you are software did how much you want for what it did and she decides whether it's worth it. 
-Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have. It doesn't guarantee you an income from your software but it gives you an opportunity to sell it.
+This strikes me as the most direct free market in software that could be made.
+You show the customer what you are software did how much you want for what it did and she decides whether it's worth it. 
+Your software sits right next to anybody else is software who can offer a better result or a lower price or something that the customer would prefer to have.
+It doesn't guarantee you an income from your software but it gives you an opportunity to sell it, if it is worth what you are asking for.
 
-In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system you can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
+In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system
+You can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
 # FILE:[Open-Product-Licence](Open-Product-Licence) 
 This is my pseudo-legalistic brain dump on what should be in the Open Product License (“OPL”). 
 
@@ -3554,11 +3420,11 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 The state of the art for designing in 3D is
 1. Design it in 2D
-2. Add the [Construction Information](Construction-Information) - that some one "just knows", because the 3D software doesn't "just know". It has to be added by humans.
+2. Add the [Construction Information](Construction-Information) - that some one "just knows", because the 3D software doesn't "just know", and it is not in the 2D patterns. It has to be added by humans.
 3. Draw it in 3D
-4. Throw the construction information away and have someone in manufacturing who "just knows" recreate it.
+4. Throw the construction information away and have someone in manufacturing, who "just knows", recreate it.
 
-If you dont like the result, go back to #1, rinse and repeat.
+If you don't like the result, go back to #1, _rinse and repeat_.
 
 Show a millenial a 3D picture of a dress, that she's wants to be a bit shorter, and she will stick her finger on the screen at hem, swipe her finger up and wonder why the hem doesn't move with her finger.
 
@@ -3573,32 +3439,37 @@ It isn't!
 
 The reasons given for why it is not done are:
 1. It is impossibly complicated to deduce the altered 2D patterns from the altered 3D shape.
-2. It takes too much computer power to rerender the 3D shape.
+2. It takes too much computer power to re-render the 3D shape in real-time.
 
 That's not how computers work. 
 It is analogous to saying that we can't do WYSIWYG editing of documents (making change directly to the image of a document with all it's fancy fonts, kerning, and other visual effects), because we cant figure out how to turn the user's movement of some pixels into the changes in the source document.
-And that we can't rerender the document with all it's fancy fonts, kerning, and visual effects at the speed that the user moves those pixels.
+And that we can't re-render the document with all it's fancy fonts, kerning, and visual effects at the speed that the user moves those pixels.
 
 Those facts are true, but we can do WYSIWYG editing of documents.
 
 The reason we can do it is that actions of the user do not move pixels. Actually they do not anything at all except send signals to software conveying the fact that user swiped her finger or moved the mouse (not thing on the screen, the thing in her hand). After that it is up to the software decide what that means.
 
-The software does not change the pixels and try to figure what that move implies to the document. It changes the document and then rerenders it to find how the change to the document changes the pixels.
+The software does not change the pixels and try to figure what that move implies to the document. It changes the document and then re-renders it to find how the change to the document changes the pixels.
 
 And it cheats. 
-It only rerenders the pixels you can see, or even just the pixels you are focused on. 
-And if all else fails, it changes what it renders to be something that it can render fast enough. 
 Humans are easily fooled. 
+It only re-renders the pixels you can see, or even just the pixels you are focused on. 
+And if all else fails, it changes what it renders to be something that it can render fast enough. 
+
 The software can catch up on the rest of the rendering while the human is looking at something else.
 
 You might ask "how does the programming know that the changes made to the 2D version of the dress are the changes that the user intended?"
 The answer is: it doesn't.
 
-The analogous question is how does the programming know that the users movement of the mouse (the thing in her hand) moves (with great precision) the thing on the screen the amount she intended. It doesn't. It just moves it a bit. If is not the amount she intended then she move it again,slower or faster, or in a difference direction. All of the precision is in the hand-eye coordination. The mouse hardware isn't very precise at all. 
+The analogous question is how does the programming know that the users movement of the mouse (the thing in her hand) moves (with great precision) the thing on the screen the amount she intended. It doesn't. It just moves it a bit. If is not the amount she intended then she move it again, slower or faster, or in a different direction. 
+All of the precision is in the hand-eye coordination. 
+The mouse hardware isn't very precise at all. 
 
 
 The computer will train the human to feed it what it wants, and long as it doesn't make the relationship between what the human does and what effect is too complicated for humans.
-What really helps though is predictability, which comes down repeatability. The same action gets the same result. Similar actions get similar results. 
+What really helps though is predictability, which comes down repeatability. 
+The same action gets the same result. 
+Similar actions get similar results.
 
 So, dear Programmer Reader, go do that for a dress, or rather a garment, or rather any `Part` that has 2D  pieces and Construction Information. Make your Billion dollars.
 
@@ -3718,29 +3589,35 @@ For programmers, this is actually how you write recursive solutions to problems.
 >1. _Assume that I have function F(n) to calculate N factorial_.
 >2. How can I use that? I can calculate N factorial as N*F(N-1).
 >3. Ergo: my function is  F(int N){return N*(N-1);}
->4. Now the edge cases: how do I get started and how do I stop. In the case starting is not a problem, but stopping is.
+>4. Now the edge cases: how do I get started and how do I stop. In this case starting is not a problem, but stopping is.
 >5. F(int N){return if(N<=1) return 1; else return N*(N-1);}
 >6. job done.
 
 
 For those who think this a joke, it isn't. In math it is "proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
 
-So, suppose the problem is solved. Every garment specification contains not only the geometry of the pieces but also the construction information. So it can be drawn in 3D or made into a garment without any additional information - without any human intervention.
+So, suppose the problem is solved. Every garment specification contains not only the 2D geometry of the pieces but also the construction information. So it can be drawn in 3D or made into a garment without any additional information - without any human intervention.
 
-And when the design is changed, the construction information is maintained or may be changed too.
+And when the design is changed, the construction information is maintained, or it may be changed too.
 How to do that is work for you programmers but it looks pretty straightforward.
 
 * Changing the size of a piece does not change the construction information. If I need to sew side A1 of piece A to side B1 of piece B, then I'm still going to need to do it if I make piece A smaller. But that side A1 and side B1 have to be the same length, so the programming can also know that size B1 needs to be smaller and so piece B needs to smaller.
     * Yes, Ms. Designer Reader, I understand that there are exceptions to these rules. For example, sometimes side A1 is not the same length as side B1. Perhaps several pieces are to be sewn to piece A along side A1, and B is just one of them. But that fact is already in the Construction Information, so the programming knows and can deal with it. 
 You might ask how did it get there. The answer is: we assumed we solved that problem.
 
-The harder cases are where the construction information has to changed. This would be when the designer decides to make non-sizing change to the design.
+The harder cases are where the construction information has to be changed.
+This would be when the designer decides to make non-sizing change to the design.
 
-* Suppose she wants to make a slit, or a dart, or a gather. Probably by picking an icon and dragging to the place she wants it on the dress. So the program adds the construction information for the slit, dart or gather into the construction information for the dress, because the slit, dart or gather came with construction information.
+* Suppose she wants to make a slit, or a dart, or a gather. Probably by picking an icon and dragging to the place she wants it on the dress.
+So the program adds the construction information for the slit, dart or gather into the construction information for the dress, because the slit, dart or gather came with construction information.
 
 * Suppose she wants to add a collar, or a belt, or a jacket. Not by adding individual pieces, but by picking them out of a library. They come with construction information too.
 
-* Suppose she want to add a new feature to the design. Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress. She uses the GUI to draw the wiggling line informing the software that the flat piece is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The designer pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result. The construction rule that the two pieces should be sewn back together along the new wiggly lines remains intact and correct.
+* Suppose she want to add a new feature to the design.
+Let's suppose she's the inventor of the Princess Seam, which is, basically, a wiggly line cut in the otherwise flat front of a dress.
+She uses the GUI to draw the wiggly line which informs the software that the flat piece is now cut into two pieces, and from which the software knows (or at least assumes as the default case) should be sewn back together. (i.e. it knows the new construction information). The designer pulls and pushes the wiggly line to draw the cloth into the body with concave curves and rounded with convex curves until she likes the appearance of the result.
+The construction rule that the two pieces should be sewn back together along the new wiggly lines remains intact and correct.
+* And exception cases would be provided by the human. I have made a cut in a piece, and I want the edges hemmed rather than (the default) sewn back together. I have now invented the slit. (An object that others might add to their design - construction information and all). 
 
 
 My assertion here is that given the construction information for garment is in the garment specification (in the `Part`), smart editing software should not have any great difficulty maintaining that the "invariant" that construction information is in the in the `Part`.
@@ -3767,17 +3644,17 @@ The problem is starting. [How do we get the egg into the chicken?](Getting-Start
 
 
 # FILE:[Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information) 
-Having solved the Construction Information problem we are left with "how to get started".
+Having [solved the Construction Information problem](How-to-fix-the-Construction-Information-Problem) we are left with "how to get started".
 
 Programmers will recognize this as the bootstrap problem.
 
 Non-programmers may wonder why programmers are obsessed with boots. What do you "reboot" a computer. When did you boot it in the first place? 
 
 The "boot" is a shortening of "bootstrap", and that comes from the expression "picking oneself up with your bootstraps". 
-Raising yourself into the air by pulling on your feet. Is does not work. It can't be done.
+Raising yourself into the air by pulling on your feet. It does not work. It can't be done.
 
-That's the bootstrap problem. Computers read zero and ones to tell it what to do, such read some bytes from a disk.
-Examples the bytes it might read and the ones and zeros that tell it what to do, such read some bytes from disk.
+That's the bootstrap problem. Computers read zero and ones to tell it what to do, such as read some bytes from a disk.
+Examples the bytes it might read and the ones and zeros that tell it what to do, such as read some bytes from disk.
 
 But how do we get the egg into the chicken?
 The answer is you use a small, simple, egg and you stuff it in by hand.
@@ -3794,7 +3671,7 @@ Actually that's not true any more, the Hardware contains a rather complicated eg
 
 3. All 3D software packages have a way to do this, because it is an essential part of getting the information necessary to draw the 2D patterns in 3D, and it is not in the 2D patterns.
 
-4. Instead of loosing that information, or keeping it in an inaccessible datastore, that information is stored in the `Part` in a canonical form, in an agreed schema, so that it is now available to any software the needs it.
+4. Instead of losing that information, or keeping it in an inaccessible datastore, that information is stored in the `Part` in a canonical form, in an agreed schema, so that it is now available to any software the needs it.
 
 Now we have the egg in the chicken, at least for a few chicken.
 
@@ -3802,15 +3679,14 @@ We also have software (the extension to Human Solution's Vidya, Gerber 3D, Browz
 
 A designer who uses one of those programs will, whether it is her goal or not, create more garments with Construction Information.
 
-When a designer creates a brand new design from scratch (ie, in real life, never), she has the option of starting with a garment (may be the Mother Dress, or owns derived from it, or ones derived from those, etc) that already has a ton of the hard done for her.
+When a designer creates a brand new design from scratch (ie, in real life, never[^never-from-scratch]), she has the option of starting with a garment (may be the Mother Dress, or ones derived from it, or ones derived from those, etc) that already has a ton of the hard done for her.
 
-> sidebar
->
->Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
->She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the >waistline he liked and a belt.
->So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
->and created Kirby's Lab Coat, "from Scratch". 
->That's how real life works.
+[^never-from-scratch]:
+Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
+She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the >waistline he liked and a belt.
+So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
+and created Kirby's Lab Coat, "from Scratch". 
+That's how real life works.
 
 
 And so we can bootstrap "Construction Information" into all garments.
@@ -3820,36 +3696,14 @@ There's one more trick.
 
 The construction information isn't that complicated.
 Much of it can be deduced by simple algorithms.
-Most of the human work done in providing the construction information to the 3D software is mindnumbingly obvious.
+Most of the human work done in providing the construction information to the 3D software is mind numbingly obvious.
 
 Most - but not all. 
 
 But given that we have 3D software package that accepts Parts with construction information and that draws the garment using that information, you could write an algorithm that calculates the construction information, feeds it to the 3D program, allows the human to see it, see that the algorithm got it 95% right, and she can fix the other 5%. 
-YOu dont have to write a GUI - just the algorithms and you would have have dozen programs you would work with, and hundreds of thousands of 2D patterns to feed on.
+You don't have to write a GUI - just the algorithms and you would have have dozen programs you would work with, and hundreds of thousands of 2D patterns to feed on.
 
 And when you have done that, you have leg up on writing the [billion dollar app](The-Billion-Dollar-App).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain) 
 This book talks a lot about the benefit to the Brands, and the benefits and threats to establish tool vendors, and benefits to software nerds.
 
@@ -4951,6 +4805,63 @@ Industry –
 
 
 
+# FILE:[The-choice-challenge](The-choice-challenge) 
+Choice is a two edged sword.
+
+It is Supermarket folklore that a consumer who sees only iceberg lettuce will not buy lettuce.
+
+Presented with many choices of Lettuce the same consumer will happily buy the iceberg.
+
+The consumer is not happy with hopson's choice.
+
+It is marketing folklore that you should always offer a small, medium, and large, even though that most people will buy medium. The purpose of small and large is not for people to buy it. It is for making people comfortable buying medium. They feel that small is being cheap and scrimpy, and large is extravagant. They are comfortable. And of course the product and the prices have been designed that way because people are easy to manipulate. No matter what the price and value for money for medium is, the price of small and the price of large is designed to make you feel good about the price of medium.
+
+The On-Demand Market will by its very nature generate vastly more choices. Choices can induce analysis paralysis. It is a problem facing Amazon. It will be worse for On Demand.
+
+The first thing we humans look for in complex choices is a taxonomy. We categorize things. 
+
+Early website search engines were human curated categorisation of websites. Here are a thousand, no a million, no maybe a billion web pages. How do I find the one I want? I look up the category that I want and the subcategory and so forth.
+
+The intrinsic problem of categorization is that 
+1. It's supposes to say the existence of a taxonomy.
+2. it supposes that the consumer knows where with in the taxonomy to find the thing that they're looking for.
+
+These forms of search engines were wiped out by Google. Just type something about what you're looking for and Google will take care of finding it.
+
+The most striking conclusion to draw from that is that regardless of the technology used to assist making the choice, you can make a _business worth hundreds of billions of dollars_ by finding one. 
+
+That's what it is like that in the on-demand world the chaotic Marketplace that generates will self-organize and that somebody's going to make a lot of money out of making apps for work that help people choose among the best choices.
+
+
+
+Just like websites, the on-demand garment industry will make products hard to categorize. It's very easy to start the categorization. The garmentis definitely either for a man or a woman. Or maybe it's unisex. Or for a dog. Or a baby. 
+
+And it can be definitely categorized by technical things. It's sleepwear. It's a gown. What do find the thing I'm looking for? Under women >> sleepwear >> gown. Or maybe it's gown >> sleepwear >> women. I am sure you have an absolute preference. The problem is: Does everybody else have the same preference?
+
+And you can categorize the dress by whether it says "shift dress" or a "princess seam dress". Not only does this present the problem of the customer knowing where it fits in the taxonomy, it also requires them to know what a 'shift dress' and a 'princess seam' means.
+
+And even you can get a known and acceptable taxonomy, what is the criteria that the customer is choosing between? 
+If GUI helps her choose between all the colors of 'shift dresses', it doesn't help if the color was the first criteria (because the wedding/school/uniform says it says to be red) and is choosing between a Shift Dress and  a Princess Seam dress, that are on remote leaves of your categorization.
+
+The Garment industry has one factor that maybe a great way out of this. 
+Many garments are chosen by what they look like. 
+In fact what they look like, particularly what they look like on the person who's going to wear them, is commonly the defining characteristic of the Preferred Choice.
+
+This creates a wonderful opportunity for the machine learning app for work. Show handful of garments presented as they look on the consumer, and allow her to indicate which ones are Little chooser to the one she wants and/or which ones she doesn't like. 
+
+Then present a different set of choices, that are more likely to be to be chosen. Repeat until the consumer buys something.
+
+The advantage of this mechanism that it does not rely on categorisation. Whether or not the set of all possible choices can be categorized becomes larger but your relevant.
+
+This app for work probably breaks down into several apps for work. 
+
+The core smarts might be the decision engine that produces the choices based on the previous choices of that consumer. This would probably be the back-end app for work, that could be used with many different front ends.
+
+Core component of the front end is the mechanism to present any given garment has it would appear on the consumer. That is to say customize to the consumers Avatar and presented with whatever interactivity or other smarts someone might invent.
+
+Front ends would focus on the user experience for making choices. Perhaps it is Tinder-like swiping left and right. Maybe it's point-and-click. Most likely it is a human interaction mechanism yet to be invented.
+
+And perhaps further back in the back end there is the entire internet of possibilities for garments that might be offered, or variations or customizations all of them such as fabric Library, or component Library four buttons or zippers or belts or collars, or Pockets or add ons to garments that have yet to be invented.
 # FILE:[Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory) 
 > Specifics about the factory
 
@@ -6717,7 +6628,7 @@ are also permitted)
 
 This is *why* the Part Interface is what it is.
 
-The `Part interface` is how programs deal with the Object content that's in an STP. Programs do not deal with an STP directly, other than being the object of `SaveAsSTP` and `OpenSTP`.
+The `Part interface` is how programs deal with the Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
 
 ### The first principle of the `Part Interface` is that:
 > Everything that is knowable about the Part can be obtained by recursive iteration, recursing to a non-iterable "primitive" and dealing with the non-iterable. Parts are required to "deal with" the same set of non-iterable primitives as exist in JSON: String, Number, boolean, and null
@@ -6758,6 +6669,101 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[The-Part-Interface---Details](The-Part-Interface---Details) 
+
+
+A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs. The `Part interface` is how programs deal with theat `Part` Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
+
+If you are a provider of data then your job is to present data at the `Part Interface`. If you are a consumer of data then your job is to read the data from the `Part Interface` (of a `Part` that you will be given as a parameter).
+
+If you are a provider of data _that can be changed_ then you should support the `MutablePart interface` (fixme, it is not a separate interface, should it be?), see [The Part Interface - changing a Part](The-Part-Interface---Changing-a-Part). If you are a function that changes a Part then you should use the `MutablePart interface`.
+
+
+* see [ValueTypes](ValueTypes)
+
+![Part Interface](images/PartInterface.png)
 
 
 
@@ -7053,192 +7059,6 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
-# FILE:[The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part) 
-The `MutablePart interface` should be supported by a Part creator if he wishes to allow a general purpose program to change the content of the Part. The `MutablePart interface` should be used by a general purpose program to change a Part. Such a program should be prepared to handle ImmutablePartException in case it is dealing with a Part that is not mutable, or not completely mutable. 
-
-Changing a Part is different from deriving a Part form an existing Part. The former actually changes teh Part; the latter makes it appear like a changed part. See [Writing a Part Wrapper](Writing-a-Part-Wrapper).
-
-Recall that a Part is a connection from a name to a ValueType and Value, and it is the Part's job to know where to get the value from. A Part is mutable if it allows the ValueType and Value to be set to a different ValueType and Value. This means that the new value is propagated back to the place where the value is kept.
-
-Where a Part's value is a collection of zero or more Parts as in the case of a PartObject or PartList, a Mutable Part may permit Parts to be added or removed from that collection.
-
-Our default implementations of PartObject and PartList permits a Part to be built using the MutablePart interface.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[The-Part-Interface---Details](The-Part-Interface---Details) 
-
-
-A `Part` is an `Object` (in the programming sense) that is normally known about by programmers and manipulated by programs. The `Part interface` is how programs deal with theat `Part` Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
-
-If you are a provider of data then your job is to present data at the `Part Interface`. If you are a consumer of data then your job is to read the data from the `Part Interface` (of a `Part` that you will be given as a parameter).
-
-If you are a provider of data _that can be changed_ then you should support the `MutablePart interface` (fixme, it is not a separate interface, should it be?), see [The Part Interface - changing a Part](The-Part-Interface---Changing-a-Part). If you are a function that changes a Part then you should use the `MutablePart interface`.
-
-
-* see [ValueTypes](ValueTypes)
-
-![Part Interface](images/PartInterface.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
 ### Optional Data changing Methods
 A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
@@ -7342,7 +7162,7 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 ## PartFromStructure
 
-This is designed to be useful when you know ("in your head") the content of a Part, you just need to write it done so that it appears as a `Part`
+This is designed to be useful when you know ("in your head") the content of a Part, you just need to write it down so that it appears as a `Part`
 
 This example creates a Part with name "my_address" that whose value is an object with name values 
 "street_address"="123 My St.", "city"="MyTown",   "state"="AL",  "priority"=1.
@@ -8752,108 +8572,29 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 ### JSON Types, Java Types and Classes, XML descriptors
 In JSON a "type" refers to the set of permitted leaf values: `null`, boolean (ie `true` and `false`), number, string, and the two JSON non-leaf types Objects and Arrays.
 
-Java could be said to have roughly the same thing, and uses the same term "Type" for it, but morphs (in ways that aren't technically described by "morph") into "Classes", including "generic Types", and Java blurs distinction between 'type' and 'class' and 'primitive', as well as the distinction between Intelligent Design and Evolution by trading off clean design with upward compatibility of language and/or JVM implementions.
+Java could be said to have roughly the same thing, and uses the same term "Type" for it, but morphs (in ways that aren't technically described by "morph") into "Classes", including "generic Types", and Java blurs distinction between 'type' and 'class' and 'primitive', as well as the distinction between Intelligent Design and Evolution by trading off clean design with upward compatibility of language and/or JVM implementations.
 
-In JSON and XML and many others, there is a concept of describing what a data item is or should be or must be, separate from what a data item actually is. The description is often called a "Schema".
+In JSON and XML and many others, there is a concept of a formal description what a data item is or should be or must be, separate from what a data item actually is. The description is often called a "Schema".
 
 And in all modern cases data descriptions are computer readable, and typically expressed in the language they describe (JSON Schemas are expressed in JSON), but not always (I'm looking at you "DTD").
 
 The general notion underlying all of this is that somewhat general purpose, useful, programs can be written when facts about the data can be understood from descriptions and do not have to be built in the programs. So that a single program has much greater applicability.
 
-But Schema's and Types tend to gravity to the extremes. "Type" tends to be "leaves", while "Schemas" tend to be a whole Tree.
+But Schema's and Types tend to gravitate to the extremes. "Type" tends to be "leaves", while "Schemas" tend to be a whole Tree.
 
 ### Modularity: Types at all levels
-The interests of modularity, and therefore the economics and practicality of written useful general purpose programs, are better served if the concept of data descriptions is stretched all the way from leaves to the whole tree so that every branch from truck to twig potentially has a modular "schema" of that section of the tree. This makes possible for a program that knows how to do intelligent things to that particular type of branch, without needing global knowledge of the tree.
+The interests of modularity, and therefore the economics and practicality of written useful general purpose programs, are better served if the concept of data descriptions is stretched all the way from leaves to the whole tree so that every branch from trunk to twig potentially has a modular "schema" of that section of the tree. This makes possible for a program that knows how to do intelligent things to that particular type of branch, without needing global knowledge of the tree.
 
 For example, suppose there exists a Schema for a "Sewn Product". An instance of a Part in that schema might be a Skirt. The schema includes pattern pieces (but, unlike a dxf file, not _just_ the pattern pieces) and the pattern pieces are expressed in 2D graphics elements. A program that does not understand a Sewn Product, can navigate the Sewn Product schema and locate parts designated as "graphics". There are obvious useful intelligent actions that the program can make, such as draw the graphics or allow a user to adjust the graphics by gestures that work on visual representation. This is much more useful than showing the numbers that make up the graphics, or allowing changes to the graphics by editing the numbers. That program can work on the graphics of a pattern piece inside a Skirt that this an instance of a sewn product, but it could equally well work on the graphics that represent the position of your desk and cadenza in you office.
 
 But there's more to a Sewn Product than pattern pieces. Consider a closure - such as a zipper - for example. A schema for a closure might occur within a Sewn Product schema, and a schema for graphics might occur with the schema for a closure. The graphics might represent the open and closed states of the closure, or maybe an animated gif of the opening and closing action. A program may understand "closure" or "Zipper" without having to understand "Sewn Product", or may be understands "multi-state" part with different graphics for each state and a "current state".
 
-This is a relatively simple example, but the same technological approach works for more complex problems. Imagine, for example, selling your new fancy zipper (aka Aqua Closure) installed in a wet suit to the US navy by showing a 3D photo-realistic movie of a performance of the aqua-closure when a driver drops in the sea from a life boat. Or imagine the day when your competitor can do it, but you can't.
+This is a relatively simple example, but the same technological approach works for more complex problems. Imagine, for example, selling your new fancy zipper (aka Aqua Closure) installed in a wetsuit to the US navy by showing a 3D photo-realistic movie of a performance of the aqua-closure when a driver drops in the sea from a lifeboat. 
+Or imagine the day when your competitor can do it, but you can't.
 
-The result of this that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore are more likely to come into existence.
+The result of this is that big problems get broken into smaller problems that are both easier to solve (cost less to make a solution), and have broader applicability (worth more, makes more money), and therefore better ROI and are more likely to come into existence.
 
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # FILE:[ValueTypes](ValueTypes) 
 A `Part` is an object that connects a `name` to a typed `value`. *`ValueType`* describes that type of the value.
@@ -10440,7 +10181,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 17:49:02 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 18:09:04 EDT 2018. Do not edit this page.
 1. [Home](Home)  (336 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
@@ -10463,8 +10204,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (69 words 0 FIXME)
 1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  (1854 words 0 FIXME)
 1. [Making-the-On-Demand-Business](Making-the-On-Demand-Business)  (2486 words 0 FIXME)
-1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (548 words 0 FIXME)
-1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (458 words 0 FIXME)
+1. [On-Demand-Manufacturing-Costs-More](On-Demand-Manufacturing-Costs-More)  (547 words 0 FIXME)
+1. [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)  (457 words 0 FIXME)
 1. [Introduction-To-The-On-Demand-Business](Introduction-To-The-On-Demand-Business)  (518 words 1 FIXME)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)  (224 words 0 FIXME)
 ## [Chapter-2-The-Solution](Chapter-2-The-Solution)  (283 words 0 FIXME)
@@ -10539,7 +10280,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
 ## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (625 words 0 FIXME)
 1. [Data-vs-Function](Data-vs-Function)  (541 words 0 FIXME)
-1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1066 words 0 FIXME)
+1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)  (1065 words 0 FIXME)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)  (227 words 2 FIXME)
 1. [Making-an-A4W-a-service](Making-an-A4W-a-service)  (223 words 1 FIXME)
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (140 words 0 FIXME)
@@ -10695,7 +10436,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 17:49:02 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct  5 18:09:04 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)

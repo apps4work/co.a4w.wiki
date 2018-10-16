@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Fri Oct  5 18:09:04 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Tue Oct 16 08:36:01 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -115,12 +115,12 @@
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)
 1. [The-Big-Problem](The-Big-Problem)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
+1. [The-choice-challenge](The-choice-challenge)
 1. [The-Digital-Product](The-Digital-Product)
 1. [The-Feedback-Loop](The-Feedback-Loop)
 1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
-1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)
