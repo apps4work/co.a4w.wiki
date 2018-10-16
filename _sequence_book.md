@@ -73,8 +73,8 @@ Breaking-the-Chain
 Why-we-Might-Succeed
 
 Chapter-x-The-Part-Interface
-The-Part-Interface---Overview
 The-Part-Interface---Principles
+The-Part-Interface---Overview
 The-Part-Interface---Details
 
 Traversing-a-Part

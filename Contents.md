@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct 16 08:36:01 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct 16 08:46:33 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (548 words 0 FIXME)
@@ -76,8 +76,8 @@
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1518 words 0 FIXME)
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (347 words 0 FIXME)
-1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
+1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)  (158 words 1 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
 1. [Mutability-of-Parts](Mutability-of-Parts)  (282 words 0 FIXME)

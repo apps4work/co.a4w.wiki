@@ -1,4 +1,4 @@
-Whole file automatically generated on Tue Oct 16 08:36:00 EDT 2018. Do not edit it
+Whole file automatically generated on Tue Oct 16 08:46:32 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -6487,6 +6487,133 @@ That does not, of itself, make it able to be programmed to understand any data b
 
 
 
+# FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
+
+This is *why* the Part Interface is what it is.
+
+The `Part interface` is how programs deal with the Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
+
+### The first principle of the `Part Interface` is that:
+> Everything that is knowable about the Part can be obtained by recursive iteration, recursing to a non-iterable "primitive" and dealing with the non-iterable. Parts are required to "deal with" the same set of non-iterable primitives as exist in JSON: String, Number, boolean, and null
+
+This ensures that the information content of a part can be handled without advanced knowledge of the content. It can, in particular , be "wrapped".
+
+> The forms of iteration are the same as in JSON - a sequence of name/value pairs (aka "Object"), and an ordered sequence of values (aka "Array")
+
+> Unlike JSON, the top of the Part hierarchy is required to be an Object (not a primitive or an Array) and that it is created with a name.
+> That has the consequence that an Array value in a object has a name. And we deem that name to be "inherited" by the elements of the array, including an element that is an Array. Therefore all Parts have names.
+
+### The second principle is that:
+> Program(mer)s may *choose* to "deal with" Objects that are present in the part hierarchy *as if* they were primitives, rather than accessing the Part's substructure than using the (required) iteration capability. A Part that is available this way is called a `SmartPrimitive`. This means that both a programmer chooses to make available a Part as an Java `Object`: (as well as a iterable Part), and that another programmer chooses to recognize and make use of it. It does not relieve the first programmer from providing a "iterable" way of accessing the Part, nor the second programmer from handling Parts that his code doesn't recognise using "iteration".
+
+This is enable the Parts interface to be used a practical real, live, programming interface, benefiting from exist and new smart functionality, and not simply as a data transfer pipe. It is analogous to the design of the Java programming language having primitive that are not Objects (int, boolean, double, etc) and sort-of-primitives that are also sort-of-objects (java.lang.String, Java.lang.Double), and blurring the distinction with auto-boxing (automatically converting between double and Double). It was a pragmatic programming/performance decision, compared to SmallTalk's more idealistic "everything is a pure Object".
+
+>Client programs (Objects that use the `Part interface`) have the means to find out what a `Part` is capable of doing so that they can treat it intelligently. This is defined by the ValueType.
+
+There is a well defined way of dealing with all the content of a part. see [Traversing a Part](Traversing-a-Part)
+
+
+### The Third design Principle is that
+> The interface should not impose burdens on the Part Implementer that would be unnecessarily inefficient in complex situations.
+For example, it may be expensive in elapsed time, computation resources or real money to perform certain operations. Such operations should only be performed when they are needed, and not as an accident to satisfy the interface requirements. To put it the other way around, it must possible for a Part Implementer that controls expensive operations to guard against unintended expense.
+
+1. Part interface enables, and implementations are encouraged to use, "lazy" evaluation. A "Lazy Part" holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can make the absence of a value without computing its value.
+```
+ if(part.part("x").value()==null) // this evaluates the value of x and then discards it
+
+ if(!part.has("x")) // this enables the part to implement 'has' without necessarily instantiating the value
+ 
+```       
+
+1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
+
+* see [The Part Interface - Details](The-Part-Interface---Details)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # FILE:[The-Part-Interface---Overview](The-Part-Interface---Overview) 
 This is the necessary and sufficient interface to make an Object be a
 Part.You should not write dependencies on any Part supporting any interface
@@ -6542,133 +6669,6 @@ later.
 
 array permits multiple values for the same name (An array with 0 and 1 value
 are also permitted)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[The-Part-Interface---Principles](The-Part-Interface---Principles) 
-
-This is *why* the Part Interface is what it is.
-
-The `Part interface` is how programs deal with the Object content that's in an A4W. Programs do not deal with an A4W directly, other than being the object of `SaveAsA4W` and `OpenA4W`.
-
-### The first principle of the `Part Interface` is that:
-> Everything that is knowable about the Part can be obtained by recursive iteration, recursing to a non-iterable "primitive" and dealing with the non-iterable. Parts are required to "deal with" the same set of non-iterable primitives as exist in JSON: String, Number, boolean, and null
-
-This ensures that the information content of a part can be handled without advanced knowledge of the content. It can, in particular , be "wrapped".
-
-> The forms of iteration are the same as in JSON - a sequence of name/value pairs (aka "Object"), and an ordered sequence of values (aka "Array")
-
-> Unlike JSON, the top of the Part hierarchy is required to be an Object (not a primitive or an Array) and that it is created with a name.
-> That has the consequence that an Array value in a object has a name. And we deem that name to be "inherited" by the elements of the array, including an element that is an Array. Therefore all Parts have names.
-
-### The second principle is that:
-> Program(mer)s may *choose* to "deal with" Objects that are present in the part hierarchy *as if* they were primitives, rather than accessing the Part's substructure than using the (required) iteration capability. A Part that is available this way is called a `SmartPrimitive`. This means that both a programmer chooses to make available a Part as an Java `Object`: (as well as a iterable Part), and that another programmer chooses to recognize and make use of it. It does not relieve the first programmer from providing a "iterable" way of accessing the Part, nor the second programmer from handling Parts that his code doesn't recognise using "iteration".
-
-This is enable the Parts interface to be used a practical real, live, programming interface, benefiting from exist and new smart functionality, and not simply as a data transfer pipe. It is analogous to the design of the Java programming language having primitive that are not Objects (int, boolean, double, etc) and sort-of-primitives that are also sort-of-objects (java.lang.String, Java.lang.Double), and blurring the distinction with auto-boxing (automatically converting between double and Double). It was a pragmatic programming/performance decision, compared to SmallTalk's more idealistic "everything is a pure Object".
-
->Client programs (Objects that use the `Part interface`) have the means to find out what a `Part` is capable of doing so that they can treat it intelligently. This is defined by the ValueType.
-
-There is a well defined way of dealing with all the content of a part. see [Traversing a Part](Traversing-a-Part)
-
-
-### The Third design Principle is that
-> The interface should not impose burdens on the Part Implementer that would be unnecessarily inefficient in complex situations.
-For example, it may be expensive in elapsed time, computation resources or real money to perform certain operations. Such operations should only be performed when they are needed, and not as an accident to satisfy the interface requirements. To put it the other way around, it must possible for a Part Implementer that controls expensive operations to guard against unintended expense.
-
-1. Part interface enables, and implementations are encouraged to use, "lazy" evaluation. A "Lazy Part" holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can make the absence of a value without computing its value.
-```
- if(part.part("x").value()==null) // this evaluates the value of x and then discards it
-
- if(!part.has("x")) // this enables the part to implement 'has' without necessarily instantiating the value
- 
-```       
-
-1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
-
-* see [The Part Interface - Details](The-Part-Interface---Details)
-
-
-
-
 
 
 
@@ -10181,25 +10181,25 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct  5 18:09:04 EDT 2018. Do not edit this page.
-1. [Home](Home)  (336 words 0 FIXME)
-## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1456 words 0 FIXME)
-## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (543 words 0 FIXME)
-## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (362 words 0 FIXME)
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct 16 08:36:01 EDT 2018. Do not edit this page.
+1. [Home](Home)  (335 words 0 FIXME)
+## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
+## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (548 words 0 FIXME)
+## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (430 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
-1. [The-Big-Problem](The-Big-Problem)  (721 words 0 FIXME)
-1. [How-Software-Works](How-Software-Works)  (1377 words 0 FIXME)
-1. [Hardware-mindset](Hardware-mindset)  (657 words 0 FIXME)
-1. [We-Can-Do-Better](We-Can-Do-Better)  (605 words 0 FIXME)
-1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (959 words 0 FIXME)
-1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (360 words 0 FIXME)
-1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (920 words 0 FIXME)
-1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (321 words 0 FIXME)
-1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (2970 words 0 FIXME)
+1. [The-Big-Problem](The-Big-Problem)  (727 words 0 FIXME)
+1. [How-Software-Works](How-Software-Works)  (1397 words 0 FIXME)
+1. [Hardware-mindset](Hardware-mindset)  (660 words 0 FIXME)
+1. [We-Can-Do-Better](We-Can-Do-Better)  (611 words 0 FIXME)
+1. [Leaving-Money-on-the-Table](Leaving-Money-on-the-Table)  (971 words 0 FIXME)
+1. [Value-in-the-Supply-Chain](Value-in-the-Supply-Chain)  (364 words 0 FIXME)
+1. [The-Billion-Dollar-App](The-Billion-Dollar-App)  (928 words 0 FIXME)
+1. [Utilization-of-Programming-Talent](Utilization-of-Programming-Talent)  (330 words 0 FIXME)
+1. [Getting-Paid-for-Software](Getting-Paid-for-Software)  (3005 words 0 FIXME)
 1. [Economics-of-Software](Economics-of-Software)  (840 words 0 FIXME)
 1. [Economics-of-Robots](Economics-of-Robots)  (433 words 0 FIXME)
-1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (486 words 0 FIXME)
+1. [IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way)  (489 words 0 FIXME)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)  (1076 words 0 FIXME)
 ## [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)  (69 words 0 FIXME)
 1. [Technology-Driven-Opportunity](Technology-Driven-Opportunity)  (1854 words 0 FIXME)
@@ -10214,18 +10214,18 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Algorithms](Algorithms)  (849 words 0 FIXME)
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)  (859 words 0 FIXME)
 1. [The-Digital-Product](The-Digital-Product)  (1353 words 0 FIXME)
-1. [Apps-For-Work](Apps-For-Work)  (877 words 0 FIXME)
+1. [Apps-For-Work](Apps-For-Work)  (881 words 0 FIXME)
 1. [Data-Files,-Programs,-Classes,-Objects](Data-Files,-Programs,-Classes,-Objects)  (705 words 0 FIXME)
 1. [Programming-System](Programming-System)  (451 words 0 FIXME)
 1. [Why-Java](Why-Java)  (495 words 0 FIXME)
 1. [The-Production-Process-diagram](The-Production-Process-diagram)  (1393 words 2 FIXME)
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1490 words 0 FIXME)
-1. [How-To-Get-Paid](How-To-Get-Paid)  (922 words 0 FIXME)
+1. [How-To-Get-Paid](How-To-Get-Paid)  (938 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (852 words 0 FIXME)
-1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (648 words 0 FIXME)
+1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (659 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
-1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (777 words 0 FIXME)
-1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (738 words 0 FIXME)
+1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (832 words 0 FIXME)
+1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (739 words 0 FIXME)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)  (731 words 0 FIXME)
 ## [Chapter-3-The-Project](Chapter-3-The-Project)  (93 words 0 FIXME)
 1. [Network-Effect](Network-Effect)  (391 words 0 FIXME)
@@ -10240,6 +10240,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Virtual-Scanners](Virtual-Scanners)  (259 words 0 FIXME)
 1. [Potential-Factory-Apps](Potential-Factory-Apps)  (199 words 1 FIXME)
 1. [Potential-Industry-Apps](Potential-Industry-Apps)  (398 words 1 FIXME)
+1. [The-choice-challenge](The-choice-challenge)  (926 words 0 FIXME)
 ## [Chapter-5-The-OnPointManufacturing-Factory](Chapter-5-The-OnPointManufacturing-Factory)  (21 words 1 FIXME)
 1. [On-Demand-Manufacturing-Factory](On-Demand-Manufacturing-Factory)  (256 words 2 FIXME)
 1. [The-RBT-System](The-RBT-System)  (1186 words 1 FIXME)
@@ -10260,10 +10261,9 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (347 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
+1. [The-Part-Interface---Details](The-Part-Interface---Details)  (158 words 1 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
 1. [Mutability-of-Parts](Mutability-of-Parts)  (282 words 0 FIXME)
-1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)  (217 words 0 FIXME)
-1. [The-Part-Interface---Details](The-Part-Interface---Details)  (158 words 1 FIXME)
 1. [Writing-a-Mutable-Part](Writing-a-Mutable-Part)  (153 words 1 FIXME)
 1. [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  (440 words 1 FIXME)
 1. [Writing-a-Part](Writing-a-Part)  (603 words 1 FIXME)
@@ -10275,7 +10275,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Function-Parts-and-Apps-For-Work](Function-Parts-and-Apps-For-Work)  (220 words 0 FIXME)
 1. [Instantiating-a-Part-Using-the-Part-Factory](Instantiating-a-Part-Using-the-Part-Factory)  (735 words 0 FIXME)
 1. [Remote-Parts-and-Remote-Functions](Remote-Parts-and-Remote-Functions)  (269 words 0 FIXME)
-1. [Types-and-Schemas](Types-and-Schemas)  (774 words 0 FIXME)
+1. [Types-and-Schemas](Types-and-Schemas)  (778 words 0 FIXME)
 1. [ValueTypes](ValueTypes)  (669 words 2 FIXME)
 1. [Technical-Characteristics-of-ValueType-objects](Technical-Characteristics-of-ValueType-objects)  (559 words 3 FIXME)
 ## [Chapter-x-Apps-For-Work](Chapter-x-Apps-For-Work)  (625 words 0 FIXME)
@@ -10436,7 +10436,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Fri Oct  5 18:09:04 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Tue Oct 16 08:36:01 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10553,12 +10553,12 @@ b.	Online
 1. [Tech-Packs,-STPs-and-Apps-For-Work](Tech-Packs,-STPs-and-Apps-For-Work)
 1. [The-Big-Problem](The-Big-Problem)
 1. [The-Billion-Dollar-App](The-Billion-Dollar-App)
+1. [The-choice-challenge](The-choice-challenge)
 1. [The-Digital-Product](The-Digital-Product)
 1. [The-Feedback-Loop](The-Feedback-Loop)
 1. [The-Garment-Industry](The-Garment-Industry)
 1. [The-Incumbent-Dilemma](The-Incumbent-Dilemma)
 1. [The-On-Demand-Sectors](The-On-Demand-Sectors)
-1. [The-Part-Interface---Changing-a-Part](The-Part-Interface---Changing-a-Part)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)
