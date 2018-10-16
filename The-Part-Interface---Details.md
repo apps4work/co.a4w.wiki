@@ -4,10 +4,6 @@ A `Part` is an `Object` (in the programming sense) that is normally known about 
 
 If you are a provider of data then your job is to present data at the `Part Interface`. If you are a consumer of data then your job is to read the data from the `Part Interface` (of a `Part` that you will be given as a parameter).
 
-If you are a provider of data _that can be changed_ then you should support the set, append, etc, methods of the Part Interface, see [The Part Interface - changing a Part](The-Part-Interface---Changing-a-Part). 
-
-* see [ValueTypes](ValueTypes)
-
 ![Part Interface](images/PartInterface.png)
 
 
