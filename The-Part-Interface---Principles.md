@@ -27,15 +27,12 @@ There is a well defined way of dealing with all the content of a part. see [Trav
 > The interface should not impose burdens on the Part Implementer that would be unnecessarily inefficient in complex situations.
 For example, it may be expensive in elapsed time, computation resources or real money to perform certain operations. Such operations should only be performed when they are needed, and not as an accident to satisfy the interface requirements. To put it the other way around, it must possible for a Part Implementer that controls expensive operations to guard against unintended expense.
 
-1. Part interface enables, and implementations are encouraged to use, "lazy" evaluation. A "Lazy Part" holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can make the absence of a value without computing its value.
-```
- if(part.part("x").value()==null) // this evaluates the value of x and then discards it
+1. Part interface enables, and implementations are encouraged to use, "lazy" evaluation. A "Lazy Part" holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can detect the absence of a value without computing its value.
+`if(part.part("x").value()==null)` evaluates the value of x and then discards it, whereas 
+` if(!part.has("x"))` enables the part to implement 'has' without necessarily instantiating the value.
+     
 
- if(!part.has("x")) // this enables the part to implement 'has' without necessarily instantiating the value
- 
-```       
-
-1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
+1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that the existence of all the members of the collection have been known.
 
 * see [The Part Interface - Details](The-Part-Interface---Details)
 
