@@ -3,7 +3,7 @@ The world has more programming talent than is being usefully deployed.
 
 Good programming talent should be seen as one of the most valuable assets that humanity has. The key differentiation between humans and other animals is our brains. Good software is like our brains on steroids. Good software multiplies the value of human thinking. For example, a programmer thinks though how to use NAND operations to perform a floating point multiplication and embodies that thinking in an algorithm that then does floating-point multiplication trillions of times, without anyone else having to think it through. A programmer can figure out how to use a map to find the shortest road journey between two points, and then millions of people don't have to.
 
-A programmer can write code that will figure out that a certain pattern of small movements in stock prices often predicts a specific subsequent change, so that a banker can bet a billions dollars on that prediction and be right often enough that his bank can snatch unearned profits out of the hands of another bank, and fail so rarely and so spectacularly that the government will bail them out. 
+[A programmer can write code](https://youtu.be/0eqqCwhPlyU?t=545) that will figure out that a certain pattern of small movements in stock prices often predicts a specific subsequent change, so that a banker can bet a billions dollars on that prediction and be right often enough that his bank can snatch unearned profits out of the hands of another bank, and fail so rarely and so spectacularly that the government will bail them out. 
 
 _That's where the big money is for programmers, but how is that a useful deployment of programming talent?_
 
