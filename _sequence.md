@@ -151,7 +151,7 @@ A4W-Managers
 
 co-a4w-create-A4wCreator
 
-Chapter-x-Thoughts,-Testimonials,-and-Criticisms
+Chapter-x-Thoughts-Testimonials-and-Criticisms
 
 
 Chapter-x-Autototes

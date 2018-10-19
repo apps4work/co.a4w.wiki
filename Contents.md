@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct 19 09:49:07 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct 19 09:59:33 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
 ## [Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers)  (433 words 0 FIXME)
@@ -103,7 +103,7 @@
 1. [Technical-details-for-A4W-registration](Technical-details-for-A4W-registration)  (140 words 0 FIXME)
 1. [A4W-Managers](A4W-Managers)  (317 words 1 FIXME)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)  (111 words 3 FIXME)
-## [Chapter-x-Thoughts,-Testimonials,-and-Criticisms](Chapter-x-Thoughts,-Testimonials,-and-Criticisms)  (32 words 1 FIXME)
+## [Chapter-x-Thoughts-Testimonials-and-Criticisms](Chapter-x-Thoughts-Testimonials-and-Criticisms)  (32 words 1 FIXME)
 ## [Chapter-x-Autototes](Chapter-x-Autototes)  (163 words 0 FIXME)
 1. [AGV-Problems](AGV-Problems)  (300 words 0 FIXME)
 1. [Autototes-Requirements](Autototes-Requirements)  (334 words 0 FIXME)
