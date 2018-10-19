@@ -1,4 +1,4 @@
-I am Dave Pullin and I am weird -- if only because I regard weird as a compliment.
+I am Dave Pullin and I am weird -- if only because I regard 'weird' as a compliment.
 
 I come from an unbroken lineage of ancestors, many of whom were farmers, including my father, and my siblings, and everybody I knew as a child.
 
