@@ -7,7 +7,7 @@
 >
 >But the real reason is that I can't help it. I question everything. I wonder why I do that?
 
-What is wrong with the way that the industry designs clothes is that they don't design clothes.
+What is wrong with the way that the industry designs clothes is that they don't design _**clothes**_.
 
 A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") that matches what the creative designer desires. 
 
