@@ -7,7 +7,7 @@ That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, o
 
 Consider this problem:
 >
-> Fit a dress pattern to a specific woman to make her look as attractive as possible.
+> _**Fit a dress**_ pattern to a specific woman to make her look as attractive as possible.
 >
 
 That's a dream for many women, and a nightmare for the garment industry.
