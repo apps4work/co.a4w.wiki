@@ -1,5 +1,6 @@
 Home
 Chapter-x-The-Story-in-One-Page
+Chapter-x-TL-DR-For-Software-Engineers
 
 
 Chapter-1-The-Problem
@@ -78,11 +79,12 @@ The-Part-Interface---Overview
 The-Part-Interface---Details
 
 Traversing-a-Part
+
+Writing-a-Part
+Writing-a-Part-From-Scratch
+Writing-a-Part-Wrapper
 Mutability-of-Parts
 Writing-a-Mutable-Part
-Writing-a-Part-From-Scratch
-Writing-a-Part
-Writing-a-Part-Wrapper
 
 JSON-and-the-Parts-Interface
 Exception-Handling
@@ -104,13 +106,6 @@ Technical-details-for-A4W-registration
 A4W-Managers
 
 Chapter-x-To-Do-List
-
-
-
-
-
-
-
 
 
 

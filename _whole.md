@@ -1,4 +1,4 @@
-Whole file automatically generated on Tue Oct 16 08:46:32 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct 19 09:23:28 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -172,72 +172,17 @@ There are the opportunities for software - for a [better utilization software ta
 [Garment specific](How-to-write-Software-To-Design-Clothes-in-3D), 
 or [general purpose](Priming-The-Pump), 
 into open physical product development where the generality of the Part Interface will make returns on investment across all industries.
-# FILE:[Chapter-x-To-Do-List](Chapter-x-To-Do-List) 
-To make it abundantly clear, we are asking you to do something.
+# FILE:[Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers) 
+Good software is potentially the most valuable creation of humankind. It is brains on steroids. But creating value is different from appropriating a fair share of the value created, and all the mechanisms used in the history of software rely on [tricks unrelated to the value of the software](Getting-Paid-for-Software). Consequently much of the big money for programmers in doing useless, anti-social, unproductive or illegal things. [The world has more programming talent than is being usefully deployed.](Utilization-of-Programming-Talent)
 
+I stumbled across a solution to these problems when I wandered into the physical product industry - specifically the garment industry. I found that the software is still at the "first level of technology deployment" - computers aiding humans to do better what they have always done: it is, literally, Computer Aided Design / Computer Aided Manufacturing. We have barely scratched the surface of what can be with algorithms in the physical product industry. 
 
-## If you have garment product data 
-(e.g. you are a brand or pattern company or design school)
+Computer __Controlled__ Manufacturing is the enabling technology for a complete new business opportunity - [**The On-Demand Business**](Chapter-x-The-On-Demand-Business), because does not depend on long runs of identical products for its cost efficiency or quality. It opens up the opportunity for smart algorithms to create specifications for better products - [better matched to the wants and needs of the consumer](The-Billion-Dollar-App) and therefore more highly valued. Specifications of products that can actually be manufactured, and for the algorithm creators to [appropriate value based on the increased value of the manufactured product](How-To-Get-Paid).
 
-1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
-    1. The ideal NVH is as a PartFromXXX() object
-    1. The easiest NVH is probably JSON, or XML
-    
-1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
+Having identified the opportunity , and how to get paid, we have broken down the technical inhibitors to the development of algorithms that add-value to physical product specifications into pragmatic feasible  chunks that exploit [the economics of software scaling and respect the diseconomies of software development](Economics-of-Software). The first step is abstracting the source, location and format of product data into a singular programming interface - [The Part Interface](Chapter-x-The-Part-Interface), executing in a [well-established, battle-tested, programming environment](Programming-System). The remaining steps - semantic comprehension - is tackle by [modularisation of Schemas and Types](Types-and-Schemas).
 
-## If you are a 2D tool provider (e.g. 2D design tools).
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+There is an invaluable feedback loop between those who own and use product specification data - the participants in the physical product creation design and manufacturing - and those who can provide algorithms that add-value to physical product specifications, but programming community typically has neither the knowledge nor contacts to get started, so we are [priming the pump](Priming-The-Pump) to get the [network effect](Network-Effect) started, and taunting you with some [specific tantalizing opportunities](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
-    1. The ideal NVH is as a PartFromYourStore() object
-    1. The easiest NVH is probably JSON, or XML
-   
-1. If possible, provide the schema describing the NVH that your software produces.
-    1. Ideally as a Part that implements PartSchema
-    1. As JSON conforming to the the JSON Schema Schema
-    1. Any computer readable form you have it
-    1. Any form you have it
-
-1. If your tool uses 2D patterns (e.g. design, nester), develop software that will accept patterns from Parts
-    1. Ideally as a PartToXXX(part) with a specified Schema.
-    1. As JSON or XML, with a specified Schema.
-
-1. Recruit one of your good customers (brands) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromYourStore form
-
-## If you are a 3D tool provider
-1. Develop software that will accept a Part containing 2D patterns, an avatar, and construction information, for 3D presentation
-2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
-1. Collaborate with Algorithm Writers on PartSchema for
-     1. Avatars
-     2. Construction information
-     3. 2D patterns
-  
-
-## If you make Open Source Software
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Develop a PartFunction that analyzes a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
-
-1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
-
-1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
-
-## If you are an Algorithm writer
-1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
-
-1. Collaborate with Tool Providers on PartSchema for
-     1. Avatars
-     2. Construction information
-     3. 2D patterns
-
-1. Develop, as PartFunctions, algorithms to add value to Parts
-     1. The Billion Dollar App (adjusts patterns to fit Avatar)
-     1. Propose Construction Information from 2D patterns
-     1. Supply Avatar as Part
-     1. Size Engine
- 
-## How It Comes Together: The Construction Information Project
-![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -1002,7 +947,7 @@ The world has more programming talent than is being usefully deployed.
 
 Good programming talent should be seen as one of the most valuable assets that humanity has. The key differentiation between humans and other animals is our brains. Good software is like our brains on steroids. Good software multiplies the value of human thinking. For example, a programmer thinks though how to use NAND operations to perform a floating point multiplication and embodies that thinking in an algorithm that then does floating-point multiplication trillions of times, without anyone else having to think it through. A programmer can figure out how to use a map to find the shortest road journey between two points, and then millions of people don't have to.
 
-A programmer can write code that will figure out that a certain pattern of small movements in stock prices often predicts a specific subsequent change, so that a banker can bet a billions dollars on that prediction and be right often enough that his bank can snatch unearned profits out of the hands of another bank, and fail so rarely and so spectacularly that the government will bail them out. 
+[A programmer can write code](https://youtu.be/0eqqCwhPlyU?t=545) that will figure out that a certain pattern of small movements in stock prices often predicts a specific subsequent change, so that a banker can bet a billions dollars on that prediction and be right often enough that his bank can snatch unearned profits out of the hands of another bank, and fail so rarely and so spectacularly that the government will bail them out. 
 
 _That's where the big money is for programmers, but how is that a useful deployment of programming talent?_
 
@@ -1485,7 +1430,7 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 >
 >But the real reason is that I can't help it. I question everything. I wonder why I do that?
 
-What is wrong with the way that the industry designs clothes is that they don't design clothes.
+What is wrong with the way that the industry designs clothes is that they don't design _**clothes**_.
 
 A technical pattern designer does not design clothes. She designs shapes of pieces of cloth that can be assembled (or might be able to be assembled) into a [3D shape](The-Role-Of-3D) (according some rules that may never have been defined, but someone "just knows") that matches what the creative designer desires. 
 
@@ -3417,6 +3362,7 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 # FILE:[How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D) 
 
+[IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
 The state of the art for designing in 3D is
 1. Design it in 2D
@@ -6517,15 +6463,12 @@ There is a well defined way of dealing with all the content of a part. see [Trav
 > The interface should not impose burdens on the Part Implementer that would be unnecessarily inefficient in complex situations.
 For example, it may be expensive in elapsed time, computation resources or real money to perform certain operations. Such operations should only be performed when they are needed, and not as an accident to satisfy the interface requirements. To put it the other way around, it must possible for a Part Implementer that controls expensive operations to guard against unintended expense.
 
-1. Part interface enables, and implementations are encouraged to use, "lazy" evaluation. A "Lazy Part" holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can make the absence of a value without computing its value.
-```
- if(part.part("x").value()==null) // this evaluates the value of x and then discards it
+1. Part interface enables, and implementations are encouraged to use, "lazy" evaluation. A "Lazy Part" holds a value but the Part need not determine what the value is until it is actually requested. A Part can make know what type of value it holds even if it is not evaluated. A Part can detect the absence of a value without computing its value.
+`if(part.part("x").value()==null)` evaluates the value of x and then discards it, whereas 
+` if(!part.has("x"))` enables the part to implement 'has' without necessarily instantiating the value.
+     
 
- if(!part.has("x")) // this enables the part to implement 'has' without necessarily instantiating the value
- 
-```       
-
-1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that all the members of the collection have been instantiated. 
+1. The Part interface returns iterables, not collections. Collections require the implementation of size() as a method on the Collection, which implies that the existence of all the members of the collection have been known.
 
 * see [The Part Interface - Details](The-Part-Interface---Details)
 
@@ -6758,11 +6701,6 @@ A `Part` is an `Object` (in the programming sense) that is normally known about 
 
 If you are a provider of data then your job is to present data at the `Part Interface`. If you are a consumer of data then your job is to read the data from the `Part Interface` (of a `Part` that you will be given as a parameter).
 
-If you are a provider of data _that can be changed_ then you should support the `MutablePart interface` (fixme, it is not a separate interface, should it be?), see [The Part Interface - changing a Part](The-Part-Interface---Changing-a-Part). If you are a function that changes a Part then you should use the `MutablePart interface`.
-
-
-* see [ValueTypes](ValueTypes)
-
 ![Part Interface](images/PartInterface.png)
 
 
@@ -6961,121 +6899,55 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
-# FILE:[Mutability-of-Parts](Mutability-of-Parts) 
-_Can a Part be changed?_
+# FILE:[Writing-a-Part](Writing-a-Part) 
+## How to Write a Part
+As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
 
-The `Part interface` includes methods that change the information stored in a Part.
+## Groups of methods
+### Required Data source Methods
+The purpose of the Part is to connect a name to a value of a particular type. Therefore the Part must implement 
+1. `.name()` What is your name?
+2. `.valueType()` What is the type of the value that the Part represents?
+3. `.value()` what is the value that the `Part` represents?
 
-If you use a standard implementation of a Part then it typically starts empty and you fill it up with information, so, obviously you need `public` methods to fill a Part up.
+There are no defaults for these methods. The `Part` must implement them. `.name()` is typically inherited from AbstractPart, in which case the requirement is a constructor that passes the name `super(name);`.
 
-If you write your own implementation of a Part, where and how it gets it's information from is entirely up to you.
+**All** of the remaining methods have defaults which delegate answering or performing to the `ValueType` object and typically do not need to be implemented (overridden) by a `Part`, unless the `Part` chooses to allow itself to be updated by a client program using the Part Interface. 
+See [Writing a Mutable Part](Writing-a-Mutable-Part).
 
-When you have filled up a part with information, you may choose whether a client program is allowed to change the content of the Part. If you permit changes, you return `true` to `isMutable`. If you do not permit changes, you throw `ImmutablePartException` if and when the client program issues a call that would require changes to the `Part`.
+### Information Methods
+These provide the client of the `Part` interface, with information to enable it to transverse the Part hierarchy.
+1. `.isEmpty()` - true if the Part has no value 
+2. `.isIterable()` - false if .parts() will yield zero parts. It is not an error for .parts() to return zero part even though isIterable() returned true; nor is it an error for the client program to issue .parts() even though isIterable() returns false;
+3. `.isPrimitive()` - true if the value returned by .value() and by value(part.valueType()) is a Object that carries all the information that the `Part` has. Therefore if .isPrimitive() and .isIterable(), the part is a SmartPart (SmartPrimitive? :fixme) so the client part has the choice of understanding the Part's information by understanding the object returned by .value() and by value(part.valueType()), **or** by iterating of .parts().  if .isPrimitive() is true but .isIterable() is false, then then client must understand the object returned by .value() and by value(part.valueType()). See [Traversing a Part](Traversing-a-Part).
+4. `.isMany()` - true if .parts() yields many parts with the same part name. This is the case for a PartArray.
+5. `.isMutablePart()` - false if the Part does not allows itself to be changed. The `Part` might return `true` but still throw ImmutablePartException for any update operation that it chooses not to permit.
 
-### Immutable `Part` vs Immutable `value`
-A `Part` is connection between a `name` and a `value` (of a particular `valueType`). Primitive valueTypes are intrinsically immutable. Consider parts "first_name->(String)Dave" and "weight->(Number)200". The String "Dave" and the number "200" are intrinsically immutable. You cannot change "Dave" into "John" or 200 into 100.  HOwever you may be able to point the name "first_name" to a different String and/or the name "weight" to a different number. **A `Part` is mutable if it allows you to point its name to a different value.**
+### Detailed data source methods
+These can typically be handled by the `default` for the method in the `Part interface` which delegates the function to the `ValueType`:
 
-A `value` may also be mutable. (non-smart)-Primitives are not. Smart-primitives, Arrays, and Objects are composed of primitives, and therefore are technically mutable, and choose to expose their mutability if they want to. Exposing mutable `values` and/or sharing mutable `values` has benefits, but also dangers.
+1. `.parts()` - return and iterator over the properties of the `Part`
 
-The immutability of a `value` can be determined by asking the valueType(). `part.valueType().isMutable()` is *not* the same as `part.isMutable()`.
+2. `.part(name)` - return a part that represents the named property, or an empty `Part` if it has no such property.
 
+## Types of Part
+1. [A Part that is created from scratch](Writing-a-Part-From-Scratch)
 
+1. A Part constructed from existing file or other static data source
 
+1. A Part constructed from dynamic data source
 
+3. A Part that is created by a Human
 
+2. A Part that adds value to an existing part
 
+5. A part created from other parts.
 
+These are not mutually exclusive. Many Parts might do many of these.
 
+The most generic form is a Part that is created from zero or more existing parts, possibly adding value to them, possibly at the direction of a human.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
-### Optional Data changing Methods
-A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
-
-1. `.set(valueType,value)` change the value type and value that `Part` represents. 
-
-The remainder of the method apply only if the `Part` permits subordinate parts, ie a PartObject and PartArray or a SmartPart. [fixme: would appendProperty(part), setProperty(part), etc be better naming?]
-
-2. `.append(part)`  adds the argument part as a subordinate property of the `Part`.
-
-2. `.set(part)`  replaces any existing property with the arguments parts name with the argument part as a subordinate property of the `Part`.
-
-2. `.remove(partname)`  remove any existing property with the argument partname.
-
-2. `.remove(partname)`  remove any existing property with the argument partname.
-
-2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
+see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
@@ -7378,136 +7250,6 @@ Press h to open a hovercard with more details.
 
 
 
-# FILE:[Writing-a-Part](Writing-a-Part) 
-## How to Write a Part
-As long as your `Part` `implements co.a4w.api.Part` then you can write your part any way you want. We provide code that makes it easy for various different needs. You can use the ways we provide, subclass or wrap the ways we provide,  you can take our code and change it it something that works for you, or you can write it from scratch. The only hard requirement is that you have to use `implements co.a4w.api.Part`.
-
-## Groups of methods
-### Required Data source Methods
-The purpose of the Part is to connect a name to a value of a particular type. Therefore the Part must implement 
-1. `.name()` What is your name?
-2. `.valueType()` What is the type of the value that the Part represents?
-3. `.value()` what is the value that the `Part` represents?
-
-There are no defaults for these methods. The `Part` must implement them. `.name()` is typically inherited from AbstractPart, in which case the requirement is a constructor that passes the name `super(name);`.
-
-**All** of the remaining methods have defaults which delegate answering or performing to the `ValueType` object and typically do not need to be implemented (overridden) by a `Part`, unless the `Part` chooses to allow itself to be updated by a client program using the Part Interface. 
-See [Writing a Mutable Part](Writing-a-Mutable-Part).
-
-### Information Methods
-These provide the client of the `Part` interface, with information to enable it to transverse the Part hierarchy.
-1. `.isEmpty()` - true if the Part has no value 
-2. `.isIterable()` - false if .parts() will yield zero parts. It is not an error for .parts() to return zero part even though isIterable() returned true; nor is it an error for the client program to issue .parts() even though isIterable() returns false;
-3. `.isPrimitive()` - true if the value returned by .value() and by value(part.valueType()) is a Object that carries all the information that the `Part` has. Therefore if .isPrimitive() and .isIterable(), the part is a SmartPart (SmartPrimitive? :fixme) so the client part has the choice of understanding the Part's information by understanding the object returned by .value() and by value(part.valueType()), **or** by iterating of .parts().  if .isPrimitive() is true but .isIterable() is false, then then client must understand the object returned by .value() and by value(part.valueType()). See [Traversing a Part](Traversing-a-Part).
-4. `.isMany()` - true if .parts() yields many parts with the same part name. This is the case for a PartArray.
-5. `.isMutablePart()` - false if the Part does not allows itself to be changed. The `Part` might return `true` but still throw ImmutablePartException for any update operation that it chooses not to permit.
-
-### Detailed data source methods
-These can typically be handled by the `default` for the method in the `Part interface` which delegates the function to the `ValueType`:
-
-1. `.parts()` - return and iterator over the properties of the `Part`
-
-2. `.part(name)` - return a part that represents the named property, or an empty `Part` if it has no such property.
-
-## Types of Part
-1. [A Part that is created from scratch](Writing-a-Part-From-Scratch)
-
-1. A Part constructed from existing file or other static data source
-
-1. A Part constructed from dynamic data source
-
-3. A Part that is created by a Human
-
-2. A Part that adds value to an existing part
-
-5. A part created from other parts.
-
-These are not mutually exclusive. Many Parts might do many of these.
-
-The most generic form is a Part that is created from zero or more existing parts, possibly adding value to them, possibly at the direction of a human.
-
-see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # FILE:[Writing-a-Part-Wrapper](Writing-a-Part-Wrapper) 
 
 A `Part Wrapper` adds value to (ie. changes!) an existing `Part` and  presents the result as a `Part`. It does not actually change the Part - it just makes it appear to have changed. See [Changing a Part](The-Part-Interface---Changing-a-Part) to actually change a Part (if the Part permits it). Wrapping a Part is possible whether or not the Part permits change.
@@ -7557,6 +7299,202 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 > May be that's what `Parts.wrappingIterable(wrapped_part, Part p -> new AreaWrapper(p));` does anyway?
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Mutability-of-Parts](Mutability-of-Parts) 
+_Can a Part be changed?_
+
+The `Part interface` includes methods that change the information stored in a Part.
+
+If you use a standard implementation of a Part then it typically starts empty and you fill it up with information, so, obviously you need `public` methods to fill a Part up.
+
+If you write your own implementation of a Part, where and how it gets it's information from is entirely up to you.
+
+When you have filled up a part with information, you may choose whether a client program is allowed to change the content of the Part. If you permit changes, you return `true` to `isMutable`. If you do not permit changes, you throw `ImmutablePartException` if and when the client program issues a call that would require changes to the `Part`.
+
+### Immutable `Part` vs Immutable `value`
+A `Part` is connection between a `name` and a `value` (of a particular `valueType`). Primitive valueTypes are intrinsically immutable. Consider parts "first_name->(String)Dave" and "weight->(Number)200". The String "Dave" and the number "200" are intrinsically immutable. You cannot change "Dave" into "John" or 200 into 100.  HOwever you may be able to point the name "first_name" to a different String and/or the name "weight" to a different number. **A `Part` is mutable if it allows you to point its name to a different value.**
+
+A `value` may also be mutable. (non-smart)-Primitives are not. Smart-primitives, Arrays, and Objects are composed of primitives, and therefore are technically mutable, and choose to expose their mutability if they want to. Exposing mutable `values` and/or sharing mutable `values` has benefits, but also dangers.
+
+The immutability of a `value` can be determined by asking the valueType(). `part.valueType().isMutable()` is *not* the same as `part.isMutable()`.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# FILE:[Writing-a-Mutable-Part](Writing-a-Mutable-Part) 
+### Optional Data changing Methods
+A `Part` can chose whether to allow clients of the `Part1 interface` to change the `Part`. If it does, then it should override the informational method `.isMutablePart()` to return `true`; and must override one or more of these methods to accept changes:
+
+1. `.set(valueType,value)` change the value type and value that `Part` represents. 
+
+The remainder of the method apply only if the `Part` permits subordinate parts, ie a PartObject and PartArray or a SmartPart. [fixme: would appendProperty(part), setProperty(part), etc be better naming?]
+
+2. `.append(part)`  adds the argument part as a subordinate property of the `Part`.
+
+2. `.set(part)`  replaces any existing property with the arguments parts name with the argument part as a subordinate property of the `Part`.
+
+2. `.remove(partname)`  remove any existing property with the argument partname.
+
+2. `.remove(partname)`  remove any existing property with the argument partname.
+
+2. `.remove(part)` removes any existing property with the argument that `equals(part)`.
 
 
 
@@ -10181,7 +10119,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct 16 08:36:01 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct 16 08:46:33 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (548 words 0 FIXME)
@@ -10259,8 +10197,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1518 words 0 FIXME)
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (347 words 0 FIXME)
-1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
+1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
 1. [The-Part-Interface---Details](The-Part-Interface---Details)  (158 words 1 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
 1. [Mutability-of-Parts](Mutability-of-Parts)  (282 words 0 FIXME)
@@ -10436,7 +10374,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Tue Oct 16 08:36:01 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Tue Oct 16 08:46:33 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -12938,3 +12876,69 @@ If neither party knows, it can't be done, and the question becomes can we detect
 
 
 
+# FILE:[Chapter-x-To-Do-List](Chapter-x-To-Do-List) 
+To make it abundantly clear, we are asking you to do something.
+
+
+## If you have garment product data 
+(e.g. you are a brand or pattern company or design school)
+
+1. Ask your tool provider to provide software that will take "a product" from it's proprietary store and render it as an NVH.
+    1. The ideal NVH is as a PartFromXXX() object
+    1. The easiest NVH is probably JSON, or XML
+    
+1. Provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromXXX form.
+
+## If you are a 2D tool provider (e.g. 2D design tools).
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop software that will take "a product" from your proprietary store and render it as an NVH.
+    1. The ideal NVH is as a PartFromYourStore() object
+    1. The easiest NVH is probably JSON, or XML
+   
+1. If possible, provide the schema describing the NVH that your software produces.
+    1. Ideally as a Part that implements PartSchema
+    1. As JSON conforming to the the JSON Schema Schema
+    1. Any computer readable form you have it
+    1. Any form you have it
+
+1. If your tool uses 2D patterns (e.g. design, nester), develop software that will accept patterns from Parts
+    1. Ideally as a PartToXXX(part) with a specified Schema.
+    1. As JSON or XML, with a specified Schema.
+
+1. Recruit one of your good customers (brands) who can be persuaded to provide us a library of non-commercially sensitive instances of your Products in either the JSON, or XML or PartFromYourStore form
+
+## If you are a 3D tool provider
+1. Develop software that will accept a Part containing 2D patterns, an avatar, and construction information, for 3D presentation
+2. Develop software that will produce from your proprietary store a Part with construction information gathered by your GUI.
+1. Collaborate with Algorithm Writers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D patterns
+  
+
+## If you make Open Source Software
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Develop a PartFunction that analyzes a library of Parts with the same schema and deduces a proposed Schema, in PartSchema form, and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts two Schemas, in PartSchema form, and deduces a transform (as a Part) and a GUI that conveniently allows a human to correct it.
+
+1. Develop a PartFunction that accepts a Part and a SchemaTransform, and returns the Part transformed into the target Schema.
+
+## If you are an Algorithm writer
+1. Review the technical documentation on The Part Interface and Apps For Work. Provide us with feedback and suggested changes to the content or presentation.
+
+1. Collaborate with Tool Providers on PartSchema for
+     1. Avatars
+     2. Construction information
+     3. 2D patterns
+
+1. Develop, as PartFunctions, algorithms to add value to Parts
+     1. The Billion Dollar App (adjusts patterns to fit Avatar)
+     1. Propose Construction Information from 2D patterns
+     1. Supply Avatar as Part
+     1. Size Engine
+ 
+## How It Comes Together: The Construction Information Project
+![images/3D-and-construction-info.png](images/3D-and-construction-info.png)    

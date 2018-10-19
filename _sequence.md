@@ -1,6 +1,7 @@
 Home
 Chapter-x-The-Story-in-One-Page
-Chapter-x-To-Do-List
+Chapter-x-TL-DR-For-Software-Engineers
+
 
 Chapter-1-The-Problem
 Our-Small-Problem
@@ -122,11 +123,12 @@ The-Part-Interface---Overview
 The-Part-Interface---Details
 
 Traversing-a-Part
+
+Writing-a-Part
+Writing-a-Part-From-Scratch
+Writing-a-Part-Wrapper
 Mutability-of-Parts
 Writing-a-Mutable-Part
-Writing-a-Part-From-Scratch
-Writing-a-Part
-Writing-a-Part-Wrapper
 
 JSON-and-the-Parts-Interface
 Exception-Handling
@@ -146,7 +148,9 @@ A4W-Technical-Structure
 Making-an-A4W-a-service
 Technical-details-for-A4W-registration
 A4W-Managers
+
 co-a4w-create-A4wCreator
+
 
 Chapter-x-Autototes
 AGV-Problems
@@ -201,6 +205,7 @@ Changing-Style-Size
 VDY-3D-file-parsing
 Converting-Measurements
 
+Chapter-x-To-Do-List
 
 
 
