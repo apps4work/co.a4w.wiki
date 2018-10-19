@@ -7,7 +7,7 @@ My mother describes my childhood, not in terms of my incessant inclination to ta
 Then I became weird by doing something normal. I went to university and got a degree. I was the first person in my family to do; it wasn't normal.  But for the son of a farmer who didn't finish grade school and a mother who was notoriously bottom of her class, I kinda hit the ball out the park. I went to one top universities in the world - Cambridge - joined the Cavendish Laboratary - one of the Physics departments in the world, and was top of my class in Theoretical Physics. 
 
 I feel a little like Forrest Gump. 
-I didn't know the weird looking guy I met on the stairs every day as a result of our synchonized coffee habit, but I recognized his picture in the Cambridge Evening News when he won a[rize. It was a foriegn prize, so it only made the back page. It was Brian Josephson and he'd won that year's Nobel Prize for Physics. 
+I didn't know the weird looking guy I met on the stairs every day as a result of our synchonized coffee habit, but I recognized his picture in the Cambridge Evening News when he won a prize. It was a foriegn prize, so it only made the back page. It was Brian Josephson and he'd won that year's Nobel Prize for Physics. 
 
 During my time at the Cavendish, the eight members of department became Nobel prize winners (and, ironically, none since that time!). 
 
