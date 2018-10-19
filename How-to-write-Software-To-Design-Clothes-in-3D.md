@@ -1,4 +1,5 @@
 
+[IMHO The Industry Garment designs clothes the Wrong Way](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
 The state of the art for designing in 3D is
 1. Design it in 2D
