@@ -1,1 +1,1 @@
-stuff
+Good software is potentially the most valuable creation of humankind. It is brains on steroids. But creating value is different from appropriating a fair share of the value created, and all the mechanisms used in the history of software rely on [tricks unrelated to the value of the software](Getting-Paid-for-Software). Consequently much of the big money for programmers in doing useless things. [The world has more programming talent than is being usefully deployed.](Utilization-of-Programming-Talent)
