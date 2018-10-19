@@ -8,5 +8,3 @@ Having identified the opportunity , and how to get paid, we have broken down the
 
 There is an invaluable feedback loop between those who own and use product specification data - the participants in the physical product creation design and manufacturing - and those who can provide algorithms that add-value to physical product specifications, but programming community typically has neither the knowledge nor contacts to get started, so we are [priming the pump](Priming-The-Pump) to get the [network effect](Network-Effect) started, and taunting you with some [specific tantalizing opportunities](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
 
-[The On-Demand Business will fuel, rather than replace](On-Demand-is-not-for-Everything) the traditional Long Run business.
-
