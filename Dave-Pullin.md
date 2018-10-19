@@ -9,9 +9,9 @@ Then I became weird by doing something normal. I went to university and got a de
 I feel a little like Forrest Gump. 
 I didn't know the weird looking guy I met on the stairs every day as a result of our synchonized coffee habit, but I recognized his picture in the Cambridge Evening News when he won a[rize. It was a foriegn prize, so it only made the back page. It was Brian Josephson and he'd won that year's Nobel Prize for Physics. 
 
-During my time at the Cavendish, the department got 8 new Nobel prize winners. (and, ironical, none since that time!). 
+During my time at the Cavendish, the eight members of department became Nobel prize winners (and, ironically, none since that time!). 
 
-I met the guy in a cafeteria whose lack of control over his arms made spaghetti a really bad choice of meal. I encountered him later in life when, as IBM UK's Director of Software I had programmers working on how he would control a computer when he lost remaining small ability to move a finger. They were developing cursor control based eye movements.
+I met the guy in a cafeteria whose lack of control over his arms made spaghetti a really bad choice of meal. I encountered him later in life when, as IBM UK's Director of Software I had programmers working on how he would control a computer when he lost remaining small ability to move a finger. They were developing cursor control based on eye movements.
 
 Stephen Hawking's predecessor as Lucasian Professor of Mathematics was, of course, Isaac Newton, so when the department boasts of the achievements of its alumni includes the discovery of Gravity, black holes, splitting the atom, and, interesting for my future career, the invention of computers - Charles Babbage.
 
@@ -19,9 +19,14 @@ Stephen Hawking's successor as Lucasian Professor of Mathematics was another stu
 
 More interestingly, as physics fan, I discovered the Richard's doctorate advisers were Wiener Heisenberg (of the "uncertainty principle" and P.A.M Dirac (his eponymous equation) and he worked with the famous names of Physics (Einstein etc).
 
->fixme
+So, under Richard's supervision, I acquired a PhD in a weird combination of economics, computer modelling, statistics and game theory, as a founder member of the Energy Research Group, described in the annals of Cambridge University's Cavendish Laboratory, as "weird for a physics department". 
 
-I am a software guy. I started as a programmer, worked my way through 'everything software': architecture and design, technical planning, management, product management, direct sales, channel sales, worldwide marketing, corporate strategy, director, VP, general business manager. And then I became a hands-on programmer again; because I remembered that I started in this industry because I like that making computers do things . As such I bring a fairly unusual perspective on problems - an executive point-of-view armed with a current detailed practical knowledge of the technology.
+Having spent most of my time as a PhD students making computers do clever things, I decided to become a programmer as a real job.
+
+I am a software guy. I started as a programmer, and then worked my way through 'everything software': architecture and design, technical planning, management, product management, direct sales, channel sales, worldwide marketing, corporate strategy, director, VP, general business manager. And then I became a hands-on programmer again; because I remembered that I started in this industry because I like that making computers do things . As such I bring a fairly unusual perspective on problems - an executive point-of-view armed with a current detailed practical knowledge of the technology that we can use to solve real world problems effectively and pragmatically.
 
 I have a starred first-class honors degree in Theoretical Physics from Cambridge University, and MA, and a PhD in a weird combination of economics, computer modelling, statistics and game theory, as a founder member of the Energy Research Group, described in the annals of Cambridge University's Cavendish Laboratory, as "weird for a physics department". 
+
+In my spare time I oversee the operation of a few horse farms run by my daughters, provide technology consultancy for a few small companies, and move dirt.
+
 
