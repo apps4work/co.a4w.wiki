@@ -1,4 +1,4 @@
-Whole file automatically generated on Fri Oct 19 09:23:28 EDT 2018. Do not edit it
+Whole file automatically generated on Fri Oct 19 09:49:07 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -175,14 +175,15 @@ into open physical product development where the generality of the Part Interfac
 # FILE:[Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers) 
 Good software is potentially the most valuable creation of humankind. It is brains on steroids. But creating value is different from appropriating a fair share of the value created, and all the mechanisms used in the history of software rely on [tricks unrelated to the value of the software](Getting-Paid-for-Software). Consequently much of the big money for programmers in doing useless, anti-social, unproductive or illegal things. [The world has more programming talent than is being usefully deployed.](Utilization-of-Programming-Talent)
 
-I stumbled across a solution to these problems when I wandered into the physical product industry - specifically the garment industry. I found that the software is still at the "first level of technology deployment" - computers aiding humans to do better what they have always done: it is, literally, Computer Aided Design / Computer Aided Manufacturing. We have barely scratched the surface of what can be with algorithms in the physical product industry. 
+I stumbled across a solution to these problems when I wandered into the physical product industry - specifically the garment industry. I found that the software is still at the "first level of technology deployment" - computers aiding humans to do better what they have always done: it is, literally, Computer Aided Design / Computer Aided Manufacturing. We have barely scratched the surface of what can be achieved with algorithms applied to the physical product industry. 
 
-Computer __Controlled__ Manufacturing is the enabling technology for a complete new business opportunity - [**The On-Demand Business**](Chapter-x-The-On-Demand-Business), because does not depend on long runs of identical products for its cost efficiency or quality. It opens up the opportunity for smart algorithms to create specifications for better products - [better matched to the wants and needs of the consumer](The-Billion-Dollar-App) and therefore more highly valued. Specifications of products that can actually be manufactured, and for the algorithm creators to [appropriate value based on the increased value of the manufactured product](How-To-Get-Paid).
+Computer __Controlled__ Manufacturing is the enabling technology for a complete new business opportunity - [**The On-Demand Business**](Chapter-x-The-On-Demand-Business), because does not depend on long runs of identical products for its cost efficiency or quality. It opens up the opportunity for smart algorithms to create specifications for better products - [better matched to the wants and needs of the consumer](The-Billion-Dollar-App) and therefore more highly valued. Specifications of products that can actually be manufactured, and for the algorithm creators to [get paid based on the increased value of the manufactured product](How-To-Get-Paid).
 
-Having identified the opportunity , and how to get paid, we have broken down the technical inhibitors to the development of algorithms that add-value to physical product specifications into pragmatic feasible  chunks that exploit [the economics of software scaling and respect the diseconomies of software development](Economics-of-Software). The first step is abstracting the source, location and format of product data into a singular programming interface - [The Part Interface](Chapter-x-The-Part-Interface), executing in a [well-established, battle-tested, programming environment](Programming-System). The remaining steps - semantic comprehension - is tackle by [modularisation of Schemas and Types](Types-and-Schemas).
+Having identified the opportunity , and how to get paid, we have broken down the technical inhibitors into pragmatic feasible  chunks that exploit [the economics of software scaling and respect the diseconomies of software development](Economics-of-Software). This requires no invention; merely the application of normal software practices and established programming technology. The first step is abstracting the source, location and format of product data into a singular programming interface - [The Part Interface](Chapter-x-The-Part-Interface), executing in a [well-established, battle-tested, universally available, programming environment](Programming-System). The remaining steps - semantic comprehension - are tackled by [modularisation of Schemas and Types](Types-and-Schemas).
 
-There is an invaluable feedback loop between those who own and use product specification data - the participants in the physical product creation design and manufacturing - and those who can provide algorithms that add-value to physical product specifications, but programming community typically has neither the knowledge nor contacts to get started, so we are [priming the pump](Priming-The-Pump) to get the [network effect](Network-Effect) started, and taunting you with some [specific tantalizing opportunities](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way).
+The invaluable feedback loop between those who own and use product specification data - the participants in the physical product creation design and manufacturing - and those who can provide algorithms that add-value to physical product specifications has a tough time getting started because the programming community typically has neither the knowledge nor contacts to get started, so we are [priming the pump](Priming-The-Pump) to facilitate the [network effect](Network-Effect), and taunting you with some [specific tantalizing opportunities](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) and, perhaps, [The Billion Dollar App](The-Billion-Dollar-App).
 
+And if you are ready to play ball, [we have a to-do list for you](Chapter-x-To-Do-List).
 # FILE:[Chapter-1-The-Problem](Chapter-1-The-Problem) 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but [a big problem for us](Our-Small-Problem).
 We cobbled together a solution, while wondering why everyone else in Automated Manufacturing wasn't having the same problem.
@@ -881,13 +882,13 @@ In this information world, we can do better. In the On-Demand Business we can co
 
 Consider this problem (and bear with me if this makes no sense to you):
 
-> Create an algorithm that given an fine-grained irregular polyhedron, and a large grain more regular polyhedron obeying certain specified geometric rules, such as bilateral symmetry, adjusts the latter such that the latter encloses the former, maintaining those rules as invariants.
+> _**Create an algorithm**_ that, given an fine-grained irregular polyhedron and a large grain more regular polyhedron obeying certain specified geometric rules (such as bilateral symmetry), adjusts the latter such that it encloses the former, maintaining those rules as invariants.
 
 That's a wet-dream for the nerdiest nerd, that he might solve as a PhD thesis, or just to show off on Reddit r/DataIsBeautiful. It is harder that solving Tic-Tac-Toe and easier than an algorithm that beats Grand-masters at Chess (which is old-hat). It is quite soluble for a good programmer who knows his geometry.
 
 Consider this problem:
 >
-> Fit a dress pattern to a specific woman to make her look as attractive as possible.
+> _**Fit a dress**_ pattern to a specific woman to make her look as attractive as possible.
 >
 
 That's a dream for many women, and a nightmare for the garment industry.
@@ -9515,7 +9516,10 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
-# FILE:[Chapter-x-Autototes](Chapter-x-Autototes) 
+# FILE:[Chapter-x-Thoughts,-Testimonials,-and-Criticisms](Chapter-x-Thoughts,-Testimonials,-and-Criticisms) 
+We invited participants in the audiences for this book to read the drafts and to contribute their "Thoughts, Testimonials, and Criticisms" - no holds barred. This is what they said.
+
+> fixme # FILE:[Chapter-x-Autototes](Chapter-x-Autototes) 
 Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
 
 The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle ("AGV" ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
@@ -10119,10 +10123,10 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Tue Oct 16 08:46:33 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct 19 09:23:28 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
-## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (548 words 0 FIXME)
+## [Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers)  (400 words 0 FIXME)
 ## [Chapter-1-The-Problem](Chapter-1-The-Problem)  (430 words 0 FIXME)
 1. [Our-Small-Problem](Our-Small-Problem)  (786 words 0 FIXME)
 1. [The-Picking-Problem](The-Picking-Problem)  (1092 words 0 FIXME)
@@ -10160,7 +10164,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Canonicalization-of-Data](Canonicalization-of-Data)  (1490 words 0 FIXME)
 1. [How-To-Get-Paid](How-To-Get-Paid)  (938 words 0 FIXME)
 1. [Open-Product-Licence](Open-Product-Licence)  (852 words 0 FIXME)
-1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (659 words 0 FIXME)
+1. [How-to-write-Software-To-Design-Clothes-in-3D](How-to-write-Software-To-Design-Clothes-in-3D)  (668 words 0 FIXME)
 1. [Construction-Information](Construction-Information)  (1429 words 0 FIXME)
 1. [How-to-fix-the-Construction-Information-Problem](How-to-fix-the-Construction-Information-Problem)  (832 words 0 FIXME)
 1. [Getting-Started-with-Construction-Information](Getting-Started-with-Construction-Information)  (739 words 0 FIXME)
@@ -10197,15 +10201,15 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Lightning-Source-–-Ingram-Content](Lightning-Source-–-Ingram-Content)  (723 words 0 FIXME)
 1. [Misunderstanding-Book-Returns](Misunderstanding-Book-Returns)  (1518 words 0 FIXME)
 ## [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)  (347 words 0 FIXME)
-1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (689 words 0 FIXME)
+1. [The-Part-Interface---Principles](The-Part-Interface---Principles)  (688 words 0 FIXME)
 1. [The-Part-Interface---Overview](The-Part-Interface---Overview)  (328 words 0 FIXME)
-1. [The-Part-Interface---Details](The-Part-Interface---Details)  (158 words 1 FIXME)
+1. [The-Part-Interface---Details](The-Part-Interface---Details)  (103 words 0 FIXME)
 1. [Traversing-a-Part](Traversing-a-Part)  (185 words 0 FIXME)
+1. [Writing-a-Part](Writing-a-Part)  (603 words 1 FIXME)
+1. [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  (440 words 1 FIXME)
+1. [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  (491 words 0 FIXME)
 1. [Mutability-of-Parts](Mutability-of-Parts)  (282 words 0 FIXME)
 1. [Writing-a-Mutable-Part](Writing-a-Mutable-Part)  (153 words 1 FIXME)
-1. [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)  (440 words 1 FIXME)
-1. [Writing-a-Part](Writing-a-Part)  (603 words 1 FIXME)
-1. [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)  (491 words 0 FIXME)
 1. [JSON-and-the-Parts-Interface](JSON-and-the-Parts-Interface)  (875 words 0 FIXME)
 1. [Exception-Handling](Exception-Handling)  (297 words 0 FIXME)
 1. [Extending-Parts](Extending-Parts)  (817 words 0 FIXME)
@@ -10241,7 +10245,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Appendix](Appendix)  (21 words 0 FIXME)
 1. [Contents](Contents)  (735 words 119 FIXME)
 1. [Contents-Kirby](Contents-Kirby)  (230 words 0 FIXME)
-1. [index](index)  (312 words 0 FIXME)
+1. [index](index)  (314 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
 1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
@@ -10266,6 +10270,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 1. [Changing-Style-Size](Changing-Style-Size)  (1066 words 0 FIXME)
 1. [VDY-3D-file-parsing](VDY-3D-file-parsing)  (265 words 0 FIXME)
 1. [Converting-Measurements](Converting-Measurements)  (451 words 0 FIXME)
+## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (548 words 0 FIXME)
 # FILE:[Contents-Kirby](Contents-Kirby) 
 The On-Demand Sector for Dummies!
 
@@ -10374,7 +10379,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Tue Oct 16 08:46:33 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Fri Oct 19 09:23:28 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -10413,6 +10418,7 @@ b.	Online
 1. [Chapter-x-The-On-Demand-Business](Chapter-x-The-On-Demand-Business)
 1. [Chapter-x-The-Part-Interface](Chapter-x-The-Part-Interface)
 1. [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)
+1. [Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers)
 1. [Chapter-x-To-Do-List](Chapter-x-To-Do-List)
 1. [co-a4w-create-A4wCreator](co-a4w-create-A4wCreator)
 1. [Construction-Information](Construction-Information)
