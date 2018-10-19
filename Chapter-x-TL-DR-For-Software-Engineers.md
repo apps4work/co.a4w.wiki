@@ -8,3 +8,4 @@ Having identified the opportunity , and how to get paid, we have broken down the
 
 The invaluable feedback loop between those who own and use product specification data - the participants in the physical product creation design and manufacturing - and those who can provide algorithms that add-value to physical product specifications has a tough time getting started because the programming community typically has neither the knowledge nor contacts to get started, so we are [priming the pump](Priming-The-Pump) to facilitate the [network effect](Network-Effect), and taunting you with some [specific tantalizing opportunities](IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way) and, perhaps, [The Billion Dollar App](The-Billion-Dollar-App).
 
+And if you are ready to play ball, [we have a to-do list for you](Chapter-x-To-Do-List).
