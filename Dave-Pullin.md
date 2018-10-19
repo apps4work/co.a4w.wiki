@@ -19,3 +19,7 @@ Stephen Hawking's successor as Lucasian Professor of Mathematics was another stu
 
 More interestingly, as physics fan, I discovered the Richard's doctorate advisers were Wiener Heisenberg (of the "uncertainty principle" and P.A.M Dirac (his eponymous equation) and he worked with the famous names of Physics (Einstein etc).
 
+>fixme
+
+I am a software guy. I started as a programmer, worked my way through 'everything software': architecture and design, technical planning, management, product management, direct sales, channel sales, worldwide marketing, corporate strategy, director, VP, general business manager. And then I became a hands-on programmer again; because making computers do things was why I started in this industry. As such I bring a fairly unusual perspective on problems - an executive point-of-view armed with a current detailed practical knowledge of the technology.
+
