@@ -19,11 +19,15 @@ Tricycles suffer from in stability on rough terrain, but we don't have rough ter
 
 The advantages are:
 
-1. A single wheel can be used for driving and steering. With the other two wheels being passive. This _might_ complicate the mechanics, but it creates the opportunity for a single cleanly component that does the two jobs.
+1. A single wheel can be used for driving and steering. With the other two wheels being passive. This _might_ complicate the mechanics, but it creates the opportunity for a single cleanly component that does the two jobs. See [the concept in action](Autototes-Self-Turning-Wheel).
 
 2. It does not require precisely synchronized (stepper) motors, with exact matching wheels, and grip, in order to go in a straight line. A tricycle goes in a straight line by pointing the steering/drive wheel in the straight direction and driving the drive wheel. It requires no ongoing precise synchronization. Most of the life of an Autotote is spent going in a straight line. It does not make sense to use a design for which the most common action is "hard".
 
 3. The tricycle drive/steering wheel can be turned to 90 degrees from straight. In that position the driving the wheel move the autotote perpendicular to normal traval direction. This is the action required for positioning the autotote accurately for docking on a tote. (it works best if the steering/drive wheel is at the end of the autotote with the tote hanger/lift. This is the opposite end to that used in the prototypes).
+
+See how [the one drive wheel can be used to power the steering](Autototes-Self-Turning-Wheel).
+
+See how [the one drive wheel can be used to power the tote-hanger lift](Autototes-Power-Take-Off-Wheel).
 
 ## Motors vs Sensors
 Typically the motors in a robot are stepper motors, which enables the computer to control exactly way much the motor moves.
