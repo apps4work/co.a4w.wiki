@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Oct 20 14:08:36 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Oct 20 14:37:20 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
 ## [Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers)  (433 words 0 FIXME)
