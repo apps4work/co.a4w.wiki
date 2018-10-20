@@ -1,4 +1,4 @@
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Fri Oct 19 09:59:33 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Oct 20 14:08:36 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
 ## [Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers)  (433 words 0 FIXME)
@@ -124,12 +124,12 @@
 1. [index](index)  (316 words 0 FIXME)
 ## [Glossary](Glossary)  (1000 words 2 FIXME)
 ## [Chapter-x-People](Chapter-x-People)  (1 words 1 FIXME)
-1. [Kirby-Best](Kirby-Best)  (2 words 1 FIXME)
+1. [Kirby-Best](Kirby-Best)  (205 words 1 FIXME)
 1. [Bill-Barnes](Bill-Barnes)  (6 words 1 FIXME)
 1. [Michael-Johnson](Michael-Johnson)  (5 words 1 FIXME)
 1. [Nicole-Woodis](Nicole-Woodis)  (2 words 1 FIXME)
 1. [Matthews-Take](Matthews-Take)  (2455 words 0 FIXME)
-1. [Dave-Pullin](Dave-Pullin)  (478 words 0 FIXME)
+1. [Dave-Pullin](Dave-Pullin)  (873 words 0 FIXME)
 ## [Chapter-of-stuff-that-needs-to-find-a-place](Chapter-of-stuff-that-needs-to-find-a-place)  (2 words 1 FIXME)
 1. [Value-Proposition](Value-Proposition)  (658 words 0 FIXME)
 1. [Frequently-Asked-Questions](Frequently-Asked-Questions)  (3795 words 1 FIXME)
