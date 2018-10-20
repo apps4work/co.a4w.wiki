@@ -1,5 +1,5 @@
 # Referers 
-> This page is automatically built on Sat Oct 20 14:37:22 EDT 2018. Do not edit it
+> This page is automatically built on Sat Oct 20 15:05:30 EDT 2018. Do not edit it
 ## [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object) 
 Referenced by  [_book](_book) | [Breaking-the-Chain](Breaking-the-Chain) | [Contents](Contents) | [FAQs-Smart-Programming](FAQs-Smart-Programming) | [index](index) | [Why-Java](Why-Java) | [Why-we-Might-Succeed](Why-we-Might-Succeed) 
 ## [A4W-Managers](A4W-Managers) 
@@ -30,8 +30,12 @@ Referenced by  [Autototes-Technical-Design](Autototes-Technical-Design) | [Conte
 Referenced by  [Autotote-Prototype-3](Autotote-Prototype-3) | [Autotote-Prototypes](Autotote-Prototypes) | [Contents](Contents) | [index](index) 
 ## [Autototes-Motor-Design](Autototes-Motor-Design) 
 Referenced by  [Contents](Contents) | [index](index) 
+## [Autototes-Power-Take-Off-Wheel](Autototes-Power-Take-Off-Wheel) 
+Referenced by  [Autototes-Motor-Design](Autototes-Motor-Design) | [Contents](Contents) | [index](index) 
 ## [Autototes-Requirements](Autototes-Requirements) 
 Referenced by  [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index) 
+## [Autototes-Self-Turning-Wheel](Autototes-Self-Turning-Wheel) 
+Referenced by  [Autototes-Motor-Design](Autototes-Motor-Design) | [Contents](Contents) | [index](index) 
 ## [Autototes-Technical-Design](Autototes-Technical-Design) 
 Referenced by  [Chapter-x-Autototes](Chapter-x-Autototes) | [Contents](Contents) | [index](index) 
 ## [AutoTote-Traffic-Management](AutoTote-Traffic-Management) 

@@ -1,7 +1,5 @@
 # Orphans (pages not referenced anywhere) 
-> This page is automatically built on Sat Oct 20 14:37:22 EDT 2018. Do not edit it
-
-1. [Autototes-Self-Turning-Wheel](Autototes-Self-Turning-Wheel)
+> This page is automatically built on Sat Oct 20 15:05:30 EDT 2018. Do not edit it
 
 1. [_Footer](_Footer)
 
@@ -23,7 +21,6 @@
 
 1. [Why-does-this-continue-to-happen?](Why-does-this-continue-to-happen?)
 # Not in Book (pages not referenced in _sequence.md ) 
-1. [Autototes-Self-Turning-Wheel](Autototes-Self-Turning-Wheel)
 1. [_book](_book)
 1. [_Footer](_Footer)
 1. [_links](_links)

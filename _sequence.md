@@ -165,6 +165,8 @@ Autotote-Prototype-2
 Autotote-Prototype-3
 Autotote-Sensor-Challenges
 Autototes-Motor-Design
+Autototes-Self-Turning-Wheel
+Autototes-Power-Take-Off-Wheel
 Autotote-Charging
 Autotote-Factory-Initialization
 

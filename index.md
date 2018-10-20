@@ -1,4 +1,4 @@
-> Index of files. This page is automatically built on Sat Oct 20 14:37:20 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Sat Oct 20 15:05:28 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
@@ -14,7 +14,9 @@
 1. [Autotote-Prototypes](Autotote-Prototypes)
 1. [Autotote-Sensor-Challenges](Autotote-Sensor-Challenges)
 1. [Autototes-Motor-Design](Autototes-Motor-Design)
+1. [Autototes-Power-Take-Off-Wheel](Autototes-Power-Take-Off-Wheel)
 1. [Autototes-Requirements](Autototes-Requirements)
+1. [Autototes-Self-Turning-Wheel](Autototes-Self-Turning-Wheel)
 1. [Autototes-Technical-Design](Autototes-Technical-Design)
 1. [AutoTote-Traffic-Management](AutoTote-Traffic-Management)
 1. [Benefits-to-The-Supply-Chain](Benefits-to-The-Supply-Chain)

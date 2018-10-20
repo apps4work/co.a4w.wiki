@@ -1,4 +1,4 @@
-Whole file automatically generated on Sat Oct 20 14:37:20 EDT 2018. Do not edit it
+Whole file automatically generated on Sat Oct 20 15:05:28 EDT 2018. Do not edit it
 # FILE:[Home](Home) 
 <center style='page-break-before:always'>
 <h1>The On-Demand Business</h1>
@@ -9884,11 +9884,15 @@ Tricycles suffer from in stability on rough terrain, but we don't have rough ter
 
 The advantages are:
 
-1. A single wheel can be used for driving and steering. With the other two wheels being passive. This _might_ complicate the mechanics, but it creates the opportunity for a single cleanly component that does the two jobs.
+1. A single wheel can be used for driving and steering. With the other two wheels being passive. This _might_ complicate the mechanics, but it creates the opportunity for a single cleanly component that does the two jobs. 
 
 2. It does not require precisely synchronized (stepper) motors, with exact matching wheels, and grip, in order to go in a straight line. A tricycle goes in a straight line by pointing the steering/drive wheel in the straight direction and driving the drive wheel. It requires no ongoing precise synchronization. Most of the life of an Autotote is spent going in a straight line. It does not make sense to use a design for which the most common action is "hard".
 
 3. The tricycle drive/steering wheel can be turned to 90 degrees from straight. In that position the driving the wheel move the autotote perpendicular to normal traval direction. This is the action required for positioning the autotote accurately for docking on a tote. (it works best if the steering/drive wheel is at the end of the autotote with the tote hanger/lift. This is the opposite end to that used in the prototypes).
+
+See how [the one drive wheel can be used to power the steering](Autototes-Self-Turning-Wheel).
+
+See how [the one drive wheel can be used to power the tote-hanger lift](Autototes-Power-Take-Off-Wheel).
 
 ## Motors vs Sensors
 Typically the motors in a robot are stepper motors, which enables the computer to control exactly way much the motor moves.
@@ -9902,7 +9906,38 @@ For example, a sensor the measures the rotation of the drive wheel is closer to 
 
 Similar the steering motor's purpose might only be to position the steering wheel in 2 positions - straight and 90-degrees to the right (90 degrees to the left is the same as 90 degrees to the right with the drive wheel running backwards). A Micro-switch or pressure sensor at each end of the travel would be sufficient to tell the computer that the desired effect has been achieved.
 
-# FILE:[Autotote-Charging](Autotote-Charging) 
+# FILE:[Autototes-Self-Turning-Wheel](Autototes-Self-Turning-Wheel) 
+This is a proof of concept that a drive wheel can be used to turn the steering (specifically between straight and 90 degrees, but the same concept can be used for other degrees of turn.
+
+![Self Turning Wheel](images/self-turning-wheel-POC.gif)
+
+The drive wheel (on the right) is mounted on forks like a bicycle front wheel.
+It has a rod along a radius which in normal driving would run free of the axle/wheel (and therefore not turn) but can be locked to the drive wheel by a solenoid. In the POC the rod is modelled by flat iron and the solenoid is modelled by a screw.
+
+When the drive wheel is drive forward with the rod locked the end of the rod is forced against a runner (Alumium strip held on with Duct Tape)
+which is shaped so that the rod is pushed outwards and that turns the wheel around in the forks.
+
+The POC does not handle the full 90 degrees because the runner isn't formed quite well enough, but the concept is proven.
+
+For the concept to work in the opposite direct there has to be a runner on the other side of the rod.
+So a real implementation would probably be a rod (rather than a flat) running in a slot in the runner.
+The shape of the slot in the runner is the locus of the end of the rod when the wheel and the required steering are moved as required, but without the runner. (which is a quarter circle line on the surface of a sphere).# FILE:[Autototes-Power-Take-Off-Wheel](Autototes-Power-Take-Off-Wheel) 
+
+This is a sketch of a means of using the turning of the drive wheel to take off power from to move the payload lift.
+
+![Power Take Off](images/autototes-power-take-off.png)
+
+The drive wheel is mounted on forks like a bicycle front wheel. It has a rod along a radius which in normal driving would run free of the axle/wheel (and therefore not turn) but can be locked to the drive wheel by a solenoid.
+The rod is limited to movement of 90 degrees from horizontal to vertical (although it could be a smaller limit)
+
+
+When locked and the drive is turned 90 degrees the rod turns to the vertical position. THe rod is longer than the radius of the wheel. At the end of the rod is a "foot". When the rod gets to vertical, the foot lifts the drive wheel off the ground. The foot is shaped to make this a smooth operation.
+
+The movement of the rod also pulls down a pulley wheel to contact the drive wheel.
+
+With the rod in the vertical position, and the locking solenoid unlocked, the drive wheel can be driven without moving the autotote, while the pulley wheel raises or lowers the tote hanger.
+
+Locking the solenoid and driving the wheel in the reverse direction moves the foot off the ground and the wheel resumes normal driving.# FILE:[Autotote-Charging](Autotote-Charging) 
 [Autototes](Chapter-x-Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
 
 The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
@@ -10123,7 +10158,7 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 # FILE:[Contents](Contents) 
-> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Oct 20 14:08:36 EDT 2018. Do not edit this page.
+> This Contents page is generated automatically from [_sequence.md](_sequence.md) on Sat Oct 20 14:37:20 EDT 2018. Do not edit this page.
 1. [Home](Home)  (335 words 0 FIXME)
 ## [Chapter-x-The-Story-in-One-Page](Chapter-x-The-Story-in-One-Page)  (1458 words 0 FIXME)
 ## [Chapter-x-TL-DR-For-Software-Engineers](Chapter-x-TL-DR-For-Software-Engineers)  (433 words 0 FIXME)
@@ -10380,7 +10415,7 @@ b.	Online
 
 
 # FILE:[index](index) 
-> Index of files. This page is automatically built on Sat Oct 20 14:08:36 EDT 2018. Do not edit it
+> Index of files. This page is automatically built on Sat Oct 20 14:37:20 EDT 2018. Do not edit it
 1. [A4W-is-a-Portable-Object](A4W-is-a-Portable-Object)
 1. [A4W-Managers](A4W-Managers)
 1. [A4W-Technical-Structure](A4W-Technical-Structure)
