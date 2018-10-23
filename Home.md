@@ -5,7 +5,7 @@ _How Apps For Work revolutionize Physical Product Development_
 
 by
 
-[Dave Pullin](Dave-Pullin)
+[Dave J. Pullin](Dave-Pullin)
 
 and
 
