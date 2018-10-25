@@ -33,11 +33,11 @@ We also have software (the extension to Human Solution's Vidya, Gerber 3D, Browz
 
 A designer who uses one of those programs will, whether it is her goal or not, create more garments with Construction Information.
 
-When a designer creates a brand new design from scratch (ie, in real life, never[^never-from-scratch]), she has the option of starting with a garment (may be the Mother Dress, or ones derived from it, or ones derived from those, etc) that already has a ton of the hard done for her.
+When a designer creates a brand new design from scratch, she has the option of starting with a garment (may be the Mother Dress, or ones derived from it, or ones derived from those, etc) that already has a ton of the hard done for her.
 
-[^never-from-scratch]:
+Ofcourse, in real life, noone ever creates something from scratch. 
 Kirby asked [Nicole](Nicole-Woodis) to create a design he had in is mind for Lab Coat "from scratch",
-She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the >waistline he liked and a belt.
+She showed him a few pictures because mind reading is difficult, and he picked out the front he liked, and the waistline he liked and a belt.
 So she pulled together the patterns, and the sections for patterns, of the garments in the pictures,
 and created Kirby's Lab Coat, "from Scratch". 
 That's how real life works.

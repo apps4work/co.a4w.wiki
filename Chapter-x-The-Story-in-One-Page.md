@@ -1,3 +1,4 @@
+## The Story
 [^one-page]
 [^one-page]:This page is the best one-page version of the whole story that we can write. It links to the chapters for more detail, and each chapter starts with the best one page version of that chapter, with links to the content of the chapter for detail. And each detail page links back to the big picture pages for someone who dips into the book and finds the content without a context.
 
@@ -35,7 +36,7 @@ We show how existing software technology can be used to the benefit of both the 
 
 The Project is the means by which we can bring this to fruition. At its core it depends on the network effect, and in particular the benefits that algorithm providers can bring to the product brands who are the data providers and data consumers. Making data available for algorithm writers to experiment with, to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products. 
 
-### Technical Details
+## Technical Details
 
 The technical details involve a relatively simple programming interface in a singular programming environment (JVM/WAS) that abstracts away the problem of where the data is coming from and the formatting of that data at the primitive level. It is a programming interface that speaks the same data structures as are in a JSON string.
 

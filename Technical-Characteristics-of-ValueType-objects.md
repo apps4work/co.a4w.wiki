@@ -1,4 +1,4 @@
-## A `ValueType` Object ...
+## A `ValueType` Object
 
 1. It knows how to do things to the value on behalf of the Part.
 

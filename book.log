@@ -1,0 +1,176 @@
+This is pdfTeX, Version 3.1415926-2.5-1.40.14 (TeX Live 2013) (format=latex 2018.10.3)  21 OCT 2018 09:27
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**book.tex
+(./book.tex
+LaTeX2e <2011/06/27>
+Babel <v3.8m> and hyphenation patterns for english, dumylang, nohyphenation, lo
+aded.
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.1 T
+     he On-Demand Business
+? 
+! Interruption.
+\GenericError  ...                                
+                                                  \endgroup 
+l.1 T
+     he On-Demand Business
+? 
+Missing character: There is no T in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no O in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no - in font nullfont!
+Missing character: There is no D in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no B in font nullfont!
+Missing character: There is no u in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no s in font nullfont!
+
+Overfull \hbox (20.0pt too wide) in paragraph at lines 1--2
+[]
+ []
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 ...revolutionize Physical Product Development}
+                                                  
+? 
+
+Overfull \hbox (39.18878pt too wide) in paragraph at lines 3--4
+[]\OT1/cmr/m/it/10 How
+ []
+
+
+Overfull \hbox (21.74432pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 Apps
+ []
+
+
+Overfull \hbox (15.08878pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 For
+ []
+
+
+Overfull \hbox (23.9165pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 Work
+ []
+
+
+Overfull \hbox (16.48317pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 rev-
+ []
+
+
+Overfull \hbox (8.68883pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 o-
+ []
+
+
+Overfull \hbox (11.49992pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 lu-
+ []
+
+
+Overfull \hbox (20.69986pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 tion-
+ []
+
+
+Overfull \hbox (11.75548pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 ize
+ []
+
+
+Overfull \hbox (24.4165pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 Phys-
+ []
+
+
+Overfull \hbox (6.6444pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 i-
+ []
+
+
+Overfull \hbox (11.75546pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 cal
+ []
+
+
+Overfull \hbox (23.77759pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 Prod-
+ []
+
+
+Overfull \hbox (13.28879pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 uct
+ []
+
+
+Overfull \hbox (15.72765pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 De-
+ []
+
+
+Overfull \hbox (15.3332pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 vel-
+ []
+
+
+Overfull \hbox (13.79991pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 op-
+ []
+
+
+Overfull \hbox (22.67068pt too wide) in paragraph at lines 3--4
+\OT1/cmr/m/it/10 ment 
+ []
+
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.5 b
+     y
+? ^^X
+Type <return> to proceed, S to scroll future error messages,
+R to run without stopping, Q to run quietly,
+I to insert something, E to edit your file,
+1 or ... or 9 to ignore the next 1 to 9 tokens of input,
+H for help, X to quit.
+? X
+ 
+Here is how much of TeX's memory you used:
+ 9 strings out of 495064
+ 272 string characters out of 3182224
+ 45057 words of memory out of 3000000
+ 3290 multiletter control sequences out of 15000+200000
+ 3986 words of font info for 15 fonts, out of 3000000 for 9000
+ 14 hyphenation exceptions out of 8191
+ 14i,1n,10p,94b,67s stack positions out of 5000i,500n,10000p,200000b,50000s
+No pages of output.

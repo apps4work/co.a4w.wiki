@@ -1,0 +1,363 @@
+#!/bin/sh
+source /data/conf/init_script.sh $*
+shift $OPTION_SHIFTS 
+HELP "make pdf of the book"
+
+BOOK_FILE="_book"
+java -jar /s/repo/co.a4w/markdown/dist/markdown.jar $BOOK_FILE
+latex $BOOK_FILE.tex
+exit
+
+latex $BOOK_FILE.tex
+dvipdf $BOOK_FILE.dvi
+
+
+exit
+
+SEQUENCE_FILE="_sequence.md"
+NAME_FOR_CONTENTS="Contents"
+CONTENTS_FILE="${NAME_FOR_CONTENTS}.md"
+TEMP_FILE="_temp_file~~"
+REFERER_FILE="referers.md"
+ORPHANS_FILE="_orphans.md"
+LINKS_FILE="$ORPHANS_FILE"
+WHOLE_FILE="_whole.md"
+
+init () {
+	if [ -e ${SEQUENCE_FILE} ] ; then
+	   if ! confirm "sequence already exists. Trash it and recreate?" ; then
+		ABORT
+	   fi
+	fi
+
+
+	ls *.md | grep -v ^"_" | grep -v ^"index.md" | sed 's/.md//g' | awk '{print $1}' > ${SEQUENCE_FILE}
+        index 
+}
+
+index () {
+        echo "> Index of files. This page is automatically built on `date`. Do not edit it" > index.md
+	cat ${SEQUENCE_FILE} | grep -v ^$ | sort | awk '{print "1. ["$1"]("$1")"}' >> index.md
+}
+
+referers () {
+   SOURCE=$1
+   echo "## [$1]($1) " >> ${REFERER_FILE}
+   grep -lFe "]($SOURCE)" `ls *.md  | grep -v ${WHOLE_FILE}| grep -v ${REFERER_FILE}  | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
+        
+}
+
+find_links () {
+   SOURCE=$1
+   #echo "## [$1]($1) " >> ${LINKS_FILE}
+
+	regex='\]\((\S*?)\)'
+	INFO "regex: $regex"
+
+	 while IFS='[' read -ra ADDR; do
+	      for i in "${ADDR[@]}"; do
+		  #echo "processing $i"
+		if [[ $i =~ $regex ]] ; then
+	 		i=1
+			n=${#BASH_REMATCH[*]}
+			#echo "$SOURCE matches $n times"
+			while [[ $i -lt $n ]]
+			do
+			    LINK="${BASH_REMATCH[$i]}"
+                            while [[ "$LINK" == *")" ]] ; do
+                               XLINK=${LINK%")"}
+                               INFO "changing $LINK to $XLINK"
+                               LINK="$XLINK"
+                            done
+                            while [[ "$LINK" == *"#"* ]] ; do
+                               XLINK=${LINK%"#"*}
+                               WARN "changing $LINK to $XLINK"
+                               LINK="$XLINK"
+                            done
+
+		            if [[ "$LINK" == "http://"* || "$LINK" == "https://"* ]] ; then
+		                INFO "$LINK is outside"
+		            elif [ -f $LINK.md ] ; then
+		                INFO "file $LINK.md exists"
+		            elif [ -f $LINK ] ; then
+		                INFO "file $LINK exists"
+		            else 
+		                ERROR "file $LINK does not exist"
+		                echo "1. [$SOURCE]($SOURCE/_edit) has broken link to [$LINK]($LINK)" >> ${LINKS_FILE}
+		            fi
+			    let i++
+			done	    
+		 fi
+	      done
+	 done < $SOURCE.md
+
+
+
+
+   ## grep -lFe "]($SOURCE)" `ls *.md  | grep -v ${WHOLE_FILE}| grep -v ${REFERER_FILE}  | sort ` | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s -d\| | awk '{print "Referenced by "$0}'
+        
+}
+
+file_part () {
+   SOURCE=$1
+   remove $SOURCE
+   echo "# FILE:[$1]($1) " 
+   cat $SOURCE.md
+}
+
+make_whole () {
+   echo "Whole file automatically generated on `date`. Do not edit it" > $WHOLE_FILE
+   do_for_all_in_sequence file_part >> $WHOLE_FILE
+}
+
+make_referers () {
+   echo "# Referers " > ${REFERER_FILE}
+   echo "> This page is automatically built on `date`. Do not edit it" >> ${REFERER_FILE}
+   do_for_all_in_sorted_sequence referers >> ${REFERER_FILE}
+   WARN "${REFERER_FILE} replaced"       
+}
+
+is_orphan () {
+    SOURCE=$1
+    FILE_LIST="`ls *.md `"
+    FIND="`grep -lFe "]($SOURCE)" $FILE_LIST | sed 's/.md//g' | awk '{print " ["$1"]("$1") "}' | paste -s `"
+    if ! [ "$FIND" ] ; then
+	echo "
+1. [$SOURCE]($SOURCE)"
+    fi 
+}
+
+is_not_in_book () {
+    SOURCE=$1
+    if ! [ "`grep -e "]($SOURCE)" index.md`" ] ; then
+	echo "1. [$SOURCE]($SOURCE)"
+    fi 
+}
+
+make_orphans () {
+   echo "# Orphans (pages not referenced anywhere) " > ${ORPHANS_FILE}
+   echo "> This page is automatically built on `date`. Do not edit it" >> ${ORPHANS_FILE}
+   for line in `ls *.md | sed 's/.md//g' ` ; do              
+		       is_orphan $line  >> ${ORPHANS_FILE}
+   done 
+
+   echo "# Not in Book (pages not referenced in _sequence.md ) " >> ${ORPHANS_FILE}
+   for line in `ls *.md | sed 's/.md//g' ` ; do              
+	is_not_in_book $line  >> ${ORPHANS_FILE}
+   done
+    
+   WARN "${ORPHANS_FILE} replaced"       
+}
+
+prev () {
+  SOURCE=$1
+  PREV=`cat ${SEQUENCE_FILE} | grep -v ^$ | grep -e ^"$SOURCE"$ -B1 | head -n1  | grep -v ^"$SOURCE"$ | awk '{print "[Prev: "$0"]("$0")"}'`
+  if [ "$PREV" ] ; then
+      echo "$PREV"
+  else 
+      echo "[Prev: none]"
+  fi
+}
+
+next () {
+  SOURCE=$1
+  NEXT=`cat ${SEQUENCE_FILE} | grep -v ^$ | grep -e ^"$SOURCE"$ -A1 | tail -n1 | grep -v ^"$SOURCE"$ | awk '{print "[Next: "$0"]("$0")"}'`
+    if [ "$NEXT" ] ; then
+      echo "$NEXT"
+  else 
+      echo "[Next: none]"
+  fi
+}
+
+pointers () {
+  SOURCE=$1
+  echo "`prev $SOURCE ` \| $SOURCE \| `next $SOURCE `  "
+}
+
+remove () {
+  SOURCE=$1
+  if [ "`tail -n4 $SOURCE.md | grep -e "***"$"\[Prev"`" ] ; then
+     
+     head -n-5 $SOURCE.md > ${TEMP_FILE}
+     cp -pb ${TEMP_FILE} $SOURCE.md
+     INFO "old index removed from $SOURCE"
+  else
+     INFO "no existing index in $SOURCE"
+  fi
+}
+
+content () {
+   echo "$1" | awk '{print $1" "};{print system("wc -w "$1".md")};{print system("grep -ci fixme "$1".md")}' |paste -s -d\ | awk '{if(/Chapter/ || /Appendix/ || /Glossary/ ){print "## ["$1"]("$1")"}else{print "1. ["$1"]("$1")"}};{print " ("$2" words "$5" FIXME)"}' |paste -s -d\  #note the space at the end!
+}
+
+contents () {
+  echo "> This Contents page is generated automatically from [$SEQUENCE_FILE]($SEQUENCE_FILE) on `date`. Do not edit this page." > $CONTENTS_FILE
+  do_for_all_in_sequence content  >> $CONTENTS_FILE 
+  update_pointers $NAME_FOR_CONTENTS
+  WARN "new $CONTENTS_FILE created"
+}
+
+do_for_all_in_sequence () {
+        do_for_all_in_this_sequence $1  ${SEQUENCE_FILE} 
+}
+
+do_for_all_in_this_sequence () {
+        DO_THIS=$1
+        THIS_SEQUENCE_FILE=$2
+        #INFO "Doing $DO_THIS for all files"
+	while IFS='' read -r line || [[ -n "$line" ]]; do
+               if [[ "$line" ]] ; then
+		       #INFO "doing $DO_THIS $line"
+		       $DO_THIS $line
+               fi
+	done <  ${THIS_SEQUENCE_FILE} 
+}
+
+do_for_all_in_sorted_sequence () {
+        DO_THIS=$1
+        # dont echo - it goes in the file! WARN "Doing $DO_THIS for all files sorted "
+        for line in `cat ${SEQUENCE_FILE} | sort` ; do 
+	       if [[ "$line" ]] ; then
+		       #INFO "doing $DO_THIS $line"
+		       $DO_THIS $line
+               fi
+	done 
+}
+
+update_pointers () {
+	SOURCE=$1
+	remove $1
+        if [[ "no pointers" ]] ; then
+           return
+        fi
+
+#DONT INDENT THE FOLLOWING LINES! (leading blanks causes the markdown syntax not to be interpreted by the markdown processor)
+	echo "
+***
+`pointers $1`
+`referers $1` 
+" >> $1.md
+#UP TO HERE
+}
+
+global_change () {
+	FROM=$1
+	TO=$2
+        FOUND=`grep -le "\]\($1\)" Home.md`
+# limit to a link	
+        if [[ "$FOUND" ]] ; then
+                echo "changing $1 into $2 in files: $FOUND"
+  		sed -i -e "s/\]\($1\)/($2)/g" $FOUND
+        else
+                echo "not found: $1"
+        fi 
+}
+
+add_to_book () {
+     echo "" >> _book.md
+     echo "" >> _book.md
+     if [[ "$1" == *"Chapter"* ]] ; then
+        let chapter_number=chapter_number+1         
+        chapter_name=$1
+        
+	chapter_name=${chapter_name#"Chapter"}
+	chapter_name=${chapter_name:2}
+	chapter_name=${chapter_name//\-/ }
+	echo "# ${chapter_number}. $chapter_name" >> _book.md
+     elif [[ "$1" == "Home" ]] ; then
+         INFO "skipping Home"   
+     else
+         page_name=${1//\-/ }
+         echo "## $page_name" >> _book.md
+     fi
+     echo "" >> _book.md
+     cat $1.md >> _book.md
+}
+
+make_book () {
+   do_for_all_in_sequence remove
+   let chapter_number=0
+
+   echo "" > _book.md
+   if [[ "all" ]] ; then
+	   do_for_all_in_this_sequence add_to_book _sequence_book.md
+   else
+     add_to_book Home
+     add_to_book The-Story-in-One-Page
+     add_to_book Chapter-1-The-Problem
+     add_to_book Our-Small-Problem
+     add_to_book The-Incumbent-Dilemma
+
+     add_to_book Chapter-x-The-On-Demand-Business
+     add_to_book Technology-Driven-Opportunity
+   fi
+   pandoc --reference-doc=custom-reference.docx -o book.docx _book.md --standalone
+}
+
+if [[ "$1" = "init" ]] ; then
+  init
+  WARN "new $SEQUENCE_FILE created"
+  exit
+
+elif [[ "$1" = "contents" ]] ; then
+  contents
+  
+  exit
+
+elif [[ "$1" = "change" ]] ; then
+  global_change ${@:2}
+  
+  exit
+
+elif [[ "$1" == "referers"  ]] ; then
+  make_referers
+  exit
+
+elif [[ "$1" == "orphans"  ]] ; then
+  index
+  make_orphans
+  exit
+
+elif [[ "$1" == "whole"  ]] ; then
+  make_whole
+  exit
+
+elif [[ "$1" == "book"  ]] ; then
+  make_book
+  exit
+
+elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan" || "$1" == "content" || "$1" == "find_links"  ]] ; then
+   if [[ "$2" ]] ; then
+     $1 $2
+   else
+     do_for_all_in_sequence $1
+   fi
+elif [[ "$1" == "" ]] ; then
+
+   git pull 
+
+   do_for_all_in_sequence remove
+# trash things to avoid gratuitous links appearing
+   echo "Being created ..." > $ORPHANS_FILE
+
+# may be move the following if you want more in the whole file?
+   make_whole
+   index
+   contents
+
+   do_for_all_in_sequence update_pointers
+   make_referers
+   make_orphans
+   echo "## Broken Links" >> $LINKS_FILE
+   do_for_all_in_sequence find_links
+   /data/conf/git.sh commit "reseq"
+else
+   ABORT "unknown command! $1"
+fi
+
+
+
+
+
+
+

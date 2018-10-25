@@ -1,5 +1,4 @@
-<center style='page-break-before:always'>
-<h1>The On-Demand Business</h1>
+# The On-Demand Business
 
 _How Apps For Work revolutionize Physical Product Development_
 
@@ -14,7 +13,7 @@ and
 >| ashley says this is dumb
 
 ![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
-</center style='page-break-after:always'>
+
 
 ***
 
@@ -42,7 +41,7 @@ Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 >***
 >![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
-<h1></h1>
+
 
 
 

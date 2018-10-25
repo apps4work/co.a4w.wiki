@@ -1,0 +1,10 @@
+# Fdb version 3
+["latex"] 1540128468 "book.tex" "book.dvi" "book" 1540128468
+  "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmti10.tfm" 1136768653 1480 aa8e34af0eb6a2941b776984cf1dfdc4 ""
+  "/usr/share/texlive/texmf-var/web2c/pdftex/latex.fmt" 1538566349 713768 762436107c65e36ee4dad06f35a453a0 ""
+  "/usr/share/texlive/texmf/web2c/texmf.cnf" 1448027164 31298 0eec582831b8f7f2d77edabacc7b7538 ""
+  "book.aux" 1540128468 8 a94a2480d3289e625eea47cd1b285758 ""
+  "book.tex" 1540082246 8160 a23cb0ab9b764052e36a220168cc1843 ""
+  (generated)
+  "book.dvi"
+  "book.log"

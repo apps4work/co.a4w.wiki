@@ -252,7 +252,8 @@ add_to_book () {
 	chapter_name=${chapter_name#"Chapter"}
 	chapter_name=${chapter_name:2}
 	chapter_name=${chapter_name//\-/ }
-	echo "# ${chapter_number}. $chapter_name" >> _book.md
+	#echo "# ${chapter_number}. $chapter_name" >> _book.md
+        echo "# $chapter_name" >> _book.md
      elif [[ "$1" == "Home" ]] ; then
          INFO "skipping Home"   
      else
@@ -271,8 +272,8 @@ make_book () {
    if [[ "all" ]] ; then
 	   do_for_all_in_this_sequence add_to_book _sequence_book.md
    else
-     add_to_book Home
-     add_to_book The-Story-in-One-Page
+     #add_to_book Home
+     add_to_book Chapter-x-The-Story-in-One-Page
      add_to_book Chapter-1-The-Problem
      add_to_book Our-Small-Problem
      add_to_book The-Incumbent-Dilemma
@@ -280,7 +281,15 @@ make_book () {
      add_to_book Chapter-x-The-On-Demand-Business
      add_to_book Technology-Driven-Opportunity
    fi
-   pandoc --reference-doc=custom-reference.docx -o book.docx _book.md --standalone
+   #pandoc --reference-doc=custom-reference.docx -o book.docx _book.md --standalone
+   BOOK_FILE="_book"
+   java -jar /s/repo/co.a4w/markdown/dist/markdown.jar $BOOK_FILE
+   latex $BOOK_FILE.tex
+   echo "=============STARTING SECOND RUN TO FIX CROSS REFS ====================="
+   echo "=============STARTING SECOND RUN TO FIX CROSS REFS ====================="
+   echo "=============STARTING SECOND RUN TO FIX CROSS REFS ====================="
+   latex $BOOK_FILE.tex
+   dvipdf $BOOK_FILE.dvi
 }
 
 if [[ "$1" = "init" ]] ; then
