@@ -1,4 +1,4 @@
- Printing a copy of a book and then pulping it, it an obvious waste of money and resources. Others things being equal, it should be avoided.
+ Printing a copy of a book and then pulping it, is an obvious waste of money and resources. Others things being equal, it should be avoided.
 
 "Book Returns" run at the order of 50% of the copies printed. If this could be avoided, other things being equal, there is a substantial savings in money and resources.
 
