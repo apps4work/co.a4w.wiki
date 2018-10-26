@@ -54,7 +54,7 @@ In the consumer shrink-wrap software business, dongles went out of fashion quick
 
 Dongles are still popular with high-priced industry software - that is still in the process of discovering the Internet. Hardware-wise, they are usually just USB-attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing, for example, the verification of a specific copy of the software to work only with a specific instance of the dongle. The software companies believe they are fool-proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of the Internet for this particular software product.
 
-## Open Source
+### Open Source
 Before delving into the 'Software Tricks of The Internet', we should consider Open Source. The Open Source movement started a few years before the Internet became Big. This is not a coincidence because without open source the Internet would not likely have become Big, or at least not as the Internet as we know it.
 
 The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the lifestyle of humans.
@@ -69,7 +69,7 @@ In reality, open source software is free, as in free beer; you don't pay for it.
 So if you are a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
 Services is the trick most commonly used by open source software companies.
 
-## Services
+### Services
 You get our software for free but you pay us for services to help you use it.
 
 This is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. 
