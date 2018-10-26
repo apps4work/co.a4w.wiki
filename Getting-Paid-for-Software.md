@@ -3,7 +3,7 @@ So I have the dubious benefit of having seen it all.
 
 It's manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
-![company values](http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg)
+![Software Companies now dominate Company Values](http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg)
 
 But creating value and appropriating value are two different issues.
 The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found to get people to pay for it.
