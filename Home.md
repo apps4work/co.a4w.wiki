@@ -34,12 +34,12 @@ Or you can take it [a la carte](index).
 Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 
 
->sidebar 
->## The Style of This Book
->![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
->
->***
->![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+ 
+## The Style of This Book
+![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
+
+***
+![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
 
 
