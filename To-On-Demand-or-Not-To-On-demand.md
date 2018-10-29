@@ -1,4 +1,4 @@
-That is the question. Whether there is an On-Demand sector in any particular product category is a function the nature of the demand, and the factors of demand play into costs and value, and how technology can change the costs.
+That is the question. Whether there is an On-Demand sector in any particular product category is a function the nature of the demand, and how the factors of demand play into costs and value, and how technology can change the costs.
 
 The critical factors of the demand are
 1. Variations in the product
@@ -10,16 +10,20 @@ The requirement for it is a function of product and the consumer.
 No matter how many variations there are in snake venom antidote, nor how unpredictable the demand, when you need it, you need it _**right now**_.
 
 But for some products "immediacy" is malleable and is changing. On-line commerce has changed "immediacy" from "I can pick up right now in the store" to "immediate" is "overnight", and then, as Amazon competes against Bricks and Mortar, to "same day", and to "two hours". 
-For those who find shopping trips a chore to be procrastinated on as long as possible (ie. me) , and live just the right distance from population centers (ie. me), buying from Amazon is usually more immediate that buying from a store.
+For those who find shopping trips a chore to be procrastinated against as long as possible (ie. me) , and live just the right distance from population centers (ie. me), buying from Amazon is usually more immediate that buying from a store.
 
-But I still have a hankering for a hands-on experience of some products prior to  the purchase decision. I want to know if that tool feels as strong in my hand as it look in the on-line picture. For a long time I regarded Borders as a place to sit in comfortable chairs, drinking good coffee, sampling books; better coffee than the library and a wider choice of books than Starbucks. And, while sitting in Border's comfy chair, I might order my chosen book from Amazon Prime to save me carrying it home. I'm not surprised that Borders is no more. Bricks and Mortar store are going to have to figure out the value that the customer goes there for - and how to appropriate a share of it. Lowes, Home Depot and Walmart are trying hard to blend the immediacy of the store with the product range of on-line. On-line is not necessarily On-Demand, but it lays the path. 
+But I still have a hankering for a hands-on experience of some products prior to  the purchase decision. I want to know if that tool feels as strong in my hand as it look in the on-line picture. For a long time I regarded Borders as a place to sit in comfortable chairs, drinking good coffee, sampling books; better coffee than the library and a wider choice of books than Starbucks. And, while sitting in Border's comfy chair, I might order my chosen book from Amazon Prime to save me carrying it home. I'm not surprised that Borders is no more. 
+
+Bricks and Mortar store are going to have to figure out the value that the customer goes there for - and how to appropriate a share of it. Lowes, Home Depot and Walmart are trying hard to blend the immediacy of the store with the product range of on-line. On-line is not necessarily On-Demand, but it lays the path. 
 Once the immediacy requirement is worked around, the issue is only cost of on-the-(distribution center)-shelf vs On-Demand.
 
-On-Demand is favored when there are a lot of variations, when demand for any particular variation is unpredictable, provided there is no over-whelming requirement for immediacy.
+And, of course, the immediacy requirement isn't satisfied if what you want is not on the 'shelf'. And I willing to wait 2 hours for Amazon to deliver the right antidote, or overnight for the dress in my size? Do I have a choice?
+
+On-Demand is favored when there are a lot of variations, when demand for any particular choice is unpredictable, provided there is no over-whelming requirement for immediacy.
 
 Long run, "on the shelf", always delivers better immediacy - it always takes longer to manufacture the product and hand it to the customer, than it does to just hand it to the customer. Long run is favored by few variations each with predictable demand. There is always a economy-of-scale cost benefit to long run. Predictable demand reduces the cost of over- or under- stocking. 
 
-As the number of variations increases predictability goes down and the economies of scale diminish. The habits of the reading public are sufficiently stable that the year-to-year number of sales of copies of books is relatively predictable, but you can't do a long run of "books". You have to do a long run of a _specific_ book, and forecasting the sales of a specific book is a lot harder. There is no customer value from correctly predicting 90% of the ISBN of the book that the customer. It is either right or wrong.
+As the number of variations increases, the predictability goes down and the economies of scale diminish. The habits of the reading public are sufficiently stable that the year-to-year number of sales of copies of books is relatively predictable, but you can't do a long run of "books". You have to do a long run of a _specific_ book, and forecasting the sales of a specific book is a lot harder. There is no customer value from correctly predicting 90% of the ISBN of the book that the customer. It is either right or wrong. You either have the book she wants, or you don't.
 
 Variation without customer value is a self-inflicted wound. If the customer values the paperback and hardback equally - and will buy whichever is available at the same price - the variation is pointless. But she doesn't. A segment of the market is willing to pay a significant premium for the hardback over the small incremental cost of manufacturing it, and both hardback and paperback have high margins over costs.
 
@@ -39,6 +43,9 @@ The starter home market is under price pressure - lower margins. Developers give
 Trophy houses are ultra-customized and always never built "on spec". And between the extremes, developers vie for the most profitable combination of long-run/on-the-shelf - economies of scale, immediacy - against customizing and uniqueness. 
 The Trade-offs vary with the state of the housing market because of perceived variations in predictability.
 
+On-Demand is a technology driven opportunity. The technology is the control over the manufacturing process by computers, which enables the process to produce individual unique products for about the same unit cost as it can make a Long Run of identical products, although typically that's a higher unit cost than equipment that manufacturers only identical products. 
+
+The Trophy House market and Saville Row Tailoring are on-demand opportunities that do not have computer control over the manufacturing process. Computer control flattens the cost curve for variations and uniqueness, which allows unique products to be sold at lower prices, but, necessarily, only where the uniques is valued by the customer sufficiently to cover the extra costs.
 
 
 
