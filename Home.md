@@ -10,7 +10,7 @@ and
 
 [Kirby Best](Kirby-Best)
 
->| ashley says this is dumb
+>| test for first editor note
 
 ![lets get in a consultant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw)
 
@@ -33,7 +33,7 @@ Or you can take it [a la carte](index).
 
 Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 
-
+>| test for second editor note
  
 ## The Style of This Book
 ![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
