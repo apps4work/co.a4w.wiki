@@ -268,7 +268,10 @@ make_book () {
    do_for_all_in_sequence remove
    let chapter_number=0
 
-   echo "" > _book.md
+   BOOK_FILE="_book"
+   # make sure there is a new dvi file
+
+   echo "" > $BOOK_FILE.md
    if [[ "all" ]] ; then
 	   do_for_all_in_this_sequence add_to_book _sequence_book.md
    else
@@ -281,17 +284,45 @@ make_book () {
      add_to_book Chapter-x-The-On-Demand-Business
      add_to_book Technology-Driven-Opportunity
    fi
-   #pandoc --reference-doc=custom-reference.docx -o book.docx _book.md --standalone
-   BOOK_FILE="_book"
+   #pandoc --reference-doc=custom-reference.docx -o book.docx $BOOK_FILE.md --standalone
+
+   gvfs-trash $BOOK_FILE.tex
    java -jar /s/repo/co.a4w/markdown/dist/markdown.jar $BOOK_FILE
-   latex $BOOK_FILE.tex
+   if ! [ -f $BOOK_FILE.tex ] ; then
+   	ABORT "No new .tex file created by java"
+   fi
+
+   gvfs-trash $BOOK_FILE.dvi
+   LATEX="latex  -interaction=batchmode"
+   LATEX="latex"
+
+   $LATEX $BOOK_FILE.tex
    echo "=============STARTING SECOND RUN TO FIX CROSS REFS ====================="
    echo "=============STARTING SECOND RUN TO FIX CROSS REFS ====================="
    echo "=============STARTING SECOND RUN TO FIX CROSS REFS ====================="
-   latex $BOOK_FILE.tex
-   dvipdf $BOOK_FILE.dvi
+   $LATEX  -interaction=batchmode $BOOK_FILE.tex
+
+   if [ -f $BOOK_FILE.dvi ] ; then
+	   echo "=============STARTING dvipdf  ====================="
+	   dvipdf $BOOK_FILE.dvi
+	   echo "=============Finished dvipdf  ====================="
+   else
+     ABORT "Failed to create a new dvi file"
+   fi
 }
 
+convert_images () {
+   cd ./images
+   for file in * ; do   
+           if [[ $file == *".eps" ]] ; then
+              echo "skipped $file"   
+
+	   elif [ -f $file ] ; then
+	 	echo "doing $file"
+                convert $file $file.eps
+	   fi
+   done
+}
 if [[ "$1" = "init" ]] ; then
   init
   WARN "new $SEQUENCE_FILE created"
@@ -322,6 +353,10 @@ elif [[ "$1" == "whole"  ]] ; then
 
 elif [[ "$1" == "book"  ]] ; then
   make_book
+  exit
+
+elif [[ "$1" == "images"  ]] ; then
+  convert_images
   exit
 
 elif [[ "$1" == "remove" || "$1" == "prev" || "$1" == "next" || "$1" == "pointers" || "$1" == "file_part" || "$1" == "is_orphan" || "$1" == "content" || "$1" == "find_links"  ]] ; then

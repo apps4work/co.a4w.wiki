@@ -4,6 +4,13 @@
 \usepackage{fixltx2e}
 \usepackage{footnote}
 \usepackage{listings}
+\usepackage{wrapfig}
+\usepackage{tcolorbox}
+\newenvironment{WrapText}[1][r]
+  {\wrapfigure{#1}{0.5\textwidth}\tcolorbox}
+  {\endtcolorbox\endwrapfigure}
+
+
 \title{The On-Demand Business}
 \author{Dave Pullin and Kirby Best \thanks{with help from lots of people}}
 \date{November 2018}
@@ -13,6 +20,15 @@
 \begin{titlepage}
 \maketitle
 \end{titlepage}
+
 \chapter{The On-Demand Business}\label{The-On-Demand-Business}
-\includegraphics[bb=0 0 30 30]{average+male+faces.png}
+this is just ordinary text
+\begin{WrapText}
+The is sidebar text
+\end{WrapText}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/3D-and-construction-info.eps}
+  \caption{A boat.}
+  \label{fig:boat1}
+\end{figure}
 \end{document}

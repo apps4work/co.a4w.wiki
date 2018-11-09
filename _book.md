@@ -38,12 +38,12 @@ Or you can take it [a la carte](index).
 Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 
 
->sidebar 
->## The Style of This Book
->![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
->
->***
->![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
+ 
+## The Style of This Book
+![The style of this book](http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi)
+
+***
+![](http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg)
 
 
 
@@ -1089,28 +1089,28 @@ So I have the dubious benefit of having seen it all.
 
 It's manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is 'brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 
-![company values](http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg)
+![Software Companies now dominate Company Values](http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg)
 
 But creating value and appropriating value are two different issues.
 The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found to get people to pay for it.
 
-
-## Free
+## The Tricks
+### Free
 In the beginning, software was free marketing support for hardware. Computers cost multiple millions of dollars and did (by today's standards) almost nothing. Programming was entirely specific to the computer being sold, and it was tossed in for free.
 
-## Monopoly
+### Monopoly
 Then lawyers fixed the problem. The Justice Department thought IBM was getting too big for its boots, and decided to create a market for software by forcing IBM to charge for the software it provided. Since lawyers are experts at everything, including computers and market economics, it failed. But it created a handy, highly profitable revenue stream for IBM that lasted longer than its hardware profits: the software monopoly. For all practical purposes, a customer of IBM's computer hardware had no choice but to buy the software, and as soon as he used that software to join with the programming or data that ran his business, he had no choice but to continue paying for the IBM software.
 
 At one point in my career it was my job to explain to customers why we had increased the price of the software. The reasons we showed included the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. But the real reason we put the price up was "because we can and you have no choice but to pay it". (This is the strategy discussed [here](The-Billion-Dollar-App)). Ironically, IBM accidentally chose to make the charge for the charging of software a monthly licence fee (rental) rather than one-time-charge (purchase). It was "an accident" because they just copied what they were doing for hardware (because of the "Hardware Mindset"). The irony is that IBM stopped renting hardware (see [how to screw your company and retire rich](How-to-screw-Your-Company-and-Retire) ) and learnt the hard way, before they did it to software (which was always second to hardware in IBM).
 
-## Lock In
+### Lock In
 "Lock In" is where the customer can't stop using your product. They are captive customers. This is the aspect of computing that the lawyers didn't get, and it works for software vendors even if they aren't hardware vendors.
 
 As soon as a customer starts using your software, they are building an asset that they own but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (By the way, "API's" aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at "discovering" things that have existed for ages. If the Auto industry followed their lead, we would see cars advertised with slogans like "Now With Wheels").
 
 Even if they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property. But without your software they can't access it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it "Ransonware" back then, but that's what it was.
 
-## Maintenance Fees
+### Maintenance Fees
 Ah, but why does it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is "maintenance fees" - which are just the software company equivalent to IBM's Monthly Licence Charge, though it works better (for the software company, not the customer). (Can you tell IBM was not a software company?)
 
 Under this trick, not only did the customer pay the software company a one-time-charge to buy the software, he also had to pay a recurring charge for "maintenance". 
@@ -1124,7 +1124,7 @@ This was the entire strategy of Computer Associates. They bought up companies wi
 
 ... for maintenance of a commodity that never wears out and costs nothing to make a new copy.
 
-## Dongles
+### Dongles
 Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
 (Notice that software companies have a problem with other people pulling tricks that prevent software companies' tricks working).
 
@@ -1140,7 +1140,7 @@ In the consumer shrink-wrap software business, dongles went out of fashion quick
 
 Dongles are still popular with high-priced industry software - that is still in the process of discovering the Internet. Hardware-wise, they are usually just USB-attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing, for example, the verification of a specific copy of the software to work only with a specific instance of the dongle. The software companies believe they are fool-proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of the Internet for this particular software product.
 
-## Open Source
+### Open Source
 Before delving into the 'Software Tricks of The Internet', we should consider Open Source. The Open Source movement started a few years before the Internet became Big. This is not a coincidence because without open source the Internet would not likely have become Big, or at least not as the Internet as we know it.
 
 The Internet is overwhelmingly operated on open source software. Open source software has made a huge but uncounted contribution to the lifestyle of humans.
@@ -1155,13 +1155,13 @@ In reality, open source software is free, as in free beer; you don't pay for it.
 So if you are a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
 Services is the trick most commonly used by open source software companies.
 
-## Services
+### Services
 You get our software for free but you pay us for services to help you use it.
 
 This is an awful trick. If the software is good software you should be able to use it wihout buying services to help you. 
 The trick incentivizes the software company to write bad software. In a proper market, the value of the software should standalone from the value of services.
 
-## Advertising
+### Advertising
 The early Internet is all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated to Apps and any form of information services.
 
 Assisting people to find the products and services that they need or want, and assisting suppliers to find people who want or need what they supply is a valuable service to both consumer and supplier. 
@@ -1177,7 +1177,7 @@ Why should anyone be free to snatch that resource from me at any opportunity the
 
 The relative ability to steal peoples' attention is certainly no way to establish the value of a software product.
 
-## You Are The Product, Not The Customer
+### You  Not The Customer, You Are The Product
 Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you 'buy' it. 
 It is not a process where you buy something for the price that it is worth to you. 
 It is the company buying you for an undisclosed price, and selling you to whomever they can for whatever they can get.
@@ -1190,11 +1190,11 @@ Or if banks bet the money in your bank account at the local casino. (They don't;
 
 Again, the price you pay for the use of Facebook software has no bearing on the value you get.
 
-## Freeware and Malware
+### Freeware and Malware
 Malware is clearly the limiting case of "undisclosed cost". You are getting software that has no value to you, but it steals value from you.
 I put Freeware in the same group because you can't tell the difference.
 
-## Trialware, Limited Use, and Free for Personal Use
+### Trialware, Limited Use, and Free for Personal Use
 Trialware is a half-decent way of allowing the consumer to see the value of what they are getting before they pay for it.
 
 It fails for the consumer when the trial version doesn't do everything that the full version does (so the consumer has to guess the value of that), and it fails for the software company when it does do everything the consumer wants (because he doesn't have to pay anything). 
@@ -1206,7 +1206,7 @@ No company has a business model that is "give all our products away for free for
 Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand. 
 For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the "free" level and what it will cost you when you do. Good luck.
 
-## Subscriptions
+### Subscriptions
 The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just 'lock-in' re-buzzworded. They have your data, either in their cloud or on your computer in their format, and unless you keep paying them a subscription, you can't get at it. Legal ransomware.
 
 Intuit did this with Quicken for more than 20 years - a de facto subscription service but not called that. 

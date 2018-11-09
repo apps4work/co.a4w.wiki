@@ -4,7 +4,11 @@
 \usepackage{fixltx2e}
 \usepackage{footnote}
 \usepackage{listings}
-\title{The On-Demand Business}
+\usepackage{wrapfig}
+\usepackage{tcolorbox}
+\newenvironment{WrapText}[1][r]
+  {\wrapfigure{#1}{0.5\textwidth}\tcolorbox}
+  {\endtcolorbox\endwrapfigure}\title{The On-Demand Business}
 \author{Dave Pullin and Kirby Best \thanks{with help from lots of people}}
 \date{November 2018}
  
@@ -24,12 +28,14 @@ Dave J. Pullin\footnote{See \ref{Dave-Pullin} \emph{Dave-Pullin}  on Page \pager
 and
 \paragraph*{}
 Kirby Best\footnote{See \ref{Kirby-Best} \emph{Kirby-Best}  on Page \pageref{Kirby-Best}}
-\begin{quotation}
-| ashley says this is dumb
-\end{quotation}
+\begin{WrapText}
+Editors note: ashley says this is dumb
+\end{WrapText}
 \paragraph*{}
-java.lang.Exception: Omitted Image
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/images_q_tbn_ANd9GcQvCcOGX5zd3jEq-FSpd-6ZMWZenYJxTzveVKbnCzdnAH-nco3ktw.jpeg.eps}\caption{lets get in a consultant}
+  \label{fig:lets-get-in-a-consultant}
+\end{figure}
 \begin{center}\rule{0.5\linewidth}{\linethickness}\end{center}
 \section{Start Here; Read This First: How do you take your book?}\label{Start-Here;-Read-This-First:-How-do-you-take-your-book?}
 \paragraph*{}
@@ -46,15 +52,15 @@ If you get the wikipedia-problem, come back and read it in the sequence we hope 
 Or you can take it a la carte\footnote{See \ref{index} \emph{index}  on Page \pageref{index}}.
 \paragraph*{}
 Or just read on\footnote{See \ref{Chapter-x-The-Story-in-One-Page} \emph{Chapter-x-The-Story-in-One-Page}  on Page \pageref{Chapter-x-The-Story-in-One-Page}} $\ldots$
-\begin{quotation}
-sidebar
 \section{The Style of This Book}\label{The-Style-of-This-Book}
-java.lang.Exception: Omitted Image
-http://stayviolation.typepad.com/.a/6a00d834515bc269e20133f48f98a4970b-pi
+\paragraph*{}
+java.lang.Exception: storeBytesInFile: bytes is null
 \begin{center}\rule{0.5\linewidth}{\linethickness}\end{center}
-java.lang.Exception: Omitted Image
-http://news.blr.com/app/uploads/sites/3/2011/08/Dilbert1.jpg
-\end{quotation}
+\paragraph*{}
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/Dilbert1.jpg.eps}\caption{}
+  \label{fig:}
+\end{figure}
 \chapter{The Story in One Page}\label{The-Story-in-One-Page}
 \section{The Story}\label{The-Story}
 \paragraph*{}
@@ -213,10 +219,10 @@ I'm pretty thick, so it took me even longer to understand `cardinality' caused t
 \section{The Picking Problem}\label{The-Picking-Problem}
 \paragraph*{}
 What happens to the pieces of cloth on the table once the Cutter has cut up a sheet of cloth? We pick up them and sew them back together again. The ``Picking Problem" is the ``picking up" part of that answer. Why is it a problem?
-\begin{quotation}
-sidebar
+\begin{WrapText}
+
 If the process of making a garment is to chop up a sheet of cloth and then sew the pieces back together again, why not miss out both steps? See The Role of 3D\footnote{See \ref{The-Role-Of-3D} \emph{The-Role-Of-3D}  on Page \pageref{The-Role-Of-3D}}.
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 In Long-Run manufacturing, it isn't. The cutter cuts maybe 10, maybe as many as 250 plies (layers) of cloth, using a layout that has been optimized to jam in as many left-leg pieces as can be fitted on the table. The Picker (a person) simply picks up a few of these piles and takes them to the sewers. Nothing complicated.
 \paragraph*{}
@@ -261,8 +267,10 @@ The Big Problem - for the industry - is that this is an archaic approach to info
 The industry looks to the future and sees technology like BlockChain and IoT, yet they have as little clue as to what they will do with them as most other industries. They wonder which technology will be the most disruptive.
 And they do this navel gazing while the real answer is staring them in the face.
 \paragraph*{}
-java.lang.Exception: Omitted Image
-https://248qms3nhmvl15d4ne1i4pxl-wpengine.netdna-ssl.com/wp-content/uploads/2018/04/dilbert-april20.gif
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/dilbert-april20.gif.eps}\caption{blockchain}
+  \label{fig:blockchain}
+\end{figure}
 \paragraph*{}
 If the answer is Blockchain (which it most likely isn't) then for an established player in the garment industry the question isn't ``How do I become a BlockChain company?", or ``How do I make my garment company software engineers the leaders in BlockChain?" because:
 \begin{enumerate}
@@ -375,8 +383,10 @@ It means we need a set ``hardware" that is programmable, not programmed. Soft-wi
 The On Demand Business - where the consumer will be much more closely connected to the product development; and where consumer needs or whims and the technology that might deliver them will be changing faster, by orders of magnitude, than the old Long-Run business - needs that ``program-ability" more than ever.
 \section{Hardware mindset}\label{Hardware-mindset}
 \paragraph*{}
-java.lang.Exception: Omitted Image
-https://i.redditmedia.com/Mzh\_x4rsmkno7AQikAVguzosm7LgKQply0BDTfL17Nw.jpg?fit=crop\&crop=faces\%2Centropy\&arh=2\&w=960\&s=301a378550de4982ab8cf17eac821ba7
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/Mzh_x4rsmkno7AQikAVguzosm7LgKQply0BDTfL17Nw.jpg_fit_crop_crop_faces_2Centropy_arh_2_w_960_s_301a378550de4982ab8cf17eac821ba7.jpeg.eps}\caption{}
+  \label{fig:-duplicate}
+\end{figure}
 \paragraph*{}
 The great moment in the history of automation of the Garment Industry was the invention of the Numerically Controlled Cutter. Precise, repeatable, reliable cutting to replace a pair of scissors. And multi-layer cutting replaced many, many pairs of scissors and the hands wielding them.
 \paragraph*{}
@@ -483,7 +493,7 @@ Yet the customer, especially the American female customer, wouldn't be seen dead
 The Apparel Industry acts as if their customers' size and shape can be described by one single integer number in a small range, and that's not even including the odd integers. With the recent trend in vanity sizes, it would appear that the industry is more concerned about what a size is called, than what size a customer actually is.
 \paragraph*{}
 There are good commercial reasons for this `size blindness': the size of the shelf (or rack or warehouse), and, somewhat, the manufacturing run length. More sizes means more inventory, more working capital, more risk, more errors in forecasting, more discounting, higher production costs, and lower net margins.
-\begin{quotation}
+\begin{WrapText}
 Sidebar
 \subsection{Cell Size Matters}\label{Cell-Size-Matters}
 If you guess - sorry, forecast - a number, you will get it wrong to some degree. For example, if you estimate the voting pattern by phoning 1000 people you get an margin of error (a confidence range) of about +/- 3\%.
@@ -492,7 +502,7 @@ For example it might be 5\% of the 500 men - which is 25 (which is less that 30!
 The more cells there are, the smaller population in each cell, the bigger the total error is.In the garment industry ``error bar" is spelled ``remainders" or ``markdown" or ``lost margin".But it is worse than that.
 One side of the ``error bar"  is how many you had left over, which translates into  markdowns. The other side of the error bar is how many you didn't have to sell, because you didn't have enough.
 Your retail-to-cost ratio ought to lead you to prefer leftovers to lost sales. You should bias production to have more stock than you can sell, rather than making sure you can sell what you produce, (like $\lbrack$books$\rbrack$>(Misunderstanding-Book-Returns)). But more, smaller cells, means bigger error bars, which means more over-production, which means more markdowns.
-\end{quotation}
+\end{WrapText}
 \section{But Size Matters}\label{But-Size-Matters}
 \paragraph*{}
 Anecdotal evidence from discussions with women show it is clear that ``fit" is the number one requirement for clothes. Asking how much more they would pay for clothes that fit, versus clothes that don't fit, gets a weird look. They would not buy clothes that do not fit. Or if they did, it would only be if the discount was sufficient to pay for the cost and/or effort to alter the clothes to make them fit. They are not going to \emph{wear} clothes that don't fit.
@@ -561,15 +571,17 @@ Everyone feels other people's jobs can be replaced by algorithms but \emph{their
 \paragraph*{}
 I have been assured by professionals in the garment industry who are absolutely certain that while a computer can win at Jeopardy, drive a car with a large multiple of safety over a human driver, or land a rover on Mars,
 an algorithm will never be able to turn a pattern for a medium-sized skirt into one for a large-sized skirt.
-\begin{quotation}
-sidebar
+\begin{WrapText}
 \section{Attractive Math, Bi-lateral Symmetry, etc.}\label{Attractive-Math,-Bi-lateral-Symmetry,-etc.}
 If you think this problem can't be solved because ``\emph{attractive}`` can't be defined in math, you are wrong.A common myth in the fashion industry is that the result of their work is strictly in the eye of the beholder, and therefore cannot be defined such that algorithms can be applied to it. It turns out that humans are much more predictable than that.Humans have been subject to countless generations of sexual selection\footnote{See https://en.wikipedia.org/wiki/Sexual\_selection}, and we are pretty clear about what we consider ``attractive" and, surprisingly, it is ``average". Not ``normal", but ``average". Most humans deviate from the average of many humans, but the average of many (or even a relatively small number of) humans is what we consider attractive.
-\includegraphics[scale=1,bb=0 0 30 30]{./images/remote/average+male+faces.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/average+male+faces.png.eps}\caption{average faces}
+  \label{fig:average-faces}
+\end{figure}
 You can check this out for yourself here\footnote{See http://faceresearch.org/demos/average}.The most obvious mathematical characteristic we look for is
 bilateral symmetry\footnote{See https://en.wikipedia.org/wiki/Symmetry\_in\_biology\#Bilateral\_symmetry},
 aka reflection symmetry\footnote{See https://en.wikipedia.org/wiki/Reflection\_symmetry}.This is clearly true not only of faces but bodies, including the fact that ``attractive" means symmetrical and that most humans aren't actually perfectly symmetric. Dressmakers and tailors know this, and they adjust clothing to create bilateral symmetry where it did not quite exist.
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 Or you may be comfortable with the position that it can be done, but it \emph{won't} be done.
 \paragraph*{}
@@ -600,27 +612,30 @@ So I have the dubious benefit of having seen it all.
 \paragraph*{}
 It's manifestly obvious that software can create, and has created, enormous value. A large proportion of the wealth created during my lifetime is a result of what software has done. Which means what programmers have done. Software is `brains on steroids'. Good software is a multiplier of brain power. It could be the most valuable commodity mankind as every produced.
 \paragraph*{}
-java.lang.Exception: Omitted Image
-http://2oqz471sa19h3vbwa53m33yj.wpengine.netdna-cdn.com/wp-content/uploads/2017/11/top-10-companies-100-years.jpg
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/top-10-companies-100-years.jpg.eps}\caption{Software Companies now dominate Company Values}
+  \label{fig:Software-Companies-now-dominate-Company-Values}
+\end{figure}
 \paragraph*{}
 But creating value and appropriating value are two different issues.
 The ability for the producers of this commodity to appropriate a reasonable share of the value it has, through the entire history of software, depended on tricks. The financial return on the programming investment depended not on the value of the software, but on how successful a trick could be found to get people to pay for it.
-\section{Free}\label{Free}
+\section{The Tricks}\label{The-Tricks}
+\subsection{Free}\label{Free}
 \paragraph*{}
 In the beginning, software was free marketing support for hardware. Computers cost multiple millions of dollars and did (by today's standards) almost nothing. Programming was entirely specific to the computer being sold, and it was tossed in for free.
-\section{Monopoly}\label{Monopoly}
+\subsection{Monopoly}\label{Monopoly}
 \paragraph*{}
 Then lawyers fixed the problem. The Justice Department thought IBM was getting too big for its boots, and decided to create a market for software by forcing IBM to charge for the software it provided. Since lawyers are experts at everything, including computers and market economics, it failed. But it created a handy, highly profitable revenue stream for IBM that lasted longer than its hardware profits: the software monopoly. For all practical purposes, a customer of IBM's computer hardware had no choice but to buy the software, and as soon as he used that software to join with the programming or data that ran his business, he had no choice but to continue paying for the IBM software.
 \paragraph*{}
 At one point in my career it was my job to explain to customers why we had increased the price of the software. The reasons we showed included the inflation rate and the cost of electricity and the wage rate and all sorts of nonsense. But the real reason we put the price up was ``because we can and you have no choice but to pay it". (This is the strategy discussed here\footnote{See \ref{The-Billion-Dollar-App} \emph{The-Billion-Dollar-App}  on Page \pageref{The-Billion-Dollar-App}}). Ironically, IBM accidentally chose to make the charge for the charging of software a monthly licence fee (rental) rather than one-time-charge (purchase). It was ``an accident" because they just copied what they were doing for hardware (because of the ``Hardware Mindset"). The irony is that IBM stopped renting hardware (see how to screw your company and retire rich\footnote{See \ref{How-to-screw-Your-Company-and-Retire} \emph{How-to-screw-Your-Company-and-Retire}  on Page \pageref{How-to-screw-Your-Company-and-Retire}} ) and learnt the hard way, before they did it to software (which was always second to hardware in IBM).
-\section{Lock In}\label{Lock-In}
+\subsection{Lock In}\label{Lock-In}
 \paragraph*{}
 ``Lock In" is where the customer can't stop using your product. They are captive customers. This is the aspect of computing that the lawyers didn't get, and it works for software vendors even if they aren't hardware vendors.
 \paragraph*{}
 As soon as a customer starts using your software, they are building an asset that they own but you control. At least for software built in the twentieth century. They might write programs, in which case their programs are dependent on your Application Programming Interface. (By the way, ``API's" aren't a new thing; they have been around since the beginning of computing. But the Computing Industry excels at ``discovering" things that have existed for ages. If the Auto industry followed their lead, we would see cars advertised with slogans like ``Now With Wheels").
 \paragraph*{}
 Even if they did not write programs, they used your software to create, or at least store, data. Their data is valuable to them; their data is their property. But without your software they can't access it, and without your API (and especially if you don't have one), they can't use it.  We didn't call it ``Ransonware" back then, but that's what it was.
-\section{Maintenance Fees}\label{Maintenance-Fees}
+\subsection{Maintenance Fees}\label{Maintenance-Fees}
 \paragraph*{}
 Ah, but why does it matter that the customer is locked in to your software if the customer has bought your software for a one-time-charge? The answer is ``maintenance fees" - which are just the software company equivalent to IBM's Monthly Licence Charge, though it works better (for the software company, not the customer). (Can you tell IBM was not a software company?)
 \paragraph*{}
@@ -629,13 +644,15 @@ The charge was typically a fixed percentage of the one time charge. And not the 
 Salesmen made full advantage of this, engaging in hard - but mock - negotiations over the one-time charge, ending with giving the customer a huge discount because the software company made almost all of its money from the maintenance fees.
 And there was no discussion to be had about the increase in the maintenance fees. It said it right there in the contract you signed: it is a fixed percentage of the number in our current price list. (A number that we can make anything we want, because nobody is actually paying it).
 \paragraph*{}
-java.lang.Exception: Omitted Image
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0ImjZdn\_RecJ-9KNgZ6ZfNP0dTV-ogVloSFb0KlQsas5OeazJ
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/images_q_tbn_ANd9GcT0ImjZdn_RecJ-9KNgZ6ZfNP0dTV-ogVloSFb0KlQsas5OeazJ.jpeg.eps}\caption{selling customers}
+  \label{fig:selling-customers}
+\end{figure}
 \paragraph*{}
 This was the entire strategy of Computer Associates. They bought up companies with locked-in customers and maintenance contracts, and screwed them.
 \paragraph*{}
 $\ldots$ for maintenance of a commodity that never wears out and costs nothing to make a new copy.
-\section{Dongles}\label{Dongles}
+\subsection{Dongles}\label{Dongles}
 \paragraph*{}
 Because it doesn't cost anything to make a copy of software, and you can't charge one-time-charge or maintenance fees on boot-leg copies, pirated software is a problem for software companies.
 (Notice that software companies have a problem with other people pulling tricks that prevent software companies' tricks working).
@@ -651,7 +668,7 @@ This worked okay for shrink-wrap software since the dongle was included in the b
 In the consumer shrink-wrap software business, dongles went out of fashion quickly and well before the Internet, which would have wiped them out instantly were they not already extinct. The Internet brings easy cost-free distribution of software (and a whole bunch of new tricks), for which dongles are obviously not going to work.
 \paragraph*{}
 Dongles are still popular with high-priced industry software - that is still in the process of discovering the Internet. Hardware-wise, they are usually just USB-attached devices looking like USB flash drives, but actually with processors that do encryption. They have become much more sophisticated in their communication with the software, allowing, for example, the verification of a specific copy of the software to work only with a specific instance of the dongle. The software companies believe they are fool-proof. Their customers know they are still a huge hassle. And hackers knows that they still aren't hacker proof. But they do destroy many of the benefits of the Internet for this particular software product.
-\section{Open Source}\label{Open-Source}
+\subsection{Open Source}\label{Open-Source}
 \paragraph*{}
 Before delving into the `Software Tricks of The Internet', we should consider Open Source. The Open Source movement started a few years before the Internet became Big. This is not a coincidence because without open source the Internet would not likely have become Big, or at least not as the Internet as we know it.
 \paragraph*{}
@@ -666,13 +683,13 @@ In reality, open source software is free, as in free beer; you don't pay for it.
 \paragraph*{}
 So if you are a software company creating open source software, you have to come up with your trick to appropriate a share of the value you create.
 Services is the trick most commonly used by open source software companies.
-\section{Services}\label{Services}
+\subsection{Services}\label{Services}
 \paragraph*{}
 You get our software for free but you pay us for services to help you use it.
 \paragraph*{}
 This is an awful trick. If the software is good software you should be able to use it wihout buying services to help you.
 The trick incentivizes the software company to write bad software. In a proper market, the value of the software should standalone from the value of services.
-\section{Advertising}\label{Advertising}
+\subsection{Advertising}\label{Advertising}
 \paragraph*{}
 The early Internet is all about eyes.  Get people to visit your website and you can monetarize them by advertising to them. And now this has translated to Apps and any form of information services.
 \paragraph*{}
@@ -688,7 +705,7 @@ I have a limited supply of attention; I value the resource.
 Why should anyone be free to snatch that resource from me at any opportunity they can, any more that they should be free to snatch my wallet?
 \paragraph*{}
 The relative ability to steal peoples' attention is certainly no way to establish the value of a software product.
-\section{You Are The Product, Not The Customer}\label{You-Are-The-Product,-Not-The-Customer}
+\subsection{You  Not The Customer, You Are The Product}\label{You--Not-The-Customer,-You-Are-The-Product}
 \paragraph*{}
 Advertising is just the beginning of extracting a cost from you that has nothing to do with the value of the product; a cost that you don't know before or after you `buy' it.
 It is not a process where you buy something for the price that it is worth to you.
@@ -698,15 +715,17 @@ Facebook is a company worth hundreds of billions whose market value is built lar
 It is analogous to a parking lot company whose small print says that your car becomes their property, or if the Post Office opened your mail and sold off the contents.
 Or if banks bet the money in your bank account at the local casino. (They don't; it's not a local casino that they bet your money in).
 \paragraph*{}
-java.lang.Exception: Omitted Image
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz219D5PsPwfkweC8kdL7A\_1yJbA3EPTmcYzdTYmiaDZCpKWbAMw
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/images_q_tbn_ANd9GcRz219D5PsPwfkweC8kdL7A_1yJbA3EPTmcYzdTYmiaDZCpKWbAMw.jpeg.eps}\caption{banks}
+  \label{fig:banks}
+\end{figure}
 \paragraph*{}
 Again, the price you pay for the use of Facebook software has no bearing on the value you get.
-\section{Freeware and Malware}\label{Freeware-and-Malware}
+\subsection{Freeware and Malware}\label{Freeware-and-Malware}
 \paragraph*{}
 Malware is clearly the limiting case of ``undisclosed cost". You are getting software that has no value to you, but it steals value from you.
 I put Freeware in the same group because you can't tell the difference.
-\section{Trialware, Limited Use, and Free for Personal Use}\label{Trialware,-Limited-Use,-and-Free-for-Personal-Use}
+\subsection{Trialware, Limited Use, and Free for Personal Use}\label{Trialware,-Limited-Use,-and-Free-for-Personal-Use}
 \paragraph*{}
 Trialware is a half-decent way of allowing the consumer to see the value of what they are getting before they pay for it.
 \paragraph*{}
@@ -718,7 +737,7 @@ They are surrendering to ransonware, because they are coming dependent.
 No company has a business model that is ``give all our products away for free forever".
 Some customers, at some time, are going to be converted from free to paid, at a point that the company controls and the consumer probably does not know or understand.
 For example check out Amazon's AWS terms and conditions and try to figure out when you will hit the boundary of the ``free" level and what it will cost you when you do. Good luck.
-\section{Subscriptions}\label{Subscriptions}
+\subsection{Subscriptions}\label{Subscriptions}
 \paragraph*{}
 The latest fashion in charging for software is software-by-subscription. Adobe, Microsoft, Quicken are at it. This is just `lock-in' re-buzzworded. They have your data, either in their cloud or on your computer in their format, and unless you keep paying them a subscription, you can't get at it. Legal ransomware.
 \paragraph*{}
@@ -816,10 +835,10 @@ Robots can produce the same product over and over again, but they don't have to.
 This is well-worn evolutionary path. A website is a technological replacement for a Company Brochure, or for a TV station. And that's how they started. The early websites were ``brochureware". An online version of the company's brochure, or sales brochure. The web server had to do no more than read a HTML file for it's disks an send it to each browser instance that asked for it.
 But it didn't \emph{have to} deliver the same content for each user, and today almost no website does so. The content delivered is customized for each use - may be a completely different experience for each user, or may be just a cookie to facilitate selling the users private information to he highest bidder.
 \section{IMHO The Industry Garment designs clothes the Wrong Way}\label{IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way}
-\begin{quotation}
-sidebarIMHO = \emph{In My Humble Opinion} where ``humble" is used in the internet sense of ``I am being an arrogant prick".My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look
+\begin{WrapText}
+IMHO = \emph{In My Humble Opinion} where ``humble" is used in the internet sense of ``I am being an arrogant prick".My excuse for this is that sometimes incredibly useful to have someone looks a problem from farther away, and to look
 at it from a different prospective, especially if armed with a pile of tools that might useful.But the real reason is that I can't help it. I question everything. I wonder why I do that?
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 What is wrong with the way that the industry designs clothes is that they don't design \emph{\emph{clothes}}.
 \paragraph*{}
@@ -871,7 +890,10 @@ The likely net revenue from the emerging opportunity is going to be negative for
 \paragraph*{}
 It's easy for an accountant to come to a clear decision that they should do no more than pay lip service to the emerging opportunity.
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/incumbent_dilemma.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/incumbent_dilemma.png.eps}\caption{}
+  \label{fig:-duplicate-duplicate}
+\end{figure}
 \paragraph*{}
 And every year the net present value of the establish customer base declines a little, and the net present value of the emerging opportunity increases a little. But for this company the former exceeds the latter for some time.
 \paragraph*{}
@@ -1040,7 +1062,10 @@ Nobody wants to pay more for anything than they have to. But you should do Marke
 \paragraph*{}
 They are Americans after all!
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/coffee-cup.jpg}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/coffee-cup.jpg.eps}\caption{coffee cup}
+  \label{fig:coffee-cup}
+\end{figure}
 \paragraph*{}
 Commonly consumers pay for full price for brand new clothes and then pay 50\%  to  150\% more to have those garments made to fit them. The difference in the cost of On Demand Manufacturing in the US compared to Long Run Manufacturing in Asia is \emph{tiny} compared to the value that this industry is leaving on the table\footnote{See \ref{Leaving-Money-on-the-Table} \emph{Leaving-Money-on-the-Table}  on Page \pageref{Leaving-Money-on-the-Table}}.
 \paragraph*{}
@@ -1116,21 +1141,27 @@ In my career, I learnt three things about strategy\footnote{See http://dilbert.c
 \end{enumerate}
 \paragraph*{}
 Dilbert knows what a strategy is.
-\includegraphics[scale=1,bb=0 0 30 30]{images/we-dont-do-that.jpg}
-\begin{quotation}
-sidebar
-java.lang.Exception: Omitted Image
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS\_ThDXl7Rpr4\_ka4R45qb5\_K82PAnKFRCCjtzcfLydbhQrt\_y6
-\end{quotation}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/we-dont-do-that.jpg.eps}\caption{we dont do that}
+  \label{fig:we-dont-do-that}
+\end{figure}
+\begin{WrapText}
+
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/images_q_tbn_ANd9GcS_ThDXl7Rpr4_ka4R45qb5_K82PAnKFRCCjtzcfLydbhQrt_y6.jpeg.eps}\caption{cups}
+  \label{fig:cups}
+\end{figure}
+\end{WrapText}
 \paragraph*{}
 A strategy is a decision \emph{not} to do something.
 Anyone who lists everything they can think possibly doing as their strategy does not have a strategy. As best they have a brainstorm.
-\begin{quotation}
-sidebar
+\begin{WrapText}
 \subsection{what a brainstorm isn't. ref de Bono (the following isn't the best)}\label{what-a-brainstorm-isn't.-ref-de-Bono-(the-following-isn't-the-best)}
-java.lang.Exception: Omitted Image
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zMH2\_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt
-\end{quotation}
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/images_q_tbn_ANd9GcQ3zMH2_tcSMIqQ1frE-zs5s3zICkzOt8-AkAsgAB7IdpRKUYTt.jpeg.eps}\caption{}
+  \label{fig:-duplicate-duplicate-duplicate}
+\end{figure}
+\end{WrapText}
 \section{Strengths and Weakness}\label{Strengths-and-Weakness}
 \paragraph*{}
 ``Strengths and Weakness" is the typical start of a strategy brainstorm, particularly when looking at then opposition.
@@ -1180,11 +1211,13 @@ All action planning should start with the one same question ``What am I trying t
 If you dont know what you are trying to do it is extremely unlikely you will come up with the best way to do it.
 \paragraph*{}
 (Of course not knowing, or declaring, what you are trying to do is an excellent way of hiding, from yourself or others,  that fact that you don't know how to do it. See Human decision making\footnote{See \ref{Humans-in-Automation} \emph{Humans-in-Automation}  on Page \pageref{Humans-in-Automation}})
-\begin{quotation}
-sidebar
-java.lang.Exception: Omitted Image
-http://pix.makestrides.org/cartoons/Dilbert\_Clear-Strategy.jpg
-\end{quotation}
+\begin{WrapText}
+
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/Dilbert_Clear-Strategy.jpg.eps}\caption{clear strategy}
+  \label{fig:clear-strategy}
+\end{figure}
+\end{WrapText}
 \paragraph*{}
 The Attacking King is trying to take ownership of all the wealth of the Kingdom. So he should observe that some of it - the King's gold and daughter - is in the keep. Almost none of it - just just soldiers and wives - is in the Castle outside of the keep, but the vast majority of it is outside of the Castle. It is the wealth of, or the wealth generating capability of, the people, land and other resources of the country.
 While the gold and daughter are fiercely defended, or, imprisoned by the Seige, the bulk of the wealth is largely undefended, and up for grabs.
@@ -1221,10 +1254,12 @@ Our's is a real strategy. We decided \emph{not} to do a lots of things:
 \end{enumerate}
 \paragraph*{}
 Our strategy has potential dis-benefits to the established Garment Industry tools providers, and confronts them with a dilemma\footnote{See \ref{The-Incumbent-Dilemma} \emph{The-Incumbent-Dilemma}  on Page \pageref{The-Incumbent-Dilemma}}. However our solution offers them the best way out of the dilemma, whereas powerfully fighting back against the trend wont stop it happening and may make it a worse solution.
-\begin{quotation}
-sidebarjava.lang.Exception: Omitted Image
-https://www.fourquadrant.com/wp-content/uploads/2016/02/Sales-Planning-The-Sales-Strategy-Template.jpg
-\end{quotation}
+\begin{WrapText}
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/Sales-Planning-The-Sales-Strategy-Template.jpg.eps}\caption{great plan}
+  \label{fig:great-plan}
+\end{figure}
+\end{WrapText}
 \section{eco systems}\label{eco-systems}
 \paragraph*{}
 \emph{``Let's create an eco-system in which lots of programmers invest their time in making my product line better"}
@@ -1354,9 +1389,9 @@ An A4W is the fiction that there exists a digital product. The {\fontfamily{pcr}
 \paragraph*{}
 You might be aware that you can print your document by draging it and dropping it on your printer icon. Of course your document the dragging the dropping and your printer icon are all fictions. Why can't I drag and drop my shirt on a cutter icon and have it cut by Shirt?
 \footnote{ One of the answers is because it's a big deal. In traditional Manufacturing nobody cuts a shirt. they cut 10, 000 shirts. Which is a big deal.}
-\begin{quotation}
-sidebarYou can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.But you can drag the video you took on your phone and drop it on the YouTube icon and publish your video to potentially millions of people. Publishing a video on YouTube is not a big deal.The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
-\end{quotation}
+\begin{WrapText}
+You can't drag and drop your movie script onto a Production Studio icon and have them make a movie. Making a movie is a big deal.But you can drag the video you took on your phone and drop it on the YouTube icon and publish your video to potentially millions of people. Publishing a video on YouTube is not a big deal.The on-demand business changes the product development model towards a one at a time Manufacturing. Making a shirt becomes not a big deal.
+\end{WrapText}
 \paragraph*{}
 If an A4W is the fiction that there exists a digital product, what is an actual digital product? It is of course anything the A4W wants it to be.
 \paragraph*{}
@@ -1452,7 +1487,10 @@ Therefore the goal of the Part Interface is to enable direct program-to-program 
 Communicating objects through space and time is a little tricky $\ldots$ so we intend that we provide a mechanism that does it for the programmer, with the minimum necessary complexity visible to the programmer. The objective is simple: A Part Object that has been created in one programming environment, by any means that a Part can be created, can re-appear in another program as if it had been created there. The Part is encoded into a file or a wire format, moved to the other system, and created into the original Part.
 \section{Programming System}\label{Programming-System}
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/big_picture_schematic.jpg}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/big_picture_schematic.jpg.eps}\caption{Big Picture Schematic}
+  \label{fig:Big-Picture-Schematic}
+\end{figure}
 \begin{enumerate}
 \item Product data exists in all sorts of files such as DXF, OBJ, JPG. The normal way to send a bunch of files is to collect them into a ZIP file.
 \item A program that tries to understand the semantics of those files, needs help to know what's what, for example a directory. But instead of a directory we have a Program P included in the ZIP that knows what's-what. That program makes the content of the zip part available to other programs using a standard interface, the {\fontfamily{pcr}\selectfont Part interface}.
@@ -1580,13 +1618,15 @@ The term {\fontfamily{pcr}\selectfont Object}
 the real world\footnote{See \ref{Canonicalization-of-Data--everything-is-an-nvh} \emph{Canonicalization-of-Data\#everything-is-an-nvh}  on Page \pageref{Canonicalization-of-Data--everything-is-an-nvh}}, or even an imaginary world.
 If someone can conceive of ``it", some programmer must represent ``it" on 0's and 1's if she is to do programming on ``it". is intentionally vague. It's merit is that it can represent ``anything". It's the Computer Science solution to the problem that programmers must represent ``anything" that exists in
 \footnote{}
-\begin{quotation}
-sidebar
+\begin{WrapText}
 \section{Everything is an NVH}\label{Everything-is-an-NVH}
 A Name Value Hierarchy is how everyone - programmers and normal people - describe everything. It is the semantic content of JSON\footnote{See \ref{JSON-and-the-Parts-Interface} \emph{JSON-and-the-Parts-Interface}  on Page \pageref{JSON-and-the-Parts-Interface}} and XML and programming Objects.
-\includegraphics[scale=1,bb=0 0 30 30]{images/everything-is-nvh.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/everything-is-nvh.png.eps}\caption{}
+  \label{fig:-duplicate-duplicate-duplicate-duplicate}
+\end{figure}
 None of those distinctions in the middle section actually help anybody. The distinctions relate to physical manifestations of the hierarchy that should not concern functional programs, and waste programming and make people have to do things they shouldn't need to do. The approach for the {\fontfamily{pcr}\selectfont Part interface} is to canonicalize the entire hierarchy from end-to-end,so that everything is just a named thing inside of a named thing, and where the ``types" that the program(mer) needs to consider are semantic ``types", not physical manifestations. So that , actually, everything is an NVTH\footnote{See \ref{Types-and-Schemas} \emph{Types-and-Schemas}  on Page \pageref{Types-and-Schemas}}.
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 Programming systems have many different realizations of {\fontfamily{pcr}\selectfont Object}, but many (most? all?) can be canonicalized as a Name/Value Hierarchy. That is to say an Object consists of a series of Named Values, where some of the Values are themselves Objects.
 \paragraph*{}
@@ -1619,11 +1659,10 @@ The Part Interface\footnote{See \ref{Chapter-x-The-Part-Interface} \emph{Chapter
 \paragraph*{}
 NVH's on their own aren't enough to modularize the semantics of the data. We need Types and Schemas\footnote{See \ref{Types-and-Schemas} \emph{Types-and-Schemas}  on Page \pageref{Types-and-Schemas}}.
 \section{How To Get Paid}\label{How-To-Get-Paid}
-\begin{quotation}
-sidebar
+\begin{WrapText}
 \section{tl;dr;}\label{tl;dr;}
 We use the fact that people expect to pay for a physical products to pay for software that helped created that product.
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 The Internet has become the place where stuff is free.
 There is an expectation that you can get everything you want without paying anything.
@@ -1803,10 +1842,10 @@ So, dear Programmer Reader, go do that for a dress, or rather a garment, or rath
 Which get us to How to fix the Construction Information Problem\footnote{See \ref{How-to-fix-the-Construction-Information-Problem} \emph{How-to-fix-the-Construction-Information-Problem}  on Page \pageref{How-to-fix-the-Construction-Information-Problem}}.
 \section{Construction Information}\label{Construction-Information}
 \section{Making Clothes for Programmers}\label{Making-Clothes-for-Programmers}
-\begin{quotation}
-sidebar
+\begin{WrapText}
+
 Making clothes for programmers is much the same as making clothes for normal people).
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 Making clothes is the process of chopping up a sheet of cloth and then sewing the pieces get back together again.
 I once led a team of people who involved in making nuclear submarines. It's basically the same process: you cut up steel into pieces and then you weld them back together again.
@@ -1854,14 +1893,14 @@ The same happened with a Lab Coat. (A coat for wearing in a laboratory; I'm not 
 \paragraph*{}
 The goal of the On Demand business to widen, not narrow, the opportunity for designers to design new clothes, and to do it in a way that is economic for the purchaser, even for quantity-of-one. That's what we did for gaBi and the BSO.
 \footnote{}
-\begin{quotation}
-sidebar
+\begin{WrapText}
+
 There is a pragmatic trick we call ``20x20" to narrow the scope of a grand vision to be something that is practical.The goal of the OnPointManufacturing factory is to be able to make ``anything" given the Digital Product Specification.
 That's fine for a goal but we need to get started; to narrow ``anything" down to something practical,
 without losing the essence of what we are doing.The first ``20" refers to the number of ``operations". The second ``20" referred to material - fabric and other parts.So instead of seeking to make ``anything" we define a set of 20 operations, that can be composed into the process for making a garment, out of a stock of 20 fabrics and parts.
 Of course the key is select fabrics, parts, and especially operations that are useful for composing a large number of garments.
 Not infinity, not just 400 (that's not how operations get combined), but some very large number.
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 But there is no way that it be economic for a unit of one, to train a seamstress in the particular pattern of which she will only ever make one.
 \paragraph*{}
@@ -1888,8 +1927,7 @@ Assume the problem is solved
 \paragraph*{}
 For programmers, this is actually how you write recursive solutions to problems.
 \footnote{}
-\begin{quotation}
-sidebar
+\begin{WrapText}
 \subsection{Trivial example of solving a problem by assuming that you have solved it.}\label{Trivial-example-of-solving-a-problem-by-assuming-that-you-have-solved-it.}
 How to write a function F(n) to calculate N factorial.
 \begin{enumerate}
@@ -1900,7 +1938,7 @@ How to write a function F(n) to calculate N factorial.
 \item F(int N)\{return if(N<=1) return 1; else return N*(N-1);\}
 \item job done.
 \end{enumerate}
-\end{quotation}
+\end{WrapText}
 \paragraph*{}
 For those who think this a joke, it isn't. In math it is ``proof by induction", but in real life it's a useful thinking technique for solving some problems. You imagine a world in which your problem is solved, and ask what it looks like. The things you see in that world are the things you have to make true to solve your problem.
 \paragraph*{}
@@ -2052,10 +2090,12 @@ May be we are all in the Information processing business.
 The solution wont make itself. Its needs  this project to get it done. It is a challenging project but we might succeed\footnote{See \ref{Why-we-Might-Succeed} \emph{Why-we-Might-Succeed}  on Page \pageref{Why-we-Might-Succeed}}.
 \paragraph*{}
 At its core it depends on the network effect\footnote{See \ref{Network-Effect} \emph{Network-Effect}  on Page \pageref{Network-Effect}}, and in particular the benefits that algorithm providers can bring to the product Brands who are the data providers and data consumers. Having Early Adopters\footnote{See \ref{Early-Adopters} \emph{Early-Adopters}  on Page \pageref{Early-Adopters}} make data available for algorithm writers to experiment with to develop successful algorithms and to prove them, is the best way for data providers and consumers to have better products, which creates a Feedback Loop\footnote{See \ref{The-Feedback-Loop} \emph{The-Feedback-Loop}  on Page \pageref{The-Feedback-Loop}}.
-\begin{quotation}
-sidebarjava.lang.Exception: Omitted Image
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHGBVr0gv\_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw
-\end{quotation}
+\begin{WrapText}
+\begin{figure}
+\includegraphics[width=\linewidth]{./images/remote/images_q_tbn_ANd9GcSLHGBVr0gv_-ZJLUvbhFITMI6NMZ4rIHddVIEgISTfIeCCZ7lyPw.jpeg.eps}\caption{the project}
+  \label{fig:the-project}
+\end{figure}
+\end{WrapText}
 \section{Network Effect}\label{Network-Effect}
 \paragraph*{}
 The be all and end all of this project is the Network Effect.
@@ -2097,24 +2137,30 @@ Early Adopters that help to get Apps For Work\footnote{See \ref{Apps-For-Work} \
 \item The software and tools suppliers to the Brands. The incumbents have an incentive to facilitate their customers access to new algorithms and to improve the integration of their toolsets which each other and with new algorithms\footnote{See \ref{Breaking-the-Chain} \emph{Breaking-the-Chain}  on Page \pageref{Breaking-the-Chain}}.
 \item Algorithm providers. Programmer community. Nerds who want something to program that might make them fame and fortune, investors who want a new business to pursue. Those existing ``garment/software" companies who are trying to be in the Software-for-garment-product companies but aren't the two established players who dominate that industry nor the one or two that think that can displace those two, but those that think they have good ideas, can't afford to be all-things and favor an open product development environment where they excel at their things and others complete the picture. We the Schema processing algorithms\footnote{See \ref{Priming-The-Pump} \emph{Priming-The-Pump}  on Page \pageref{Priming-The-Pump}} as something to cut your teeth on, and Construction Information\footnote{See \ref{Construction-Information} \emph{Construction-Information}  on Page \pageref{Construction-Information}} as a first industry specific app, and then there's (The Billion Dollar App)$\lbrack$The-Billion-Dollar-App$\rbrack$ to go for! We enumerated other opportunities in $\lbrack$Potential Industry Apps$\rbrack$(Potential Industry Apps) and Potential-Factory-Apps\footnote{See \ref{Potential-Factory-Apps} \emph{Potential-Factory-Apps}  on Page \pageref{Potential-Factory-Apps}}
 \end{enumerate}
-\begin{quotation}
-sidebarThe early 1980's a young kid named Bill Gates fantasized of ``a computer in every home". Conventional wisdom at the time questioned this prophecy:
+\begin{WrapText}
+The early 1980's a young kid named Bill Gates fantasized of ``a computer in every home". Conventional wisdom at the time questioned this prophecy:
 \begin{enumerate}
 \item How would you fit a computer inside an ordinary house?
 \item How fit the support team in an ordinary house?
 \item What would an ordinary family use a computer for?
 \end{enumerate}
 Technology and hot lines to India fixed the first two. But the go-to answer, at that time, for third question was >"Organizing Your Recipes". You spend a lot of time Organizing Your Recipes, right?Nobody had clue what ordinary people would do with a computer in their home, any more than than would have had a clue >at the inconceivable idea with a computer, vastly more powerful than the mainframes of the day, that fitted in your >pocket, or even the idea that making phone calls would become a minor function of a phone.And Bill Gates was wrong. There are very few homes in the US that have only \emph{one} computer.I have no doubt that we have yet to conceive of the App For Work that will have the most beneficial effect on human life.
-\end{quotation}
+\end{WrapText}
 \section{The Feedback Loop}\label{The-Feedback-Loop}
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/programs_make_data.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/programs_make_data.png.eps}\caption{programs make data}
+  \label{fig:programs-make-data}
+\end{figure}
 \paragraph*{}
 There is an obvious relationship between data and programs. Programs take in data, do something useful, and produce data. That includes ``Garbage in - Garbage out", put it also includes ``nothing in - nothing out"; it is hard for a program to produce something useful if it cannot get the data to work on, and it is also pointless to produce output data if that data can't be used in the real world. It is also pointless to produce data if there are no programs that can do anything with it.
 \paragraph*{}
 This project is based on an \emph{act of faith}: that, in the open source programming world, the \emph{existence and availability of data} will bring into existence \emph{programs that add value} to that data, which will cause more data to be made available which will cause more programs to come into existence that add value to that data. - a feedback loop:
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/data_makes_programs.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/data_makes_programs.png.eps}\caption{data make programs}
+  \label{fig:data-make-programs}
+\end{figure}
 \paragraph*{}
 In order that this feedback loop works as a Network effect, as much data as possible must be available for ``your" program to use, and as many programs as possible use be able to use ``your" data.
 \paragraph*{}
@@ -2156,7 +2202,10 @@ Our solution involves multiple steps:
 \item we encourage programmers to write value added programs that do useful things to Target's data, so Target gets some programs that they can run on \emph{current} data and do something useful, re-paying them in their bet.
 \end{enumerate}
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/prime-the-pump.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/prime-the-pump.png.eps}\caption{Prime The Pump}
+  \label{fig:Prime-The-Pump}
+\end{figure}
 \section{Breaking the Chain}\label{Breaking-the-Chain}
 \paragraph*{}
 Established software companies, including those in the Garment industry, often have a plethora of software products. Often they are the result of acquisitions.
@@ -2194,7 +2243,10 @@ We use Java (JVM languages) because they are portable\footnote{See \ref{A4W-is-a
 \paragraph*{}
 This does not solve all problems. It leaves the schema problem. The adapters provide the red boxes in the diagram: see Priming The Pump\footnote{See \ref{Priming-The-Pump} \emph{Priming-The-Pump}  on Page \pageref{Priming-The-Pump}}
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/prime-the-pump.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/prime-the-pump.png.eps}\caption{Prime The Pump}
+  \label{fig:Prime-The-Pump-duplicate}
+\end{figure}
 \paragraph*{}
 The problem can be solved beautifully if the whole world agrees to a single schema for everything. That's not going to happen. We propose a more pragmatic approach in which schema uniformity is partial and gradual. The easiest schema for existing to to created in is the natural schema of the existing data. It has one, even if it only known to the programmers who write code using it. Such programmer given the job of producing the data as an NVH would most likely, and definitely most easily, would produce the NVH is the existing data's natural schema. That schema would not, except for the odd coincidence, match any other existing schema.
 \paragraph*{}
@@ -2283,12 +2335,12 @@ Specifically
 \paragraph*{}
 May be it can succeed like the web?
 \begin{center}\rule{0.5\linewidth}{\linethickness}\end{center}
-\begin{quotation}
-sidebar
+\begin{WrapText}
+
 My Skid steer lost a lug nut, and it's auxiliary hydraulics failed.
 While the dealer's service department fixing the hydraulics, I purchase a new lug nut from the parts department.
 The dealer charge \$100/hour for its employees time.I looked over the shoulder of the Parts Specialist for a full 15 minutes while he peered through PDF after PDF of the manufacturer's parts explosions to find the part number of the lug nut for my skid steer. After 15 minutes of tedious effort he found it, and the Part warehouse brought me the part in under a minute. \$25's worth of employee time to find a number to sell a part overpriced at \$5.Why couldn't I just Google it? Because the manufacturers data isn't available to Google, and it has been degraded into pictures for human consumption. If only there were a way for algorithms -- Googles or The Next Google -- to get precise product data, and come up with answer instantly!Fixing the hydraulics cost \$825. \$800 for the time the mechanics spent fiddling with his laptop trying to figure out the diagnostics form the on-board computer. 15 minutes to fix the loose connection he found. Oh Algorithms, Please!
-\end{quotation}
+\end{WrapText}
 \begin{center}\rule{0.5\linewidth}{\linethickness}\end{center}
 \paragraph*{}
 Your company has a website. Has anyone, since the early nineties \emph{not} had one? Do you recall a strategic or tactical decision - as to whether you should implement your website with HTTP and HTML and have a URL?
@@ -2421,7 +2473,10 @@ A {\fontfamily{pcr}\selectfont Part} is an {\fontfamily{pcr}\selectfont Object} 
 \paragraph*{}
 If you are a provider of data then your job is to present data at the {\fontfamily{pcr}\selectfont Part Interface}. If you are a consumer of data then your job is to read the data from the {\fontfamily{pcr}\selectfont Part Interface} (of a {\fontfamily{pcr}\selectfont Part} that you will be given as a parameter).
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/PartInterface.png}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/PartInterface.png.eps}\caption{Part Interface}
+  \label{fig:Part-Interface}
+\end{figure}
 \section{Traversing a Part}\label{Traversing-a-Part}
 \paragraph*{}
 It is essential to the purpose of the {\fontfamily{pcr}\selectfont Part} interface that there is a well defined, singular, way for a program to process all of the content of as {\fontfamily{pcr}\selectfont Part} without any necessary dependence on knowledge of what the {\fontfamily{pcr}\selectfont Part} might contain.
@@ -3437,8 +3492,12 @@ To make it abundantly clear, we are asking you to do something.
 \end{enumerate}
 \section{How It Comes Together: The Construction Information Project}\label{How-It-Comes-Together:-The-Construction-Information-Project}
 \paragraph*{}
-\includegraphics[scale=1,bb=0 0 30 30]{images/3D-and-construction-info.png}
-\chapter{Undefined Labels}
+\begin{figure}
+\includegraphics[width=\linewidth]{images/3D-and-construction-info.png.eps}\caption{images/3D-and-construction-info.png}
+  \label{fig:images/3D-and-construction-info.png}
+\end{figure}
+\chapter{Not Included in this Version}
+This is a list of chapters not included in this version of the book.They may be found at http://apps4work.info/book 
 \paragraph{How-to-screw-Your-Company-and-Retire}
 \label{How-to-screw-Your-Company-and-Retire}
 \paragraph{co-a4w-create-A4wCreator}
