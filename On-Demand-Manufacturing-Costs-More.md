@@ -4,6 +4,9 @@ What you are missing is the money you are [leaving on the table](Leaving-Money-o
 
 Yes absolutely, it costs more. It costs more to make it in the US and it will cost more to make it on demand. It will cost more to ship it individually  to your customer by FedEx then it would to shipped to a distribution center in a big truck with a thousand other garments. 
 
+>| test for third editor note - this one is two lines and in a different
+> page than the first two, and the only one in the page
+
 It costs more to make a coffee in Starbucks than it did to make that brown stuff people used to sell as coffee for a dollar. But Starbucks sells the coffee for 5 to ten times the price.
 
 Starbucks gets that they are in the business of making and selling value.
