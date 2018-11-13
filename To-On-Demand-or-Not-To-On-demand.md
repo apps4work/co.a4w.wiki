@@ -43,11 +43,33 @@ The starter home market is under price pressure - lower margins. Developers give
 Trophy houses are ultra-customized and always never built "on spec". And between the extremes, developers vie for the most profitable combination of long-run/on-the-shelf - economies of scale, immediacy - against customizing and uniqueness. 
 The Trade-offs vary with the state of the housing market because of perceived variations in predictability.
 
-On-Demand is a technology driven opportunity. The technology is the control over the manufacturing process by computers, which enables the process to produce individual unique products for about the same unit cost as it can make a Long Run of identical products, although typically that's a higher unit cost than equipment that manufacturers only identical products. 
+## On-Demand Manufacturing
+On-Demand is a technology driven opportunity. The technology is the control over the **manufacturing** process by **computers**, which enables the process to produce individual unique products for about the same unit cost as it can make a Long Run of identical products, although typically that's a higher unit cost than equipment that manufacturers only identical products. 
 
 The Trophy House market and Saville Row Tailoring are on-demand opportunities that do not have computer control over the manufacturing process. Computer control flattens the cost curve for variations and uniqueness, which allows unique products to be sold at lower prices, but, necessarily, only where the uniques is valued by the customer sufficiently to cover the extra costs.
 
+"On-demand Manufacturing" is the technical requirement for an On-Demand business.  If you can't manufacture it from a "Digital Product" specification, you can't do any of the clever stuff of customization etc. - you can't do "an on-demand business"
 
+So for us to do an On-demand business for a product category, it has to be possible, or at least plausible at this stage, that we can do "on demand manufacturing" of it.
+
+Manufacturing is "assembly". where some parts get "manufactured" from raw material and others part are just manufactured by someone else, and all these parts are assembled into the final product.
+for example, Garment Manufacturing is "assembly". cloth parts get "manufactured" by cutting rolls of fabric, other parts (like buttons, thread, closures) just get bought, and we assemble all the parts (sewing them together) , into a product.
+
+It would be dumb for me to claim that I know what  "parts" we can make from raw materials, or we can "assemble". But that's what constrains the answer to the question, and it defines it more than the "product category".
+
+So if we can manufacture plastic parts, and assemble plastic parts, we can go into an On Demand Business on "anything that's made from plastic" . We'd a 20x20 and it would be "certain kinds of plastic parts" and "certain ways of assembling plastic parts".
+
+And as long as the digital product impies actions that are in that 20x20 we can do it with any product category -- hair combs and kids toys and spectacle cases. etc.  
+
+or If we can manufacture leather parts (ie cut leather) and assemble leather (ie sew leather) we can do anything made of leather. Handbags and gloves and luggage and and horse tack. [ all subject to its 20x20 ]
+
+or if we can manufacture metal parts (cut metal) and assemble metal (weld), we can make product made of metal.
+
+or PCBs and electronics components
+
+and so on.
+
+(and if we can do several of these we can make several of th product categories - things made out of cloth and leather and metal and electronic parts).
 
 
 
