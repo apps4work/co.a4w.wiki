@@ -31,7 +31,7 @@ An important means making your product high margin is Branding. Talking to many 
 
 If that's true, the company that makes a size that actually fits the customer - which means On Demand - inevitably at higher cost - it will be the company that appropriates the high margin, not "The Brand".
 
-
+![images/OnDemandCostsMore.jpeg](images/OnDemandCostsMore.jpeg)
 
 
 
