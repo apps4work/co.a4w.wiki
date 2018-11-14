@@ -198,6 +198,7 @@ FAQs-Smart-Programming
 FAQs-Technical-Questions
 Kirby-Questions-And-Answers
 Webinar-Questions
+How-to-screw-Your-Company-and-Retire
 
 Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book
 Ashleys-Page
