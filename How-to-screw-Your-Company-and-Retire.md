@@ -12,6 +12,20 @@ I tried to persuade the IBM mainframe software executive that mainframes had to 
 I tried to persuade the IBM networking executive that the future was "the internet" not IBM's Systems Network Architecture.
 I tried to persuade the IBM software executive that the future was Open Systems not IBM proprietary APIs.
 
-In the earlier days I just got creamed. In the later days I got to write IBM's technical strategy, which the executives dutifully paid lip-service to. IBM eventually did everything I was trying to get IBM to do.
+In the earlier days I just got creamed. In the later days I got to write IBM's technical strategy, which the executives dutifully paid lip-service to. 
 
-Other IBM employees took a different path: unable to persuade IBM to go big on Services, Ross Perot left IBM, founded EDS and became a billionare
+Other IBM employees took a different path: unable to persuade IBM to go big on Services, Ross Perot left IBM, founded EDS and became a billionaire:
+
+>After he left the Navy in 1957, Perot became a salesman for IBM. He quickly became a top employee (one year, he fulfilled his annual sales quota in a mere two weeks)[10] and tried to pitch his ideas to supervisors, who largely ignored him.[perot] He left IBM in 1962 to found Electronic Data Systems (EDS) [source](https://en.wikipedia.org/wiki/Ross_Perot)
+
+[perot]:Landrum, Gene N. (2004). [Entrepreneurial Genius: The Power of Passion](https://books.google.com/books?id=fRdwUrLj2rgC&lpg=PA174&pg=PP1#v=onepage). Naples, FL: Brendan Kelly Publishing Inc. p. 174. ISBN 9781895997231. Retrieved December 27, 2015.
+
+IBM eventually did everything I was trying to get IBM to do. But never whole-heartedly until it was too late. IBM _**always**_ pulled its punches to protect its incumbent position in mainframe hardware.
+
+The executives I was trying to persuade where not stupid or ill-informed. They were grey-haired. They didn't have to look after the long term interests of their company; they maximized the short profits of the company which maximized their personal gain, and then they retired. Their successors could deal with the longer term.
+
+And their successors have paid the price: IBM reported 22 consecutive quarters of declining revenue in an industry that was booming. IBM is now dwarfed by competitors that they used to dwarf. IBM has gone from the number one leader of their industry to an irrelevant has-been. 
+
+That's the penalty for determining your company's future based on the present needs of your past customers.
+
+I now have grey hair, and _**if I were in their position, I'd take the same decision**_. If my boss, his boss, or the shareholders wanted me to look after the future the company, they have to set my performance plan to reflect that objective.
