@@ -12,4 +12,6 @@ I tried to persuade the IBM mainframe software executive that mainframes had to 
 I tried to persuade the IBM networking executive that the future was "the internet" not IBM's Systems Network Architecture.
 I tried to persuade the IBM software executive that the future was Open Systems not IBM proprietary APIs.
 
-In the earlier days I just got creamed. In the later days I got to write IBM's technical strategy, which the executives dutifully paid lip-service to.
+In the earlier days I just got creamed. In the later days I got to write IBM's technical strategy, which the executives dutifully paid lip-service to. IBM eventually did everything I was trying to get IBM to do.
+
+Other IBM employees took a different path: unable to persuade IBM to go big on Services, Ross Perot left IBM, founded EDS and became a billionare
