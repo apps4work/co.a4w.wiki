@@ -10,5 +10,5 @@ Stuff that looks like this is typically commentary to you and not the reader!
 
 * Don't waste your time fixing up automatic content - it will be fixed automatically -  so your changes will be lost. 
 
-<<AllPages()>>
+
 
