@@ -114,7 +114,7 @@ Order-Consolidation
 
 Chapter-x-On-Demand-in-the-Book-Industry
 Evolution-of-the-Book-Industry
-Lightning-Source-–-Ingram-Content
+Lightning-Source
 Misunderstanding-Book-Returns
 
 Chapter-x-The-Part-Interface
