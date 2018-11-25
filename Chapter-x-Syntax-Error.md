@@ -27,7 +27,7 @@ Or by defining syntaxes with more "special" characters; Characters with special 
 >sidenote 
 The king of special characters is a language called APL which has so many special characters, including all the greek alphabet and so many made up symbols that it could only be programmed using a special keyboard and a special monitor capable of inputting and displaying those characters. Not a problem if you are IBM and you make your own keyboards and displays. The modern equivalent is linux shells like bash, and the epitome out of that stable RegEx. Not having a special keyboard they make a long list of "normal" characters into special characters, giving endless 'fun' debugging weird behavior when a character turns out to have a special meaning you didn't know about.
 
-Or by defining systaxes with less "special" characters; less use indentation to show the end of an "if" statement.
+Or by defining systaxes with less "special" characters. Heh, Let's use indentation to show the end of an "if" statement.
 
 Or by defining syntaxes that are more intuitive - perhaps "english language" like syntaxes, thereby introducing the arbitrary and capricious weirdness of a language that has evolved, unguided, over thousands of years, into a language that needs to be precise and convenient for an entirely different purpose.
 
@@ -55,14 +55,14 @@ The Syntax Directed Editor is a better way to do what we were doing before, but 
 
 What we are trying to do _with an editor_ is to construct a string of characters to pass to a compiler or interpreter or some other program that consumes a string of characters.
 
-But what we are trying to do is construct a program; a program is a complex, structured, object.
+But what we are _trying to do_ is construct a program; a program is a complex, structured, object.
 It is a complex, structured, object that can be represented as a string of characters as long as there are some rules that use some characters or combinations of characters to convey the structure. Those rules make up the syntax.
 
 We have syntax because programs that consume the complex, structured, object that is a program requires that that object be serialized as a string.
 
 That's OK. That's a fact of life. But why is it my job, as a programmer, to do the serialization?
 
-Why do I have a program - Syntax Directed Editor - that _sometimes helps and sometimes gets in the way_ of the job of constructing the serialized object? Why don't I have a program that **does it**, completely and accurately every time?
+Why do I have a program - Syntax Directed Editor - that _sometimes helps and sometimes gets in the way_ of the job of constructing the serialized object? Why is it my job at all? Why don't I have a program that **does it**, completely and accurately every time?
 
 ## The Evolutionary Dead End
 I once wrote a program in Octal. That's Hex, back in the days when we couldn't afford whole bytes. That's basically writing the one's and zero's that operates computer hardware. 
@@ -74,10 +74,22 @@ We did not type '7FE5' and have the Syntax Directed Editor **guess** that we mea
 
 But that's what we do with Syntax Directed Editors. We type that which the consuming programming requires and the Editor guesses the structure that we intend.
 
-Note that structure comes first. NO programmer types an "i" and then wonders (perhaps prompted by the Editor) whether he should use the "i" as the first letter of "if" or "import" or "int". 
+Note that structure comes first. No programmer types an "i" and then wonders (perhaps prompted by the Editor) whether he should use the "i" as the first letter of "if" or "import" or "int". 
 He decided he needed an "if statement" and then typed the "i", and then the editor tried to guess the structure that the programmer intended.
 
-## gui slaves
+Why does the programmer just 'say' that he wants an 'if' statement (not the string, but the logical construct that is an if statement).
+
+### Not just programs and programmers
+We don't expect normal people to construct a complex structured object by editing its serialized string form.
+
+If someone is designing an airplane, do they use Notepad to edit the SVG file?
+If someone is constructing a drawing, do they use Notepad to edit a DXF file?
+
+Do we give them a Syntax Directed Editor that understands the syntaxes, and will help a dress pattern designer know that an X coordinate should be preceded by the numeric code '70' and followed by a '80' and then the Y coordinate?
+
+No, we provide them a Graphic User Interface that represents the semantic constructs that the normal person deals with, and the program is responsible for serialization in a string format complying with the rules of its syntax.
+
+## Graphic User Interface Slaves
 
 ## std data fmt prison
 
