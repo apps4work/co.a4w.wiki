@@ -49,7 +49,7 @@ fixme - pictures
 
 >if color is the right way to represent structure, why do we need syntax?
 
-> why do we need syntax at all
+>why do we need syntax at all?
 
 The Syntax Directed Editor is a better way to do what we were doing before, but what we need is to step back and ask what we are trying to do.
 
@@ -151,6 +151,8 @@ Their success at doing what they do, is done at the expense of not doing what th
 And they are serialized string forms of the complex structured object and therefore requiring a syntax.
 
 Standard Data File Formats are the wrong solution. And they are the wrong solution to the wrong problem.
+
+The problem is transferring complex structured objects between programs.
 
 ## Pipes
 
