@@ -1,6 +1,6 @@
 THe autotote's critical design parameter is cost. Motors are a significant part of the cost, and of the weight. The motor that are used, the more weight the drive motor has to carry, and the bigger the battery it requires (and so the bigger the drive motor).
 
-It has three requires for movement:
+It has three requirements for movement:
 1. Drive
 2. Steer
 3. Lift (the vertical movement of the tote pickup mechanism), which is also uses the drive and steer to position in the autotote the horizontal plane  to dock on the tote).
