@@ -11,18 +11,21 @@ The programmers that try really hard can end up issuing a series of syntax error
 
 where the second semi-colon was the one that was added.
 
-Or perhaps it was worse than that. You wrote something that includes a syntax error but it was not diagnosed. Instead the interpreter happily interpreted it as something else, and merrily did want you didn't want. 
+Or perhaps it was worse than that. You wrote something that includes a syntax error but it was not diagnosed. Instead the interpreter happily interpreted it as something else, and merrily did what you didn't want. 
 The meaning of the program was changed because you left out a semi-colon, or added an extra quote, or a period, or a backslash, and so on.
 
 This is also known as "a bug".
 
-Since we programmers have to deal with complex relationship among data and methods and so on, that is hard to keep straight and often becauses weird and complex bugs, finding - eventually - that program is failing because you left out a comma is a really annoying waste of time.
+Since we programmers have to deal with complex relationship among data and methods and so on, that is hard to keep straight and often becauses weird and complex bugs, finding - eventually - that your program is failing because you left out a comma is a really annoying waste of time.
 
 Language developers try to make it easier for us by defining more restrictive syntaxes - making it harder to make a mistake that goes undiagnosed. i.e. making it easier to get the dreaded "syntax error".
 
 Or by defining less restrictive syntaxes - no matter what you type it has meaning. i.e. making it more likely to do what you didn't mean (but what you said).
 
 Or by defining syntaxes with more "special" characters; Characters with special unique meaning that can't be confused with other meanings - until they are. Use "}" instead of "fi" for the end of an "if" statement.
+
+>sidenote 
+The king of special characters is a language called APL which has so many special characters, including all the greek alphabet and so many made up symbols that it could only be programmed using a special keyboard and a special monitor capable of inputting and displaying those characters. Not a problem if you are IBM and you make your own keyboards and displays. The modern equivalent is linux shells like bash, and the epitome out of that stable RegEx. Not having a special keyboard they make a long list of "normal" characters into special characters, giving endless 'fun' debugging weird behavior when a character turns out to have a special meaning you didn't know about.
 
 Or by defining systaxes with less "special" characters; less use indentation to show the end of an "if" statement.
 
