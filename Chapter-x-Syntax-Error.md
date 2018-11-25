@@ -16,7 +16,7 @@ The meaning of the program was changed because you left out a semi-colon, or add
 
 This is also known as "a bug".
 
-Since we programmers have to deal with complex relationship among data and methods and so on, that is hard to keep straight and often becauses weird and complex bugs, finding - eventually - that your program is failing because you left out a comma is a really annoying waste of time.
+We programmers have to deal with complex relationship among data and methods and so on, that is hard to keep straight and often causes weird and complex bugs. If you find - eventually - that your program is failing because you left out a comma, it is a really annoying waste of time.
 
 Language developers try to make it easier for us by defining more restrictive syntaxes - making it harder to make a mistake that goes undiagnosed. i.e. making it easier to get the dreaded "syntax error".
 
