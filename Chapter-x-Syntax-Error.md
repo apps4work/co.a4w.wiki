@@ -92,5 +92,9 @@ No, we provide them a Graphic User Interface that represents the semantic constr
 ## Graphic User Interface Slaves
 
 ## std data fmt prison
+In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
+In a JSON file, you can say the value of 'x' is a number and that the value of 'Y' is a number, but you can't say that the number is coordinate, or that many of them make up a line, or that many of those make up a polygon, or that that represents a sleeve.
 
 ## Pipes
+
+## macro processing - Quote Hell
