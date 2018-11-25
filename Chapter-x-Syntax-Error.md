@@ -90,6 +90,10 @@ Do we give them a Syntax Directed Editor that understands the syntaxes, and will
 No, we provide them a Graphic User Interface that represents the semantic constructs that the normal person deals with, and the program is responsible for serialization in a string format complying with the rules of its syntax.
 
 ## Graphic User Interface Slaves
+In constructing this book, my editor complained that I had used not used the right kind of quotes. 
+Her solution - her job, as she saw it, - was to use MS Word to go through the entire manuscript, laboriously correcting each erroneous quote.
+
+My solution, because I am a programmer, was to modify the program that constructed the book to apply a new rule that produced the correct type of quote. 
 
 ## std data fmt prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
