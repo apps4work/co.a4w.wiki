@@ -90,14 +90,14 @@ Do we give them a Syntax Directed Editor that understands the syntaxes, and will
 No, we provide them a Graphic User Interface that represents the semantic constructs that the normal person deals with, and the program is responsible for serialization in a string format complying with the rules of its syntax.
 
 ## Graphic User Interface Slaves
-In constructing this book, my editor, Ashley, complained that I had used not used the right kind of quotes. 
+In constructing this book, my editor, Ashley, complained that I had not used the right kind of quotes. 
 Her solution - her job, as she saw it, - was to use MS Word to go through the entire manuscript, laboriously correcting each erroneous quote.
 
 My solution, because I am a programmer, was to modify the program that constructed the book to apply a new rule that produced the correct kind of quote. 
 
 Ashley is a slave to a GUI. Her GUI is MS Word. She is a master user of MS Word. If something needs to done to a document, she knows how to make MS Word do it. 
 
-If MS Word has a great way to do, then she has a great way to do it. Using MS Word's global replacement function, Ashley can change every occurrence, in the entire document, in the blink of an eye, of the word 'he' into 'she' (thus curing my sexism). MS Word is very clever; it does not change 'the' into 'tshe' because it has a 'whole words only' option.
+If MS Word has a great way to do, then she has a great way to do it. Using MS Word's global replacement function, Ashley can change every occurrence, in the entire document, in the blink of an eye, of the word "he" into "she" (thus curing my sexism). MS Word is very clever; it does not change "the" into "tshe" because it has a `whole words only` option.
 
 However MS Word does not have function to globally change the kind of quote I used into the kind of quote that it should be, because the correct quote depends on context that MS Word does not understand. MS Word no option that conveys that specific context.
 
@@ -106,7 +106,35 @@ But that does not defeat Ashley. She can change every quote in the entire docume
 This is not confined to GUIs for normal people. For example, the GitHub GUI.
 I needed to move fractionally away from a policy of allowing every programmer in my company to have unlimited rights to every repo. I needed to restrict access to one repo. I do this, using the GitHub GUI, all I had to do was to explicitly give every programmer unlimited access rights to every repo, except for the special one. With 50 programmers and 50 repos "all I needed to do" was 2500 GUI operations each requiring just 3 interactions. 7500 interactions that might have taken 1 second each. So I get to spend 2 hours being a keyboard monkey; without making a mistake. A slave to a GUI.
 
+I prefer to write a program to do it, because programs can be made to get it right. And if it doesn't get it right the first time, it can be fixed and run again, until it gets it right. 
+And having got it, right will continue to get it right thereafter forever.
 
+Ashley's solution did not fix all the quotes. It did not fix the erroneous quotes in chapters I hadn't written at the time (such as this one). It did not fix the quotes in the web version of the book, because it does not use MS Word format.
+The GitHub solution did not fix the problem for programmers who hadn't joined or repos that had not been created. 
+
+We'd both have to go back and did it again, continuing our GUI slavery.
+
+## Nerds and GUI
+We nerds depise GUIs. We like command line interfaces.
+We like keyboard shortcuts and clever automatic expansions that bash gives us.
+
+A CLI for github might have said
+`github-grant user * rights * repo *`
+and the job would be done.
+
+And I might have put that command in my login profile or a crontab, so that it dealt with new users and repos.
+
+Or I might have had to had to compose a script file to deal with the exception
+```
+for users in users 
+   for right in rights
+      for repo in repos
+          if repo!='special' then
+             github-grant user <user> right <right> repo <repo>
+```
+and put that in a crontab.
+
+This is the power of command lines and why nerds despise GUIs.
 
 ## std data fmt prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
