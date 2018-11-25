@@ -4,6 +4,13 @@ The Original Sin of Programmers
 Every programmer has encountered the error message "Syntax Error".
 It is frustrating. There's a strong temptation to swear at the source of the error message; at the compiler, interpreter or other program that issues the message, or the programmer of that interpreter who couldn't be bothered to generate a more useful message.
 
+But if he did, it is likely to be along the lines of "syntax error: missing semicolon near [code fragment]", (which generates the thought that if the interpreter knows there is a missing semi-colon, why does it need the semi-colon?
+The programmers that try really hard can end up issuing a series of syntax error messages: 
+1. missing semi-colon. Semi-colon added
+2. unexpected semi-colon. Semi-colon ignored.
+
+where the second semi-colon was the one that was added.
+
 Or perhaps it was worse than that. You wrote something that includes a syntax error but it was not diagnosed. Instead the interpreter happily interpreted it as something else, and merrily did want you didn't want. 
 The meaning of the program was changed because you left out a semi-colon, or added an extra quote, or a period, or a backslash, and so on.
 
