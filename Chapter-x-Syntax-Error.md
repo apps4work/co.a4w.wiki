@@ -140,10 +140,20 @@ It also shows the weakness. `github-grant user * rights * repo *` as a bash comm
 
 And the script, above, is not valid bash. It requires that addition of a whole bunch of baroque syntax to make it work.
 
-## std data fmt prison
+## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
 In a JSON file, you can say the value of 'x' is a number and that the value of 'Y' is a number, but you can't say that the number is coordinate, or that many of them make up a line, or that many of those make up a polygon, or that that represents a sleeve.
 
+Standard Data File formats are intended to facilitate the communication of complex structured objects between two programs.
+In practise they are prison cells which strictly limit the semantic information that can be communicated between the programs.
+Their success at doing what they do, is done at the expense of not doing what they are needed to do.
+
+And they are serialized string forms of the complex structured object and therefore requiring a syntax.
+
+Standard Data File Formats are the wrong solution. And they are the wrong solution to the wrong problem.
+
 ## Pipes
+
+## macro processing - Quote Hell
 
 ## macro processing - Quote Hell
