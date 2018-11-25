@@ -90,10 +90,23 @@ Do we give them a Syntax Directed Editor that understands the syntaxes, and will
 No, we provide them a Graphic User Interface that represents the semantic constructs that the normal person deals with, and the program is responsible for serialization in a string format complying with the rules of its syntax.
 
 ## Graphic User Interface Slaves
-In constructing this book, my editor complained that I had used not used the right kind of quotes. 
+In constructing this book, my editor, Ashley, complained that I had used not used the right kind of quotes. 
 Her solution - her job, as she saw it, - was to use MS Word to go through the entire manuscript, laboriously correcting each erroneous quote.
 
-My solution, because I am a programmer, was to modify the program that constructed the book to apply a new rule that produced the correct type of quote. 
+My solution, because I am a programmer, was to modify the program that constructed the book to apply a new rule that produced the correct kind of quote. 
+
+Ashley is a slave to a GUI. Her GUI is MS Word. She is a master user of MS Word. If something needs to done to a document, she knows how to make MS Word do it. 
+
+If MS Word has a great way to do, then she has a great way to do it. Using MS Word's global replacement function, Ashley can change every occurrence, in the entire document, in the blink of an eye, of the word 'he' into 'she' (thus curing my sexism). MS Word is very clever; it does not change 'the' into 'tshe' because it has a 'whole words only' option.
+
+However MS Word does not have function to globally change the kind of quote I used into the kind of quote that it should be, because the correct quote depends on context that MS Word does not understand. MS Word no option that conveys that specific context.
+
+But that does not defeat Ashley. She can change every quote in the entire document, _one at a time_.
+
+This is not confined to GUIs for normal people. For example, the GitHub GUI.
+I needed to move fractionally away from a policy of allowing every programmer in my company to have unlimited rights to every repo. I needed to restrict access to one repo. I do this, using the GitHub GUI, all I had to do was to explicitly give every programmer unlimited access rights to every repo, except for the special one. With 50 programmers and 50 repos "all I needed to do" was 2500 GUI operations each requiring just 3 interactions. 7500 interactions that might have taken 1 second each. So I get to spend 2 hours being a keyboard monkey; without making a mistake. A slave to a GUI.
+
+
 
 ## std data fmt prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
