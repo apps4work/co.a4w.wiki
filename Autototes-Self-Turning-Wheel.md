@@ -12,4 +12,6 @@ The POC does not handle the full 90 degrees because the runner isn't formed quit
 
 For the concept to work in the opposite direct there has to be a runner on the other side of the rod.
 So a real implementation would probably be a rod (rather than a flat) running in a slot in the runner.
-The shape of the slot in the runner is the locus of the end of the rod when the wheel and the required steering are moved as required, but without the runner. (which is a quarter circle line on the surface of a sphere).
+The shape of the slot in the runner is the locus of the end of the rod when the wheel and the required steering are moved as required, but without the runner. The locus is the yellow line in the diagram below.
+
+![](images/self-turn-wheel-path.png)
