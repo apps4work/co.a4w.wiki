@@ -38,10 +38,41 @@ The conclusion that you should reach when you see "fixing problems" by going in 
 ## Syntax Directed Editors
 This is where we really went wrong.
 
+
 We solved that problem with 'Syntax Error' by using a editor that (sort of) understands the syntax.
 
 fixme - pictures
 
+
+>if color is the right way to represent structure, why do we need syntax?
+
+> why do we need syntax at all
+
+The Syntax Directed Editor is a better way to do what we were doing before, but what we need is to step back and ask what we are trying to do.
+
+What we are trying to do _with an editor_ is to construct a string of characters to pass to a compiler or interpreter or some other program that consumes a string of characters.
+
+But what we are trying to do is construct a program; a program is a complex, structured, object.
+It is a complex, structured, object that can be represented as a string of characters as long as there are some rules that use some characters or combinations of characters to convey the structure. Those rules make up the syntax.
+
+We have syntax because programs that consume the complex, structured, object that is a program requires that that object be serialized as a string.
+
+That's OK. That's a fact of life. But why is it my job, as a programmer, to do the serialization?
+
+Why do I have a program - Syntax Directed Editor - that _sometimes helps and sometimes gets in the way_ of the job of constructing the serialized object? Why don't I have a program that **does it**, completely and accurately every time?
+
+## The Evolutionary Dead End
+I once wrote a program in Octal. That's Hex, back in the days when we couldn't afford whole bytes. That's basically writing the one's and zero's that operates computer hardware. 
+I am not quite old enough to remember setting one's and zero's with physical switches on the front of the computer, but that's where 'programming' started.
+
+But we stopped doing that. We invented Symbolic Assemblers. That mean we could type (actually a punch card machine) the letters "AR TOTAL,NEXT" and that Assembler would replace the AR with the machine code (say '7F', now that we can afford whole bytes) for the instruction that added two registers and replace the symbols TOTAL and NEXT with the register numbers we had assigned to those symbols (say E and 5 ), to generate the machine instruction 7FE5.
+
+We did not type '7FE5' and have the Syntax Directed Editor **guess** that we mean 'Add Register' and then **guess** that we would use registers TOTAL and NEXT.
+
+But that's what we do with Syntax Directed Editors. We type that which the consuming programming requires and the Editor guesses the structure that we intend.
+
+Note that structure comes first. NO programmer types an "i" and then wonders (perhaps prompted by the Editor) whether he should use the "i" as the first letter of "if" or "import" or "int". 
+He decided he needed an "if statement" and then typed the "i", and then the editor tried to guess the structure that the programmer intended.
 
 ## gui slaves
 
