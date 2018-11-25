@@ -126,15 +126,19 @@ And I might have put that command in my login profile or a crontab, so that it d
 
 Or I might have had to had to compose a script file to deal with the exception
 ```
-for users in users 
+for user in users 
    for right in rights
       for repo in repos
           if repo!='special' then
-             github-grant user <user> right <right> repo <repo>
+             github-grant user $user rights $right repo $repo
 ```
 and put that in a crontab.
 
 This is the power of command lines and why nerds despise GUIs.
+
+It also shows the weakness. `github-grant user * rights * repo *` as a bash command would not actual do what it appears to do. The `*` would be replaced by the names of files in my current directory, not users or rights or repo names, and the command would likley need more syntax to differentiate keywords from data words. It would likely have to be `github-grant --user '*' --rights '*' --repo '*'`
+
+And the script, above, is not valid bash. It requires that addition of a whole bunch of baroque syntax to make it work.
 
 ## std data fmt prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
