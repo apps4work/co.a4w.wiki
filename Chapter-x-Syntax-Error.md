@@ -1,6 +1,6 @@
 The Original Sin of Programmers
 
-## syntax error
+## Syntax Error!
 Every programmer has encountered the error message "Syntax Error".
 It is frustrating. There's a strong temptation to swear at the source of the error message; at the compiler, interpreter or other program that issues the message, or the programmer of that interpreter who couldn't be bothered to generate a more useful message.
 
@@ -33,9 +33,15 @@ I happened to work with IBMers that had recently been involved in the developmen
 The SQL group carried forward COBOL's english-like verbosity, restrictive syntax and less special characters, while the PL/1 group rejected english-like verbosity (apart from the guy that insisted that `CASE` is not a verb, and that the verb should be `SWITCH`). PL/1 also adopted that principle that 'anything you say will be taken as what you', and while adopting some special characters (like `}` instead of COBOL's `END PARAGRAPH`, they generally reserved words.
 So, example, this is valid PL/1 `if (if=then) { then=else;}  else {else=if;}`  (except for the odd syntax error - it as been awhile since I wrote in PL/1).
 
-The conclusion t
+The conclusion that you should reach when you see "fixing problems" by going in diametrically opposite directions, is that there is something wrong with the solution that you can't fix.
 
 ## Syntax Directed Editors
+This is where we really went wrong.
+
+We solved that problem with 'Syntax Error' by using a editor that (sort of) understands the syntax.
+
+fixme - pictures
+
 
 ## gui slaves
 
