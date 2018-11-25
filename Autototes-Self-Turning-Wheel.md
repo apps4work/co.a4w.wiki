@@ -15,4 +15,5 @@ So a real implementation would probably be a rod (rather than a flat) running in
 The shape of the slot in the runner is the locus of the end of the rod when the wheel and the required steering are moved as required, but without the runner. The locus is the yellow line in the diagram below.
 
 ![The locus is the yellow line](images/self-turn-wheel-path.png)
+
 and can be seen here: [https://youtu.be/zc8b2Jo7mno?t=174](https://youtu.be/zc8b2Jo7mno?t=174)
