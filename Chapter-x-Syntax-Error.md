@@ -143,10 +143,14 @@ And the script, above, is not valid bash. It requires that addition of a whole b
 ## Everyone uses a GUI
 Sorry, Nerds, but you use a GUI just like everyone else.
 
-Unless you keep your One's and Zero's on paper tape directly observe data in a computer. The closest you can get would be using a Oscilloscope or a Scanning Electron Microscope. The one's and zeros in a computer are accessible only to programs. 
-Whatever program you use - whether it is `cat`,`notepad`, `vi`, or a fancy GUI - the program is translating the ones and zeros into a graphical form (even if it's only the gryphs of a font), based on convention or the assumption of a convention about how the data is structured (even if it only that the bits are grouped into eights or the groups of eight represent a certain glyph, or a special meaning such as 'end of line').
+Unless you keep your One's and Zero's on paper tape or punched cards it is not possible to directly observe data in a computer. The closest you can get would be using a Oscilloscope or a Scanning Electron Microscope. The one's and zeros in a computer are accessible only to programs. 
 
-We have convinced always that there is such a thing a 'human readable data'. There is not. There is only program readable data. 
+Whatever program you use - whether it is `cat`,`notepad`, `vi`, or a fancy GUI - the program is translating the ones and zeros into a graphical form (even if it's only the glyphs of a font), based on convention or the assumption of a convention about how the data is structured (even if it only that the bits are grouped into eights or the groups of eight represent a certain glyph, or a special meaning such as 'end of line').
+
+We have convinced ourselves that there is such a thing as 'human readable data'. There is not. There is only program readable data. This so-called "human readable format" is "text" - which is just a convention for a rather simple data structure.
+
+We have lots of programs that can accept data that is this "text" format, which makes us think that itis a special format.
+But then we need carry more structural information. so we invent "syntax" .. then not readable .. then readable again.
 
 ## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
