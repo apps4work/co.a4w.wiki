@@ -77,7 +77,7 @@ But that's what we do with Syntax Directed Editors. We type that which the consu
 Note that structure comes first. No programmer types an "i" and then wonders (perhaps prompted by the Editor) whether he should use the "i" as the first letter of "if" or "import" or "int". 
 He decided he needed an "if statement" and then typed the "i", and then the editor tried to guess the structure that the programmer intended.
 
-Why does the programmer just 'say' that he wants an 'if' statement (not the string, but the logical construct that is an if statement).
+Why does the programmer not just 'say' that he wants an 'if' statement (not the string, but the logical construct that is an if statement).
 
 ### Not just programs and programmers
 We don't expect normal people to construct a complex structured object by editing its serialized string form.
@@ -139,6 +139,14 @@ This is the power of command lines and why nerds despise GUIs.
 It also shows the weakness. `github-grant user * rights * repo *` as a bash command would not actual do what it appears to do. The `*` would be replaced by the names of files in my current directory, not users or rights or repo names, and the command would likley need more syntax to differentiate keywords from data words. It would likely have to be `github-grant --user '*' --rights '*' --repo '*'`
 
 And the script, above, is not valid bash. It requires that addition of a whole bunch of baroque syntax to make it work.
+
+## Everyone uses a GUI
+Sorry, Nerds, but you use a GUI just like everyone else.
+
+Unless you keep your One's and Zero's on paper tape directly observe data in a computer. The closest you can get would be using a Oscilloscope or a Scanning Electron Microscope. The one's and zeros in a computer are accessible only to programs. 
+Whatever program you use - whether it is `cat`,`notepad`, `vi`, or a fancy GUI - the program is translating the ones and zeros into a graphical form (even if it's only the gryphs of a font), based on convention or the assumption of a convention about how the data is structured (even if it only that the bits are grouped into eights or the groups of eight represent a certain glyph, or a special meaning such as 'end of line').
+
+We have convinced always that there is such a thing a 'human readable data'. There is not. There is only program readable data. 
 
 ## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
