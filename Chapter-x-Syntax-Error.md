@@ -1,3 +1,7 @@
+>sidebar
+This is a possible introduction for the 'why' programmers should adopt the A4W/Part Interface, independent of the garment industry or making money with algorithms. 
+
+
 The Original Sin of Programmers
 
 ## Syntax Error!
@@ -62,7 +66,7 @@ We have syntax because programs that consume the complex, structured, object tha
 
 That's OK. That's a fact of life. But why is it my job, as a programmer, to do the serialization?
 
-Why do I have a program - Syntax Directed Editor - that _sometimes helps and sometimes gets in the way_ of the job of constructing the serialized object? Why is it my job at all? Why don't I have a program that **does it**, completely and accurately every time?
+Why do I have a program - Syntax Directed Editor - that _sometimes helps and sometimes gets in the way_ of the job of constructing the serialized object? Why is it my job at all? Why don't I have a program that just **does it**, completely and accurately every time?
 
 ## The Evolutionary Dead End
 I once wrote a program in Octal. That's Hex, back in the days when we couldn't afford whole bytes. That's basically writing the one's and zero's that operates computer hardware. 
@@ -107,12 +111,12 @@ This is not confined to GUIs for normal people. For example, the GitHub GUI.
 I needed to move fractionally away from a policy of allowing every programmer in my company to have unlimited rights to every repo. I needed to restrict access to one repo. I do this, using the GitHub GUI, all I had to do was to explicitly give every programmer unlimited access rights to every repo, except for the special one. With 50 programmers and 50 repos "all I needed to do" was 2500 GUI operations each requiring just 3 interactions. 7500 interactions that might have taken 1 second each. So I get to spend 2 hours being a keyboard monkey; without making a mistake. A slave to a GUI.
 
 I prefer to write a program to do it, because programs can be made to get it right. And if it doesn't get it right the first time, it can be fixed and run again, until it gets it right. 
-And having got it, right will continue to get it right thereafter forever.
+And having got it, it will continue to get it right thereafter forever.
 
 Ashley's solution did not fix all the quotes. It did not fix the erroneous quotes in chapters I hadn't written at the time (such as this one). It did not fix the quotes in the web version of the book, because it does not use MS Word format.
 The GitHub solution did not fix the problem for programmers who hadn't joined or repos that had not been created. 
 
-We'd both have to go back and did it again, continuing our GUI slavery.
+We'd both have to go back and do it again, continuing our GUI slavery.
 
 ## Nerds and GUI
 We nerds depise GUIs. We like command line interfaces.
@@ -120,11 +124,11 @@ We like keyboard shortcuts and clever automatic expansions that bash gives us.
 
 A CLI for github might have said
 `github-grant user * rights * repo *`
-and the job would be done.
+and the job would be don by that one command.
 
 And I might have put that command in my login profile or a crontab, so that it dealt with new users and repos.
 
-Or I might have had to had to compose a script file to deal with the exception
+Or I might have had to compose a script file to deal with the exception
 ```
 for user in users 
    for right in rights
@@ -135,8 +139,9 @@ for user in users
 and put that in a crontab.
 
 This is the power of command lines and why nerds despise GUIs.
+A power command line user can do in seconds what a GUI user takes hours to do.
 
-It also shows the weakness. `github-grant user * rights * repo *` as a bash command would not actual do what it appears to do. The `*` would be replaced by the names of files in my current directory, not users or rights or repo names, and the command would likley need more syntax to differentiate keywords from data words. It would likely have to be `github-grant --user '*' --rights '*' --repo '*'`
+It also shows the weakness. `github-grant user * rights * repo *` as a bash command would not actual do what it appears to do. The `*` would be replaced by the names of files in my current directory, not users or rights or repo names, and the command would likely need more syntax to differentiate keywords from data words. It would likely have to be `github-grant --user '*' --rights '*' --repo '*'`
 
 And the script, above, is not valid bash. It requires that addition of a whole bunch of baroque syntax to make it work.
 
@@ -148,9 +153,11 @@ Unless you keep your One's and Zero's on paper tape or punched cards it is not p
 Whatever program you use - whether it is `cat`,`notepad`, `vi`, or a fancy GUI - the program is translating the ones and zeros into a graphical form (even if it's only the glyphs of a font), based on convention or the assumption of a convention about how the data is structured (even if it only that the bits are grouped into eights or the groups of eight represent a certain glyph, or a special meaning such as 'end of line').
 
 We have convinced ourselves that there is such a thing as 'human readable data'. There is not. There is only program readable data. This so-called "human readable format" is "text" - which is just a convention for a rather simple data structure.
-
 We have lots of programs that can accept data that is this "text" format, which makes us think that itis a special format.
-But then we need carry more structural information. so we invent "syntax" .. then not readable .. then readable again.
+
+But then we need carry more structural information, so we invent "syntax": those special characters that encode the structure, and, of course, escapes characters to show when the special characters don't have their special meaning, and an escape for the escape to show that it isn't an escape.
+
+ .. then not readable .. then readable again.
 
 ## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
