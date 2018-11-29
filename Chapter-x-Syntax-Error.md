@@ -1,4 +1,4 @@
->sidebar
+>comment
 This is a possible introduction for the 'why' programmers should adopt the A4W/Part Interface, independent of the garment industry or making money with algorithms. It is a purely technical justification.
 
 
@@ -28,7 +28,7 @@ Or by defining less restrictive syntaxes - no matter what you type it has meanin
 
 Or by defining syntaxes with more "special" characters; Characters with special unique meaning that can't be confused with other meanings - until they are. Use "}" instead of "fi" for the end of an "if" statement.
 
->sidenote 
+>sidebar 
 The king of special characters is a language called APL which has so many special characters, including all the greek alphabet and so many made up symbols that it could only be programmed using a special keyboard and a special monitor capable of inputting and displaying those characters. Not a problem if you are IBM and you make your own keyboards and displays. The modern equivalent is linux shells like bash, and the epitome out of that stable RegEx. Not having a special keyboard they make a long list of "normal" characters into special characters, giving endless 'fun' debugging weird behavior when a character turns out to have a special meaning you didn't know about.
 
 Or by defining systaxes with less "special" characters. Heh, Let's use indentation to show the end of an "if" statement.
