@@ -1,5 +1,5 @@
 >sidebar
-This is a possible introduction for the 'why' programmers should adopt the A4W/Part Interface, independent of the garment industry or making money with algorithms. 
+This is a possible introduction for the 'why' programmers should adopt the A4W/Part Interface, independent of the garment industry or making money with algorithms. It is a purely technical justification.
 
 
 The Original Sin of Programmers
@@ -156,6 +156,14 @@ We have convinced ourselves that there is such a thing as 'human readable data'.
 We have lots of programs that can accept data that is this "text" format, which makes us think that itis a special format.
 
 But then we need carry more structural information, so we invent "syntax": those special characters that encode the structure, and, of course, escapes characters to show when the special characters don't have their special meaning, and an escape for the escape to show that it isn't an escape.
+
+But once we have done all that the text is no longer "human readable" or we define baroque syntax that purports to be human readable will creating different problems.
+
+The source of this document - the one you are reading - is written in "markdown": A syntax that is designed to be human readable while being translatable into HTML (which is deemed not to be human readable). For example,instead of typing HTML with angle brackets and slashes, in order to get a heading, I can type the words of the heading and then type a line of equals signs (so that it looks like a heading) and the MarkDown interpreter will spot that and change it into an HTML heading.
+
+I'd like to show you some of the human readable Markdown source, and compare it to the HTML that I'd have to type if I didn't use, but I have a problem:
+* if I type some "markdown" syntax the interpreter that translates into the form you are reading is going to translate it into the presentation form that markdown defines, not the syntax that I write. So I have to figure out how to confuse the markdown interpreter so that it wont
+
 
  .. then not readable .. then readable again.
 
