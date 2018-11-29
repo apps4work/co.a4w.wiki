@@ -162,10 +162,11 @@ But once we have done all that the text is no longer "human readable" or we defi
 The source of this document - the one you are reading - is written in "markdown": A syntax that is designed to be human readable while being translatable into HTML (which is deemed not to be human readable). For example,instead of typing HTML with angle brackets and slashes, in order to get a heading, I can type the words of the heading and then type a line of equals signs (so that it looks like a heading) and the MarkDown interpreter will spot that and change it into an HTML heading.
 
 I'd like to show you some of the human readable Markdown source, and compare it to the HTML that I'd have to type if I didn't use, but I have a problem:
-* if I type some "markdown" syntax the interpreter that translates into the form you are reading is going to translate it into the presentation form that markdown defines, not the syntax that I write. So I have to figure out how to confuse the markdown interpreter so that it wont
+* if I type some "markdown" syntax the interpreter that translates into the form you are reading is going to translate it into the presentation form that markdown defines, not the syntax that I write. So I have to figure out how to confuse the markdown interpreter so that it wont spot what looks like markdown syntax as being markdown syntax.
+* because what humans do is kind of loosey-goosey the MarkDown syntax is kind of loosey-goosey, and different markdown interpreters recognize slight different "human readable" forms as Markdown, so that trivial differences can change the result significantly. i.e. undiagnosed 'syntax errors'. I can use this 'feature' to trick one Markdown editor in to ingorig something that looks like Markdown, but that wont work for another interpreter. I have Markdown interpreters that create HTML, MS Word (docx), and PDF output. Not only do they output the text with different appearances, they also interpret (or ignore) slightly different things as MarkDown syntax.
 
+This false idea of 'human readable' is getting in the way of doing things efficiently and accurately.
 
- .. then not readable .. then readable again.
 
 ## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
