@@ -21,6 +21,28 @@ Depending on the functionality and reliability of the motors other sensors may b
 In general there is a design tradeoff between precision mechanics and sensors. Given high precision mechanics, the control software could order the mechanics to "go 10 feet straight forward" and rely on the accuracy of the 10ft and the "straight", but in general there will be an error in both the distance and the length. Alternatively the control software can turn on motor(s) that it expects to achieve approximately the effect of "go 10 feet straight forward" and then change the setting in accordance with feedback from sensors, until the sensors say that the desired position is achieved.
 With cheap sensors and expensive mechanics, the latter would seem likely to be the better economics.
 
+Conventional robots employ a tight feedback loop between sensors and mechanical corrections. A Line-following robot reads the position of the line as to the left or the right of it's position, and adjusts the wheels to bring the robots position back on the line.
+It must do this frequently because if it strays too far off the line it is lost.
+
+The autotote design uses line-following  for tote docking (fine movement). It does not use it for gross movement (getting from A to B in the factory). 
+
+It uses a combination of the FPS and mechanical stability. 
+The statistics for the mechanics is presumed to be well known.
+We know how accurately (the standard deviation) of the error from the instruction to "go 10 feet", and the layout of the factory has sufficient tolerance to allow for that amount of deviation (with a reasonable number of standard deviations).
+The FPS is presumed to be accurate enough to measure the actual deviation over 10 feet and therefore provide guidance for correction as a gross movement to the left or the right.
+
+Execution of the correction will also suffer from error, but successive iterations of corrections will enable the control software to calibrate the correction within the statistical stability of the mechanics.
+
+Therefore, assuming adequate mechanical stability over a 10 feet gross movement, the FPS need only provide a position to the autotote once every 10 seconds. 
+
+This is important because the available FPS technologies are said "not to scale." For example an ultrasonics positioning system finds the position just one autotote at a time, and can do so 25 times per second (25Hz). It can find the position of N autototes at 25/N Hz. i.e. with 100 autototes it can provide the position of each one only once per 4 seconds.
+
+Therefore if the autotote can survive on its own, without an FPS provided position, for 10 seconds, ultrasonic location works with a 150% contingency.
+
+Some of the that contiguency might be consumed by paying special attention (providing more frequent updates) to a small number of autototes, such as those actively engaged in a docking maneuver.
+
+## Precautionary Sensors
+
 The autotote should have sensors for detecting objects in front of it as an emergency protection, and might have auxiliary sensors for confirmation. For example, a pressure sensor under the tote enables the software to confirm that it has picked up a tote, or put down a tote, and give it an approximation of the weight of the content. This would enable it to detect exceptions, such as dropping the tote, an expected tote not being there, and if the content is grossly incorrect.
 
 
