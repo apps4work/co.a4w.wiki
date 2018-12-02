@@ -168,6 +168,28 @@ I'd like to show you some of the human readable Markdown source, and compare it 
 This false idea of 'human readable' is getting in the way of doing things efficiently and accurately.
 
 
+## Model view controller (MVC)
+
+MVC is a design pattern that programmers use all the time. 
+In fact it is used so much that it will be better considered to be software engineering dogma and rather than a design pattern. 
+It requires that the model - the digital representation of the real thing - be separated from the view - a particular way of looking at the real thing. The Controller is a part of the software that intermediates between the model and The view.
+
+Mixing the model and the view is considered a software engineering no no.
+
+Yet for our most precious piece of data - the program - we do it all the time.
+
+There is an abstract construct known as `if` that contains three parts: a conditional expression and two other parts.
+The semantics of the `if` construct is if they conditional expression evaluates to `true` then the `if` construct is logically replaced by the second part and if `false` it is logically replaced by the third part.
+
+Any programming system for which the `if` construct has different meaning than that needs to be euthanized.
+
+The view of the `if` construct as a literal string with particular special characters (syntax) delineating the semantic parts.  It is just one view of it. It is as arbitrary as the CEO's whim for changing the manifestation of The view in a GUI program.
+
+In a sense, a syntax directed editor does distinguish between the model and The view in that it decorates the model with extra view information such as displaying a literal string as green characters. But it also displays the syntax required by an other view (the consuming interpreter's view) such as the quotes and it requires that the user types of syntax and it deduces the view.
+
+I assert that it would be more useful two separate the view  from the model the  constructs of programming.
+
+
 ## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
 In a JSON file, you can say the value of 'x' is a number and that the value of 'Y' is a number, but you can't say that the number is coordinate, or that many of them make up a line, or that many of those make up a polygon, or that that represents a sleeve.
