@@ -18,13 +18,16 @@ The same or another at the target height of the hanger, using a vertically bilat
 
 Depending on the functionality and reliability of the motors other sensors may be required. A stepper motor might be used to turn the steer wheel, or a sensor may detct the position of the wheel, or just critical positions, such as "straight" and "ninety degrees left/right of straight".  Stepper motors are more expensive, more complicated, and have them selves to be calibrated. A fixed sensor that "sees" the wheel is at the center of the autotote may be more reliable and/or cheaper.
 
+
+## Gross Mechanical Stability vs Sensors
+
 In general there is a design tradeoff between precision mechanics and sensors. Given high precision mechanics, the control software could order the mechanics to "go 10 feet straight forward" and rely on the accuracy of the 10ft and the "straight", but in general there will be an error in both the distance and the length. Alternatively the control software can turn on motor(s) that it expects to achieve approximately the effect of "go 10 feet straight forward" and then change the setting in accordance with feedback from sensors, until the sensors say that the desired position is achieved.
 With cheap sensors and expensive mechanics, the latter would seem likely to be the better economics.
 
-Conventional robots employ a tight feedback loop between sensors and mechanical corrections. A Line-following robot reads the position of the line as to the left or the right of it's position, and adjusts the wheels to bring the robots position back on the line.
+Robots typically employ a tight feedback loop between sensors and mechanical corrections. A Line-following robot reads the position of the line as to the left or the right of it's position, and adjusts the wheels to bring the robots position back on the line.
 It must do this frequently because if it strays too far off the line it is lost.
 
-The autotote design uses line-following  for tote docking (fine movement). It does not use it for gross movement (getting from A to B in the factory). 
+The autotote design uses line-following or laser-following  for tote docking (fine movement). It does not use it for gross movement (getting from A to B in the factory). 
 
 It uses a combination of the FPS and mechanical stability. 
 The statistics for the mechanics is presumed to be well known.
