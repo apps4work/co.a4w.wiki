@@ -52,153 +52,369 @@
 \contentsline {section}{\numberline {5.5}Making the On Demand Business}{59}{section.5.5}
 \contentsline {section}{\numberline {5.6}On Demand Manufacturing Costs More}{65}{section.5.6}
 \contentsline {section}{\numberline {5.7}On Demand is not for Everything}{67}{section.5.7}
-\contentsline {chapter}{\numberline {6}The Solution}{69}{chapter.6}
-\contentsline {section}{\numberline {6.1}Strategy}{70}{section.6.1}
-\contentsline {section}{\numberline {6.2}Strengths and Weakness}{70}{section.6.2}
-\contentsline {subsection}{\numberline {6.1.1}what a brainstorm isn't. ref de Bono (the following isn't the best)}{72}{subsection.6.1.1}
-\contentsline {subsection}{\numberline {6.2.1}The Ugly strategy}{72}{subsection.6.2.1}
-\contentsline {subsection}{\numberline {6.2.2}The Good strategy}{73}{subsection.6.2.2}
-\contentsline {section}{\numberline {6.3}The Better Strategy}{73}{section.6.3}
-\contentsline {section}{\numberline {6.4}The Best strategy}{74}{section.6.4}
-\contentsline {section}{\numberline {6.5}Our Strategy}{75}{section.6.5}
-\contentsline {section}{\numberline {6.6}eco systems}{76}{section.6.6}
-\contentsline {section}{\numberline {6.7}Algorithms}{77}{section.6.7}
-\contentsline {section}{\numberline {6.8}Tech Packs, STPs and Apps For Work}{80}{section.6.8}
-\contentsline {section}{\numberline {6.9}The Digital Product}{82}{section.6.9}
-\contentsline {section}{\numberline {6.10}Apps For Work}{85}{section.6.10}
-\contentsline {section}{\numberline {6.11}Data Files, Programs, Classes, Objects}{87}{section.6.11}
-\contentsline {subsection}{\numberline {6.11.1}Data files}{87}{subsection.6.11.1}
-\contentsline {subsection}{\numberline {6.11.2}Programs}{88}{subsection.6.11.2}
-\contentsline {subsection}{\numberline {6.11.3}Classes}{88}{subsection.6.11.3}
-\contentsline {subsection}{\numberline {6.11.4}Objects}{88}{subsection.6.11.4}
-\contentsline {section}{\numberline {6.12}Programming System}{89}{section.6.12}
-\contentsline {section}{\numberline {6.13}Why Java}{90}{section.6.13}
-\contentsline {section}{\numberline {6.14}The Production Process diagram}{92}{section.6.14}
-\contentsline {section}{\numberline {6.15}Canonicalization of Data}{95}{section.6.15}
-\contentsline {subsubsection}{tl;dr}{95}{section*.567}
-\contentsline {subsection}{\numberline {6.15.1}`Files' canonicalized collections of bits}{96}{subsection.6.15.1}
-\contentsline {subsection}{\numberline {6.15.2}`Characters'}{96}{subsection.6.15.2}
-\contentsline {subsection}{\numberline {6.15.3}`Tables'}{97}{subsection.6.15.3}
-\contentsline {subsection}{\numberline {6.15.4}`Objects'}{97}{subsection.6.15.4}
-\contentsline {section}{\numberline {6.16}Everything is an NVH}{97}{section.6.16}
-\contentsline {subsection}{\numberline {6.16.1}Syntax}{98}{subsection.6.16.1}
-\contentsline {subsection}{\numberline {6.16.2}Name/Value Hierarchy}{99}{subsection.6.16.2}
-\contentsline {subsection}{\numberline {6.16.3}Types}{99}{subsection.6.16.3}
-\contentsline {section}{\numberline {6.17}How To Get Paid}{99}{section.6.17}
-\contentsline {section}{\numberline {6.18}tl;dr;}{99}{section.6.18}
-\contentsline {section}{\numberline {6.19}The Solution}{100}{section.6.19}
-\contentsline {section}{\numberline {6.20}Open Product Licence}{102}{section.6.20}
-\contentsline {subsection}{\numberline {6.20.1}Draft OPL}{102}{subsection.6.20.1}
-\contentsline {subsubsection}{Preamble}{102}{section*.606}
-\contentsline {section}{\numberline {6.21}How to write Software To Design Clothes in 3D}{104}{section.6.21}
-\contentsline {section}{\numberline {6.22}Construction Information}{106}{section.6.22}
-\contentsline {section}{\numberline {6.23}Making Clothes for Programmers}{106}{section.6.23}
-\contentsline {section}{\numberline {6.24}How to fix the Construction Information Problem}{110}{section.6.24}
-\contentsline {subsection}{\numberline {6.24.1}Trivial example of solving a problem by assuming that you have solved it.}{110}{subsection.6.24.1}
-\contentsline {section}{\numberline {6.25}Getting Started with Construction Information}{112}{section.6.25}
-\contentsline {section}{\numberline {6.26}Bootstrapping the Construction Information}{113}{section.6.26}
-\contentsline {section}{\numberline {6.27}Benefits to The Supply Chain}{114}{section.6.27}
-\contentsline {chapter}{\numberline {7}The Project}{117}{chapter.7}
-\contentsline {section}{\numberline {7.1}Network Effect}{117}{section.7.1}
-\contentsline {section}{\numberline {7.2}Early Adopters}{118}{section.7.2}
-\contentsline {section}{\numberline {7.3}The Feedback Loop}{119}{section.7.3}
-\contentsline {section}{\numberline {7.4}Priming The Pump}{123}{section.7.4}
-\contentsline {section}{\numberline {7.5}Breaking the Chain}{124}{section.7.5}
-\contentsline {section}{\numberline {7.6}Why we Might Succeed}{129}{section.7.6}
-\contentsline {section}{\numberline {7.7}In the late 1980's a relatively small innovation happened.}{131}{section.7.7}
-\contentsline {chapter}{\numberline {8}The Part Interface}{135}{chapter.8}
-\contentsline {section}{\numberline {8.1}The Part Interface Principles}{136}{section.8.1}
-\contentsline {subsection}{\numberline {8.1.1}The first principle of the is that:}{136}{subsection.8.1.1}
-\contentsline {subsection}{\numberline {8.1.2}The second principle is that:}{137}{subsection.8.1.2}
-\contentsline {subsection}{\numberline {8.1.3}The Third design Principle is that}{137}{subsection.8.1.3}
-\contentsline {section}{\numberline {8.2}The Part Interface Overview}{138}{section.8.2}
-\contentsline {section}{\numberline {8.3}The Part Interface Details}{139}{section.8.3}
-\contentsline {section}{\numberline {8.4}Traversing a Part}{141}{section.8.4}
-\contentsline {subsubsection}{Dealing with All the content of a Part}{141}{section*.812}
-\contentsline {section}{\numberline {8.5}Writing a Part}{142}{section.8.5}
-\contentsline {section}{\numberline {8.6}How to Write a Part}{142}{section.8.6}
-\contentsline {section}{\numberline {8.7}Groups of methods}{142}{section.8.7}
-\contentsline {subsection}{\numberline {8.7.1}Required Data source Methods}{142}{subsection.8.7.1}
-\contentsline {subsection}{\numberline {8.7.2}Information Methods}{142}{subsection.8.7.2}
-\contentsline {subsection}{\numberline {8.7.3}Detailed data source methods}{143}{subsection.8.7.3}
-\contentsline {section}{\numberline {8.8}Types of Part}{143}{section.8.8}
-\contentsline {section}{\numberline {8.9}Writing a Part From Scratch}{144}{section.8.9}
-\contentsline {section}{\numberline {8.10}PartFromStructure}{144}{section.8.10}
-\contentsline {section}{\numberline {8.11}Writing a Part Wrapper}{147}{section.8.11}
-\contentsline {subsection}{\numberline {8.11.1}Lazy Wrappers}{147}{subsection.8.11.1}
-\contentsline {subsection}{\numberline {8.11.2}Deep Wrappers}{148}{subsection.8.11.2}
-\contentsline {section}{\numberline {8.12}Mutability of Parts}{148}{section.8.12}
-\contentsline {subsection}{\numberline {8.12.1}Immutable vs Immutable }{149}{subsection.8.12.1}
-\contentsline {section}{\numberline {8.13}Writing a Mutable Part}{149}{section.8.13}
-\contentsline {subsection}{\numberline {8.13.1}Optional Data changing Methods}{149}{subsection.8.13.1}
-\contentsline {section}{\numberline {8.14}JSON and the Parts Interface}{150}{section.8.14}
-\contentsline {section}{\numberline {8.15}Implementation Support}{151}{section.8.15}
-\contentsline {subsection}{\numberline {8.15.1}Escaped names}{151}{subsection.8.15.1}
-\contentsline {section}{\numberline {8.16}Exception Handling}{153}{section.8.16}
-\contentsline {section}{\numberline {8.17}Extending Parts}{154}{section.8.17}
-\contentsline {section}{\numberline {8.18}Extensions by ``us"}{156}{section.8.18}
-\contentsline {section}{\numberline {8.19}Extensions by implementors}{156}{section.8.19}
-\contentsline {section}{\numberline {8.20}Function Part Piping}{157}{section.8.20}
-\contentsline {section}{\numberline {8.21}Function Parts and Apps For Work}{157}{section.8.21}
-\contentsline {subsection}{\numberline {8.21.1}The paradigm for operating on Parts is}{157}{subsection.8.21.1}
-\contentsline {subsubsection}{for example}{158}{section*.890}
-\contentsline {subsection}{\numberline {8.21.2}Apps For Work}{158}{subsection.8.21.2}
-\contentsline {section}{\numberline {8.22}Instantiating a Part Using the Part Factory}{158}{section.8.22}
-\contentsline {section}{\numberline {8.23}Non String defined construction parameters}{161}{section.8.23}
-\contentsline {section}{\numberline {8.24}Remote Parts and Remote Functions}{161}{section.8.24}
-\contentsline {subsection}{\numberline {8.24.1}Making a Part remote}{161}{subsection.8.24.1}
-\contentsline {subsection}{\numberline {8.24.2}Making a Function Part remote}{162}{subsection.8.24.2}
-\contentsline {section}{\numberline {8.25}Types and Schemas}{162}{section.8.25}
-\contentsline {subsection}{\numberline {8.25.1}tl;dr;}{162}{subsection.8.25.1}
-\contentsline {subsection}{\numberline {8.25.2}JSON Types, Java Types and Classes, XML descriptors}{163}{subsection.8.25.2}
-\contentsline {subsection}{\numberline {8.25.3}Modularity: Types at all levels}{163}{subsection.8.25.3}
-\contentsline {section}{\numberline {8.26}ValueTypes}{164}{section.8.26}
-\contentsline {subsection}{\numberline {8.26.1}Geometry related s}{166}{subsection.8.26.1}
-\contentsline {section}{\numberline {8.27}Technical Characteristics of ValueType objects}{166}{section.8.27}
-\contentsline {section}{\numberline {8.28}A Object}{166}{section.8.28}
-\contentsline {chapter}{\numberline {9}Apps For Work}{169}{chapter.9}
-\contentsline {section}{\numberline {9.1}Data vs Function}{170}{section.9.1}
-\contentsline {section}{\numberline {9.2}A4W is a Portable Object}{172}{section.9.2}
-\contentsline {section}{\numberline {9.3}A4W Technical Structure}{174}{section.9.3}
-\contentsline {section}{\numberline {9.4}Making an A4W a service}{174}{section.9.4}
-\contentsline {subsubsection}{tl;dr}{174}{section*.965}
-\contentsline {subsubsection}{An A4W is made a service by}{175}{section*.967}
-\contentsline {section}{\numberline {9.5}Technical details for A4W registration}{175}{section.9.5}
-\contentsline {section}{\numberline {9.6}A4W Managers}{176}{section.9.6}
-\contentsline {chapter}{\numberline {10}Thoughts Testimonials and Criticisms}{177}{chapter.10}
-\contentsline {chapter}{\numberline {11}To Do List}{179}{chapter.11}
-\contentsline {section}{\numberline {11.1}If you have garment product data}{179}{section.11.1}
-\contentsline {section}{\numberline {11.2}If you are a 2D tool provider (e.g. 2D design tools).}{179}{section.11.2}
-\contentsline {section}{\numberline {11.3}If you are a 3D tool provider}{180}{section.11.3}
-\contentsline {section}{\numberline {11.4}If you make Open Source Software}{180}{section.11.4}
-\contentsline {section}{\numberline {11.5}If you are an Algorithm writer}{181}{section.11.5}
-\contentsline {section}{\numberline {11.6}How It Comes Together: The Construction Information Project}{181}{section.11.6}
-\contentsline {chapter}{\numberline {12}Not Included in this Version}{183}{chapter.12}
-\contentsline {paragraph}{How-to-screw-Your-Company-and-Retire}{183}{section*.981}
-\contentsline {paragraph}{co-a4w-create-A4wCreator}{183}{section*.982}
-\contentsline {paragraph}{Conveyor-Mistakes}{183}{section*.983}
-\contentsline {paragraph}{The-RBT-System}{183}{section*.984}
-\contentsline {paragraph}{Strategy--our-strategy}{183}{section*.985}
-\contentsline {paragraph}{On-Demand-Manufacturing-Factory}{183}{section*.986}
-\contentsline {paragraph}{The-Role-Of-3D}{183}{section*.987}
-\contentsline {paragraph}{Dave-Pullin}{183}{section*.988}
-\contentsline {paragraph}{The-Part-Interface---Changing-a-Part}{183}{section*.989}
-\contentsline {paragraph}{Potential-Factory-Apps}{183}{section*.990}
-\contentsline {paragraph}{Humans-in-Automation}{183}{section*.991}
-\contentsline {paragraph}{Chapter-x-Apps-For-Work}{183}{section*.992}
-\contentsline {paragraph}{Chapter-x-The-On-Demand-Business}{184}{section*.993}
-\contentsline {paragraph}{Chapter-5-The-OnPointManufacturing-Factory}{184}{section*.994}
-\contentsline {paragraph}{Chapter-x-To-Do-List}{184}{section*.995}
-\contentsline {paragraph}{index}{184}{section*.996}
-\contentsline {paragraph}{Chapter-1-The-Problem}{184}{section*.997}
-\contentsline {paragraph}{Chapter-x-On-Demand-in-the-Book-Industry}{184}{section*.998}
-\contentsline {paragraph}{Contents}{184}{section*.999}
-\contentsline {paragraph}{Chapter-x-The-Story-in-One-Page}{184}{section*.1000}
-\contentsline {paragraph}{Chapter-x-The-Part-Interface}{184}{section*.1001}
-\contentsline {paragraph}{Misunderstanding-Book-Returns}{184}{section*.1002}
-\contentsline {paragraph}{Levels-of-Automation}{184}{section*.1003}
-\contentsline {paragraph}{OPM-Software-Structure}{184}{section*.1004}
-\contentsline {paragraph}{Kirby-Best}{184}{section*.1005}
-\contentsline {paragraph}{The-Work-Store}{184}{section*.1006}
-\contentsline {paragraph}{Nicole-Woodis}{184}{section*.1007}
-\contentsline {paragraph}{Canonicalization-of-Data--everything-is-an-nvh}{184}{section*.1008}
+\contentsline {section}{\numberline {5.8}Introduction To The On Demand Business}{70}{section.5.8}
+\contentsline {chapter}{\numberline {6}Introduction}{71}{chapter.6}
+\contentsline {section}{\numberline {6.1}In the Beginning….}{71}{section.6.1}
+\contentsline {section}{\numberline {6.2}The On Demand Sectors}{72}{section.6.2}
+\contentsline {chapter}{\numberline {7}The Solution}{73}{chapter.7}
+\contentsline {section}{\numberline {7.1}Strategy}{74}{section.7.1}
+\contentsline {section}{\numberline {7.2}Strengths and Weakness}{74}{section.7.2}
+\contentsline {subsection}{\numberline {7.1.1}what a brainstorm isn't. ref de Bono (the following isn't the best)}{76}{subsection.7.1.1}
+\contentsline {subsection}{\numberline {7.2.1}The Ugly strategy}{76}{subsection.7.2.1}
+\contentsline {subsection}{\numberline {7.2.2}The Good strategy}{77}{subsection.7.2.2}
+\contentsline {section}{\numberline {7.3}The Better Strategy}{77}{section.7.3}
+\contentsline {section}{\numberline {7.4}The Best strategy}{78}{section.7.4}
+\contentsline {section}{\numberline {7.5}Our Strategy}{79}{section.7.5}
+\contentsline {section}{\numberline {7.6}eco systems}{80}{section.7.6}
+\contentsline {section}{\numberline {7.7}Algorithms}{81}{section.7.7}
+\contentsline {section}{\numberline {7.8}Tech Packs, STPs and Apps For Work}{84}{section.7.8}
+\contentsline {section}{\numberline {7.9}The Digital Product}{86}{section.7.9}
+\contentsline {section}{\numberline {7.10}Apps For Work}{89}{section.7.10}
+\contentsline {section}{\numberline {7.11}Data Files, Programs, Classes, Objects}{91}{section.7.11}
+\contentsline {subsection}{\numberline {7.11.1}Data files}{91}{subsection.7.11.1}
+\contentsline {subsection}{\numberline {7.11.2}Programs}{92}{subsection.7.11.2}
+\contentsline {subsection}{\numberline {7.11.3}Classes}{92}{subsection.7.11.3}
+\contentsline {subsection}{\numberline {7.11.4}Objects}{92}{subsection.7.11.4}
+\contentsline {section}{\numberline {7.12}Programming System}{93}{section.7.12}
+\contentsline {section}{\numberline {7.13}Why Java}{94}{section.7.13}
+\contentsline {section}{\numberline {7.14}The Production Process diagram}{96}{section.7.14}
+\contentsline {section}{\numberline {7.15}Canonicalization of Data}{99}{section.7.15}
+\contentsline {subsubsection}{tl;dr}{99}{section*.579}
+\contentsline {subsection}{\numberline {7.15.1}`Files' canonicalized collections of bits}{100}{subsection.7.15.1}
+\contentsline {subsection}{\numberline {7.15.2}`Characters'}{100}{subsection.7.15.2}
+\contentsline {subsection}{\numberline {7.15.3}`Tables'}{101}{subsection.7.15.3}
+\contentsline {subsection}{\numberline {7.15.4}`Objects'}{101}{subsection.7.15.4}
+\contentsline {section}{\numberline {7.16}Everything is an NVH}{101}{section.7.16}
+\contentsline {subsection}{\numberline {7.16.1}Syntax}{102}{subsection.7.16.1}
+\contentsline {subsection}{\numberline {7.16.2}Name/Value Hierarchy}{103}{subsection.7.16.2}
+\contentsline {subsection}{\numberline {7.16.3}Types}{103}{subsection.7.16.3}
+\contentsline {section}{\numberline {7.17}How To Get Paid}{103}{section.7.17}
+\contentsline {section}{\numberline {7.18}tl;dr;}{103}{section.7.18}
+\contentsline {section}{\numberline {7.19}The Solution}{104}{section.7.19}
+\contentsline {section}{\numberline {7.20}Open Product Licence}{106}{section.7.20}
+\contentsline {subsection}{\numberline {7.20.1}Draft OPL}{106}{subsection.7.20.1}
+\contentsline {subsubsection}{Preamble}{106}{section*.618}
+\contentsline {section}{\numberline {7.21}How to write Software To Design Clothes in 3D}{108}{section.7.21}
+\contentsline {section}{\numberline {7.22}Construction Information}{110}{section.7.22}
+\contentsline {section}{\numberline {7.23}Making Clothes for Programmers}{110}{section.7.23}
+\contentsline {section}{\numberline {7.24}How to fix the Construction Information Problem}{114}{section.7.24}
+\contentsline {subsection}{\numberline {7.24.1}Trivial example of solving a problem by assuming that you have solved it.}{114}{subsection.7.24.1}
+\contentsline {section}{\numberline {7.25}Getting Started with Construction Information}{116}{section.7.25}
+\contentsline {section}{\numberline {7.26}Bootstrapping the Construction Information}{117}{section.7.26}
+\contentsline {section}{\numberline {7.27}Benefits to The Supply Chain}{118}{section.7.27}
+\contentsline {chapter}{\numberline {8}The Project}{121}{chapter.8}
+\contentsline {section}{\numberline {8.1}Network Effect}{121}{section.8.1}
+\contentsline {section}{\numberline {8.2}Early Adopters}{122}{section.8.2}
+\contentsline {section}{\numberline {8.3}The Feedback Loop}{123}{section.8.3}
+\contentsline {section}{\numberline {8.4}Priming The Pump}{127}{section.8.4}
+\contentsline {section}{\numberline {8.5}Breaking the Chain}{128}{section.8.5}
+\contentsline {section}{\numberline {8.6}Why we Might Succeed}{133}{section.8.6}
+\contentsline {section}{\numberline {8.7}In the late 1980's a relatively small innovation happened.}{135}{section.8.7}
+\contentsline {chapter}{\numberline {9}Apps For Work in the Garment Industry}{139}{chapter.9}
+\contentsline {section}{\numberline {9.1}The Garment Industry}{139}{section.9.1}
+\contentsline {section}{\numberline {9.2}Apps For Work in the Garment Industry – what is does for everyone}{139}{section.9.2}
+\contentsline {section}{\numberline {9.3}The Role Of 3D}{141}{section.9.3}
+\contentsline {section}{\numberline {9.4}Virtual Scanners}{142}{section.9.4}
+\contentsline {section}{\numberline {9.5}Potential Factory Apps}{142}{section.9.5}
+\contentsline {section}{\numberline {9.6}Potential Industry Apps}{144}{section.9.6}
+\contentsline {section}{\numberline {9.7}The choice challenge}{145}{section.9.7}
+\contentsline {chapter}{\numberline {10}The OnPointManufacturing Factory}{149}{chapter.10}
+\contentsline {section}{\numberline {10.1}On Demand Manufacturing Factory}{149}{section.10.1}
+\contentsline {section}{\numberline {10.2}The RBT System}{150}{section.10.2}
+\contentsline {section}{\numberline {10.3}RBT (Recirculating Backbone Technology) System and Theory}{150}{section.10.3}
+\contentsline {subsection}{\numberline {10.3.1}Learning \& Training}{151}{subsection.10.3.1}
+\contentsline {subsection}{\numberline {10.3.2}How does RBT work?}{152}{subsection.10.3.2}
+\contentsline {section}{\numberline {10.4}Levels of Automation}{153}{section.10.4}
+\contentsline {section}{\numberline {10.5}On Demand Pipeline Buffers}{154}{section.10.5}
+\contentsline {section}{\numberline {10.6}On Demand Pipeline Math}{156}{section.10.6}
+\contentsline {section}{\numberline {10.7}Humans in Automation}{159}{section.10.7}
+\contentsline {section}{\numberline {10.8}Humans in the Factory}{160}{section.10.8}
+\contentsline {section}{\numberline {10.9}Decision-making humans.}{161}{section.10.9}
+\contentsline {section}{\numberline {10.10}How Automation Software Engineers should deal with humans}{163}{section.10.10}
+\contentsline {subsection}{\numberline {10.10.1}Humans in the factory}{163}{subsection.10.10.1}
+\contentsline {section}{\numberline {10.11}Human decision Makers}{163}{section.10.11}
+\contentsline {section}{\numberline {10.12}Conveyor Problems}{164}{section.10.12}
+\contentsline {section}{\numberline {10.13}Conveyor Mistakes}{166}{section.10.13}
+\contentsline {section}{\numberline {10.14}Ideal Conveyor Based On Demand Factory}{176}{section.10.14}
+\contentsline {section}{\numberline {10.15}OPM Software Structure}{178}{section.10.15}
+\contentsline {section}{\numberline {10.16}OPM Ingestion Process}{180}{section.10.16}
+\contentsline {section}{\numberline {10.17}Order Consolidation}{186}{section.10.17}
+\contentsline {section}{\numberline {10.18}Deadlocking}{186}{section.10.18}
+\contentsline {section}{\numberline {10.19}So Why did it deadlock?}{188}{section.10.19}
+\contentsline {chapter}{\numberline {11}On Demand in the Book Industry}{191}{chapter.11}
+\contentsline {section}{\numberline {11.1}Evolution of the Book Industry}{191}{section.11.1}
+\contentsline {chapter}{\numberline {12}Evolution of the book industry}{193}{chapter.12}
+\contentsline {section}{\numberline {12.1}Lightning Source}{195}{section.12.1}
+\contentsline {chapter}{\numberline {13}Lightning Source – Ingram Content}{197}{chapter.13}
+\contentsline {section}{\numberline {13.1}Misunderstanding Book Returns}{198}{section.13.1}
+\contentsline {chapter}{\numberline {14}The Part Interface}{203}{chapter.14}
+\contentsline {section}{\numberline {14.1}The Part Interface Principles}{204}{section.14.1}
+\contentsline {subsection}{\numberline {14.1.1}The first principle of the is that:}{204}{subsection.14.1.1}
+\contentsline {subsection}{\numberline {14.1.2}The second principle is that:}{205}{subsection.14.1.2}
+\contentsline {subsection}{\numberline {14.1.3}The Third design Principle is that}{205}{subsection.14.1.3}
+\contentsline {section}{\numberline {14.2}The Part Interface Overview}{206}{section.14.2}
+\contentsline {section}{\numberline {14.3}The Part Interface Details}{207}{section.14.3}
+\contentsline {section}{\numberline {14.4}Traversing a Part}{209}{section.14.4}
+\contentsline {subsubsection}{Dealing with All the content of a Part}{209}{section*.1087}
+\contentsline {section}{\numberline {14.5}Writing a Part}{210}{section.14.5}
+\contentsline {section}{\numberline {14.6}How to Write a Part}{210}{section.14.6}
+\contentsline {section}{\numberline {14.7}Groups of methods}{210}{section.14.7}
+\contentsline {subsection}{\numberline {14.7.1}Required Data source Methods}{210}{subsection.14.7.1}
+\contentsline {subsection}{\numberline {14.7.2}Information Methods}{210}{subsection.14.7.2}
+\contentsline {subsection}{\numberline {14.7.3}Detailed data source methods}{211}{subsection.14.7.3}
+\contentsline {section}{\numberline {14.8}Types of Part}{211}{section.14.8}
+\contentsline {section}{\numberline {14.9}Writing a Part From Scratch}{212}{section.14.9}
+\contentsline {section}{\numberline {14.10}PartFromStructure}{212}{section.14.10}
+\contentsline {section}{\numberline {14.11}Writing a Part Wrapper}{215}{section.14.11}
+\contentsline {subsection}{\numberline {14.11.1}Lazy Wrappers}{215}{subsection.14.11.1}
+\contentsline {subsection}{\numberline {14.11.2}Deep Wrappers}{216}{subsection.14.11.2}
+\contentsline {section}{\numberline {14.12}Mutability of Parts}{216}{section.14.12}
+\contentsline {subsection}{\numberline {14.12.1}Immutable vs Immutable }{217}{subsection.14.12.1}
+\contentsline {section}{\numberline {14.13}Writing a Mutable Part}{217}{section.14.13}
+\contentsline {subsection}{\numberline {14.13.1}Optional Data changing Methods}{217}{subsection.14.13.1}
+\contentsline {section}{\numberline {14.14}JSON and the Parts Interface}{218}{section.14.14}
+\contentsline {section}{\numberline {14.15}Implementation Support}{219}{section.14.15}
+\contentsline {subsection}{\numberline {14.15.1}Escaped names}{219}{subsection.14.15.1}
+\contentsline {section}{\numberline {14.16}Exception Handling}{221}{section.14.16}
+\contentsline {section}{\numberline {14.17}Extending Parts}{222}{section.14.17}
+\contentsline {section}{\numberline {14.18}Extensions by ``us"}{224}{section.14.18}
+\contentsline {section}{\numberline {14.19}Extensions by implementors}{224}{section.14.19}
+\contentsline {section}{\numberline {14.20}Function Part Piping}{225}{section.14.20}
+\contentsline {section}{\numberline {14.21}Function Parts and Apps For Work}{225}{section.14.21}
+\contentsline {subsection}{\numberline {14.21.1}The paradigm for operating on Parts is}{225}{subsection.14.21.1}
+\contentsline {subsubsection}{for example}{226}{section*.1165}
+\contentsline {subsection}{\numberline {14.21.2}Apps For Work}{226}{subsection.14.21.2}
+\contentsline {section}{\numberline {14.22}Instantiating a Part Using the Part Factory}{226}{section.14.22}
+\contentsline {section}{\numberline {14.23}Non String defined construction parameters}{229}{section.14.23}
+\contentsline {section}{\numberline {14.24}Remote Parts and Remote Functions}{229}{section.14.24}
+\contentsline {subsection}{\numberline {14.24.1}Making a Part remote}{229}{subsection.14.24.1}
+\contentsline {subsection}{\numberline {14.24.2}Making a Function Part remote}{230}{subsection.14.24.2}
+\contentsline {section}{\numberline {14.25}Types and Schemas}{231}{section.14.25}
+\contentsline {subsection}{\numberline {14.25.1}tl;dr;}{231}{subsection.14.25.1}
+\contentsline {subsection}{\numberline {14.25.2}JSON Types, Java Types and Classes, XML descriptors}{231}{subsection.14.25.2}
+\contentsline {subsection}{\numberline {14.25.3}Modularity: Types at all levels}{231}{subsection.14.25.3}
+\contentsline {section}{\numberline {14.26}ValueTypes}{233}{section.14.26}
+\contentsline {subsection}{\numberline {14.26.1}Geometry related s}{234}{subsection.14.26.1}
+\contentsline {section}{\numberline {14.27}Technical Characteristics of ValueType objects}{235}{section.14.27}
+\contentsline {section}{\numberline {14.28}A Object}{235}{section.14.28}
+\contentsline {chapter}{\numberline {15}Apps For Work}{237}{chapter.15}
+\contentsline {section}{\numberline {15.1}Data vs Function}{238}{section.15.1}
+\contentsline {section}{\numberline {15.2}A4W is a Portable Object}{240}{section.15.2}
+\contentsline {section}{\numberline {15.3}A4W Technical Structure}{242}{section.15.3}
+\contentsline {section}{\numberline {15.4}Making an A4W a service}{242}{section.15.4}
+\contentsline {subsubsection}{tl;dr}{242}{section*.1240}
+\contentsline {subsubsection}{An A4W is made a service by}{243}{section*.1242}
+\contentsline {section}{\numberline {15.5}Technical details for A4W registration}{243}{section.15.5}
+\contentsline {section}{\numberline {15.6}A4W Managers}{244}{section.15.6}
+\contentsline {section}{\numberline {15.7}co a4w create A4wCreator}{244}{section.15.7}
+\contentsline {chapter}{\numberline {16}Thoughts Testimonials and Criticisms}{247}{chapter.16}
+\contentsline {chapter}{\numberline {17}Autototes}{249}{chapter.17}
+\contentsline {section}{\numberline {17.1}AGV Problems}{249}{section.17.1}
+\contentsline {section}{\numberline {17.2}Autototes Requirements}{250}{section.17.2}
+\contentsline {section}{\numberline {17.3}AutoTote Traffic Management}{251}{section.17.3}
+\contentsline {section}{\numberline {17.4}Autototes Technical Design}{252}{section.17.4}
+\contentsline {section}{\numberline {17.5}Hardware}{253}{section.17.5}
+\contentsline {section}{\numberline {17.6}Software}{253}{section.17.6}
+\contentsline {section}{\numberline {17.7}Movement loop:}{254}{section.17.7}
+\contentsline {section}{\numberline {17.8}Picking up loop}{254}{section.17.8}
+\contentsline {section}{\numberline {17.9}Monitoring}{254}{section.17.9}
+\contentsline {section}{\numberline {17.10}Server}{254}{section.17.10}
+\contentsline {section}{\numberline {17.11}General requirements}{255}{section.17.11}
+\contentsline {section}{\numberline {17.12}Autotote Prototypes}{255}{section.17.12}
+\contentsline {section}{\numberline {17.13}Autotote Prototype 1}{256}{section.17.13}
+\contentsline {section}{\numberline {17.14}Autotote Prototype 2}{256}{section.17.14}
+\contentsline {section}{\numberline {17.15}Autotote Prototype 3}{260}{section.17.15}
+\contentsline {section}{\numberline {17.16}Autotote Sensor Challenges}{262}{section.17.16}
+\contentsline {section}{\numberline {17.17}Autototes Motor Design}{264}{section.17.17}
+\contentsline {section}{\numberline {17.18}Single Motor Design}{264}{section.17.18}
+\contentsline {section}{\numberline {17.19}Tricycle Design}{265}{section.17.19}
+\contentsline {section}{\numberline {17.20}Motors vs Sensors}{265}{section.17.20}
+\contentsline {section}{\numberline {17.21}Autototes Self Turning Wheel}{266}{section.17.21}
+\contentsline {section}{\numberline {17.22}Autototes Power Take Off Wheel}{268}{section.17.22}
+\contentsline {section}{\numberline {17.23}Autotote Charging}{270}{section.17.23}
+\contentsline {section}{\numberline {17.24}Avoiding unique Docking Mechanism for Charging}{270}{section.17.24}
+\contentsline {section}{\numberline {17.25}Charging on-the-go}{271}{section.17.25}
+\contentsline {section}{\numberline {17.26}Autotote Factory Initialization}{272}{section.17.26}
+\contentsline {chapter}{\numberline {18}Conclusion}{275}{chapter.18}
+\contentsline {section}{\numberline {18.1}Appendix}{275}{section.18.1}
+\contentsline {section}{\numberline {18.2}Contents}{275}{section.18.2}
+\contentsline {section}{\numberline {18.3}Chapter-x-The-Story-in-One-Page (1458 words 0 FIXME)}{276}{section.18.3}
+\contentsline {section}{\numberline {18.4}Chapter-x-TL-DR-For-Software-Engineers (433 words 0 FIXME)}{276}{section.18.4}
+\contentsline {section}{\numberline {18.5}Chapter-1-The-Problem (430 words 0 FIXME)}{276}{section.18.5}
+\contentsline {section}{\numberline {18.6}Chapter-x-The-On-Demand-Business (69 words 0 FIXME)}{276}{section.18.6}
+\contentsline {section}{\numberline {18.7}Chapter-2-The-Solution (283 words 0 FIXME)}{276}{section.18.7}
+\contentsline {section}{\numberline {18.8}Chapter-3-The-Project (93 words 0 FIXME)}{277}{section.18.8}
+\contentsline {section}{\numberline {18.9}Chapter-4-Apps-For-Work-in-the-Garment-Industry (21 words 1 FIXME)}{277}{section.18.9}
+\contentsline {section}{\numberline {18.10}Chapter-5-The-OnPointManufacturing-Factory (21 words 1 FIXME)}{278}{section.18.10}
+\contentsline {section}{\numberline {18.11}Chapter-x-On-Demand-in-the-Book-Industry (7 words 1 FIXME)}{278}{section.18.11}
+\contentsline {section}{\numberline {18.12}Chapter-x-The-Part-Interface (347 words 0 FIXME)}{278}{section.18.12}
+\contentsline {section}{\numberline {18.13}Chapter-x-Apps-For-Work (625 words 0 FIXME)}{279}{section.18.13}
+\contentsline {section}{\numberline {18.14}Chapter-x-Thoughts-Testimonials-and-Criticisms (32 words 1 FIXME)}{279}{section.18.14}
+\contentsline {section}{\numberline {18.15}Chapter-x-Autototes (163 words 0 FIXME)}{279}{section.18.15}
+\contentsline {section}{\numberline {18.16}Chapter-x-Conclusion (25 words 1 FIXME)}{279}{section.18.16}
+\contentsline {section}{\numberline {18.17}Appendix (21 words 0 FIXME)}{279}{section.18.17}
+\contentsline {section}{\numberline {18.18}Glossary (1000 words 2 FIXME)}{280}{section.18.18}
+\contentsline {section}{\numberline {18.19}Chapter-x-People (1 words 1 FIXME)}{280}{section.18.19}
+\contentsline {section}{\numberline {18.20}Chapter-of-stuff-that-needs-to-find-a-place (2 words 1 FIXME)}{280}{section.18.20}
+\contentsline {section}{\numberline {18.21}Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book (2 words 1 FIXME)}{280}{section.18.21}
+\contentsline {section}{\numberline {18.22}Chapter-x-To-Do-List (548 words 0 FIXME)}{280}{section.18.22}
+\contentsline {section}{\numberline {18.23}Contents Kirby}{280}{section.18.23}
+\contentsline {section}{\numberline {18.24}index}{282}{section.18.24}
+\contentsline {section}{\numberline {18.25}Glossary}{286}{section.18.25}
+\contentsline {subsection}{\numberline {18.25.1}2D}{286}{subsection.18.25.1}
+\contentsline {subsection}{\numberline {18.25.2}3D}{286}{subsection.18.25.2}
+\contentsline {subsection}{\numberline {18.25.3}Auto tote}{286}{subsection.18.25.3}
+\contentsline {subsection}{\numberline {18.25.4}Cloth Characteristics}{286}{subsection.18.25.4}
+\contentsline {subsection}{\numberline {18.25.5}Ease}{286}{subsection.18.25.5}
+\contentsline {subsection}{\numberline {18.25.6}Electronic pattern}{286}{subsection.18.25.6}
+\contentsline {subsection}{\numberline {18.25.7}Fit model}{286}{subsection.18.25.7}
+\contentsline {subsection}{\numberline {18.25.8}flat Pattern}{286}{subsection.18.25.8}
+\contentsline {subsection}{\numberline {18.25.9}Garment}{286}{subsection.18.25.9}
+\contentsline {subsection}{\numberline {18.25.10}grading}{286}{subsection.18.25.10}
+\contentsline {subsection}{\numberline {18.25.11}Grading rules}{287}{subsection.18.25.11}
+\contentsline {subsection}{\numberline {18.25.12}interface}{287}{subsection.18.25.12}
+\contentsline {subsection}{\numberline {18.25.13}JSON}{287}{subsection.18.25.13}
+\contentsline {subsection}{\numberline {18.25.14}JSON Schema}{287}{subsection.18.25.14}
+\contentsline {subsection}{\numberline {18.25.15}Lay Rules}{287}{subsection.18.25.15}
+\contentsline {subsection}{\numberline {18.25.16}Lectra}{287}{subsection.18.25.16}
+\contentsline {subsection}{\numberline {18.25.17}Lucy}{287}{subsection.18.25.17}
+\contentsline {subsection}{\numberline {18.25.18}Marker}{287}{subsection.18.25.18}
+\contentsline {subsection}{\numberline {18.25.19}NV Pairs}{287}{subsection.18.25.19}
+\contentsline {subsection}{\numberline {18.25.20}NVH}{287}{subsection.18.25.20}
+\contentsline {subsection}{\numberline {18.25.21}NVTH}{287}{subsection.18.25.21}
+\contentsline {subsection}{\numberline {18.25.22}Object}{288}{subsection.18.25.22}
+\contentsline {subsection}{\numberline {18.25.23}order of operations}{288}{subsection.18.25.23}
+\contentsline {subsection}{\numberline {18.25.24}Part}{288}{subsection.18.25.24}
+\contentsline {subsection}{\numberline {18.25.25}Part interface}{288}{subsection.18.25.25}
+\contentsline {subsection}{\numberline {18.25.26}Piece}{288}{subsection.18.25.26}
+\contentsline {subsection}{\numberline {18.25.27}Recommended RFC}{288}{subsection.18.25.27}
+\contentsline {subsection}{\numberline {18.25.28}RFC}{288}{subsection.18.25.28}
+\contentsline {subsection}{\numberline {18.25.29}Schema}{288}{subsection.18.25.29}
+\contentsline {subsection}{\numberline {18.25.30}Schema Schema}{288}{subsection.18.25.30}
+\contentsline {subsection}{\numberline {18.25.31}silo}{288}{subsection.18.25.31}
+\contentsline {subsection}{\numberline {18.25.32}stp}{289}{subsection.18.25.32}
+\contentsline {subsection}{\numberline {18.25.33}TLG - the last GUI}{289}{subsection.18.25.33}
+\contentsline {subsection}{\numberline {18.25.34}Typed JSON}{289}{subsection.18.25.34}
+\contentsline {subsection}{\numberline {18.25.35}WAR file}{289}{subsection.18.25.35}
+\contentsline {subsection}{\numberline {18.25.36}Yorick}{289}{subsection.18.25.36}
+\contentsline {chapter}{\numberline {19}People}{291}{chapter.19}
+\contentsline {section}{\numberline {19.1}Kirby Best}{291}{section.19.1}
+\contentsline {section}{\numberline {19.2}Bill Barnes}{291}{section.19.2}
+\contentsline {section}{\numberline {19.3}Michael Johnson}{291}{section.19.3}
+\contentsline {section}{\numberline {19.4}Nicole Woodis}{292}{section.19.4}
+\contentsline {section}{\numberline {19.5}Matthews Take}{292}{section.19.5}
+\contentsline {section}{\numberline {19.6}Dave Pullin}{295}{section.19.6}
+\contentsline {chapter}{\numberline {20}f stuff that needs to find a place}{299}{chapter.20}
+\contentsline {section}{\numberline {20.1}Value Proposition}{299}{section.20.1}
+\contentsline {section}{\numberline {20.2}Frequently Asked Questions}{301}{section.20.2}
+\contentsline {section}{\numberline {20.3}FAQs Big Picture}{310}{section.20.3}
+\contentsline {section}{\numberline {20.4}FAQs Making Money}{312}{section.20.4}
+\contentsline {section}{\numberline {20.5}FAQs Smart Programming}{314}{section.20.5}
+\contentsline {section}{\numberline {20.6}FAQs Technical Questions}{315}{section.20.6}
+\contentsline {section}{\numberline {20.7}Kirby Questions And Answers}{317}{section.20.7}
+\contentsline {subsection}{\numberline {20.7.1}Your process is automated from order through shipping the completed garment. Tell us about that technology.}{317}{subsection.20.7.1}
+\contentsline {subsection}{\numberline {20.7.2}On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?}{317}{subsection.20.7.2}
+\contentsline {subsection}{\numberline {20.7.3}For some people listening, I’m sure they’re thinking producing in the US has to be more expensive and therefore not something they can entertain. Can you tell us what they’re missing with that assumption?}{317}{subsection.20.7.3}
+\contentsline {subsection}{\numberline {20.7.4}You are working with about 50 brands that you create and fulfill e-commerce orders for on-demand. Tell us about your factory setup, capabilities and capacity}{317}{subsection.20.7.4}
+\contentsline {subsection}{\numberline {20.7.5}Your business is ideal for online orders and consumers’ demand for instant gratification. Tell us how it works?}{317}{subsection.20.7.5}
+\contentsline {subsection}{\numberline {20.7.6}Your process is automated from order through shipping the completed garment. Tell us about that technology.}{317}{subsection.20.7.6}
+\contentsline {subsection}{\numberline {20.7.7}On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?}{318}{subsection.20.7.7}
+\contentsline {section}{\numberline {20.8}Webinar Questions}{318}{section.20.8}
+\contentsline {section}{\numberline {20.9}How to screw Your Company and Retire}{320}{section.20.9}
+\contentsline {section}{\numberline {20.10}To On Demand or Not To On demand}{321}{section.20.10}
+\contentsline {section}{\numberline {20.11}On-Demand Manufacturing}{324}{section.20.11}
+\contentsline {chapter}{\numberline {21}Syntax Error}{327}{chapter.21}
+\contentsline {section}{\numberline {21.1}Syntax Error!}{327}{section.21.1}
+\contentsline {section}{\numberline {21.2}Syntax Directed Editors}{329}{section.21.2}
+\contentsline {section}{\numberline {21.3}The Evolutionary Dead End}{330}{section.21.3}
+\contentsline {subsection}{\numberline {21.3.1}Not just programs and programmers}{330}{subsection.21.3.1}
+\contentsline {section}{\numberline {21.4}Graphic User Interface Slaves}{331}{section.21.4}
+\contentsline {section}{\numberline {21.5}Nerds and GUI}{332}{section.21.5}
+\contentsline {section}{\numberline {21.6}Everyone uses a GUI}{333}{section.21.6}
+\contentsline {section}{\numberline {21.7}Standard Data File Format Prison}{336}{section.21.7}
+\contentsline {section}{\numberline {21.8}Pipes}{337}{section.21.8}
+\contentsline {section}{\numberline {21.9}macro processing - Quote Hell}{337}{section.21.9}
+\contentsline {section}{\numberline {21.10}macro processing - Quote Hell}{337}{section.21.10}
+\contentsline {chapter}{\numberline {22}f stuff that is likely not going to be in the book}{339}{chapter.22}
+\contentsline {section}{\numberline {22.1}Ashleys Page}{339}{section.22.1}
+\contentsline {chapter}{\numberline {23}headers like this}{341}{chapter.23}
+\contentsline {section}{\numberline {23.1}implementation notes}{341}{section.23.1}
+\contentsline {section}{\numberline {23.2}Implementation Notes}{341}{section.23.2}
+\contentsline {subsubsection}{Technical details for A4W registration}{341}{section*.1590}
+\contentsline {subsubsection}{VDY-3D-file-parsing}{341}{section*.1591}
+\contentsline {subsubsection}{Part Diff}{341}{section*.1592}
+\contentsline {section}{\numberline {23.3}Part Diff}{341}{section.23.3}
+\contentsline {section}{\numberline {23.4}Use Cases}{342}{section.23.4}
+\contentsline {section}{\numberline {23.5}Use Cases}{342}{section.23.5}
+\contentsline {subsection}{\numberline {23.5.1}Simple Use Cases}{342}{subsection.23.5.1}
+\contentsline {section}{\numberline {23.6}Changing Style Size}{342}{section.23.6}
+\contentsline {chapter}{\numberline {24}Simple Use Case: Changing Style Size}{343}{chapter.24}
+\contentsline {section}{\numberline {24.1}What We Have}{343}{section.24.1}
+\contentsline {section}{\numberline {24.2}What We Want}{343}{section.24.2}
+\contentsline {section}{\numberline {24.3}Questions and Answers}{343}{section.24.3}
+\contentsline {subsection}{\numberline {24.3.1}How do we identify the basic items of interest?}{343}{subsection.24.3.1}
+\contentsline {subsubsection}{Answer}{344}{section*.1600}
+\contentsline {subsection}{\numberline {24.3.2}How do we know how to transform them?}{344}{subsection.24.3.2}
+\contentsline {subsubsection}{Answer}{344}{section*.1604}
+\contentsline {subsection}{\numberline {24.3.3}How do we identify depending items?}{344}{subsection.24.3.3}
+\contentsline {subsubsection}{Answer}{345}{section*.1607}
+\contentsline {subsection}{\numberline {24.3.4}How do we recalculate depending items?}{345}{subsection.24.3.4}
+\contentsline {subsubsection}{Ideas}{345}{section*.1610}
+\contentsline {subsubsection}{Answer}{345}{section*.1611}
+\contentsline {section}{\numberline {24.4}VDY 3D file parsing}{348}{section.24.4}
+\contentsline {subsection}{\numberline {24.4.1}}{348}{subsection.24.4.1}
+\contentsline {subsection}{\numberline {24.4.2}}{348}{subsection.24.4.2}
+\contentsline {subsection}{\numberline {24.4.3}}{349}{subsection.24.4.3}
+\contentsline {subsection}{\numberline {24.4.4}}{349}{subsection.24.4.4}
+\contentsline {section}{\numberline {24.5}Converting Measurements}{349}{section.24.5}
+\contentsline {chapter}{\numberline {25}Simple Use Case: Converting Measurements}{351}{chapter.25}
+\contentsline {section}{\numberline {25.1}What We Have}{351}{section.25.1}
+\contentsline {section}{\numberline {25.2}What We Want}{351}{section.25.2}
+\contentsline {section}{\numberline {25.3}Questions and Answers}{351}{section.25.3}
+\contentsline {subsection}{\numberline {25.3.1}How do we know that the original STP uses inches?}{351}{subsection.25.3.1}
+\contentsline {subsubsection}{Answer}{352}{section*.1626}
+\contentsline {subsection}{\numberline {25.3.2}How do we identify the relevant items which need wrapping?}{352}{subsection.25.3.2}
+\contentsline {subsubsection}{Answer}{353}{section*.1631}
+\contentsline {subsection}{\numberline {25.3.3}How do we do the wrapping?}{353}{subsection.25.3.3}
+\contentsline {subsubsection}{Answer}{353}{section*.1633}
+\contentsline {chapter}{\numberline {26}To Do List}{355}{chapter.26}
+\contentsline {section}{\numberline {26.1}If you have garment product data}{355}{section.26.1}
+\contentsline {section}{\numberline {26.2}If you are a 2D tool provider (e.g. 2D design tools).}{355}{section.26.2}
+\contentsline {section}{\numberline {26.3}If you are a 3D tool provider}{356}{section.26.3}
+\contentsline {section}{\numberline {26.4}If you make Open Source Software}{356}{section.26.4}
+\contentsline {section}{\numberline {26.5}If you are an Algorithm writer}{357}{section.26.5}
+\contentsline {section}{\numberline {26.6}How It Comes Together: The Construction Information Project}{357}{section.26.6}
+\contentsline {chapter}{\numberline {27}Not Included in this Version}{359}{chapter.27}
+\contentsline {paragraph}{Everything-is-a-NVH}{359}{section*.1638}
+\contentsline {paragraph}{Chapter-x-Thoughts-Testimonials-and-Criticisms}{359}{section*.1639}
+\contentsline {paragraph}{Strategy--our-strategy}{359}{section*.1640}
+\contentsline {paragraph}{Home}{359}{section*.1641}
+\contentsline {paragraph}{Chapter-x-Conclusion}{359}{section*.1642}
+\contentsline {paragraph}{Chapter-x-Apps-For-Work}{359}{section*.1643}
+\contentsline {paragraph}{Utilization-vs-On-Demand}{359}{section*.1644}
+\contentsline {paragraph}{Chapter-x-The-On-Demand-Business}{359}{section*.1645}
+\contentsline {paragraph}{Chapter-5-The-OnPointManufacturing-Factory}{359}{section*.1646}
+\contentsline {paragraph}{Chapter-1-The-Problem}{360}{section*.1647}
+\contentsline {paragraph}{Chapter-x-The-Story-in-One-Page}{360}{section*.1648}
+\contentsline {paragraph}{Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book}{360}{section*.1649}
+\contentsline {paragraph}{OPM-Terminology}{360}{section*.1650}
+\contentsline {paragraph}{Chapter-4-Apps-For-Work-in-the-Garment-Industry}{360}{section*.1651}
+\contentsline {paragraph}{Chapter-x-Autototes}{360}{section*.1652}
+\contentsline {paragraph}{Chapter-2-The-Solution}{360}{section*.1653}
+\contentsline {paragraph}{Chapter-7-Apps-For-Work}{360}{section*.1654}
+\contentsline {paragraph}{On-Demand-Printing-of-Fabric}{360}{section*.1655}
+\contentsline {paragraph}{Chapter-3-The-Project}{360}{section*.1656}
+\contentsline {paragraph}{The-Part-Interface---Changing-a-Part}{360}{section*.1657}
+\contentsline {paragraph}{Chapter-x-TL-DR-For-Software-Engineers}{360}{section*.1658}
+\contentsline {paragraph}{Chapter-of-stuff-that-needs-to-find-a-place}{360}{section*.1659}
+\contentsline {paragraph}{Chapter-x-To-Do-List}{360}{section*.1660}
+\contentsline {paragraph}{Chapter-x-People}{360}{section*.1661}
+\contentsline {paragraph}{Chapter-x-On-Demand-in-the-Book-Industry}{360}{section*.1662}
+\contentsline {paragraph}{An-A4W-file}{360}{section*.1663}
+\contentsline {paragraph}{Pleas-for-more-totes}{360}{section*.1664}
+\contentsline {paragraph}{Chapter-x-The-Part-Interface}{360}{section*.1665}
+\contentsline {paragraph}{History-of-the-name}{361}{section*.1666}
+\contentsline {paragraph}{Chapter-6-The-Part-Interface}{361}{section*.1667}
+\contentsline {paragraph}{$\delimiter "026E30F $\_sequence.md}{361}{section*.1668}
+\contentsline {paragraph}{The-Work-Store}{361}{section*.1669}
+\contentsline {paragraph}{Canonicalization-of-Data--everything-is-an-nvh}{361}{section*.1670}

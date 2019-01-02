@@ -52,119 +52,319 @@
 \BOOKMARK [1][-]{section.5.5}{Making the On Demand Business}{chapter.5}% 52
 \BOOKMARK [1][-]{section.5.6}{On Demand Manufacturing Costs More}{chapter.5}% 53
 \BOOKMARK [1][-]{section.5.7}{On Demand is not for Everything}{chapter.5}% 54
-\BOOKMARK [0][-]{chapter.6}{The Solution}{}% 55
-\BOOKMARK [1][-]{section.6.1}{Strategy}{chapter.6}% 56
-\BOOKMARK [1][-]{section.6.2}{Strengths and Weakness}{chapter.6}% 58
-\BOOKMARK [2][-]{subsection.6.1.1}{what a brainstorm isn't. ref de Bono \(the following isn't the best\)}{section.6.1}% 57
-\BOOKMARK [2][-]{subsection.6.2.1}{The Ugly strategy}{section.6.2}% 59
-\BOOKMARK [2][-]{subsection.6.2.2}{The Good strategy}{section.6.2}% 60
-\BOOKMARK [1][-]{section.6.3}{The Better Strategy}{chapter.6}% 61
-\BOOKMARK [1][-]{section.6.4}{The Best strategy}{chapter.6}% 62
-\BOOKMARK [1][-]{section.6.5}{Our Strategy}{chapter.6}% 63
-\BOOKMARK [1][-]{section.6.6}{eco systems}{chapter.6}% 64
-\BOOKMARK [1][-]{section.6.7}{Algorithms}{chapter.6}% 65
-\BOOKMARK [1][-]{section.6.8}{Tech Packs, STPs and Apps For Work}{chapter.6}% 66
-\BOOKMARK [1][-]{section.6.9}{The Digital Product}{chapter.6}% 67
-\BOOKMARK [1][-]{section.6.10}{Apps For Work}{chapter.6}% 68
-\BOOKMARK [1][-]{section.6.11}{Data Files, Programs, Classes, Objects}{chapter.6}% 69
-\BOOKMARK [2][-]{subsection.6.11.1}{Data files}{section.6.11}% 70
-\BOOKMARK [2][-]{subsection.6.11.2}{Programs}{section.6.11}% 71
-\BOOKMARK [2][-]{subsection.6.11.3}{Classes}{section.6.11}% 72
-\BOOKMARK [2][-]{subsection.6.11.4}{Objects}{section.6.11}% 73
-\BOOKMARK [1][-]{section.6.12}{Programming System}{chapter.6}% 74
-\BOOKMARK [1][-]{section.6.13}{Why Java}{chapter.6}% 75
-\BOOKMARK [1][-]{section.6.14}{The Production Process diagram}{chapter.6}% 76
-\BOOKMARK [1][-]{section.6.15}{Canonicalization of Data}{chapter.6}% 77
-\BOOKMARK [2][-]{subsection.6.15.1}{`Files' canonicalized collections of bits}{section.6.15}% 78
-\BOOKMARK [2][-]{subsection.6.15.2}{`Characters'}{section.6.15}% 79
-\BOOKMARK [2][-]{subsection.6.15.3}{`Tables'}{section.6.15}% 80
-\BOOKMARK [2][-]{subsection.6.15.4}{`Objects'}{section.6.15}% 81
-\BOOKMARK [1][-]{section.6.16}{Everything is an NVH}{chapter.6}% 82
-\BOOKMARK [2][-]{subsection.6.16.1}{Syntax}{section.6.16}% 83
-\BOOKMARK [2][-]{subsection.6.16.2}{Name/Value Hierarchy}{section.6.16}% 84
-\BOOKMARK [2][-]{subsection.6.16.3}{Types}{section.6.16}% 85
-\BOOKMARK [1][-]{section.6.17}{How To Get Paid}{chapter.6}% 86
-\BOOKMARK [1][-]{section.6.18}{tl;dr;}{chapter.6}% 87
-\BOOKMARK [1][-]{section.6.19}{The Solution}{chapter.6}% 88
-\BOOKMARK [1][-]{section.6.20}{Open Product Licence}{chapter.6}% 89
-\BOOKMARK [2][-]{subsection.6.20.1}{Draft OPL}{section.6.20}% 90
-\BOOKMARK [1][-]{section.6.21}{How to write Software To Design Clothes in 3D}{chapter.6}% 91
-\BOOKMARK [1][-]{section.6.22}{Construction Information}{chapter.6}% 92
-\BOOKMARK [1][-]{section.6.23}{Making Clothes for Programmers}{chapter.6}% 93
-\BOOKMARK [1][-]{section.6.24}{How to fix the Construction Information Problem}{chapter.6}% 94
-\BOOKMARK [2][-]{subsection.6.24.1}{Trivial example of solving a problem by assuming that you have solved it.}{section.6.24}% 95
-\BOOKMARK [1][-]{section.6.25}{Getting Started with Construction Information}{chapter.6}% 96
-\BOOKMARK [1][-]{section.6.26}{Bootstrapping the Construction Information}{chapter.6}% 97
-\BOOKMARK [1][-]{section.6.27}{Benefits to The Supply Chain}{chapter.6}% 98
-\BOOKMARK [0][-]{chapter.7}{The Project}{}% 99
-\BOOKMARK [1][-]{section.7.1}{Network Effect}{chapter.7}% 100
-\BOOKMARK [1][-]{section.7.2}{Early Adopters}{chapter.7}% 101
-\BOOKMARK [1][-]{section.7.3}{The Feedback Loop}{chapter.7}% 102
-\BOOKMARK [1][-]{section.7.4}{Priming The Pump}{chapter.7}% 103
-\BOOKMARK [1][-]{section.7.5}{Breaking the Chain}{chapter.7}% 104
-\BOOKMARK [1][-]{section.7.6}{Why we Might Succeed}{chapter.7}% 105
-\BOOKMARK [1][-]{section.7.7}{In the late 1980's a relatively small innovation happened.}{chapter.7}% 106
-\BOOKMARK [0][-]{chapter.8}{The Part Interface}{}% 107
-\BOOKMARK [1][-]{section.8.1}{The Part Interface Principles}{chapter.8}% 108
-\BOOKMARK [2][-]{subsection.8.1.1}{The first principle of the is that:}{section.8.1}% 109
-\BOOKMARK [2][-]{subsection.8.1.2}{The second principle is that:}{section.8.1}% 110
-\BOOKMARK [2][-]{subsection.8.1.3}{The Third design Principle is that}{section.8.1}% 111
-\BOOKMARK [1][-]{section.8.2}{The Part Interface Overview}{chapter.8}% 112
-\BOOKMARK [1][-]{section.8.3}{The Part Interface Details}{chapter.8}% 113
-\BOOKMARK [1][-]{section.8.4}{Traversing a Part}{chapter.8}% 114
-\BOOKMARK [1][-]{section.8.5}{Writing a Part}{chapter.8}% 115
-\BOOKMARK [1][-]{section.8.6}{How to Write a Part}{chapter.8}% 116
-\BOOKMARK [1][-]{section.8.7}{Groups of methods}{chapter.8}% 117
-\BOOKMARK [2][-]{subsection.8.7.1}{Required Data source Methods}{section.8.7}% 118
-\BOOKMARK [2][-]{subsection.8.7.2}{Information Methods}{section.8.7}% 119
-\BOOKMARK [2][-]{subsection.8.7.3}{Detailed data source methods}{section.8.7}% 120
-\BOOKMARK [1][-]{section.8.8}{Types of Part}{chapter.8}% 121
-\BOOKMARK [1][-]{section.8.9}{Writing a Part From Scratch}{chapter.8}% 122
-\BOOKMARK [1][-]{section.8.10}{PartFromStructure}{chapter.8}% 123
-\BOOKMARK [1][-]{section.8.11}{Writing a Part Wrapper}{chapter.8}% 124
-\BOOKMARK [2][-]{subsection.8.11.1}{Lazy Wrappers}{section.8.11}% 125
-\BOOKMARK [2][-]{subsection.8.11.2}{Deep Wrappers}{section.8.11}% 126
-\BOOKMARK [1][-]{section.8.12}{Mutability of Parts}{chapter.8}% 127
-\BOOKMARK [2][-]{subsection.8.12.1}{Immutable vs Immutable }{section.8.12}% 128
-\BOOKMARK [1][-]{section.8.13}{Writing a Mutable Part}{chapter.8}% 129
-\BOOKMARK [2][-]{subsection.8.13.1}{Optional Data changing Methods}{section.8.13}% 130
-\BOOKMARK [1][-]{section.8.14}{JSON and the Parts Interface}{chapter.8}% 131
-\BOOKMARK [1][-]{section.8.15}{Implementation Support}{chapter.8}% 132
-\BOOKMARK [2][-]{subsection.8.15.1}{Escaped names}{section.8.15}% 133
-\BOOKMARK [1][-]{section.8.16}{Exception Handling}{chapter.8}% 134
-\BOOKMARK [1][-]{section.8.17}{Extending Parts}{chapter.8}% 135
-\BOOKMARK [1][-]{section.8.18}{Extensions by ``us"}{chapter.8}% 136
-\BOOKMARK [1][-]{section.8.19}{Extensions by implementors}{chapter.8}% 137
-\BOOKMARK [1][-]{section.8.20}{Function Part Piping}{chapter.8}% 138
-\BOOKMARK [1][-]{section.8.21}{Function Parts and Apps For Work}{chapter.8}% 139
-\BOOKMARK [2][-]{subsection.8.21.1}{The paradigm for operating on Parts is}{section.8.21}% 140
-\BOOKMARK [2][-]{subsection.8.21.2}{Apps For Work}{section.8.21}% 141
-\BOOKMARK [1][-]{section.8.22}{Instantiating a Part Using the Part Factory}{chapter.8}% 142
-\BOOKMARK [1][-]{section.8.23}{Non String defined construction parameters}{chapter.8}% 143
-\BOOKMARK [1][-]{section.8.24}{Remote Parts and Remote Functions}{chapter.8}% 144
-\BOOKMARK [2][-]{subsection.8.24.1}{Making a Part remote}{section.8.24}% 145
-\BOOKMARK [2][-]{subsection.8.24.2}{Making a Function Part remote}{section.8.24}% 146
-\BOOKMARK [1][-]{section.8.25}{Types and Schemas}{chapter.8}% 147
-\BOOKMARK [2][-]{subsection.8.25.1}{tl;dr;}{section.8.25}% 148
-\BOOKMARK [2][-]{subsection.8.25.2}{JSON Types, Java Types and Classes, XML descriptors}{section.8.25}% 149
-\BOOKMARK [2][-]{subsection.8.25.3}{Modularity: Types at all levels}{section.8.25}% 150
-\BOOKMARK [1][-]{section.8.26}{ValueTypes}{chapter.8}% 151
-\BOOKMARK [2][-]{subsection.8.26.1}{Geometry related s}{section.8.26}% 152
-\BOOKMARK [1][-]{section.8.27}{Technical Characteristics of ValueType objects}{chapter.8}% 153
-\BOOKMARK [1][-]{section.8.28}{A Object}{chapter.8}% 154
-\BOOKMARK [0][-]{chapter.9}{Apps For Work}{}% 155
-\BOOKMARK [1][-]{section.9.1}{Data vs Function}{chapter.9}% 156
-\BOOKMARK [1][-]{section.9.2}{A4W is a Portable Object}{chapter.9}% 157
-\BOOKMARK [1][-]{section.9.3}{A4W Technical Structure}{chapter.9}% 158
-\BOOKMARK [1][-]{section.9.4}{Making an A4W a service}{chapter.9}% 159
-\BOOKMARK [1][-]{section.9.5}{Technical details for A4W registration}{chapter.9}% 160
-\BOOKMARK [1][-]{section.9.6}{A4W Managers}{chapter.9}% 161
-\BOOKMARK [0][-]{chapter.10}{Thoughts Testimonials and Criticisms}{}% 162
-\BOOKMARK [0][-]{chapter.11}{To Do List}{}% 163
-\BOOKMARK [1][-]{section.11.1}{If you have garment product data}{chapter.11}% 164
-\BOOKMARK [1][-]{section.11.2}{If you are a 2D tool provider \(e.g. 2D design tools\).}{chapter.11}% 165
-\BOOKMARK [1][-]{section.11.3}{If you are a 3D tool provider}{chapter.11}% 166
-\BOOKMARK [1][-]{section.11.4}{If you make Open Source Software}{chapter.11}% 167
-\BOOKMARK [1][-]{section.11.5}{If you are an Algorithm writer}{chapter.11}% 168
-\BOOKMARK [1][-]{section.11.6}{How It Comes Together: The Construction Information Project}{chapter.11}% 169
-\BOOKMARK [0][-]{chapter.12}{Not Included in this Version}{}% 170
+\BOOKMARK [1][-]{section.5.8}{Introduction To The On Demand Business}{chapter.5}% 55
+\BOOKMARK [0][-]{chapter.6}{Introduction}{}% 56
+\BOOKMARK [1][-]{section.6.1}{In the Beginning….}{chapter.6}% 57
+\BOOKMARK [1][-]{section.6.2}{The On Demand Sectors}{chapter.6}% 58
+\BOOKMARK [0][-]{chapter.7}{The Solution}{}% 59
+\BOOKMARK [1][-]{section.7.1}{Strategy}{chapter.7}% 60
+\BOOKMARK [1][-]{section.7.2}{Strengths and Weakness}{chapter.7}% 62
+\BOOKMARK [2][-]{subsection.7.1.1}{what a brainstorm isn't. ref de Bono \(the following isn't the best\)}{section.7.1}% 61
+\BOOKMARK [2][-]{subsection.7.2.1}{The Ugly strategy}{section.7.2}% 63
+\BOOKMARK [2][-]{subsection.7.2.2}{The Good strategy}{section.7.2}% 64
+\BOOKMARK [1][-]{section.7.3}{The Better Strategy}{chapter.7}% 65
+\BOOKMARK [1][-]{section.7.4}{The Best strategy}{chapter.7}% 66
+\BOOKMARK [1][-]{section.7.5}{Our Strategy}{chapter.7}% 67
+\BOOKMARK [1][-]{section.7.6}{eco systems}{chapter.7}% 68
+\BOOKMARK [1][-]{section.7.7}{Algorithms}{chapter.7}% 69
+\BOOKMARK [1][-]{section.7.8}{Tech Packs, STPs and Apps For Work}{chapter.7}% 70
+\BOOKMARK [1][-]{section.7.9}{The Digital Product}{chapter.7}% 71
+\BOOKMARK [1][-]{section.7.10}{Apps For Work}{chapter.7}% 72
+\BOOKMARK [1][-]{section.7.11}{Data Files, Programs, Classes, Objects}{chapter.7}% 73
+\BOOKMARK [2][-]{subsection.7.11.1}{Data files}{section.7.11}% 74
+\BOOKMARK [2][-]{subsection.7.11.2}{Programs}{section.7.11}% 75
+\BOOKMARK [2][-]{subsection.7.11.3}{Classes}{section.7.11}% 76
+\BOOKMARK [2][-]{subsection.7.11.4}{Objects}{section.7.11}% 77
+\BOOKMARK [1][-]{section.7.12}{Programming System}{chapter.7}% 78
+\BOOKMARK [1][-]{section.7.13}{Why Java}{chapter.7}% 79
+\BOOKMARK [1][-]{section.7.14}{The Production Process diagram}{chapter.7}% 80
+\BOOKMARK [1][-]{section.7.15}{Canonicalization of Data}{chapter.7}% 81
+\BOOKMARK [2][-]{subsection.7.15.1}{`Files' canonicalized collections of bits}{section.7.15}% 82
+\BOOKMARK [2][-]{subsection.7.15.2}{`Characters'}{section.7.15}% 83
+\BOOKMARK [2][-]{subsection.7.15.3}{`Tables'}{section.7.15}% 84
+\BOOKMARK [2][-]{subsection.7.15.4}{`Objects'}{section.7.15}% 85
+\BOOKMARK [1][-]{section.7.16}{Everything is an NVH}{chapter.7}% 86
+\BOOKMARK [2][-]{subsection.7.16.1}{Syntax}{section.7.16}% 87
+\BOOKMARK [2][-]{subsection.7.16.2}{Name/Value Hierarchy}{section.7.16}% 88
+\BOOKMARK [2][-]{subsection.7.16.3}{Types}{section.7.16}% 89
+\BOOKMARK [1][-]{section.7.17}{How To Get Paid}{chapter.7}% 90
+\BOOKMARK [1][-]{section.7.18}{tl;dr;}{chapter.7}% 91
+\BOOKMARK [1][-]{section.7.19}{The Solution}{chapter.7}% 92
+\BOOKMARK [1][-]{section.7.20}{Open Product Licence}{chapter.7}% 93
+\BOOKMARK [2][-]{subsection.7.20.1}{Draft OPL}{section.7.20}% 94
+\BOOKMARK [1][-]{section.7.21}{How to write Software To Design Clothes in 3D}{chapter.7}% 95
+\BOOKMARK [1][-]{section.7.22}{Construction Information}{chapter.7}% 96
+\BOOKMARK [1][-]{section.7.23}{Making Clothes for Programmers}{chapter.7}% 97
+\BOOKMARK [1][-]{section.7.24}{How to fix the Construction Information Problem}{chapter.7}% 98
+\BOOKMARK [2][-]{subsection.7.24.1}{Trivial example of solving a problem by assuming that you have solved it.}{section.7.24}% 99
+\BOOKMARK [1][-]{section.7.25}{Getting Started with Construction Information}{chapter.7}% 100
+\BOOKMARK [1][-]{section.7.26}{Bootstrapping the Construction Information}{chapter.7}% 101
+\BOOKMARK [1][-]{section.7.27}{Benefits to The Supply Chain}{chapter.7}% 102
+\BOOKMARK [0][-]{chapter.8}{The Project}{}% 103
+\BOOKMARK [1][-]{section.8.1}{Network Effect}{chapter.8}% 104
+\BOOKMARK [1][-]{section.8.2}{Early Adopters}{chapter.8}% 105
+\BOOKMARK [1][-]{section.8.3}{The Feedback Loop}{chapter.8}% 106
+\BOOKMARK [1][-]{section.8.4}{Priming The Pump}{chapter.8}% 107
+\BOOKMARK [1][-]{section.8.5}{Breaking the Chain}{chapter.8}% 108
+\BOOKMARK [1][-]{section.8.6}{Why we Might Succeed}{chapter.8}% 109
+\BOOKMARK [1][-]{section.8.7}{In the late 1980's a relatively small innovation happened.}{chapter.8}% 110
+\BOOKMARK [0][-]{chapter.9}{Apps For Work in the Garment Industry}{}% 111
+\BOOKMARK [1][-]{section.9.1}{The Garment Industry}{chapter.9}% 112
+\BOOKMARK [1][-]{section.9.2}{Apps For Work in the Garment Industry – what is does for everyone}{chapter.9}% 113
+\BOOKMARK [1][-]{section.9.3}{The Role Of 3D}{chapter.9}% 114
+\BOOKMARK [1][-]{section.9.4}{Virtual Scanners}{chapter.9}% 115
+\BOOKMARK [1][-]{section.9.5}{Potential Factory Apps}{chapter.9}% 116
+\BOOKMARK [1][-]{section.9.6}{Potential Industry Apps}{chapter.9}% 117
+\BOOKMARK [1][-]{section.9.7}{The choice challenge}{chapter.9}% 118
+\BOOKMARK [0][-]{chapter.10}{The OnPointManufacturing Factory}{}% 119
+\BOOKMARK [1][-]{section.10.1}{On Demand Manufacturing Factory}{chapter.10}% 120
+\BOOKMARK [1][-]{section.10.2}{The RBT System}{chapter.10}% 121
+\BOOKMARK [1][-]{section.10.3}{RBT \(Recirculating Backbone Technology\) System and Theory}{chapter.10}% 122
+\BOOKMARK [2][-]{subsection.10.3.1}{Learning \046 Training}{section.10.3}% 123
+\BOOKMARK [2][-]{subsection.10.3.2}{How does RBT work?}{section.10.3}% 124
+\BOOKMARK [1][-]{section.10.4}{Levels of Automation}{chapter.10}% 125
+\BOOKMARK [1][-]{section.10.5}{On Demand Pipeline Buffers}{chapter.10}% 126
+\BOOKMARK [1][-]{section.10.6}{On Demand Pipeline Math}{chapter.10}% 127
+\BOOKMARK [1][-]{section.10.7}{Humans in Automation}{chapter.10}% 128
+\BOOKMARK [1][-]{section.10.8}{Humans in the Factory}{chapter.10}% 129
+\BOOKMARK [1][-]{section.10.9}{Decision-making humans.}{chapter.10}% 130
+\BOOKMARK [1][-]{section.10.10}{How Automation Software Engineers should deal with humans}{chapter.10}% 131
+\BOOKMARK [2][-]{subsection.10.10.1}{Humans in the factory}{section.10.10}% 132
+\BOOKMARK [1][-]{section.10.11}{Human decision Makers}{chapter.10}% 133
+\BOOKMARK [1][-]{section.10.12}{Conveyor Problems}{chapter.10}% 134
+\BOOKMARK [1][-]{section.10.13}{Conveyor Mistakes}{chapter.10}% 135
+\BOOKMARK [1][-]{section.10.14}{Ideal Conveyor Based On Demand Factory}{chapter.10}% 136
+\BOOKMARK [1][-]{section.10.15}{OPM Software Structure}{chapter.10}% 137
+\BOOKMARK [1][-]{section.10.16}{OPM Ingestion Process}{chapter.10}% 138
+\BOOKMARK [1][-]{section.10.17}{Order Consolidation}{chapter.10}% 139
+\BOOKMARK [1][-]{section.10.18}{Deadlocking}{chapter.10}% 140
+\BOOKMARK [1][-]{section.10.19}{So Why did it deadlock?}{chapter.10}% 141
+\BOOKMARK [0][-]{chapter.11}{On Demand in the Book Industry}{}% 142
+\BOOKMARK [1][-]{section.11.1}{Evolution of the Book Industry}{chapter.11}% 143
+\BOOKMARK [0][-]{chapter.12}{Evolution of the book industry}{}% 144
+\BOOKMARK [1][-]{section.12.1}{Lightning Source}{chapter.12}% 145
+\BOOKMARK [0][-]{chapter.13}{Lightning Source – Ingram Content}{}% 146
+\BOOKMARK [1][-]{section.13.1}{Misunderstanding Book Returns}{chapter.13}% 147
+\BOOKMARK [0][-]{chapter.14}{The Part Interface}{}% 148
+\BOOKMARK [1][-]{section.14.1}{The Part Interface Principles}{chapter.14}% 149
+\BOOKMARK [2][-]{subsection.14.1.1}{The first principle of the is that:}{section.14.1}% 150
+\BOOKMARK [2][-]{subsection.14.1.2}{The second principle is that:}{section.14.1}% 151
+\BOOKMARK [2][-]{subsection.14.1.3}{The Third design Principle is that}{section.14.1}% 152
+\BOOKMARK [1][-]{section.14.2}{The Part Interface Overview}{chapter.14}% 153
+\BOOKMARK [1][-]{section.14.3}{The Part Interface Details}{chapter.14}% 154
+\BOOKMARK [1][-]{section.14.4}{Traversing a Part}{chapter.14}% 155
+\BOOKMARK [1][-]{section.14.5}{Writing a Part}{chapter.14}% 156
+\BOOKMARK [1][-]{section.14.6}{How to Write a Part}{chapter.14}% 157
+\BOOKMARK [1][-]{section.14.7}{Groups of methods}{chapter.14}% 158
+\BOOKMARK [2][-]{subsection.14.7.1}{Required Data source Methods}{section.14.7}% 159
+\BOOKMARK [2][-]{subsection.14.7.2}{Information Methods}{section.14.7}% 160
+\BOOKMARK [2][-]{subsection.14.7.3}{Detailed data source methods}{section.14.7}% 161
+\BOOKMARK [1][-]{section.14.8}{Types of Part}{chapter.14}% 162
+\BOOKMARK [1][-]{section.14.9}{Writing a Part From Scratch}{chapter.14}% 163
+\BOOKMARK [1][-]{section.14.10}{PartFromStructure}{chapter.14}% 164
+\BOOKMARK [1][-]{section.14.11}{Writing a Part Wrapper}{chapter.14}% 165
+\BOOKMARK [2][-]{subsection.14.11.1}{Lazy Wrappers}{section.14.11}% 166
+\BOOKMARK [2][-]{subsection.14.11.2}{Deep Wrappers}{section.14.11}% 167
+\BOOKMARK [1][-]{section.14.12}{Mutability of Parts}{chapter.14}% 168
+\BOOKMARK [2][-]{subsection.14.12.1}{Immutable vs Immutable }{section.14.12}% 169
+\BOOKMARK [1][-]{section.14.13}{Writing a Mutable Part}{chapter.14}% 170
+\BOOKMARK [2][-]{subsection.14.13.1}{Optional Data changing Methods}{section.14.13}% 171
+\BOOKMARK [1][-]{section.14.14}{JSON and the Parts Interface}{chapter.14}% 172
+\BOOKMARK [1][-]{section.14.15}{Implementation Support}{chapter.14}% 173
+\BOOKMARK [2][-]{subsection.14.15.1}{Escaped names}{section.14.15}% 174
+\BOOKMARK [1][-]{section.14.16}{Exception Handling}{chapter.14}% 175
+\BOOKMARK [1][-]{section.14.17}{Extending Parts}{chapter.14}% 176
+\BOOKMARK [1][-]{section.14.18}{Extensions by ``us"}{chapter.14}% 177
+\BOOKMARK [1][-]{section.14.19}{Extensions by implementors}{chapter.14}% 178
+\BOOKMARK [1][-]{section.14.20}{Function Part Piping}{chapter.14}% 179
+\BOOKMARK [1][-]{section.14.21}{Function Parts and Apps For Work}{chapter.14}% 180
+\BOOKMARK [2][-]{subsection.14.21.1}{The paradigm for operating on Parts is}{section.14.21}% 181
+\BOOKMARK [2][-]{subsection.14.21.2}{Apps For Work}{section.14.21}% 182
+\BOOKMARK [1][-]{section.14.22}{Instantiating a Part Using the Part Factory}{chapter.14}% 183
+\BOOKMARK [1][-]{section.14.23}{Non String defined construction parameters}{chapter.14}% 184
+\BOOKMARK [1][-]{section.14.24}{Remote Parts and Remote Functions}{chapter.14}% 185
+\BOOKMARK [2][-]{subsection.14.24.1}{Making a Part remote}{section.14.24}% 186
+\BOOKMARK [2][-]{subsection.14.24.2}{Making a Function Part remote}{section.14.24}% 187
+\BOOKMARK [1][-]{section.14.25}{Types and Schemas}{chapter.14}% 188
+\BOOKMARK [2][-]{subsection.14.25.1}{tl;dr;}{section.14.25}% 189
+\BOOKMARK [2][-]{subsection.14.25.2}{JSON Types, Java Types and Classes, XML descriptors}{section.14.25}% 190
+\BOOKMARK [2][-]{subsection.14.25.3}{Modularity: Types at all levels}{section.14.25}% 191
+\BOOKMARK [1][-]{section.14.26}{ValueTypes}{chapter.14}% 192
+\BOOKMARK [2][-]{subsection.14.26.1}{Geometry related s}{section.14.26}% 193
+\BOOKMARK [1][-]{section.14.27}{Technical Characteristics of ValueType objects}{chapter.14}% 194
+\BOOKMARK [1][-]{section.14.28}{A Object}{chapter.14}% 195
+\BOOKMARK [0][-]{chapter.15}{Apps For Work}{}% 196
+\BOOKMARK [1][-]{section.15.1}{Data vs Function}{chapter.15}% 197
+\BOOKMARK [1][-]{section.15.2}{A4W is a Portable Object}{chapter.15}% 198
+\BOOKMARK [1][-]{section.15.3}{A4W Technical Structure}{chapter.15}% 199
+\BOOKMARK [1][-]{section.15.4}{Making an A4W a service}{chapter.15}% 200
+\BOOKMARK [1][-]{section.15.5}{Technical details for A4W registration}{chapter.15}% 201
+\BOOKMARK [1][-]{section.15.6}{A4W Managers}{chapter.15}% 202
+\BOOKMARK [1][-]{section.15.7}{co a4w create A4wCreator}{chapter.15}% 203
+\BOOKMARK [0][-]{chapter.16}{Thoughts Testimonials and Criticisms}{}% 204
+\BOOKMARK [0][-]{chapter.17}{Autototes}{}% 205
+\BOOKMARK [1][-]{section.17.1}{AGV Problems}{chapter.17}% 206
+\BOOKMARK [1][-]{section.17.2}{Autototes Requirements}{chapter.17}% 207
+\BOOKMARK [1][-]{section.17.3}{AutoTote Traffic Management}{chapter.17}% 208
+\BOOKMARK [1][-]{section.17.4}{Autototes Technical Design}{chapter.17}% 209
+\BOOKMARK [1][-]{section.17.5}{Hardware}{chapter.17}% 210
+\BOOKMARK [1][-]{section.17.6}{Software}{chapter.17}% 211
+\BOOKMARK [1][-]{section.17.7}{Movement loop:}{chapter.17}% 212
+\BOOKMARK [1][-]{section.17.8}{Picking up loop}{chapter.17}% 213
+\BOOKMARK [1][-]{section.17.9}{Monitoring}{chapter.17}% 214
+\BOOKMARK [1][-]{section.17.10}{Server}{chapter.17}% 215
+\BOOKMARK [1][-]{section.17.11}{General requirements}{chapter.17}% 216
+\BOOKMARK [1][-]{section.17.12}{Autotote Prototypes}{chapter.17}% 217
+\BOOKMARK [1][-]{section.17.13}{Autotote Prototype 1}{chapter.17}% 218
+\BOOKMARK [1][-]{section.17.14}{Autotote Prototype 2}{chapter.17}% 219
+\BOOKMARK [1][-]{section.17.15}{Autotote Prototype 3}{chapter.17}% 220
+\BOOKMARK [1][-]{section.17.16}{Autotote Sensor Challenges}{chapter.17}% 221
+\BOOKMARK [1][-]{section.17.17}{Autototes Motor Design}{chapter.17}% 222
+\BOOKMARK [1][-]{section.17.18}{Single Motor Design}{chapter.17}% 223
+\BOOKMARK [1][-]{section.17.19}{Tricycle Design}{chapter.17}% 224
+\BOOKMARK [1][-]{section.17.20}{Motors vs Sensors}{chapter.17}% 225
+\BOOKMARK [1][-]{section.17.21}{Autototes Self Turning Wheel}{chapter.17}% 226
+\BOOKMARK [1][-]{section.17.22}{Autototes Power Take Off Wheel}{chapter.17}% 227
+\BOOKMARK [1][-]{section.17.23}{Autotote Charging}{chapter.17}% 228
+\BOOKMARK [1][-]{section.17.24}{Avoiding unique Docking Mechanism for Charging}{chapter.17}% 229
+\BOOKMARK [1][-]{section.17.25}{Charging on-the-go}{chapter.17}% 230
+\BOOKMARK [1][-]{section.17.26}{Autotote Factory Initialization}{chapter.17}% 231
+\BOOKMARK [0][-]{chapter.18}{Conclusion}{}% 232
+\BOOKMARK [1][-]{section.18.1}{Appendix}{chapter.18}% 233
+\BOOKMARK [1][-]{section.18.2}{Contents}{chapter.18}% 234
+\BOOKMARK [1][-]{section.18.3}{Chapter-x-The-Story-in-One-Page \(1458 words 0 FIXME\)}{chapter.18}% 235
+\BOOKMARK [1][-]{section.18.4}{Chapter-x-TL-DR-For-Software-Engineers \(433 words 0 FIXME\)}{chapter.18}% 236
+\BOOKMARK [1][-]{section.18.5}{Chapter-1-The-Problem \(430 words 0 FIXME\)}{chapter.18}% 237
+\BOOKMARK [1][-]{section.18.6}{Chapter-x-The-On-Demand-Business \(69 words 0 FIXME\)}{chapter.18}% 238
+\BOOKMARK [1][-]{section.18.7}{Chapter-2-The-Solution \(283 words 0 FIXME\)}{chapter.18}% 239
+\BOOKMARK [1][-]{section.18.8}{Chapter-3-The-Project \(93 words 0 FIXME\)}{chapter.18}% 240
+\BOOKMARK [1][-]{section.18.9}{Chapter-4-Apps-For-Work-in-the-Garment-Industry \(21 words 1 FIXME\)}{chapter.18}% 241
+\BOOKMARK [1][-]{section.18.10}{Chapter-5-The-OnPointManufacturing-Factory \(21 words 1 FIXME\)}{chapter.18}% 242
+\BOOKMARK [1][-]{section.18.11}{Chapter-x-On-Demand-in-the-Book-Industry \(7 words 1 FIXME\)}{chapter.18}% 243
+\BOOKMARK [1][-]{section.18.12}{Chapter-x-The-Part-Interface \(347 words 0 FIXME\)}{chapter.18}% 244
+\BOOKMARK [1][-]{section.18.13}{Chapter-x-Apps-For-Work \(625 words 0 FIXME\)}{chapter.18}% 245
+\BOOKMARK [1][-]{section.18.14}{Chapter-x-Thoughts-Testimonials-and-Criticisms \(32 words 1 FIXME\)}{chapter.18}% 246
+\BOOKMARK [1][-]{section.18.15}{Chapter-x-Autototes \(163 words 0 FIXME\)}{chapter.18}% 247
+\BOOKMARK [1][-]{section.18.16}{Chapter-x-Conclusion \(25 words 1 FIXME\)}{chapter.18}% 248
+\BOOKMARK [1][-]{section.18.17}{Appendix \(21 words 0 FIXME\)}{chapter.18}% 249
+\BOOKMARK [1][-]{section.18.18}{Glossary \(1000 words 2 FIXME\)}{chapter.18}% 250
+\BOOKMARK [1][-]{section.18.19}{Chapter-x-People \(1 words 1 FIXME\)}{chapter.18}% 251
+\BOOKMARK [1][-]{section.18.20}{Chapter-of-stuff-that-needs-to-find-a-place \(2 words 1 FIXME\)}{chapter.18}% 252
+\BOOKMARK [1][-]{section.18.21}{Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book \(2 words 1 FIXME\)}{chapter.18}% 253
+\BOOKMARK [1][-]{section.18.22}{Chapter-x-To-Do-List \(548 words 0 FIXME\)}{chapter.18}% 254
+\BOOKMARK [1][-]{section.18.23}{Contents Kirby}{chapter.18}% 255
+\BOOKMARK [1][-]{section.18.24}{index}{chapter.18}% 256
+\BOOKMARK [1][-]{section.18.25}{Glossary}{chapter.18}% 257
+\BOOKMARK [2][-]{subsection.18.25.1}{2D}{section.18.25}% 258
+\BOOKMARK [2][-]{subsection.18.25.2}{3D}{section.18.25}% 259
+\BOOKMARK [2][-]{subsection.18.25.3}{Auto tote}{section.18.25}% 260
+\BOOKMARK [2][-]{subsection.18.25.4}{Cloth Characteristics}{section.18.25}% 261
+\BOOKMARK [2][-]{subsection.18.25.5}{Ease}{section.18.25}% 262
+\BOOKMARK [2][-]{subsection.18.25.6}{Electronic pattern}{section.18.25}% 263
+\BOOKMARK [2][-]{subsection.18.25.7}{Fit model}{section.18.25}% 264
+\BOOKMARK [2][-]{subsection.18.25.8}{flat Pattern}{section.18.25}% 265
+\BOOKMARK [2][-]{subsection.18.25.9}{Garment}{section.18.25}% 266
+\BOOKMARK [2][-]{subsection.18.25.10}{grading}{section.18.25}% 267
+\BOOKMARK [2][-]{subsection.18.25.11}{Grading rules}{section.18.25}% 268
+\BOOKMARK [2][-]{subsection.18.25.12}{interface}{section.18.25}% 269
+\BOOKMARK [2][-]{subsection.18.25.13}{JSON}{section.18.25}% 270
+\BOOKMARK [2][-]{subsection.18.25.14}{JSON Schema}{section.18.25}% 271
+\BOOKMARK [2][-]{subsection.18.25.15}{Lay Rules}{section.18.25}% 272
+\BOOKMARK [2][-]{subsection.18.25.16}{Lectra}{section.18.25}% 273
+\BOOKMARK [2][-]{subsection.18.25.17}{Lucy}{section.18.25}% 274
+\BOOKMARK [2][-]{subsection.18.25.18}{Marker}{section.18.25}% 275
+\BOOKMARK [2][-]{subsection.18.25.19}{NV Pairs}{section.18.25}% 276
+\BOOKMARK [2][-]{subsection.18.25.20}{NVH}{section.18.25}% 277
+\BOOKMARK [2][-]{subsection.18.25.21}{NVTH}{section.18.25}% 278
+\BOOKMARK [2][-]{subsection.18.25.22}{Object}{section.18.25}% 279
+\BOOKMARK [2][-]{subsection.18.25.23}{order of operations}{section.18.25}% 280
+\BOOKMARK [2][-]{subsection.18.25.24}{Part}{section.18.25}% 281
+\BOOKMARK [2][-]{subsection.18.25.25}{Part interface}{section.18.25}% 282
+\BOOKMARK [2][-]{subsection.18.25.26}{Piece}{section.18.25}% 283
+\BOOKMARK [2][-]{subsection.18.25.27}{Recommended RFC}{section.18.25}% 284
+\BOOKMARK [2][-]{subsection.18.25.28}{RFC}{section.18.25}% 285
+\BOOKMARK [2][-]{subsection.18.25.29}{Schema}{section.18.25}% 286
+\BOOKMARK [2][-]{subsection.18.25.30}{Schema Schema}{section.18.25}% 287
+\BOOKMARK [2][-]{subsection.18.25.31}{silo}{section.18.25}% 288
+\BOOKMARK [2][-]{subsection.18.25.32}{stp}{section.18.25}% 289
+\BOOKMARK [2][-]{subsection.18.25.33}{TLG - the last GUI}{section.18.25}% 290
+\BOOKMARK [2][-]{subsection.18.25.34}{Typed JSON}{section.18.25}% 291
+\BOOKMARK [2][-]{subsection.18.25.35}{WAR file}{section.18.25}% 292
+\BOOKMARK [2][-]{subsection.18.25.36}{Yorick}{section.18.25}% 293
+\BOOKMARK [0][-]{chapter.19}{People}{}% 294
+\BOOKMARK [1][-]{section.19.1}{Kirby Best}{chapter.19}% 295
+\BOOKMARK [1][-]{section.19.2}{Bill Barnes}{chapter.19}% 296
+\BOOKMARK [1][-]{section.19.3}{Michael Johnson}{chapter.19}% 297
+\BOOKMARK [1][-]{section.19.4}{Nicole Woodis}{chapter.19}% 298
+\BOOKMARK [1][-]{section.19.5}{Matthews Take}{chapter.19}% 299
+\BOOKMARK [1][-]{section.19.6}{Dave Pullin}{chapter.19}% 300
+\BOOKMARK [0][-]{chapter.20}{f stuff that needs to find a place}{}% 301
+\BOOKMARK [1][-]{section.20.1}{Value Proposition}{chapter.20}% 302
+\BOOKMARK [1][-]{section.20.2}{Frequently Asked Questions}{chapter.20}% 303
+\BOOKMARK [1][-]{section.20.3}{FAQs Big Picture}{chapter.20}% 304
+\BOOKMARK [1][-]{section.20.4}{FAQs Making Money}{chapter.20}% 305
+\BOOKMARK [1][-]{section.20.5}{FAQs Smart Programming}{chapter.20}% 306
+\BOOKMARK [1][-]{section.20.6}{FAQs Technical Questions}{chapter.20}% 307
+\BOOKMARK [1][-]{section.20.7}{Kirby Questions And Answers}{chapter.20}% 308
+\BOOKMARK [2][-]{subsection.20.7.1}{Your process is automated from order through shipping the completed garment. Tell us about that technology.}{section.20.7}% 309
+\BOOKMARK [2][-]{subsection.20.7.2}{On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?}{section.20.7}% 310
+\BOOKMARK [2][-]{subsection.20.7.3}{For some people listening, I’m sure they’re thinking producing in the US has to be more expensive and therefore not something they can entertain. Can you tell us what they’re missing with that assumption?}{section.20.7}% 311
+\BOOKMARK [2][-]{subsection.20.7.4}{You are working with about 50 brands that you create and fulfill e-commerce orders for on-demand. Tell us about your factory setup, capabilities and capacity}{section.20.7}% 312
+\BOOKMARK [2][-]{subsection.20.7.5}{Your business is ideal for online orders and consumers’ demand for instant gratification. Tell us how it works?}{section.20.7}% 313
+\BOOKMARK [2][-]{subsection.20.7.6}{Your process is automated from order through shipping the completed garment. Tell us about that technology.}{section.20.7}% 314
+\BOOKMARK [2][-]{subsection.20.7.7}{On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?}{section.20.7}% 315
+\BOOKMARK [1][-]{section.20.8}{Webinar Questions}{chapter.20}% 316
+\BOOKMARK [1][-]{section.20.9}{How to screw Your Company and Retire}{chapter.20}% 317
+\BOOKMARK [1][-]{section.20.10}{To On Demand or Not To On demand}{chapter.20}% 318
+\BOOKMARK [1][-]{section.20.11}{On-Demand Manufacturing}{chapter.20}% 319
+\BOOKMARK [0][-]{chapter.21}{Syntax Error}{}% 320
+\BOOKMARK [1][-]{section.21.1}{Syntax Error!}{chapter.21}% 321
+\BOOKMARK [1][-]{section.21.2}{Syntax Directed Editors}{chapter.21}% 322
+\BOOKMARK [1][-]{section.21.3}{The Evolutionary Dead End}{chapter.21}% 323
+\BOOKMARK [2][-]{subsection.21.3.1}{Not just programs and programmers}{section.21.3}% 324
+\BOOKMARK [1][-]{section.21.4}{Graphic User Interface Slaves}{chapter.21}% 325
+\BOOKMARK [1][-]{section.21.5}{Nerds and GUI}{chapter.21}% 326
+\BOOKMARK [1][-]{section.21.6}{Everyone uses a GUI}{chapter.21}% 327
+\BOOKMARK [1][-]{section.21.7}{Standard Data File Format Prison}{chapter.21}% 328
+\BOOKMARK [1][-]{section.21.8}{Pipes}{chapter.21}% 329
+\BOOKMARK [1][-]{section.21.9}{macro processing - Quote Hell}{chapter.21}% 330
+\BOOKMARK [1][-]{section.21.10}{macro processing - Quote Hell}{chapter.21}% 331
+\BOOKMARK [0][-]{chapter.22}{f stuff that is likely not going to be in the book}{}% 332
+\BOOKMARK [1][-]{section.22.1}{Ashleys Page}{chapter.22}% 333
+\BOOKMARK [0][-]{chapter.23}{headers like this}{}% 334
+\BOOKMARK [1][-]{section.23.1}{implementation notes}{chapter.23}% 335
+\BOOKMARK [1][-]{section.23.2}{Implementation Notes}{chapter.23}% 336
+\BOOKMARK [1][-]{section.23.3}{Part Diff}{chapter.23}% 337
+\BOOKMARK [1][-]{section.23.4}{Use Cases}{chapter.23}% 338
+\BOOKMARK [1][-]{section.23.5}{Use Cases}{chapter.23}% 339
+\BOOKMARK [2][-]{subsection.23.5.1}{Simple Use Cases}{section.23.5}% 340
+\BOOKMARK [1][-]{section.23.6}{Changing Style Size}{chapter.23}% 341
+\BOOKMARK [0][-]{chapter.24}{Simple Use Case: Changing Style Size}{}% 342
+\BOOKMARK [1][-]{section.24.1}{What We Have}{chapter.24}% 343
+\BOOKMARK [1][-]{section.24.2}{What We Want}{chapter.24}% 344
+\BOOKMARK [1][-]{section.24.3}{Questions and Answers}{chapter.24}% 345
+\BOOKMARK [2][-]{subsection.24.3.1}{How do we identify the basic items of interest?}{section.24.3}% 346
+\BOOKMARK [2][-]{subsection.24.3.2}{How do we know how to transform them?}{section.24.3}% 347
+\BOOKMARK [2][-]{subsection.24.3.3}{How do we identify depending items?}{section.24.3}% 348
+\BOOKMARK [2][-]{subsection.24.3.4}{How do we recalculate depending items?}{section.24.3}% 349
+\BOOKMARK [1][-]{section.24.4}{VDY 3D file parsing}{chapter.24}% 350
+\BOOKMARK [2][-]{subsection.24.4.1}{}{section.24.4}% 351
+\BOOKMARK [2][-]{subsection.24.4.2}{}{section.24.4}% 352
+\BOOKMARK [2][-]{subsection.24.4.3}{}{section.24.4}% 353
+\BOOKMARK [2][-]{subsection.24.4.4}{}{section.24.4}% 354
+\BOOKMARK [1][-]{section.24.5}{Converting Measurements}{chapter.24}% 355
+\BOOKMARK [0][-]{chapter.25}{Simple Use Case: Converting Measurements}{}% 356
+\BOOKMARK [1][-]{section.25.1}{What We Have}{chapter.25}% 357
+\BOOKMARK [1][-]{section.25.2}{What We Want}{chapter.25}% 358
+\BOOKMARK [1][-]{section.25.3}{Questions and Answers}{chapter.25}% 359
+\BOOKMARK [2][-]{subsection.25.3.1}{How do we know that the original STP uses inches?}{section.25.3}% 360
+\BOOKMARK [2][-]{subsection.25.3.2}{How do we identify the relevant items which need wrapping?}{section.25.3}% 361
+\BOOKMARK [2][-]{subsection.25.3.3}{How do we do the wrapping?}{section.25.3}% 362
+\BOOKMARK [0][-]{chapter.26}{To Do List}{}% 363
+\BOOKMARK [1][-]{section.26.1}{If you have garment product data}{chapter.26}% 364
+\BOOKMARK [1][-]{section.26.2}{If you are a 2D tool provider \(e.g. 2D design tools\).}{chapter.26}% 365
+\BOOKMARK [1][-]{section.26.3}{If you are a 3D tool provider}{chapter.26}% 366
+\BOOKMARK [1][-]{section.26.4}{If you make Open Source Software}{chapter.26}% 367
+\BOOKMARK [1][-]{section.26.5}{If you are an Algorithm writer}{chapter.26}% 368
+\BOOKMARK [1][-]{section.26.6}{How It Comes Together: The Construction Information Project}{chapter.26}% 369
+\BOOKMARK [0][-]{chapter.27}{Not Included in this Version}{}% 370

@@ -193,10 +193,10 @@ do_for_all_in_sequence () {
 do_for_all_in_this_sequence () {
         DO_THIS=$1
         THIS_SEQUENCE_FILE=$2
-        #INFO "Doing $DO_THIS for all files"
+        INFO "Doing $DO_THIS for all files in $THIS_SEQUENCE_FILE"
 	while IFS='' read -r line || [[ -n "$line" ]]; do
                if [[ "$line" ]] ; then
-		       #INFO "doing $DO_THIS $line"
+		       INFO "doing $DO_THIS $line"
 		       $DO_THIS $line
                fi
 	done <  ${THIS_SEQUENCE_FILE} 
@@ -269,11 +269,13 @@ make_book () {
    let chapter_number=0
 
    BOOK_FILE="_book"
+   BOOK_SEQUENCE="_sequence_book.md"
+   BOOK_SEQUENCE="_sequence.md"
    # make sure there is a new dvi file
 
    echo "" > $BOOK_FILE.md
    if [[ "all" ]] ; then
-	   do_for_all_in_this_sequence add_to_book _sequence_book.md
+	   do_for_all_in_this_sequence add_to_book $BOOK_SEQUENCE
    else
      #add_to_book Home
      add_to_book Chapter-x-The-Story-in-One-Page
