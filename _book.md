@@ -1,6 +1,8 @@
 
 
 
+# FILE:Home.md
+
 
 # The On-Demand Business
 
@@ -100,6 +102,8 @@ Or just [read on](Chapter-x-The-Story-in-One-Page) ...
 
 
 
+# FILE:Chapter-x-The-Story-in-One-Page.md
+
 #  The Story in One Page
 
 ## The Story
@@ -180,6 +184,8 @@ or [general purpose](Priming-The-Pump),
 into open physical product development where the generality of the Part Interface will make returns on investment across all industries.
 
 
+# FILE:Chapter-x-TL-DR-For-Software-Engineers.md
+
 #  TL DR For Software Engineers
 
 Good software is potentially the most valuable creation of humankind. It is brains on steroids. But creating value is different from appropriating a fair share of the value created, and all the mechanisms used in the history of software rely on [tricks unrelated to the value of the software](Getting-Paid-for-Software). Consequently much of the big money for programmers in doing useless, anti-social, unproductive or illegal things. [The world has more programming talent than is being usefully deployed.](Utilization-of-Programming-Talent)
@@ -194,6 +200,8 @@ The invaluable feedback loop between those who own and use product specification
 
 And if you are ready to play ball, [we have a to-do list for you](Chapter-x-To-Do-List).
 
+
+# FILE:Chapter-1-The-Problem.md
 
 #  The Problem
 
@@ -299,6 +307,8 @@ And solving these problems, and seizing the opportunity,  creates a new problem:
 
 
 
+# FILE:Our-Small-Problem.md
+
 ## Our Small Problem
 
 We hit a problem in automating some manufacturing; a small problem in the grand scheme of things, but a [big problem for us](The-Big-Problem). 
@@ -358,6 +368,8 @@ I'm pretty thick, so it took me even longer to understand 'cardinality' caused t
 
 
 
+
+# FILE:The-Picking-Problem.md
 
 ## The Picking Problem
 
@@ -438,6 +450,8 @@ We use a Marker once. It has to be created automatically; to have the matching l
 
 
 
+# FILE:The-Big-Problem.md
+
 ## The Big Problem
 
 The Big Problem for us is a feature - and not necessarily a bug - of the Garment Industry, in that: 
@@ -514,6 +528,8 @@ And that is largely a question about [how software works](How-Software-Works).
 
 
 
+
+# FILE:How-Software-Works.md
 
 ## How Software Works
 
@@ -610,6 +626,8 @@ The On Demand Business - where the consumer will be much more closely connected 
 
 
 
+
+# FILE:Hardware-mindset.md
 
 ## Hardware mindset
 
@@ -716,6 +734,8 @@ A net of all this is that while a technical designer in a Product Development Ho
 
 
 
+
+# FILE:We-Can-Do-Better.md
 
 ## We Can Do Better
 
@@ -838,6 +858,8 @@ And just like the Programmer's IDE, the Integrated **Dress/Design** Environment 
 
 
 
+# FILE:Leaving-Money-on-the-Table.md
+
 ## Leaving Money on the Table
 
 
@@ -888,6 +910,8 @@ The market and the technology exists to do this for apparel. [The On Demand Busi
 And by 'industry' I don't mean just the big brands, I mean the [entire supply chain](Value-in-the-Supply-Chain).
 
 
+# FILE:Value-in-the-Supply-Chain.md
+
 ## Value in the Supply Chain
 
 I talked to the guy selling ribbons. I thought of _Ribbons for Your Hair_, and _Yellow Ribbons_, but I was educated that ribbons are parts used in the construction of garments or the construction of parts, such as a zipper, that are used in the construction of garments.
@@ -915,6 +939,8 @@ In this information world, we can do better. In the On-Demand Business we can co
 
 
 
+
+# FILE:The-Billion-Dollar-App.md
 
 ## The Billion Dollar App
 
@@ -982,6 +1008,8 @@ If you are going to be the software engineering company that makes the Billion D
 These two needs are the motivation for [Apps For Work](Apps-For-Work).
 
 
+
+# FILE:Utilization-of-Programming-Talent.md
 
 ## Utilization of Programming Talent
 
@@ -1081,6 +1109,8 @@ And yet we know from our own experiences, and from the experiences of others, th
 
 
 
+
+# FILE:Getting-Paid-for-Software.md
 
 ## Getting Paid for Software
 
@@ -1319,6 +1349,8 @@ Like a market is supposed to be.
 
 
 
+# FILE:Economics-of-Software.md
+
 ## Economics of Software
 
 
@@ -1439,6 +1471,8 @@ The bringing together of a lot of programs to do clever things to make products 
 
 
 
+# FILE:Economics-of-Robots.md
+
 ## Economics of Robots
 
 
@@ -1473,6 +1507,8 @@ But it didn't _have to_ deliver the same content for each user, and today almost
 
 
 
+
+# FILE:IMHO-The-Industry-Garment-designs-clothes-the-Wrong-Way.md
 
 ## IMHO The Industry Garment designs clothes the Wrong Way
 
@@ -1525,6 +1561,8 @@ Since we know this can't be done, I have written a chapter on [how do it](How-to
 
 
 
+
+# FILE:The-Incumbent-Dilemma.md
 
 ## The Incumbent Dilemma
 
@@ -1623,6 +1661,8 @@ An existing data store can be made available to new algorithms, and existing pro
 
 
 
+# FILE:Chapter-x-The-On-Demand-Business.md
+
 #  The On Demand Business
 
 The On-Demand Opportunity is possible because there is now [manufacturing technology](Technology-Driven-Opportunity)
@@ -1634,6 +1674,8 @@ We do understand that we are optimizing for value, not cost.
 [On Demand Manufacturing Costs More](On-Demand-Manufacturing-Costs-More)
 and [On-Demand is not for Everything](On-Demand-is-not-for-Everything).
 
+
+# FILE:Technology-Driven-Opportunity.md
 
 ## Technology Driven Opportunity
 
@@ -1775,6 +1817,8 @@ Now, [What does it take to make the On Demand Business?](Making-the-On-Demand-Bu
 
 
 
+# FILE:Making-the-On-Demand-Business.md
+
 ## Making the On Demand Business
 
 
@@ -1846,6 +1890,8 @@ The On Demand sector of the garment industry will have similarly interesting  in
 
 
 
+
+# FILE:On-Demand-Manufacturing-Costs-More.md
 
 ## On Demand Manufacturing Costs More
 
@@ -1919,6 +1965,8 @@ If that's true, the company that makes a size that actually fits the customer - 
 
 
 
+# FILE:On-Demand-is-not-for-Everything.md
+
 ## On Demand is not for Everything
 
 __On-demand is not really about moving entire production runs out of Asia to the U.S. How should we be thinking about this model?__
@@ -1986,6 +2034,8 @@ The On Demand business will advance the whole industry.
 
 
 
+
+# FILE:Introduction-To-The-On-Demand-Business.md
 
 ## Introduction To The On Demand Business
 
@@ -2061,6 +2111,8 @@ The on-demand sector is complicated and the further it reaches out from manufact
 
 
 
+# FILE:The-On-Demand-Sectors.md
+
 ## The On Demand Sectors
 
 
@@ -2076,6 +2128,8 @@ The third and final quadrant is the retail Space the Amazons of the world
 The reason we divided into the four quadrants it is because you can clearly see that although in each quadrant can run independently and beasts very successful on on its own but you can quickly visualize that if the information can flow from one quadrant to the next with little or no human intervention or put it went another way with just the option of human intervention you can start to see everything becomes more efficient period
 
 
+
+# FILE:Chapter-2-The-Solution.md
 
 #  The Solution
 
@@ -2098,6 +2152,8 @@ We use copyright law to protect the value of Intellect Property both as data, su
 With a new incentive of getting paid, and some hints such as [How to write Software To Design Clothes in 3D](How-to-write-Software-To-Design-Clothes-in-3D), algorithm writers will be able to get started on adding value to physical products. 
 We describe a specific example where algorithms can add-value to establish players in 3D rendering of garments, by canonicalizing [Construction Information](Construction-Information) and get a leg up on writing the [billion dollar app](The-Billion-Dollar-App). 
 
+
+# FILE:Strategy.md
 
 ## Strategy
 
@@ -2243,6 +2299,8 @@ Our strategy has potential dis-benefits to the established Garment Industry tool
 
 
 
+# FILE:eco-systems.md
+
 ## eco systems
 
 
@@ -2360,6 +2418,8 @@ The operational Apps For Work system will be mixture of open source and propriet
 
 
 
+# FILE:Algorithms.md
+
 ## Algorithms
 
 
@@ -2418,6 +2478,8 @@ Creating an automated system is about connecting algorithms together. Programs t
 
 
 
+
+# FILE:Tech-Packs,-STPs-and-Apps-For-Work.md
 
 ## Tech Packs, STPs and Apps For Work
 
@@ -2529,6 +2591,8 @@ Those readers who have been on this journey with us for a while, and have heard 
 
 
 
+
+# FILE:The-Digital-Product.md
 
 ## The Digital Product
 
@@ -2675,6 +2739,8 @@ It's not Rocket Science. But it is Computer Science!
 
 
 
+# FILE:Apps-For-Work.md
+
 ## Apps For Work
 
 You might need to read [The Digital Product - Stranger than Fact](The-Digital-Product) first, or perhaps [The Big Picture](The-Production-Process-diagram).
@@ -2707,6 +2773,8 @@ There's how programs understand semantics. Semantics is a potentially infinite h
 
 And there's a largely separate, but desperately important, story on "[how the programmer gets paid](How-To-Get-Paid)". 
 
+
+# FILE:Data-Files,-Programs,-Classes,-Objects.md
 
 ## Data Files, Programs, Classes, Objects
 
@@ -2819,6 +2887,8 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+# FILE:Programming-System.md
+
 ## Programming System
 
 ![Big Picture Schematic](images/big_picture_schematic.jpg)
@@ -2923,6 +2993,8 @@ Communicating objects through space and time is a little tricky ... so we intend
 
 
 
+# FILE:Why-Java.md
+
 ## Why Java
 
 
@@ -2965,6 +3037,8 @@ Java is the best choice because
 
 
 
+
+# FILE:The-Production-Process-diagram.md
 
 ## The Production Process diagram
 
@@ -3108,6 +3182,8 @@ The "meat" of an "App for Work" is called a "Part" which is a JVM programming Ob
 
 
 
+
+# FILE:Canonicalization-of-Data.md
 
 ## Canonicalization of Data
 
@@ -3262,6 +3338,8 @@ NVH's on their own aren't enough to modularize the semantics of the data. We nee
 
 
 
+# FILE:How-To-Get-Paid.md
+
 ## How To Get Paid
 
 >sidebar 
@@ -3329,6 +3407,8 @@ It doesn't guarantee you an income from your software but it gives you an opport
 In our view of an open system of product specifications you don't need to own an entire end-to-end product design and Manufacturing system
 You can slot into the system in the same way that you could make a plugin for your favorite IDE, or an add-on for your browser, or all of those things that we have learnt come from open source and open systems.
 
+
+# FILE:Open-Product-Licence.md
 
 ## Open Product Licence
 
@@ -3487,6 +3567,8 @@ And, in particular, without limitation, an instance of A4W   contains zero or mo
 
 
 
+# FILE:How-to-write-Software-To-Design-Clothes-in-3D.md
+
 ## How to write Software To Design Clothes in 3D
 
 
@@ -3569,6 +3651,8 @@ Which get us to [How to fix the Construction Information Problem](How-to-fix-the
 
 
 
+
+# FILE:Construction-Information.md
 
 ## Construction Information
 
@@ -3654,6 +3738,8 @@ Even if human hands are deemed to be better than robot hands at the construction
 So our fundamental vision of the automated Factory is not the science fiction black box into which you put a pattern and out of which comes a ready-to-wear garment (although those such black boxes do exist for very specialized knitted tube sweater), it is manufactory (!): a set of distinct machines optimized to perform specific operations, and a compiler to compose a garment out of those operations, and a Server that controls the work-in-progress flow through those operations.
 
 
+# FILE:How-to-fix-the-Construction-Information-Problem.md
+
 ## How to fix the Construction Information Problem
 
 I am going to solve this problem in the way that mathematicians solve problems:
@@ -3725,6 +3811,8 @@ The problem is starting. [How do we get the egg into the chicken?](Getting-Start
 
 
 
+# FILE:Getting-Started-with-Construction-Information.md
+
 ## Getting Started with Construction Information
 
 Having [solved the Construction Information problem](How-to-fix-the-Construction-Information-Problem) we are left with "how to get started".
@@ -3788,6 +3876,8 @@ You don't have to write a GUI - just the algorithms and you would have have doze
 
 And when you have done that, you have leg up on writing the [billion dollar app](The-Billion-Dollar-App).
 
+
+# FILE:Benefits-to-The-Supply-Chain.md
 
 ## Benefits to The Supply Chain
 
@@ -3873,6 +3963,8 @@ May be we are all in the Information processing business.
 
 
 
+# FILE:Chapter-3-The-Project.md
+
 #  The Project
 
 The solution wont make itself. Its needs  this project to get it done. It is a challenging project [but we might succeed](Why-we-Might-Succeed).
@@ -3947,6 +4039,8 @@ At its core it depends on the [network effect](Network-Effect), and in particula
 
 
 
+# FILE:Network-Effect.md
+
 ## Network Effect
 
 The be all and end all of this project is the Network Effect.
@@ -3988,6 +4082,8 @@ Or that essentially no invention is required. It has all been done. It is [estab
 
 
 
+
+# FILE:Early-Adopters.md
 
 ## Early Adopters
 
@@ -4056,6 +4152,8 @@ Early Adopters that help to get [Apps For Work](Apps-For-Work) going are in seve
 
 
 
+
+# FILE:The-Feedback-Loop.md
 
 ## The Feedback Loop
 
@@ -4162,6 +4260,8 @@ And we have to get some [data and programs to prime the pump](Priming-The-Pump).
 
 
 
+
+# FILE:Priming-The-Pump.md
 
 ## Priming The Pump
 
@@ -4272,6 +4372,8 @@ Our solution involves multiple steps:
 
 
 
+# FILE:Breaking-the-Chain.md
+
 ## Breaking the Chain
 
 Established software companies, including those in the Garment industry, often have a plethora of software products. Often they are the result of acquisitions. 
@@ -4365,6 +4467,8 @@ You'll note that there is a continuing strategy here of making problems into com
 
 
 
+
+# FILE:Why-we-Might-Succeed.md
 
 ## Why we Might Succeed
 
@@ -4509,6 +4613,8 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
+# FILE:Chapter-4-Apps-For-Work-in-the-Garment-Industry.md
+
 #  Apps For Work in the Garment Industry
 
 > Specifics about the factory
@@ -4585,6 +4691,8 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
+
+# FILE:The-Garment-Industry.md
 
 ## The Garment Industry
 
@@ -4726,6 +4834,8 @@ Your company has a website. Has anyone, since the early nineties *not* had one? 
 
 
 
+# FILE:The-Role-Of-3D.md
+
 ## The Role Of 3D
 
 Humans are 3D objects. I assume there is no argument. 
@@ -4756,6 +4866,8 @@ And what's the point of personalizing a garment design in a world that has only 
 
 
 
+# FILE:Virtual-Scanners.md
+
 ## Virtual Scanners
 
 
@@ -4772,6 +4884,8 @@ The Iris Report included two virtual scanners, the main one that was the basis f
 The second virtual scanner was from Perfect Fit a new company to the fashion world but a division of CFDRC.  They are a well respected scientific company doing research for the US military by studying certain effects on the human body. They have an extensive background on using and studying avatars.
 
 
+
+# FILE:Potential-Factory-Apps.md
 
 ## Potential Factory Apps
 
@@ -4847,6 +4961,8 @@ Factory –
 
 
 
+
+# FILE:Potential-Industry-Apps.md
 
 ## Potential Industry Apps
 
@@ -4932,6 +5048,8 @@ Industry –
 
 
 
+# FILE:The-choice-challenge.md
+
 ## The choice challenge
 
 Choice is a two edged sword.
@@ -4991,6 +5109,8 @@ Front ends would focus on the user experience for making choices. Perhaps it is 
 
 And perhaps further back in the back end there is the entire internet of possibilities for garments that might be offered, or variations or customizations all of them such as fabric Library, or component Library four buttons or zippers or belts or collars, or Pockets or add ons to garments that have yet to be invented.
 
+
+# FILE:Chapter-5-The-OnPointManufacturing-Factory.md
 
 #  The OnPointManufacturing Factory
 
@@ -5068,6 +5188,8 @@ And perhaps further back in the back end there is the entire internet of possibi
 
 
 
+
+# FILE:On-Demand-Manufacturing-Factory.md
 
 ## On Demand Manufacturing Factory
 
@@ -5170,6 +5292,8 @@ fixme: [On-Demand Pipeline Math](On--Demand-Pipeline-Math)
 
 
 
+# FILE:The-RBT-System.md
+
 ## The RBT System
 
 ## RBT (Recirculating Backbone Technology) System and Theory
@@ -5254,6 +5378,8 @@ Once the job has been finished and all the operations performed it will proceed 
 
 
 
+# FILE:Levels-of-Automation.md
+
 ## Levels of Automation
 
 
@@ -5306,6 +5432,8 @@ There are several areas which have no automated, and distinct reasons whyp  not:
 
 
 
+
+# FILE:On-Demand-Pipeline-Buffers.md
 
 ## On Demand Pipeline Buffers
 
@@ -5427,6 +5555,8 @@ The physical implementation of buffer using conveyor system leaves much to be de
 
 
 
+
+# FILE:On--Demand-Pipeline-Math.md
 
 ## On  Demand Pipeline Math
 
@@ -5578,6 +5708,8 @@ However the [full use of capacity and on-demand manufacturing are antithetical.]
 
 
 
+# FILE:Humans-in-Automation.md
+
 ## Humans in Automation
 
 > To err is human. To really screw things up requires a computer.
@@ -5695,6 +5827,8 @@ In studying the volume of sales of titles for very low volume titles, one might 
 
 
 
+# FILE:Conveyor-Problems.md
+
 ## Conveyor Problems
 
 Conveyor belts, as means to flexibly move WIP among production operations, leaves a lot to be desired.
@@ -5740,6 +5874,8 @@ The obvious implementation is  WIP (a tote and it's contents) carried by an Auto
 
 
 
+
+# FILE:Conveyor-Mistakes.md
 
 ## Conveyor Mistakes
 
@@ -5933,6 +6069,8 @@ that reduces the development cost it simplifies the software it broadens their a
 
 
 
+# FILE:Ideal-Conveyor-Based-On-Demand-Factory.md
+
 ## Ideal Conveyor Based On Demand Factory
 
 > fixme spider diagram would be good!
@@ -5981,6 +6119,8 @@ One could even that could more than one spider body, with one leg shared, so tha
 
 
 
+
+# FILE:OPM-Software-Structure.md
 
 ## OPM Software Structure
 
@@ -6086,6 +6226,8 @@ However, this is the process for manufacturing garments. Before we can do that w
 
 
 
+
+# FILE:OPM-Ingestion-Process.md
 
 ## OPM Ingestion Process
 
@@ -6214,6 +6356,8 @@ It considers
 
 
 
+# FILE:Order-Consolidation.md
+
 ## Order Consolidation
 
 
@@ -6327,6 +6471,8 @@ And so we actually ship orders.
 
 
 
+# FILE:Chapter-x-On-Demand-in-the-Book-Industry.md
+
 #  On Demand in the Book Industry
 
 > fixme add summary of this chapter
@@ -6335,6 +6481,8 @@ And so we actually ship orders.
 
 
 
+
+# FILE:Evolution-of-the-Book-Industry.md
 
 ## Evolution of the Book Industry
 
@@ -6413,6 +6561,8 @@ We learned so much in those days, but it is a drop in the bucket to what we know
 
 
 
+# FILE:Lightning-Source.md
+
 ## Lightning Source
 
 > Kirby's words. daves problem: where does it fit and what's the the 'so what?'
@@ -6480,6 +6630,8 @@ In addition to the sales and fulfillment argument, the dramatic reduction of was
 
 
 
+
+# FILE:Misunderstanding-Book-Returns.md
 
 ## Misunderstanding Book Returns
 
@@ -6573,6 +6725,8 @@ Homework: how does this relate to the Garment Industry?
 
 
 
+
+# FILE:Chapter-x-The-Part-Interface.md
 
 #  The Part Interface
 
@@ -6670,6 +6824,8 @@ That does not, of itself, make it able to be programmed to understand any data b
 
 
 
+
+# FILE:The-Part-Interface---Principles.md
 
 ## The Part Interface   Principles
 
@@ -6797,6 +6953,8 @@ For example, it may be expensive in elapsed time, computation resources or real 
 
 
 
+
+# FILE:The-Part-Interface---Overview.md
 
 ## The Part Interface   Overview
 
@@ -6938,6 +7096,8 @@ are also permitted)
 
 
 
+# FILE:The-Part-Interface---Details.md
+
 ## The Part Interface   Details
 
 
@@ -7030,6 +7190,8 @@ If you are a provider of data then your job is to present data at the `Part Inte
 
 
 
+
+# FILE:Traversing-a-Part.md
 
 ## Traversing a Part
 
@@ -7148,6 +7310,8 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 
 
+
+# FILE:Writing-a-Part.md
 
 ## Writing a Part
 
@@ -7281,6 +7445,8 @@ see [Writing a Part Wrapper](Writing-a-Part-Wrapper)
 
 
 
+
+# FILE:Writing-a-Part-From-Scratch.md
 
 ## Writing a Part From Scratch
 
@@ -7506,6 +7672,8 @@ Press h to open a hovercard with more details.
 
 
 
+# FILE:Writing-a-Part-Wrapper.md
+
 ## Writing a Part Wrapper
 
 
@@ -7639,6 +7807,8 @@ For example, suppose the function of the Area wrapper it to add the Area value t
 
 
 
+# FILE:Mutability-of-Parts.md
+
 ## Mutability of Parts
 
 _Can a Part be changed?_
@@ -7740,6 +7910,8 @@ The immutability of a `value` can be determined by asking the valueType(). `part
 
 
 
+# FILE:Writing-a-Mutable-Part.md
+
 ## Writing a Mutable Part
 
 ### Optional Data changing Methods
@@ -7840,6 +8012,8 @@ The remainder of the method apply only if the `Part` permits subordinate parts, 
 
 
 
+
+# FILE:JSON-and-the-Parts-Interface.md
 
 ## JSON and the Parts Interface
 
@@ -7998,6 +8172,8 @@ icon:{"_valueType":"java.awt.Img"
 
 
 
+# FILE:Exception-Handling.md
+
 ## Exception Handling
 
 The intended purpose of the `Part` interface, and in particular, Part Wrappers, is that programming will work on Parts whose origin and constitution is opaque. To put it another way, any method invocation on a Part could go wrong in any way that any thing can go wrong.  For example, there is always a possibility that a method invocation will cause I/O and therefore a possibility of an I/O Exception.
@@ -8133,6 +8309,8 @@ A client might:
 
 
 
+
+# FILE:Extending-Parts.md
 
 ## Extending Parts
 
@@ -8282,6 +8460,8 @@ New "smart primitive" Value objects serve the purpose of supporting complex info
 
 
 
+# FILE:Function-Part-Piping.md
+
 ## Function Part Piping
 
 Linix nerds have at their disposal an incredibily power tool: 
@@ -8382,6 +8562,8 @@ But it is easy to envisage a GUI that would have the same functional effect, but
 
 
 
+
+# FILE:Function-Parts-and-Apps-For-Work.md
 
 ## Function Parts and Apps For Work
 
@@ -8492,6 +8674,8 @@ PartFunctions can be applied successively. eg. fp2.apply(fp1.apply(parts)) which
 
 
 
+
+# FILE:Instantiating-a-Part-Using-the-Part-Factory.md
 
 ## Instantiating a Part Using the Part Factory
 
@@ -8651,6 +8835,8 @@ not true. For example PartFromZip reads and inputStream to locate, within the in
 
 
 
+# FILE:Remote-Parts-and-Remote-Functions.md
+
 ## Remote Parts and Remote Functions
 
 A `Part` can be remote from the program that uses it, and that includes a [`Function Part`](Function-Parts-and-Apps-For-Work). ie, The data contained in the part can contained in a Server, typically a different computer, rather the consuming Part. The operation operation of the function can be done in a Server, remote from the client.
@@ -8787,6 +8973,8 @@ public static class MyFunctionRemote implements FunctionPart {
 
 
 
+# FILE:Types-and-Schemas.md
+
 ## Types and Schemas
 
 ### tl;dr; 
@@ -8822,6 +9010,8 @@ The result of this is that big problems get broken into smaller problems that ar
 In the `Part Interface` types and schemas are manifested as [ValueTypes](ValueTypes).
 
 
+
+# FILE:ValueTypes.md
 
 ## ValueTypes
 
@@ -8958,6 +9148,8 @@ See [Technical Characteristics of `ValueType` objects](Technical-Characteristics
 
 
 
+# FILE:Technical-Characteristics-of-ValueType-objects.md
+
 ## Technical Characteristics of ValueType objects
 
 ## A `ValueType` Object
@@ -9074,6 +9266,8 @@ FIXME:
 
 
 
+# FILE:Chapter-x-Apps-For-Work.md
+
 #  Apps For Work
 
 The A4W file is an object (in the Human sense) that is observable and manipulatable by normal humans (as opposed to programs). That is a statement about granularity, not technology. It is not actually a limitation. For example, a human knows about "pants" and deals with "pants". They may also deal with "button" (typically a part of a a garment like "pants") and they may also deal with "suit" of which "pants" is the pants part. 
@@ -9163,6 +9357,8 @@ The important things that humans do with an A4W are
 
 
 
+# FILE:Data-vs-Function.md
+
 ## Data vs Function
 
 For normal people the Computer Science concept of an `Object` is hard to conceptualize, and throws up questions like "Why is called a Object? Can't you be more specific?", and is it "Data" (like a "Shirt") or a Program (like "CutWorks").
@@ -9207,6 +9403,8 @@ The important point is that _**you don't care**_. You ask it for directions; it 
 
 
 
+
+# FILE:A4W-is-a-Portable-Object.md
 
 ## A4W is a Portable Object
 
@@ -9324,6 +9522,8 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+# FILE:A4W-Technical-Structure.md
+
 ## A4W Technical Structure
 
 * An A4W is a file - it can be manipulated using well known file operations such as copy, delete and attach to email
@@ -9413,6 +9613,8 @@ Ada , Arden Syntax , COBOL , CFML, Railo, Lucee, Open BlueDragon, Common Lisp , 
 
 
 
+
+# FILE:Making-an-A4W-a-service.md
 
 ## Making an A4W a service
 
@@ -9518,6 +9720,8 @@ These behaviors are automatically added to a Part when an A4W is created by `Cre
 
 
 
+# FILE:Technical-details-for-A4W-registration.md
+
 ## Technical details for A4W registration
 
 
@@ -9617,6 +9821,8 @@ Note: it is possible to put the context information in other places. (for exampl
 
 
 
+
+# FILE:A4W-Managers.md
 
 ## A4W Managers
 
@@ -9722,6 +9928,8 @@ The implementation of an A4W Manager is an A4W that contains a Part that is a sp
 
 
 
+
+# FILE:co-a4w-create-A4wCreator.md
 
 ## co a4w create A4wCreator
 
@@ -9834,553 +10042,15 @@ but nevers loads from co.a4w.registry or store.a4w.registry - its own stuff. The
 
 
 
+# FILE:Chapter-x-Thoughts-Testimonials-and-Criticisms.md
+
 #  Thoughts Testimonials and Criticisms
 
 We invited participants in the audiences for this book to read the drafts and to contribute their "Thoughts, Testimonials, and Criticisms" - no holds barred. This is what they said.
 
 > fixme 
 
-#  Autototes
-
-Conveyor belts as means to flexibly move WIP among production operations leaves [a lot to be desired](Conveyor-Problems).
-
-The obvious implementation is what we call "autototes". WIP (a tote and it's contents) carried by an Autonomous Guided Vehicle ("AGV" ie computer controlled tote mover). We expect such devices to primarily fix the "flexibility" problem. An AGV can be instructed to go from A to B, regardless of whether or not that journey has even been done before, for any A, B  that has been defined to the system, or, perhaps, learnt by it. The computer control system would have flexibility to take WIP to where it's needed, limited, as it happens, only by ['Traffic Management'](AutoTote-Traffic-Management).
-That would include just telling the device to go to sleep where it is, until the control needs to go somewhere. A feat that cannot be achieved with a tote of a conveyor.
-
-[AGVs on the market](AGV-Problems) don't address our needs, so we have [specified](Autototes-Requirements) and [designed](Autototes-Technical-Design) our own.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## AGV Problems
-
-The problems with all existing implementations of AGVs are:
-
-1. They aren't scaled for our problem. They carry 100 times the payload that we need, and their intended product development is that the next version will carry 1000 times more payload than we need.
-
-2. They are either very high tech devices that deliver the payload to a position with high accuracy, or they are low precision that expect a human intervention at the beginning and end of their journey. Typically they are intended operate in a highly dynamic environments and have sensors and smart software to let them do it.
-
-
-
-1. While in principle it does not matter that they have payload capacity way beyond our needs, more precision beyond our needs, nor smarts & sensors beyond what is needed in a controlled factory environment, these things make them expensive, and that matters.
-
-1. They are expected to be low-volume products and are therefore a high priced. A low-volume product carries a high amortization of the fixed costs in its unit cost, and therefore the cost is high. And since the cost and price is high, they are low volume devices. Essentially a self-fulfilling decision.
-
-1. Because they are expensive there would be only a few in the factory. 
-
-1. Having only a few, mean they would be points of failure, if not single points of failure. Because they are expensive, having a few spare AGVs in case one breaks would be uneconomic.  This means they have to be very reliable; which makes them more expensive.
-
-1. Having a bunch of them sitting recharging their batteries would be economically painful. Which means their battery system needs to higher capacity (which typically means their motors need to be high powered to carry the extra batteries - a rapidly diminishing returns).
-
-
-
-## Autototes Requirements
-
-We envisage a new breed of AGV, an "Autotote", something that owes more to a [Roomba](http://store.irobot.com/default/robot-vacuum-roomba/) than a [Kiva](https://vimeo.com/113374910):
->sidebar: [How much do Kiva robots cost?](http://www.mwpvl.com/html/kiva_systems.html)
-> A "startup kit" of robots, for a small warehouse operation, costs is in the order of $1 million to $2 million. A typical warehouse setup with say 50 - 100 robots costs between $2 to 4 Million. A large warehouse operation with say 500 - 1,000 robots can cost in the order of $15 million to $20 million.
-
-1. It is a high volume product. Priced so that people will buy a lot, so that its development costs of amortized over a large number of units. (Which implies and requires that it fulfils a high volume need).
-
-1. It is built out of commodity parts. For example, an on-board computer like a Raspberry Pi - which starts at $5. Motors might be the in-wheel motors used in [electric skateboards](https://www.youtube.com/watch?v=hLWSiO-JQjg), which may also be the source of battery technology. In general, it should ride upon the rapidly developing consumer technology, (see new the [competitor](https://youtu.be/ELVJSqdO25Q?t=49) to the top electric skateboard, at a quarter the price). THis is analogous to the development of RAID disks.
-
-2. It is at the low end of all goals. It carries a relatively small payload; it positions with accuracy of inches not microns; it requires a relatively control physical environment.  It is reliable enough, but cheap enough to have a bunch spares for when it breaks or when it needs to charge its battery.
-
-1. It can pick up and put down its payload (the tote) without human intervention. This allows for fully automated processes such as:
-    1. Storage - a large number of totes (with content) can be cheaply stored in a limited space when they contain work that its currently not to be processed.
-    2. Combining the content of two totes into one tote (presumably using a separate pieces of machinery)
-    1. Connecting to another tote handling system, such as existing conveyors
-
-
-## AutoTote Traffic Management
-
-
-There's an interesting exercise for programmers: how to route autototes across the factory floor?
-
-The trivial solution of just let them go in a straight line from where they are to where they need to be, with local collision avoidance, is intuitively wrong.  This was the traffic management system in the Place De Concorde in Paris when I first drove there in 1976. A dozen roads opening on to a large open area, and every driver driving in a straightline to their target exit. It's produced the expected result. Chaos and deadlock.
-
-The most likely best answer is, ironically, to invent "conveyors", or "roads", so that the autototes travel in a disciplined fashion, analogously to how drivers are supposed to drive cars, but with the benefit of global knowledge and control. More like driver-less cars could be. Unlike conveyors the "virtual conveyors" could be reconfigured as needed, as do things that real conveyors can't (such as cross in 2D), and could do some of the tricks that driver-less-car-only roads will be able to, such a prepare a gap in traffic so that an autotote can cross the flow, with no slowing down and minimal clearances.
-
-Should be a fun algorithm to develop for a programmer wishing to get started on driver-less car operations.
-
-
-
-
-
-## Autototes Technical Design
-
-The [Autotote](Chapter-x-Autototes) is a combination of hardware and software, designed according to good [system design principles](How-Software-Works). That means that hardware provides a set of 'primitive' operations that the software composes into the desired operation. 
-In modern hardware technology that means the hardware does not perform 'logic' operations using relays, levers, or interlocks, or similar mechanical devices if the logic can be handed to the software to perform.
-On the other hand the 'hardware' is burdened with providing not only the 'hands' (and muscles) for the software, it must also be the eyes (sensors) of software.
-
-Our design assumption is that an autotote's on board computer will be a [Raspberry Pi (RPi) ](https://en.wikipedia.org/wiki/Raspberry_Pi) or equivalent, (although an alternative might be an [Arduino](https://www.arduino.cc/) with a greater dependency of on a central server for logic and data).
-
-
-The Connection characteristics of the RPi conveniently define the respective responsibilities of the software and hardware.
-
-|Layers|
-|:---:|
-|Software|
-|Raspberry PI with GPIO Pins, Motor HATs and ADCs|
-|Hardware|
-
-The hardware provides a chassis, with wheels, motors that controlled to perform moving and turning, with power (battery and charging mechanism), mechanics that can be composed into the pick up and put down operations, the mount, power (5.5V) and connections to the RPi, and sensors sufficient for the  RPi logic to deduce the instructions for the hardware.
-
-RPi software can read 0 vs 3.5V-5.5V as 0/1 on the GPIO pins, and similarly set them. Motor HATs translate GPIO settings into [PWM](https://www.arduino.cc/en/Tutorial/PWM) voltages (eg -12V to +12v) and ADCs convert 
-input of 0 - 5.5V to a binary value (0-255 or 0-[65535](https://en.wikipedia.org/wiki/65,535)).
-
-There is  a wide range of sensors available for the RPi, and they are remarkably cheap. Typically of the order of $2, quantity of 1, retail, for example, for a sensor that measures distance 10cm-2m with and accuracy of 2cm.
-But for example a light sensor is $2 for 20, and a laser diode $2/10. A (stationary) LIDAR is $30.
-
-So, for example, the parts cost of placing 10 laser/detectors to monitor movement of mechanical arms to pick up and put down the tote would be $3.
-
-
-## Hardware
-
-1. *Frame, Wheels*, steering, for stability and movement
-1. Tote *pickup*/attachment mechanics
-1. *Motors *for movement, steering, pickup
-1. *sensors *- position, movement, near something, at somewhere,
-   pressure (eg tote present), ~weight (tote has content) ~distance (from
-   something), battery voltage
-1. *power* - battery, charging mechanism/hookup - power wiring to
-   motors, steering, sensors, computer
-1. Computer case, *mount*, wiring,  switches
-
-## Software
-
-1.  *Network* communications
-1.  *where* am I?   [*globally*: eg  at X,Y near sue's desk, at not X1,
-   Y1 near jane's desk]  Informs Server [can compute from own sensors] or
-   told by server (building senses it's robot)
-1.  where are other things [ data from server]
-1.  Where should I *go* [instruction from server] [eg goto  X1,Y1 near
-   jane's desk]
-1.  *Path* to get there [locally computed or server instructions]
-
- ## *Movement* loop:
-
-1.   move wheels/steering
-1.   is something in way? report, replan, startover
-1.   where am I?
-1.   am I there?    [eg at X1,Y1 near jane's desk]
-1.   , else loop
-
-## *Picking* up loop
-
-1.   move wheels/steering/ pickup mechanism
-1.   where am I ? [local sensors]
-1.   am I there?   [eg at desk top]
-1. , else loop
-1.  have I picked up a tote, does it have [no] content as expected
-
-## *Monitoring*
-1. check battery, other sensors, report, 
-1. go to charging station as required, 
-1. go for maintenance,
-1. Positioning support, eg, beaconing its id
-
-## *Server*
-1. Positioning support,  reading building-level sensors, to find robots position/id,  
-1. keep "map" up to date, inform robots.
-1. connect factory knowledge to tote movement, instruct robots
-1. calculate paths, positions, hold points,
-1. Resolve exceptions
-1. Queue priority, tote storage
-
-## *General requirements*
-1.     Passive pickup/dropoff points:
-    1. cheap and low tech
-    1. preferably not powered (no motors), definitely not smart.(no computer, no network). .
-    1. easy to install. eg hook on wall/desk. Shiny sticker to locate it.
-1. tote - standard totes.
-1. robot. commodity parts. "cheap" but expect to be most of the cost.
-1. building. cheap to kit out. "plug and play" (sticker on wall, not cut wire in concrete).
-
-Nowe take a laugh at my [prototypes](Autotote-Prototypes) designed to prove that I can't do anything mechanical.
-
-
-
-
-
-## Autotote Prototypes
-
-
-I have made and tested three prototypes
-
-1. [Prototype 1](Autotote-Prototype-1) was to test mechanical ideas for the design.
-2. [Prototype 2](Autotote-Prototype-2) had motors and computer and was intended to actually operate under manual control or computer control.
-2. [Prototype 3](Autotote-Prototype-3) addressed the failures of prototype 2.
-
-Some of the challenges left are [sensors](Autotote-Sensor-Challenges) and [charging](Autotote-Charging)
-
-
-
-
-## Autotote Prototype 1
-
-The purpose of the first prototype was
-
-1. To test the idea that an Autotote does not need to to pick up a tote, _and put to it on the autotote, and take the tote from the autotote_ and put it down. It only needs to pick it up and put it down, as long as the "picked up" position can also be the transport position.
-
-2. To test the tricycle configuration for the wheels, with a single drive & steering wheel, and two passive wheels, an with the wheels approximately in the footprint of the tote. Robots experts poo-poo tricycle designs, because they are less stable than four wheels designs, and so tip over in difficult terrain. But we don't have difficult terrain; we have fairly smooth, horizontal, level, concrete factory floor. Concentrating the active behavior into a single wheel should have cost benefits, and in particular is far less demanding on the wheel infrastructure to travel in a straight line (which is the tote's most frequent activity) than a pair of active wheels (plus one or two dolly wheels) that must be turn in _exact_ consistency to move in a straight line. It seems obvious to me that we should design the activity that is most common to be the easiest activity for the device to perform.
-
-3. To test whether a tote can be held by it's lip. THe industry standard totes have ~0.5 inch plastic lip at the top on all four sides. The prototype is holding the tote with two steel prongs under the lip on the short side. The tote in the picture is full of papers and weights ~3.7 Kg, and is considerably heavier than a tote loaded with a garment working-in-progress.
-
-4. To see if I could assemble something out of bits of the factory conveyor system and I could find in the factory!
-
-![](images/autotote_prototype1.jpg)
-
-The test result was positive. A tote, fully loaded, would hang on a static hanger consisting of a steel H with the top of the H in the tote's lip. The prototype autotote could pick up the tote on to its own H (with the pickup mechanism operated by hand), and moved (by hand) and turned (by hand) on the factory floor without tipping or dropping the tote.
-
-As seen in the picture the physical structure with 3.7kg payload sags a little, but I see that as a failure of my mechanical abilities.
-
-
-
-
-
-## Autotote Prototype 2
-
-The second prototype was physically constructed by a pro. The design is my fault.
-The purpose of this prototype was
-
-1. To test a tote pick up mechanism. THis was a steel H shape, with the top of the H fitting the lip of the tote. The H was attached to a screw thread (from a 3D printer) such that a motor turning the screw moved the H up and down. Note the thread in 36 inches long, even the movement necessary to pick and put down the tote is ~ 1 inch. BUt the long thread, which introduces minimal extra cost, would allow the auto tote to hang the tote at a range of heights, such a set of hangers on a wall.
-
-2. To move and turn the tricycle configuration using real wheels, motors attached to the single active wheel, using battery powered motors. The wheels we standard "robot wheels". The motors were commodity geared motors (small fast reversible electric motors geared to whatever RPM required, available as a single unit for less that $20. The turn mechanism was a single motor, very low RPM, turn the "fork" that held the rive wheel. The Drive wheel was power by a pair of quite low RPM motors driving a single axle. The pairing worked (in the sense that they did not bind - I feared that that inevitable variations in speed or start up would cause one moptors to bind the otyher - by they didn't).
-
-3. To mount and connect an onboard computer (RPi) to control the motors (from commands received over Wifi) and therefore have the device operate standalone, and so use as a development/test vehicle for smarter programming.
-
-
-![](images/autotote_prototype2.jpg)
-
-The test result was negative.
-
-1. The motors were not capable of moving the wheels under the required load. This is either under-powered motors or over-demanding load. That load was unnecessarily high problem because the autotote was build in steel and was heavier than I intended.
-
-2. The steering mechanism worked - in the sense that the motor could turn the steeering wheel, and the steering wheel steered the autotote.
-
-3. The pickup mechanism failed. The weight on the screw causes the nylon screw thread to bind, and heat and melt.
-
-I was unable find commodity motors to upgrade the power. I discovered the viscous feedback loop in the design process. Bigger motors and heavier and they consume higher currents (the next level motor I could find was 10-100 times increase in current, and 10 times the weight); higher currents require bigger batteries which weight more (the prototype use LiOn batteries, which are light), heavier batteries (possibly lead-acid batteries which are heavy) requires bigger motors. This suggests that find the right sized motor and corresponding battery is a critical design issue.
-
-Providing there was no load (wheels in the air), the RPi with the appropriate Motor HAT, and the programming, successfully controlled the speed and direction of the wheels, under battery power for both  motors and RPi. (The LiON battery is available in a form the delivers 5.5V for the RPi and 12V for the motors).
-
-
-
-
-
-
-## Autotote Prototype 3
-
-The purpose of the third prototype was address the problems of the second prototype and experiment with sensors. In order to construct this prototype I briefly attended the University Of Making Things Cheap, or, as it it usually known, WalMart. I found a kids tricycle, made of plastic and light thin metal, cut of the bits I didn't need, and added the bits I needed.
-
-1. In this prototype the tote pick up mechanism had an aluminum H shape, with the top of the H fitting the lip of the tote,  attached to chains rather than a screw (roughly copying the design of some factory forklifts). The chains were "unnecessarily" long for the same reason the screw thread was 36 inches long in prototype 2.
-
-2. To move and turn the tricycle configuration using toy wheels, the same motors attached, hoping that they would work with the light autotote.
-
-3. The prototype had various sensors, including off-the-shelf distance/object detection and heath-robinson constructs out of standard sensor intended to guide the autotote in to position for a tote pick up. The picture shows a pair of cones that are reflective on the inside, that concentrate an incoming laser signal to a light detector at the center of the cone, as sensor that determines whether the autototes is aiming at the left side or right side of the a target laser. It shows a optical mouse attached at floor level as a sensor of movement relative to the floor.
-
-
-![](images/autotote_prototype3.jpg)
-
-The test result was not totally successful.
-
-1. The motors were still not capable of moving the wheels under the required load. They were sufficient to move the autotote itself, slowly and for relatively short distances (10 ft), which was sufficient to test out control logic, but obvious not a viable solution.
-
-2. The chain lift mechanism worked, but also suffered from in adequate motor power, but far more seriously from my engineering adequacies. The picture shows much more sag which is caused by the weight of the tote pushing the chains. Tighter chains or more support for the chains, or better engineering is needed.
-
-2. The spectacularly cheap sensors available for the RPi did what they are supposed to do, but the prototype experimentation revealed the [challenges we have with sensors](Autotote-Sensor-Challenges).
-
-
-I concluded from this third prototype that it's time to get some real hardware experts involved.
-
-
-
-
-
-
-
-
-
-
-## Autotote Sensor Challenges
-
-The autotote sensor needs are
-
-1. To know where it is in the factory. The autototes's job is to go from A (where it is)  to B (where the tote needs to be picked up from or taken to) so The Factory Positioning System (FPS) is to tell it where A and B are in the factory 2D space, and to know where it can and cannot travel to get from A to B. Knowledge can be distributed between the server and the autotote in many ways. The server might only tell the auto where B is, or it may give explicit instructions at the level of "start Motor 2", or some immediate level of abstraction. This does not matter from the point of view if the information required from the sensors.
-
-2. The autotote needs to know where it is relative to nearby objects. In driving a car, the GPS system tells you which city you are in, which road you are on, which junction you are approaching, but it does not have sufficent accuracy to tell you how to turn the corner without hitting the curb, nor sufficient information to tell you how to avoid hitting the pedestrian crossing the road. Therefore I assume the autotote needs sensors to provide local knowledge accurate enough to miss a fixed obstacle, to "dock" with target, and to avoid hitting a moving object, that cannot be provided by the mechanism that tells it where it is in the factory. I assume that fixed objects (like columns and table and targets) will be known (eg to the server) having been discovered or programmed at initialization. I assume the autototes and the server will know about the presence of other autototes and control interactions, so that a collision would be only result from a malfunction or a bug in the programming. I assume the only other moving object is a human, or human controlled device (a vacuum cleaner), and that the role of the autotoe is to detect it, stop, and wait for it to get out of the way. I also assume that the design speed of the autotote is 60 ft/min which means collisions with humans would not cause injury, and which under OSHA rules means it does not need sensors. (Compare with conveyors which have  speeds of 80-100 ft/min but take longer routes).
-
-3. It needs to manage docking, pick up and put down of a tote. This means spotting the hanger in 3D, but probably broken into a 2D spotting (all hangars would have a marker at a fixed height), and a 1D vertical spotting.
-
-4. It needs sensors to measure the health of itself, such as battery charge status.
-
-5. A wide variety of inessential, but useful if affordable, sensors are possible to enable the autototes to confirm that it is operating correctly. For example an RFID reader to check the identity of a tote that it is holding, or a pressure sense to check the it is holding a tote, or to check the weight of the contents.
-
-At the time of the prototype "internal GPS systems" were not adequate to needs so the DYI FPS system used an IR LED on the top of each autotote, switched by the RPi to flash the Autotote's identifier, and spotted RPi's with IR camera's ($30 add on) in the factory ceiling (A Pi in the Sky). Multiple PIs in the Sky collaborate to cover the factory area, and communicate with each other and/or the server to distribute the location information.
-
-Docking was design as a [class II](http://www.lasersafetyfacts.com/laserclasses.html), or safer, laser at each docking point (so hangers require power by not intelligence or communications), and the autotote has a horizontally bi-lateral sensor pair that concentrated the laser light into one of two sensor light sensor groups (several light sensors wired in parallel for each sensor, wired in a bridge configuration with the other group, and an ambient light sensor for scaling), to determine which side of the target laser the autotote was pointing, with the control logic using the autotote's single wheel steering perpendicular to the direction of travel to adjust the autototes direction, and, when necessary perform a horizontal scan for the target. 
-
-The same or another at the target height of the hanger, using a vertically bilateral sensor pair, attached to the H, and the autototes vertical movement to scan for and hone in on the right height.
-
-Depending on the functionality and reliability of the motors other sensors may be required. A stepper motor might be used to turn the steer wheel, or a sensor may detct the position of the wheel, or just critical positions, such as "straight" and "ninety degrees left/right of straight".  Stepper motors are more expensive, more complicated, and have them selves to be calibrated. A fixed sensor that "sees" the wheel is at the center of the autotote may be more reliable and/or cheaper.
-
-In general there is a design tradeoff between precision mechanics and sensors. Given high precision mechanics, the control software could order the mechanics to "go 10 feet straight forward" and rely on the accuracy of the 10ft and the "straight", but in general there will be an error in both the distance and the length. Alternatively the control software can turn on motor(s) that it expects to achieve approximately the effect of "go 10 feet straight forward" and then change the setting in accordance with feedback from sensors, until the sensors say that the desired position is achieved.
-With cheap sensors and expensive mechanics, the latter would seem likely to be the better economics.
-
-The autotote should have sensors for detecting objects in front of it as an emergency protection, and might have auxiliary sensors for confirmation. For example, a pressure sensor under the tote enables the software to confirm that it has picked up a tote, or put down a tote, and give it an approximation of the weight of the content. This would enable it to detect exceptions, such as dropping the tote, an expected tote not being there, and if the content is grossly incorrect.
-
-
-
-
-## Autototes Motor Design
-
-THe autotote's critical design parameter is cost. Motors are a significant part of the cost, and of the weight. The motor that are used, the more weight the drive motor has to carry, and the bigger the battery it requires (and so the bigger the drive motor).
-
-It has three requirements for movement:
-1. Drive
-2. Steer
-3. Lift (the vertical movement of the tote pickup mechanism), which is also uses the drive and steer to position in the autotote the horizontal plane  to dock on the tote).
-
-## Single Motor Design
-Therefore the autotote design has only one motor. 
-The critical idea is that **we only need to do one of these motions at a time**. 
-At the speed the autotote moves we can afford to stop the drive wheel in order to point the steering in a different direction. The docking mechanism positions the the autotote the horizontal plane by a series of movements of either steering or drive, and then will lift without steering or driving.
-
-In general, the single motor design is a motor (reversible, speed controllable), and three solenoids or other computer operated electro-mechanical devices that enable the onboard computer to control which of three rotations the motor is driving. Effectively three computer operated clutches.
-
-One design for achieving the single motor design is the Tricycle.
-
-## Tricycle Design
-Tricycles suffer from in stability on rough terrain, but we don't have rough terrain.
-
-The advantages are:
-
-1. A single wheel can be used for driving and steering. With the other two wheels being passive. This _might_ complicate the mechanics, but it creates the opportunity for a single cleanly component that does the two jobs. 
-
-2. It does not require precisely synchronized (stepper) motors, with exact matching wheels, and grip, in order to go in a straight line. A tricycle goes in a straight line by pointing the steering/drive wheel in the straight direction and driving the drive wheel. It requires no ongoing precise synchronization. Most of the life of an Autotote is spent going in a straight line. It does not make sense to use a design for which the most common action is "hard".
-
-3. The tricycle drive/steering wheel can be turned to 90 degrees from straight. In that position the driving the wheel move the autotote perpendicular to normal traval direction. This is the action required for positioning the autotote accurately for docking on a tote. (it works best if the steering/drive wheel is at the end of the autotote with the tote hanger/lift. This is the opposite end to that used in the prototypes).
-
-See how [the one drive wheel can be used to power the steering](Autototes-Self-Turning-Wheel).
-
-See how [the one drive wheel can be used to power the tote-hanger lift](Autototes-Power-Take-Off-Wheel).
-
-## Motors vs Sensors
-Typically the motors in a robot are stepper motors, which enables the computer to control exactly way much the motor moves.
-Steppers motors are more complicated, and likely to be more expensive, and less reliable, than ordinary motors.
-
-An alternative to a stepper motor is an ordinary motor plus a sensor. Instead of the computer telling the stepper motor how many steps to move, it tells the ordinary motor to move (using a known, repeatable, voltage and duration) and a sensor _measures_ how much movement happened. The computer can then calibrate its voltages and duration to get a repeatable behavior, and/or it can provide the voltage until the sensor returns the movement that it wants.
-
-The advantage of this (apart from the assumed cost advantage) is that the sensor can sense what actually happened rather than the computer assuming that it got what it asked for.
-
-For example, a sensor the measures the rotation of the drive wheel is closer to measuring what is wanted than measuring the movement of the motor that drives the wheel. Even better would measuring the movement of the autotote over the floor (Prototype 3 attempted to do that using a mouse), because the purpose of the drive function is to move the autotote, not to make the motor or wheel go round.
-
-Similar the steering motor's purpose might only be to position the steering wheel in 2 positions - straight and 90-degrees to the right (90 degrees to the left is the same as 90 degrees to the right with the drive wheel running backwards). A Micro-switch or pressure sensor at each end of the travel would be sufficient to tell the computer that the desired effect has been achieved.
-
-
-
-## Autototes Self Turning Wheel
-
-This is a proof of concept that a drive wheel can be used to turn the steering (specifically between straight and 90 degrees, but the same concept can be used for other degrees of turn.
-
-![Self Turning Wheel](images/self-turning-wheel-POC.gif)
-
-The drive wheel (on the right) is mounted on forks like a bicycle front wheel.
-It has a rod along a radius which in normal driving would run free of the axle/wheel (and therefore not turn) but can be locked to the drive wheel by a solenoid. In the POC the rod is modelled by flat iron and the solenoid is modelled by a screw.
-
-When the drive wheel is drive forward with the rod locked the end of the rod is forced against a runner (Alumium strip held on with Duct Tape)
-which is shaped so that the rod is pushed outwards and that turns the wheel around in the forks.
-
-The POC does not handle the full 90 degrees because the runner isn't formed quite well enough, but the concept is proven.
-
-For the concept to work in the opposite direct there has to be a runner on the other side of the rod.
-So a real implementation would probably be a rod (rather than a flat) running in a slot in the runner.
-The shape of the slot in the runner is the locus of the end of the rod when the wheel and the required steering are moved as required, but without the runner. The locus is the yellow line in the diagram below.
-
-![The locus is the yellow line](images/self-turn-wheel-path.png)
-
-and can be seen here: [https://youtu.be/zc8b2Jo7mno?t=174](https://youtu.be/zc8b2Jo7mno?t=174)
-
-## Autototes Power Take Off Wheel
-
-
-This is a sketch of a means of using the turning of the drive wheel to take off power from to move the payload lift.
-
-![Power Take Off](images/autototes-power-take-off.png)
-
-The drive wheel is mounted on forks like a bicycle front wheel. It has a rod along a radius which in normal driving would run free of the axle/wheel (and therefore not turn) but can be locked to the drive wheel by a solenoid.
-The rod is limited to movement of 90 degrees from horizontal to vertical (although it could be a smaller limit)
-
-
-When locked and the drive is turned 90 degrees the rod turns to the vertical position. THe rod is longer than the radius of the wheel. At the end of the rod is a "foot". When the rod gets to vertical, the foot lifts the drive wheel off the ground. The foot is shaped to make this a smooth operation.
-
-The movement of the rod also pulls down a pulley wheel to contact the drive wheel.
-
-With the rod in the vertical position, and the locking solenoid unlocked, the drive wheel can be driven without moving the autotote, while the pulley wheel raises or lowers the tote hanger.
-
-Locking the solenoid and driving the wheel in the reverse direction moves the foot off the ground and the wheel resumes normal driving.
-
-## Autotote Charging
-
-[Autototes](Chapter-x-Autototes) run on batteries. The size of the battery (and therefore the weight) is a critical design parameter. 
-
-The smaller the battery the more often it needs to be charged, which means the more time an autotote spends idle at the charger.
-
-And the charging mechanism is a necessary part of the Autotote design (and cost).
-
-## Avoiding unique Docking Mechanism for Charging
-
-To avoid extra cost in the autotote for a mechanism for docking to a charging station, the design is to re-use the tote docking and picking mechanism.
-
-A tote is picked up by it's lip, using the top of an H shape. The resting state of a tote is hanging from a fixed H shape (a hanger), and the traveling state is hanging from an H shape on the autotote.
-
-To perform charging the tops of the H shape on the autotote are metallic and are the conductors for charging. A modified tote, a "charging tote", has conductors in its lip, so that when autotote docks as if it is going to pick up the "charging" tote, the conductors make conduct and the autotote charges. The contacts on the front lip are wired to corresponding contacts on the back lip, and the hanger's H delivers charging power to the back, to be feed to the front, to feed the autotote. 
-
-Obviously the charging tote is wired to a electricity source as so can't be moved away. It is fixed to it's hanger. And therefore the autotote has to stay idle while it is charging.
-
-In the limit every tote could be so wired, and every every hanger could be a live charging station, so an autotote could get some recharge whenever it delivered a tote, waiting there, charging, until it needs to go elsewhere. This may reduce autotote travel significantly. It does not have to go to a charging station (and consume battery power to go there). It cannot afford to go there for just for a brief period since it which might cost it more in battery consumption than it gained in charging.
-
-## Charging on-the-go
-
-
-
-The usuage time to recharge time ratio is an important design parameter. The LiPo battary on my cheap drone lasts for 5 minutes and takes two hours to charge. The means the drone spends 95% of its life idle, waiting for charging to complete. Extra batteries can improve this, but, for an autotote, this requires an automated mechanism for swapping out batteries.
-
-Instead we propose to use the one piece of mechanics we already have: the tote pickup/put down mechanism.
-
-Batteries (at least LiOn and LiPo batteries) are sufficiently small and light (and arguably cheap enough), for a tote to be modified so that it contains a battery.
-
-Using lip contacts on the "live" static hanger, the tote could be wired so that its on-board battery can be charged while it hangs on the hanger, and with little electrical trickery, could charge autototes battery when picked up and in transit to another location, and/or drained for transport power instead of the autotote's battery. 
-
-In the limit every tote hanger could be a charging hanger and every tote could have a battery.
-This would minimize the battery capacity that the autotote had to carry around (but trading it for the battery in the tote), but with the effect minimizing the out-of-use time for the autotote to be idle being charged. 
-
-In effect this is a mechanism for the autotote to swap out its battery, but without requiring an extra physical mechanism to do the swap.  It mitigates the effect of long charge times since totes spend 80% or more of their time hanging from a hanger. And it permits smaller batteries, since the battery-in-the-tote needs to hold little more that the energy required for the autotote to move the tote to the next station, and the battery in the autotote needs to hold little more than the energy to move, without a tote, to the next tote source.
-
-Tote Traffic Management would already be attempting to eliminate non-loaded autotote movements as much as possible,  and to minimize station-to-station distances, since both consume time and battery power. This would also minimize the necessary size of the battery, which reduces the weight of the autotote, which reduces the required size of the motor, which reduces the necessary size of the battery. So, in this case, we have beneficial feedback mechanism.
-
-The extra cost of the battery in the totes would be migrated by the reduced size battery in the autotote, and the higher utilization of the autototes, especially if the autotote operated 24x7, meaning that less autototes are required.
-
-In an non-24x7 operation, say single shift, without on-the-go-charging autototes might be required to recharge out-of-shift to avoid in-shift idle time. This means the batteries have to be big enough to last the whole shift, and therefore require big enough motors, which requires bigger batteries. This is a vicious amplification we can avoid with on-the-go charging.
-
-Depending on the economics and charging specifications of the batteries, it would be possible for only some of the totes to carry batteries and/or only some of the hangers to be charging hangers, with the Traffic Management software handling the details to keep autototes having power.
-
-
-
-
-
-## Autotote Factory Initialization
-
-An essential element of the objective of the autotote is that it is cheap, which goes hand-in-hand with it being a high volume product.
-
-
-For the auto tote to be a high volume product the deployment of autototes in a factory has to be as simple as possible.
-
-An autotote has mechanisms that can be used to do this. It knows where it is in the factory it knows when it's about to bump into something and it can locate a Target point if it's near it. 
-
-Initially it may know where it is, but it does not know where the factory is or where the targets are. The expensive, hard, way to get that information is for a human to configure it. The cheaper way is to let the autotote use the mechanisms it has to discover the factory layout and the targets.
-
-The infrastructure necessary in a factory to deploy is enough pies in the sky to cover the space, and targets each defined by the small laser beam.
-
-The next problem is providing the system with enough information to be able to route the autototes across the factory, without hit obstacles, and to any defined target.
-
-This can be done by a discovery process. A single Autotote in a special discovery mode can use the existing Hardware to create a map of the factory. 
-
-Left alone and prevented from escaping the factory the discovery Auto toad would move around the factory essentially at random, and probably rather slowly, encountering and mapping out areas that it can't go, and spotting and remembering the position of targets. 
-
-The PIs in the Sky would spot the discovery Autotote and align their sections of the factory using the points where the autototes appears in more than one PI in the Sky's view.
-
-The results of the discovery would be a map that could be presented to a user who would label the targets. She might also declare zones that are physically open to the autototes to be forbidden, and perhaps give hints tohe traffic management about where autototes ought and ought not to go.
-
-Customisation of the system should be limited to the process that says when and where a tote should be taken.
-
-There are plenty of opportunities for new algorithms. For example the definition of a distribution center is that it takes in packages remixes them and send them out. 
-
-The process for storing incoming packages it could be as simple as take it from the incoming point and put it somewhere. The process for retrieving them is go get it from wherever you put it and take it to the processing area. The intermediate placement positions are irrelevant as long as the system remembers. And the system can remember a lot more complicated or arbitrary placements then a system that requires humans to fetch them.
-
-In the case of a factory similar to OnPointManufacturing, where the work is taking through a series of steps, it implies some custom application equivalent to the OPM Software Structure, that is basically saying "I done this step on this thing what should I do next?"
-
+# FILE:Chapter-x-Conclusion.md
 
 #  Conclusion
 
@@ -10455,6 +10125,8 @@ Concluding Arguments – which are …? Call to action?
 
 
 
+
+# FILE:Appendix.md
 
 ## Appendix
 
@@ -10532,6 +10204,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 
 
 
+
+# FILE:Contents.md
 
 ## Contents
 
@@ -10688,6 +10362,8 @@ this also includes stuff that probably wont be in the book, and stuff which has 
 ## [Chapter-x-To-Do-List](Chapter-x-To-Do-List)  (548 words 0 FIXME)
 
 
+# FILE:Contents-Kirby.md
+
 ## Contents Kirby
 
 The On-Demand Sector for Dummies!
@@ -10797,6 +10473,8 @@ b.	Online
 
 
 
+
+# FILE:index.md
 
 ## index
 
@@ -10952,6 +10630,8 @@ b.	Online
 1. [Writing-a-Part-From-Scratch](Writing-a-Part-From-Scratch)
 1. [Writing-a-Part-Wrapper](Writing-a-Part-Wrapper)
 
+
+# FILE:Glossary.md
 
 ## Glossary
 
@@ -11176,6 +10856,8 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+# FILE:Chapter-x-People.md
+
 #  People
 
 
@@ -11204,6 +10886,8 @@ Code name for a STP-aware Server, and a collection of initial STP operators, spe
 
 
 
+# FILE:Kirby-Best.md
+
 ## Kirby Best
 
 > fixme
@@ -11217,6 +10901,8 @@ Kirby focuses on creating value for the customer through creating fully customiz
 Prior to his business career, he represented Canada in many world championships. He was the driver of Canada one – the four-man bobsled team– and also participated in the biathlon, speed and freestyle skiing teams for Canada. Biking, Soaring and Polo are his top three sports today. He has four sons– all of which enjoy challenging him at everything.
 
 
+
+# FILE:Bill-Barnes.md
 
 ## Bill Barnes
 
@@ -11250,6 +10936,8 @@ Prior to his business career, he represented Canada in many world championships.
 
 
 
+# FILE:Michael-Johnson.md
+
 ## Michael Johnson
 
 > fixme, assigned to Kirby.
@@ -11282,6 +10970,8 @@ Prior to his business career, he represented Canada in many world championships.
 
 
 
+# FILE:Nicole-Woodis.md
+
 ## Nicole Woodis
 
 > fixme
@@ -11301,6 +10991,8 @@ Prior to his business career, he represented Canada in many world championships.
 
 
 
+
+# FILE:Matthews-Take.md
 
 ## Matthews Take
 
@@ -11484,6 +11176,8 @@ COTTON, T-SHIRT- MANUFACTURING EXAMPLE – WTF?!?
 
 
 
+# FILE:Dave-Pullin.md
+
 ## Dave Pullin
 
 I am Dave Pullin and I am weird -- if only because I regard 'weird' as a compliment.
@@ -11529,6 +11223,8 @@ In my spare time I oversee the operation of a couple of horse farms run by my da
 
 
 
+# FILE:Chapter-of-stuff-that-needs-to-find-a-place.md
+
 # f stuff that needs to find a place
 
 > fixme
@@ -11556,6 +11252,8 @@ In my spare time I oversee the operation of a couple of horse farms run by my da
 
 
 
+
+# FILE:Value-Proposition.md
 
 ## Value Proposition
 
@@ -11633,6 +11331,8 @@ understanding of our mission and the .STP by reviewing our FAQ’s and Technical
 
 
 
+
+# FILE:Frequently-Asked-Questions.md
 
 ## Frequently Asked Questions
 
@@ -12105,6 +11805,8 @@ ideas while you’re there.
 
 
 
+# FILE:FAQs-Big-Picture.md
+
 ## FAQs Big Picture
 
 Apps For Work make it as easy for you to solve your problems on work computers as it is to solve problems on your phone.
@@ -12218,6 +11920,8 @@ PAAT will permit manufacturing only upon payment).
 
 
 
+# FILE:FAQs-Making-Money.md
+
 ## FAQs Making Money
 
 1. **How are my company’s solutions monetized with A4Ws?**
@@ -12319,6 +12023,8 @@ technologies - such as JavaScript, HTML etc., SQL and so on.
 
 
 
+
+# FILE:FAQs-Smart-Programming.md
 
 ## FAQs Smart Programming
 
@@ -12430,6 +12136,8 @@ Java programmer knows).
 
 
 
+# FILE:FAQs-Technical-Questions.md
+
 ## FAQs Technical Questions
 
 
@@ -12539,6 +12247,8 @@ pieces that make up the garment.
 
 
 
+# FILE:Kirby-Questions-And-Answers.md
+
 ## Kirby Questions And Answers
 
 
@@ -12624,6 +12334,8 @@ anwer [On-Demand-is-not-for-Everything](On-Demand-is-not-for-Everything)
 
 
 
+# FILE:Webinar-Questions.md
+
 ## Webinar Questions
 
 Webinar Questions
@@ -12708,6 +12420,8 @@ Webinar Questions
 
 
 
+# FILE:How-to-screw-Your-Company-and-Retire.md
+
 ## How to screw Your Company and Retire
 
 If you an executive in an American company, your self-interest is most likely tied directly or indirectly to the short term profits of your company. It may be your bonus plan, or your share options, or may be in your performance plan ("close 1000 customer issues") - set by your boss who has share options.
@@ -12741,6 +12455,8 @@ And their successors have paid the price: IBM reported 22 consecutive quarters o
 That's the penalty for determining your company's future based on the present needs of your past customers.
 
 I now have grey hair, and _**if I were in their position, I'd take the same decision**_. If my boss, his boss, or the shareholders wanted me to look after the future the company, they have to set my performance plan to reflect that objective.
+
+# FILE:To-On-Demand-or-Not-To-On-demand.md
 
 ## To On Demand or Not To On demand
 
@@ -12821,9 +12537,11 @@ and so on.
 
 
 
+# FILE:Chapter-x-Syntax-Error.md
+
 #  Syntax Error
 
->sidebar
+>comment
 This is a possible introduction for the 'why' programmers should adopt the A4W/Part Interface, independent of the garment industry or making money with algorithms. It is a purely technical justification.
 
 
@@ -12853,7 +12571,7 @@ Or by defining less restrictive syntaxes - no matter what you type it has meanin
 
 Or by defining syntaxes with more "special" characters; Characters with special unique meaning that can't be confused with other meanings - until they are. Use "}" instead of "fi" for the end of an "if" statement.
 
->sidenote 
+>sidebar 
 The king of special characters is a language called APL which has so many special characters, including all the greek alphabet and so many made up symbols that it could only be programmed using a special keyboard and a special monitor capable of inputting and displaying those characters. Not a problem if you are IBM and you make your own keyboards and displays. The modern equivalent is linux shells like bash, and the epitome out of that stable RegEx. Not having a special keyboard they make a long list of "normal" characters into special characters, giving endless 'fun' debugging weird behavior when a character turns out to have a special meaning you didn't know about.
 
 Or by defining systaxes with less "special" characters. Heh, Let's use indentation to show the end of an "if" statement.
@@ -12993,6 +12711,28 @@ I'd like to show you some of the human readable Markdown source, and compare it 
 This false idea of 'human readable' is getting in the way of doing things efficiently and accurately.
 
 
+## Model view controller (MVC)
+
+MVC is a design pattern that programmers use all the time. 
+In fact it is used so much that it will be better considered to be software engineering dogma and rather than a design pattern. 
+It requires that the model - the digital representation of the real thing - be separated from the view - a particular way of looking at the real thing. The Controller is a part of the software that intermediates between the model and The view.
+
+Mixing the model and the view is considered a software engineering no no.
+
+Yet for our most precious piece of data - the program - we do it all the time.
+
+There is an abstract construct known as `if` that contains three parts: a conditional expression and two other parts.
+The semantics of the `if` construct is if they conditional expression evaluates to `true` then the `if` construct is logically replaced by the second part and if `false` it is logically replaced by the third part.
+
+Any programming system for which the `if` construct has different meaning than that needs to be euthanized.
+
+The view of the `if` construct as a literal string with particular special characters (syntax) delineating the semantic parts.  It is just one view of it. It is as arbitrary as the CEO's whim for changing the manifestation of The view in a GUI program.
+
+In a sense, a syntax directed editor does distinguish between the model and The view in that it decorates the model with extra view information such as displaying a literal string as green characters. But it also displays the syntax required by an other view (the consuming interpreter's view) such as the quotes and it requires that the user types of syntax and it deduces the view.
+
+I assert that it would be more useful two separate the view  from the model the  constructs of programming.
+
+
 ## Standard Data File Format Prison
 In a DXF file, you can describe a polygon, but you can't say that it is a sleeve.
 In a JSON file, you can say the value of 'x' is a number and that the value of 'Y' is a number, but you can't say that the number is coordinate, or that many of them make up a line, or that many of those make up a polygon, or that that represents a sleeve.
@@ -13013,6 +12753,8 @@ The problem is transferring complex structured objects between programs.
 
 ## macro processing - Quote Hell
 
+
+# FILE:Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book.md
 
 # f stuff that is likely not going to be in the book
 
@@ -13042,6 +12784,8 @@ The problem is transferring complex structured objects between programs.
 
 
 
+# FILE:Ashleys-Page.md
+
 ## Ashleys Page
 
 This is just for ashley to play wih
@@ -13052,6 +12796,8 @@ _this _is *bold*
 
 
 
+
+# FILE:implementation-notes.md
 
 ## implementation notes
 
@@ -13144,6 +12890,8 @@ _this _is *bold*
 
 
 
+# FILE:Part-Diff.md
+
 ## Part Diff
 
 PartDiff.java contains code to determine the differences between two parts. It has an equals method to compare leaf nodes of two part hierarchies. The code is incomplete in the sense that when left of one part is compared with leaf nodes of other part, it cannot move to the next leaf. That is it couldn't traverse two part hierarchies simultaneously. 
@@ -13229,6 +12977,8 @@ PartDiff.java contains code to determine the differences between two parts. It h
 
 
 
+
+# FILE:Use-Cases.md
 
 ## Use Cases
 
@@ -13326,6 +13076,8 @@ For adding new use cases there is [a template in the repository](https://github.
 
 
 
+
+# FILE:Changing-Style-Size.md
 
 ## Changing Style Size
 
@@ -13483,6 +13235,8 @@ Subtle issues are what happens if A is mutable and someone changes part A, but n
 
 
 
+# FILE:VDY-3D-file-parsing.md
+
 ## VDY 3D file parsing
 
 Commits made in **mohit-xml-vdy** branch contain the following files:
@@ -13599,6 +13353,8 @@ Commits made in **mohit-xml-vdy** branch contain the following files:
 
 
 
+
+# FILE:Converting-Measurements.md
 
 ## Converting Measurements
 
@@ -13724,6 +13480,8 @@ If neither party knows, it can't be done, and the question becomes can we detect
 
 
 
+
+# FILE:Chapter-x-To-Do-List.md
 
 #  To Do List
 

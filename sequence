@@ -245,6 +245,9 @@ global_change () {
 add_to_book () {
      echo "" >> _book.md
      echo "" >> _book.md
+     file="$1"
+     echo "# FILE:$file.md" >> _book.md
+     echo "" >> _book.md
      if [[ "$1" == *"Chapter"* ]] ; then
         let chapter_number=chapter_number+1         
         chapter_name=$1
@@ -270,13 +273,14 @@ make_book () {
 
    BOOK_FILE="_book"
    BOOK_SEQUENCE="_sequence_book.md"
-   BOOK_SEQUENCE="_sequence.md"
+  # BOOK_SEQUENCE="_sequence.md"
    # make sure there is a new dvi file
 
    echo "" > $BOOK_FILE.md
    if [[ "all" ]] ; then
 	   do_for_all_in_this_sequence add_to_book $BOOK_SEQUENCE
    else
+     echo " doing a sample of the book for testing"
      #add_to_book Home
      add_to_book Chapter-x-The-Story-in-One-Page
      add_to_book Chapter-1-The-Problem
@@ -286,7 +290,10 @@ make_book () {
      add_to_book Chapter-x-The-On-Demand-Business
      add_to_book Technology-Driven-Opportunity
    fi
-   #pandoc --reference-doc=custom-reference.docx -o book.docx $BOOK_FILE.md --standalone
+   pandoc --reference-doc=custom-reference.docx -o book.docx $BOOK_FILE.md --standalone
+
+echo "created docx and now exiting without doing latex etc"
+exit
 
    gvfs-trash $BOOK_FILE.tex
    java -jar /s/repo/co.a4w/markdown/dist/markdown.jar $BOOK_FILE

@@ -30,6 +30,12 @@ Making-the-On-Demand-Business
 On-Demand-Manufacturing-Costs-More
 On-Demand-is-not-for-Everything
 
+Introduction-To-The-On-Demand-Business
+The-On-Demand-Sectors
+
+
+
+
 
 
 Chapter-2-The-Solution
@@ -71,7 +77,45 @@ Priming-The-Pump
 
 Breaking-the-Chain
 
+
+
 Why-we-Might-Succeed
+
+
+Chapter-4-Apps-For-Work-in-the-Garment-Industry
+The-Garment-Industry
+The-Role-Of-3D
+Virtual-Scanners
+
+Potential-Factory-Apps
+Potential-Industry-Apps
+The-choice-challenge
+
+
+Chapter-5-The-OnPointManufacturing-Factory
+On-Demand-Manufacturing-Factory
+The-RBT-System
+
+Levels-of-Automation
+
+On-Demand-Pipeline-Buffers
+On--Demand-Pipeline-Math
+Humans-in-Automation
+Conveyor-Problems
+Conveyor-Mistakes
+Ideal-Conveyor-Based-On-Demand-Factory
+
+
+OPM-Software-Structure
+OPM-Ingestion-Process
+Order-Consolidation
+
+
+
+Chapter-x-On-Demand-in-the-Book-Industry
+Evolution-of-the-Book-Industry
+Lightning-Source
+Misunderstanding-Book-Returns
 
 Chapter-x-The-Part-Interface
 The-Part-Interface---Principles
@@ -105,8 +149,54 @@ Making-an-A4W-a-service
 Technical-details-for-A4W-registration
 A4W-Managers
 
+co-a4w-create-A4wCreator
 
 Chapter-x-Thoughts-Testimonials-and-Criticisms
+
+
+
+
+
+Chapter-x-Conclusion
+
+Appendix
+Contents
+Contents-Kirby
+index
+
+Glossary
+
+Chapter-x-People
+Kirby-Best
+Bill-Barnes
+Michael-Johnson
+Nicole-Woodis
+Matthews-Take
+Dave-Pullin
+
+Chapter-of-stuff-that-needs-to-find-a-place
+
+Value-Proposition
+Frequently-Asked-Questions
+FAQs-Big-Picture
+FAQs-Making-Money
+FAQs-Smart-Programming
+FAQs-Technical-Questions
+Kirby-Questions-And-Answers
+Webinar-Questions
+How-to-screw-Your-Company-and-Retire
+To-On-Demand-or-Not-To-On-demand
+Chapter-x-Syntax-Error
+
+Chapter-of-stuff-that-is-likely-not-going-to-be-in-the-book
+Ashleys-Page
+implementation-notes
+Part-Diff
+
+Use-Cases
+Changing-Style-Size
+VDY-3D-file-parsing
+Converting-Measurements
 
 Chapter-x-To-Do-List
 
