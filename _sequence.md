@@ -138,6 +138,7 @@ Function-Parts-and-Apps-For-Work
 Instantiating-a-Part-Using-the-Part-Factory
 Remote-Parts-and-Remote-Functions
 Types-and-Schemas
+Schemas-and-Schema-Transformation
 ValueTypes
 Technical-Characteristics-of-ValueType-objects
 
