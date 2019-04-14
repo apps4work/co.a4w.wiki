@@ -7,7 +7,10 @@ In general a Part recipient will require the data provided across the Part inter
 
 Therefore our approach is to acknowledge the reality that data will be in a variety of schema even when it conveys the same semantics. To quote a reviewer "Surely we can all agree on the schema for a point" (a pair of coordinates). Well surely we can all agree on which side of the road to drive on? Surely we can all agree on the units of length? (Let's all use what Americans call "standard units" (inches), or may be what the rest of the world calls Standard Units (SI) (meters), or the British compromise for cloth (meters for the width and yards for the length). The reality is for good reasons, sometimes, and historic reasons, almost always, we don't have a single schema for anything.
 
-For humans, such complexity is a mess, which typically turns into "political" disagreement. Typically everyone agrees that there should only be one, as long as it is their one. In software, it is a mess, but we can organize and it ceases to be a problem. Schema Transform is the organization of the mess to make it not be a problem.
+For humans, such complexity is a mess, which typically turns into "political" disagreement. Typically everyone agrees that there should only be one, as long as it is their one. In software, it is a mess, but we can organize and it ceases to be a problem. 
+When was the last time that you, as normal user of a computer, noticed that we nerds have never agreed on the right order for bytes within a number. when was the last time your bank debitted you a $100000 instead of $1 because the PC on which you scheduled the transaction keeps its bytes in a different order from the big computer that executed the transaction. I does happen because the nerds organized the software to care take of the problem, so it isn't a problem.
+
+Schema Transform is the organization of the mess of different schemas to make it not be a problem.
 
 In general 
 ```
