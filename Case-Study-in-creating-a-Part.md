@@ -14,7 +14,7 @@ But to make that algorithm more valuable, we want  to wire it up to suppliers of
 
 The Part Wrapper enables the algorithm to be invoked in the Part process. For this, we have made some decisions about what within in the incoming Part we will interpret as being input to the algorithm.  Obviously your algorithm is more useful, the more general the input it will accept, although you should not be so open minded that your brain falls out. (There are Part functions that transformer schemas, and you might rely on the execution of those to "prepare" the incoming part into a part that needs your assumptions.
 
-In this case, I have decied that any and all Path2D in the input Path in to used as input into my algoritmm.
+In this case, I have decided that any and all Path2D in the input Part are to be used as input into my algorithm.
 
 You also make decisions about how the output of the algoritm will be presented in the output part. Again, you might choose to rely on Part transforms to make it suitable for more consumers.
 
@@ -91,7 +91,7 @@ public class CutlineWrapper extends PartWrapper {
 }
 
 ```
-Ideally all Part Properties that implied computation should be Lazy, so that the answer received from your algorithm is the answer based on the state of the Part at the time the question is asked, not the state of teh Part at the time the Wrapper is constructed.
+Ideally all Part Properties that imply computation should be Lazy, so that the answer received from your algorithm is the answer based on the state of the Part at the time the question is asked, not the state of the Part at the time the Wrapper is constructed.
 
 We could be a bit cleverer by using a LazyPartList. In the case implemented above all of the cutlines for all the Path2D's will be computed when the client asks for the 'boundary' PartList. A LazyPartList will not compute the cutlines for any Path2D until the request for that element of the List is made. NOte that LazyPartList would not know how many Path2D's there are, until it gets to the end of the list.
 
@@ -115,7 +115,6 @@ import co.a4w.parts.Fpart;
 
 /**
  * Subclass Fpart because it does most of the work to be a PartFunction
- * @author root
  */
 public class CutlineFunction extends Fpart {
 
@@ -131,6 +130,33 @@ public class CutlineFunction extends Fpart {
     
 }
 ```
-### part
+### Part Factory
+The Part Factory system enables algorithms to be implied by a character string reference to a the Part. Typically this is used to help MasterPartFactory() determine the appropriate program for interpreting a Stream source (such as a file content or a JSON string) into a Part, but it can also be used to change a Part into a different Part. For example
+```
+xml:file://my/file
+```
+instructs MasterPartFactory to read the file and interpret it as XML to create a Part.
+```
+cutlines:xml:file://my/file
+```
+instructs MasterPartFactory to apply the 'cutlines' algorithm to the Part it obtains from `xml:file://my/file`.
+
+But that requires that MasterPartFactory knows how to resolve the character string 'cutlines' to the algorithm.
+These character strings between the colons are called 'protocols', and so you have to make your algorithm be a protocol, which you do like this:
+```
+package us.a4w.partfactory.cutline;
+
+import co.a4w.parts.MasterPartFactory;
+import co.a4w.parts.PartURL;
+
+public class PartFactory extends us.a4w.partfactory.PartFactory {
+    public static final long serialVersionUID = 1L; 
+    @Override
+    public co.a4w.api.Part getPart(PartURL partUrl) {
+        return new CutlineFunction().apply(MasterPartFactory.getPart(partUrl.getChild()));
+    }
+}
+``` 
+The rules are the class must be called `PartFactory` and must `implements co.a4w.api.PartFactory` which is easiest by `extends us.a4w.partfactory.PartFactory`. If you want a short protocol name (without periods) then the package must be `us.a4w.partfactory.your_protocol_name`. If the protocol name contains one or more periods then the entire protocol name is assumed to be the package of your `PartFactory` class.
 
 
