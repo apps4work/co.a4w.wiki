@@ -158,6 +158,12 @@ public class PartFactory extends us.a4w.partfactory.PartFactory {
     }
 }
 ``` 
-The rules are the class must be called `PartFactory` and must `implements co.a4w.api.PartFactory` which is easiest by `extends us.a4w.partfactory.PartFactory`. If you want a short protocol name (without periods) then the package must be `us.a4w.partfactory.your_protocol_name`. If the protocol name contains one or more periods then the entire protocol name is assumed to be the package of your `PartFactory` class.
+The rules are 
+1. the class must be called `PartFactory` 
+2. the class must `implements co.a4w.api.PartFactory` which is easiest by `extends us.a4w.partfactory.PartFactory`. 
+3. If you want a short protocol name (e.g without periods) then the package must be `us.a4w.partfactory.your_protocol_name`, although you risk name conflicts. If the protocol name contains one or more periods then the entire protocol name is assumed to be the package of your `PartFactory` class, so you can like avoid name conflicts by using a domain name that you control, in the normal convention of java package names.
 
+### Making your algorithm remote
+
+fixme: to be added.
 
