@@ -141,6 +141,7 @@ Types-and-Schemas
 Schemas-and-Schema-Transformation
 ValueTypes
 Technical-Characteristics-of-ValueType-objects
+Case-Study-in-creating-a-Part
 
 Chapter-x-Apps-For-Work
 Data-vs-Function
