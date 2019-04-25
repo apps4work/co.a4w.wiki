@@ -10,7 +10,8 @@ Note that this algorithm has nothing to do with Parts, and that it is the algori
 
 But to make that algorithm more valuable, we want  to wire it up to suppliers of data, and to consumers of the answers - especially ones who would like to get value from the algorithm without expending programmer resources.
 
-###A Part Wrapper
+## Wiring the Algorithm with Parts
+### Part Wrapper
 
 The Part Wrapper enables the algorithm to be invoked in the Part process. For this, we have made some decisions about what within in the incoming Part we will interpret as being input to the algorithm.  Obviously your algorithm is more useful, the more general the input it will accept, although you should not be so open minded that your brain falls out. (There are Part functions that transformer schemas, and you might rely on the execution of those to "prepare" the incoming part into a part that needs your assumptions.
 
@@ -97,7 +98,7 @@ We could be a bit cleverer by using a LazyPartList. In the case implemented abov
 
 The Part Wrapper allows programmers dealing with Parts to construct usage of the algorithm with less knowledge of what the algorithm does, literally by using the wrapper Constructor.
 
-##Part Function
+## Part Function
 A Part Function wraps up the construction of the Part Wrapper so that your algorithm can be used as a function:
 
 ```
@@ -130,7 +131,7 @@ public class CutlineFunction extends Fpart {
     
 }
 ```
-### Part Factory
+### Part Factory Protocol
 The Part Factory system enables algorithms to be implied by a character string reference to a the Part. Typically this is used to help MasterPartFactory() determine the appropriate program for interpreting a Stream source (such as a file content or a JSON string) into a Part, but it can also be used to change a Part into a different Part. For example
 ```
 xml:file://my/file
