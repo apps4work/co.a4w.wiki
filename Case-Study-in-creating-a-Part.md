@@ -151,15 +151,11 @@ These character strings between the colons are called 'protocols', and so you ha
 ```
 package us.a4w.partfactory.cutline;
 
-import co.a4w.parts.MasterPartFactory;
-import co.a4w.parts.PartURL;
-
 public class PartFactory extends us.a4w.partfactory.PartFactory {
     public static final long serialVersionUID = 1L; 
     @Override
-    public co.a4w.api.Part getPart(PartURL partUrl) {
-        return apply(new CutlineFunction());
-        //Old way: return new CutlineFunction().apply(MasterPartFactory.getPart(partUrl.getChild()));
+    public co.a4w.api.Part getPart(co.a4w.api.PartURL partUrl) {
+        return partUrl.apply(new CutlineFunction());
     }
 }
 ``` 
@@ -170,8 +166,8 @@ The rules are
 
 ### Making your algorithm remote
 
-Making your algoritm execute in your server on behalf of a Part client running in some other computer, you need 
-1. a decisiin on the name of the function as a remote function
+Making your algorithm execute in your server on behalf of a Part client running in some other computer, you need 
+1. a decision on the name of the function as a remote function
 2. a port for the function to be served on
 2. a Server, with code below:
 4. And your must start the server, eg as in the main() method.
@@ -180,7 +176,7 @@ Making your algoritm execute in your server on behalf of a Part client running i
 public static class Server extends RemoteFunctionServer {
 
         static int port = 0;
-        static String name_of_function = ApplyMirroring.class.getCanonicalName(); //anything thats agreed between client and server
+        static String name_of_function = ApplyMirroring.class.getCanonicalName(); //anything that's agreed between client and server
          public Server() {
             super(name_of_function, port, ApplyMirroring.class);
         }
@@ -200,7 +196,7 @@ To access the server the client needs a stub, which encodes the name and port, a
 ```
 public static class Remote extends RemoteFunction {
 
-        static String host = null; // server where functin is located
+        static String host = null; // server where function is located
         static int port = 0;
         static String name_of_function = ApplyMirroring.class.getCanonicalName(); //anything thats agreed between client and server
 
