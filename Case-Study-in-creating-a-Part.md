@@ -158,7 +158,8 @@ public class PartFactory extends us.a4w.partfactory.PartFactory {
     public static final long serialVersionUID = 1L; 
     @Override
     public co.a4w.api.Part getPart(PartURL partUrl) {
-        return new CutlineFunction().apply(MasterPartFactory.getPart(partUrl.getChild()));
+        return apply(new CutlineFunction());
+        //Old way: return new CutlineFunction().apply(MasterPartFactory.getPart(partUrl.getChild()));
     }
 }
 ``` 
