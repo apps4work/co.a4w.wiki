@@ -32,6 +32,20 @@ where `is_smart_primitive_I_recognize(part.valueType())` is *your* method to dec
 
 [The signatures for your methods are your choices. These suggested arguments are the ones you most like need to pay attention to.]
 
+### Using Functional Programming
+co.a44.util.Parts provides methods that you can use to traverse a Part hierarchy in a single statement using function programming. THis applies your method handleit (or your in line code), to every part in the hierarchy that your method isWhatIwantToHandle returns true.
+
+```
+            Parts.traverse(part,
+                             (Part p) -> {
+                                return isWhatIwantToHandle(p);
+                            },
+                             (Part p) -> {
+                                handleit(p));
+                            }
+                    );
+```
+
 
 
 
