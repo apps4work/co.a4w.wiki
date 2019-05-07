@@ -14,4 +14,4 @@ Maven, and similar repositories, provide URL accessible jar files.
 But the problem is that there is no standard or convention for determining which JAR file contains a class. 
 Therefore the Parts infrastructure includes a server: jar.a4w.co (FIXME?) that indexes JAR files by classname and returns the jar file containing the class at the url jar.a4w.co/stable/fully.qualified.classname.jar.
 
-
+PartFactory, TypeFactory, and Part serialization (CreateA4W) and deserialization (deploy A4W) use this mechanism to locate classes.
