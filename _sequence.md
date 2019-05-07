@@ -144,6 +144,7 @@ Technical-Characteristics-of-ValueType-objects
 Case-Study-in-creating-a-Part
 Open-Parts-and-Types
 Parts-and-Jars
+What-Parts-Can-Do
 
 Chapter-x-Apps-For-Work
 Data-vs-Function
