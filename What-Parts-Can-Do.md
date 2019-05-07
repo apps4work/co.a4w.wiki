@@ -15,7 +15,7 @@ Typically a Part Function does not change the subject Parts, but it is not prohi
 > fixme: Part Wrappers are not actually Part Functions -- make it so
 
 ## Part Filters
-A Part Filter function changes the subject Part to appear different, for the purposes of a particular consumer but does not 
+A Part Filter function changes the subject Part to appear different, for the purposes of a particular consumer but does not per se have a persistent effect.
 
 ```
     Part p = part_from_somewhere();
@@ -23,7 +23,7 @@ A Part Filter function changes the subject Part to appear different, for the pur
     g1(p1);
     g2(p);
 ```
-The Part that g2 sees is logically the same data as the Part that g1 sees, even if g1 successfully changes its subject part. The filter passes down any change to its subject part, so if g1 appears to alter p1 then filter() alters p in the corresponding way, and therefore g2 sees the change. In contrast
+The Part that g2 sees is logically the same data as the Part that g1 sees, even if g1 successfully changes its subject part. The filter passes down any change to its subject part, so if g1 appears to alter p1 then filter() alters p in the corresponding way, and therefore g2 sees the change. In contrast, a PartWrapper can have a persistent effect.
 
 
 ```
@@ -35,3 +35,32 @@ The Part that g2 sees is logically the same data as the Part that g1 sees, even 
 g2 will not see changes made by g1 to its subject Part. 
 
 Ofcourse, if g1 does not make any changes, the difference does not matter.
+
+## `PartFixer`
+PartFixer is an abstract Class that helps in writing a Part Filter. (There is no Part Filter Class or inteface; 'filter' is a description of what it does, and does not, do).
+
+`PartFixer` offers to its subclasses each sub part and allows it identify and fix any parts. If the PartFixer supports updating the subject part, then it must also "unfix" values that are set. For example, if a Part Fixer "fixes" by doubling every number in the subject part, it must also halve any number that is passed to it before passing the number to he subject part. 
+
+`PartFixer` operates only the first level children of the subject Part, but subclasses normally return new instances of themselves for children that they don't fix, which cascades the fixing to all levels of the subject Part's hierarchy.
+
+Note again. PartFixer's are part filters. They do not change the subject Part. 
+
+PartFixers are inherently lazy. They do not 'fix' a property unless the property is requested by the client.
+
+Lazy operations mean that the 'fixed' data is based on the subject Part's current data at the time of the request, rather than at the time of instantiattion.
+
+Laziness can cause apparently anlous effects, that are only observable through performance or Exceptions. For example:
+if `G(L(p))` is executed, where L is a lazy funciton,  as
+```
+1. Part p1=L(p);
+2. G(p1);
+```
+An exception from L might occur during the execution of line 2. If L is a slow function, line 2 might execute slowly.
+Going further
+```
+1. Part p1=L(p);
+2. Part P2=G(p1);
+3. G2(p2)
+```
+The Exception and/or slowness might not occur until line 3. (and therefore would not occur on Line 2 in this or the previous example). What may be happening is that G2 is asking p2 for a value "X", P2 (which=G(p1)) asks G to ask p2, who asks L for the value of "x" from p. At that time, and only at that time, does p need to produce it's value, L need to fix it, to respond to G, to respond to G2.
+
