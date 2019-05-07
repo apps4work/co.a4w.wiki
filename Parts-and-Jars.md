@@ -11,4 +11,7 @@ This is fine a long as the required class has be provided somewhere along the cl
 URLClassLoaders are able to load a class from a Jar file that is anywhere on the internet - if it knows the URL.
 Maven, and similar repositories, provide URL accessible jar files.
 
-But the problem is that there is 
+But the problem is that there is no standard or convention for determining which JAR file contains a class. 
+Therefore the Parts infrastructure includes a server: jar.a4w.co (FIXME?) that indexes JAR files by classname and returns the jar file containing the class at the url jar.a4w.co/stable/fully.qualified.classname.jar.
+
+
