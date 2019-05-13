@@ -146,23 +146,11 @@ cutlines:xml:file://my/file
 ```
 instructs MasterPartFactory to apply the 'cutlines' algorithm to the Part it obtains from `xml:file://my/file`.
 
-But that requires that MasterPartFactory knows how to resolve the character string 'cutlines' to the appropriate algorithm.
-These character strings between the colons are called 'protocols', and so you have to make your algorithm be a protocol, which you do like this:
-```
-package us.a4w.partfactory.cutline;
+But that requires that MasterPartFactory knows how to resolve the character string 'cutlines' to the appropriate algorithm. 
+These character strings between the colons are called 'protocols'. You make your algorithm, that you have made a PartFunction, be a protocol by naming your PartFunction class `us.a4w.partFactory.PROTOCOL.PartFactory` substituting `PROTOCOL` with the protocol name you choose. e.g. `us.a4w.partFactory.xml.PartFactory` is you chose the protocol name 'xml'.
 
-public class PartFactory extends us.a4w.partfactory.PartFactory {
-    public static final long serialVersionUID = 1L; 
-    @Override
-    public co.a4w.api.Part getPart(co.a4w.api.PartURL partUrl) {
-        return partUrl.apply(new CutlineFunction());
-    }
-}
-``` 
-The rules are 
-1. the class must be called `PartFactory` 
-2. the class must `implements co.a4w.api.PartFactory` which is easiest by `extends us.a4w.partfactory.PartFactory`. 
-3. If you want a short protocol name (e.g without periods) then the package must be `us.a4w.partfactory.your_protocol_name`, although you risk name conflicts. If the protocol name contains one or more periods then the entire protocol name is assumed to be the package of your `PartFactory` class, so you can like avoid name conflicts by using a domain name that you control, in the normal convention of java package names.
+Obviously you risk name clashes by using a short name.
+If the protocol name contains one or more periods then the entire protocol name is assumed to be the package of your `PartFactory` class, so you can like avoid name conflicts by using a domain name that you control, in the normal convention of java package names.
 
 ### Making your algorithm remote
 
