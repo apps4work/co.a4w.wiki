@@ -151,6 +151,10 @@ These character strings between the colons are called 'protocols'. You make your
 
 Obviously you risk name clashes by using a short name.
 If the protocol name contains one or more periods then the entire protocol name is assumed to be the package of your `PartFactory` class, so you can like avoid name conflicts by using a domain name that you control, in the normal convention of java package names.
+For example if you create a PartFunction class call com.mydomain.myprotocol.PartFactory then a user can invoke your algorithm by referring to a Part as
+`com.mydomain.myprotocol:xml:file:///my/xaml/file`
+or
+`com.mydomain.myprotocol:http:///his.domain.com/his/file.xml`
 
 ### Making your algorithm remote
 
