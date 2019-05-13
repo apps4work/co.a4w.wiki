@@ -95,6 +95,40 @@ public class CutlineWrapper extends PartWrapper {
 }
 
 ```
+For those who prefer terse code, we provide a function-based shortcut for Part traversal, which makes the entire wiring code be
+```
+package us.a4w.partfactory.cutline;
+
+import co.a4w.annotations.NotNull;
+import co.a4w.api.Part;
+import co.a4w.geom.types.GeometryTypes;
+import co.a4w.parts.Apart;
+import co.a4w.parts.LazyPart;
+import co.a4w.parts.ValuePart;
+import co.a4w.types.Types;
+import co.a4w.util.Parts;
+import co.a4w.wrappers.PartWrapper;
+
+public class CutlineWrapper extends PartWrapper {
+    public static final long serialVersionUID = 1L;
+    public CutlineWrapper(@NotNull Part part) {
+        super(part);
+        super.setOverride(new LazyPart("boundary", Types.PARTLIST,
+                () -> {
+                    Apart boundary = new Apart("boundary");
+                    Parts.traverse(part,
+                            (Part p) -> GeometryTypes.PATH2D.isAssignableFrom(p.valueType()),
+                            (Part p) -> {
+                                boundary.append(new ValuePart<>("boundary"
+                                        , GeometryTypes.PATH2D
+                                        , SeamAllowance.cutlines(p.value(GeometryTypes.PATH2D)
+                                                , 0.5d)));
+                            });
+                    return boundary;
+                }));
+
+    }
+```
 Ideally all Part Properties that imply computation should be Lazy, so that the answer received from your algorithm is the answer based on the state of the Part at the time the question is asked, not the state of the Part at the time the Wrapper is constructed.
 
 We could be a bit more clever by using a LazyPartList. In the case implemented above all of the cutlines for all the Path2D's will be computed when the client asks for the 'boundary' PartList. A LazyPartList will not compute the cutlines for any Path2D until the request for that element of the List is made. Note that LazyPartList would not know how many output Path2D's there are until it gets to the end of the input Path2D list.
