@@ -141,6 +141,8 @@ Types-and-Schemas
 Schemas-and-Schema-Transformation
 ValueTypes
 Technical-Characteristics-of-ValueType-objects
+
+Chapter-x-Working-With-Parts
 Case-Study-in-creating-a-Part
 Open-Parts-and-Types
 Parts-and-Jars
