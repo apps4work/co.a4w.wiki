@@ -12,11 +12,11 @@ But to make that algorithm more valuable, we want  to wire it up to suppliers of
 
 ## Wiring the Algorithm with Parts
 
-This can be done by wrapping the algorithm in a [PartWrapper](Part Wrappers) - which is a `Part` that combines and input part (the wrapped `Part`) with the result of applying your algorithm to that wrapped part.
+This can be done by wrapping the algorithm in a [PartWrapper](Part-Wrappers) - which is a `Part` that combines and input part (the wrapped `Part`) with the result of applying your algorithm to that wrapped part.
 
-Actually, in the ideal case, you would use a [LazyPart](Lazy Parts) so that the PartWrapper has the result of the application of your algorithm as computed at the time when it used, rather than at the time when the PartWrapper is constructed.
+Actually, in the ideal case, you would use a [LazyPart](Lazy-Parts) so that the PartWrapper has the result of the application of your algorithm as computed at the time when it used, rather than at the time when the PartWrapper is constructed.
 
-
+A [Part Function](Part-Functions) wraps up the construction of the Part Wrapper so that your algorithm can be used as a function
 
 
 
