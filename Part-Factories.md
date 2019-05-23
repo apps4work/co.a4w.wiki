@@ -32,7 +32,7 @@ public class PartFactory extends com.mycompany.AddCutLines {
 }
 ```
 ## Under The Covers
-The Part Protocol resolution definition and mechanism is analogous to the URL definition and mechanism. In Hava, for URLs there is a class `URL` that holds the URL data: the URL string. In Parts, the analogous class is `PartUrl`
+The Part Protocol resolution definition and mechanism is analogous to the URL definition and mechanism. In Java, for URLs there is a class `URL` that holds the URL data: the URL string. In Parts, the analogous class is `PartURL`
 
 1. The PartURL/URL String is a series of names processed from left to right.
 2. The processing of each name is done by code that is selected according to resolution of the prior names.
