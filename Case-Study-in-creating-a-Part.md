@@ -10,6 +10,10 @@ Note that this algorithm has nothing to do with Parts, and that it is the algori
 
 But to make that algorithm more valuable, we want  to wire it up to suppliers of data, and to consumers of the answers - especially ones who would like to get value from the algorithm without expending programmer resources.
 
+This can be done by wrapping the algorithm in a `PartWrapper` - which is a 'Part` that combines and input part (the wrapped `Part`) with the result of applying your algorithm to that wrapped part.
+
+Actually, in the ideal case, you would use a [`LazyPart`](Lazy Parts) so that the PartWrapper has the result of the application of your algorithm as computed at the time when it use, rather than at the time when the PartWrapper is constructed.
+
 ## Wiring the Algorithm with Parts
 ### Part Wrapper
 
