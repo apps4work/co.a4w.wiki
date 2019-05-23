@@ -51,12 +51,17 @@ Examples:
 
 2. `http:///my/file` is a stream protocol, but may provide a mimetype, that MasterPartFactory may recognise and use to determine how to interpret the stream.
 
-3. `xml:file:///my/file` "xml" is a Part protocol that expects a stream, and forces the interpretation as XML.
+3. `xml:file:///my/file`. "xml" is a Part protocol that expects a stream, and forces the interpretation as XML.
 
-1. the PartURL `file:///my/file.dxf`. "file" is a stream protocol. MasterPartFactory will determine that the stream should be interpreted has DXF because of the file extension ".dxf".
+1. `file:///my/file.dxf`. "file" is a stream protocol. MasterPartFactory will determine that the stream should be interpreted has DXF because of the file extension ".dxf".
 
 4. `dxf:file:///my/file`. "dxf" is a Part protocol that expects a stream, and forces the interpretation as a DXF file. 
 
-4. `dxf:raw:file:///my/file` "dxf" is a Part protocol that interprets the next protocol to control the interpretation of the dxf file. It expects a stream, and forces the interpretation as a DXF file, but the subprotocol "raw" tells it not to interpret the detailed semantics of the dxf, but to create a `Part` that shows the raw entity hierarchy within the DXF file.
+4. `dxf:raw:file:///my/file`. "dxf" is a Part protocol that interprets the next protocol to control the interpretation of the dxf file. It expects a stream, and forces the interpretation as a DXF file, but the subprotocol "raw" tells it not to interpret the detailed semantics of the dxf, but to create a `Part` that shows the raw entity hierarchy within the DXF file.
 
-4. `property:sewlines:file:///my/file.dxf` "property" is a Part protocol that filters the expected part for properties named by the subprotocol.
+4. `property:sewlines:file:///my/file.dxf` "property" is a Part protocol that filters the expected part for properties named by the subprotocol. This URL is protocol causes MasterPartFactory to 
+create a Part by interpreting //my/file as a dxf file, and the the 'property' protocol wraps that Part with a PartFilter to shows through only the sewlines.
+
+4. `cutline:property:sewlines:dxf:blocks:file:///my/file.dxf`. The sewlines showing in the previous example would be used by the 'cutline' function (which creates cut lines by adding a seam allowance on the outside of the sewing lines).
+
+### The Result 
