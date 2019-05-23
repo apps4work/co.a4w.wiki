@@ -149,6 +149,7 @@ Lazy-Parts
 Part-Functions
 Part-Factories
 All-in-one-go
+Making-your-algorithm-remote
 
 Open-Parts-and-Types
 Parts-and-Jars
