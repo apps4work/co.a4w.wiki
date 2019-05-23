@@ -18,3 +18,16 @@ If the protocol name contains one or more periods then the entire protocol name 
 For example if you create a PartFunction class call com.mydomain.myprotocol.PartFactory then a user can invoke your algorithm by referring to a Part as
 `com.mydomain.myprotocol:xml:file:///my/folder/file`
 or `com.mydomain.myprotocol:http://his.domain.com/hisfolder/file.xml`
+
+### Programming Tip
+The Part Protocol system requires that you have many classes, in different packages, all called PartFactory. 
+Having more than one Class with the same simple name is often a pain in the neck. 
+
+We recommend that your PartFactory class be a simple indirection to your Class with a more descriptive name.
+For example, these three lines are sufficient for `MasterPartFactory` to locate your class to process the 'cutline' protocol. 
+```
+package us.a4w.partfactory.cutline;
+public class PartFactory extends com.mycompany.AddCutLines {
+    private static final long serialVersionUID = 1L; 
+}
+```
