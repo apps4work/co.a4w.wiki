@@ -147,6 +147,9 @@ Case-Study-in-creating-a-Part
 Part-Wrappers
 Lazy-Parts
 Part-Functions
+Part-Factories
+All-in-one-go
+
 Open-Parts-and-Types
 Parts-and-Jars
 What-Parts-Can-Do
