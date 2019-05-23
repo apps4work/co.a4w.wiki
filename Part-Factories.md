@@ -39,9 +39,9 @@ The Part Protocol resolution definition and mechanism is analogous to the URL de
 3. That code associates meaning to subsequent names, typically starting with the first one, by applying its resolution mechanism to that name.
 
 "Execution" of the result happens right to left. 
-This is a nested function execution of the from F(G(H(x))).
+This is a nested function execution of the form `F(G(H(x)))`.
 First the function H is executed on the operand x, and then the function G is executed on the operand that is the result of executing H(x), and so on.
-The functions Fm G and H have been chosen by the protocol resolution process.
+The functions F, G and H have been chosen by the protocol resolution process.
 
 The result of the execution of each step of the resolution is an inputstream, or, for Parts only, a `Part`. 
 If the protocol function code expects a `Part` but the URL to its right resolves to an inputstream, then (by the default methods) the inputstream is interpreted into a `Part` by `MasterPartFactory` possibly using heuristics to determine how the inputstream should be interpreted.
