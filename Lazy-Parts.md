@@ -1,0 +1,3 @@
+Ideally all Part Properties that imply computation should be Lazy, so that the answer received from your algorithm is the answer based on the state of the Part at the time the question is asked, not the state of the Part at the time the Wrapper is constructed.
+
+We could be a bit more clever by using a LazyPartList. In the case implemented above all of the cutlines for all the Path2D's will be computed when the client asks for the 'boundary' PartList. A LazyPartList will not compute the cutlines for any Path2D until the request for that element of the List is made. Note that LazyPartList would not know how many output Path2D's there are until it gets to the end of the input Path2D list.
