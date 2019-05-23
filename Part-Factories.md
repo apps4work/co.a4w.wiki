@@ -62,6 +62,9 @@ Examples:
 4. `property:sewlines:file:///my/file.dxf` "property" is a Part protocol that filters the expected part for properties named by the subprotocol. This URL is protocol causes MasterPartFactory to 
 create a Part by interpreting //my/file as a dxf file, and the the 'property' protocol wraps that Part with a PartFilter to shows through only the sewlines.
 
-4. `cutline:property:sewlines:dxf:blocks:file:///my/file.dxf`. The sewlines showing in the previous example would be used by the 'cutline' function (which creates cut lines by adding a seam allowance on the outside of the sewing lines).
+4. `cutline:property:sewlines:dxf:blocks:file:///my/file.dxf`. The sewlines showing in the previous example would be used by the 'cutline' function (which creates cut lines by adding a seam allowance on the outside of the sewing lines) producing a `Part` which has both sewlines and cut lines.
 
-### The Result 
+### The Result of Part Protocols
+This gives a fairly powerful way for a human to reference a `Part` implying some transformations and additions or selections. More likely it would be used to provide a character string, e.g. for a link in email, to reference that selected or modified `Part`. For example `property:april:http://my.server/year_of_garments.part` used to specifically point to the 'april' garment within the collection. 
+
+Part protocols run out of steam for multi-Part operations and more complex operations with more options, and for users not inclined to type character strings and more used to GUIs. A [GUI composer](Seeing-Parts) uses the same underlying Part functions to construct operations and derived Parts. 
